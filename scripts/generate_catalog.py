@@ -5,7 +5,20 @@ import hashlib
 import base64
 import psycopg2
 import psycopg2.extras
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+# Importamos módulo criptográfico para AES-GCM con fallback seguro
+try:
+    from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+    HAS_CRYPTOGRAPHY = True
+except ImportError:
+    AESGCM = None
+    HAS_CRYPTOGRAPHY = False
+    try:
+        from Cryptodome.Cipher import AES as PyCryptoAES
+    except ImportError:
+        try:
+            from Crypto.Cipher import AES as PyCryptoAES
+        except ImportError:
+            PyCryptoAES = None
 
 # Añadimos la raíz del proyecto para importar módulos del core
 current_dir = os.path.dirname(os.path.abspath(__file__))
@@ -39,7 +52,7 @@ DOCS_DATA_DIR = os.path.join(parent_dir, "docs", "data")
 # Contraseña para cifrar los enlaces (por defecto 03Edu24 o variable de entorno)
 CATALOG_PASSWORD = os.environ.get("CATALOG_PASSWORD", "03Edu24")
 AES_KEY = hashlib.sha256(CATALOG_PASSWORD.encode("utf-8")).digest()
-CIPHER_GCM = AESGCM(AES_KEY)
+CIPHER_GCM = AESGCM(AES_KEY) if (HAS_CRYPTOGRAPHY and AESGCM) else None
 
 def encrypt_links_payload(links_list):
     # Ciframos la lista de enlaces en AES-GCM con la clave derivada de la contraseña
@@ -47,7 +60,14 @@ def encrypt_links_payload(links_list):
         return ""
     plaintext = json.dumps(links_list, ensure_ascii=False).encode("utf-8")
     iv = os.urandom(12)
-    ciphertext = CIPHER_GCM.encrypt(iv, plaintext, None)
+    if CIPHER_GCM:
+        ciphertext = CIPHER_GCM.encrypt(iv, plaintext, None)
+    elif PyCryptoAES:
+        cipher = PyCryptoAES.new(AES_KEY, PyCryptoAES.MODE_GCM, nonce=iv)
+        ct, tag = cipher.encrypt_and_digest(plaintext)
+        ciphertext = ct + tag
+    else:
+        raise ImportError("No se encontró librería criptográfica disponible (cryptography o pycryptodome).")
     return base64.b64encode(iv + ciphertext).decode("ascii")
 
 def format_poster(path):
