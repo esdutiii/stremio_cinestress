@@ -20,6 +20,7 @@ from core.database import get_movie_links, get_series_links, get_movie_title
 from core.crypto import decrypt_link
 from core.id_mapper import get_tmdb_id
 from core.resolvers import resolve_stream_url
+from core.catalog_search import search_catalog
 
 app = Flask(__name__)
 
@@ -303,6 +304,26 @@ def debug_config():
 @app.route("/health")
 def health_endpoint():
     return jsonify({"status": "ok", "service": "CineStress Stremio Addon"})
+
+@app.route("/api/search")
+def catalog_search_endpoint():
+    # Endpoint de búsqueda para el catálogo web conectado a Neon PostgreSQL
+    q = request.args.get("q", "").strip()
+    item_type = request.args.get("type", "all").strip()
+    try:
+        limit = min(int(request.args.get("limit", 30)), 60)
+    except ValueError:
+        limit = 30
+
+    if not q or len(q) < 2:
+        return jsonify([])
+
+    try:
+        results = search_catalog(query=q, item_type=item_type, limit=limit)
+        return jsonify(results)
+    except Exception as e:
+        print(f"[Catalog Search Error] {e}")
+        return jsonify({"error": str(e)}), 500
 
 if __name__ == "__main__":
     # Ejecución local de prueba

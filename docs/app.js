@@ -2,6 +2,8 @@
 const state = {
   currentTab: 'novedades',
   searchQuery: '',
+  isSearchingRemote: false,
+  isRemoteResults: false,
   cache: {},
   currentList: [],
   selectedItem: null,
@@ -10,6 +12,11 @@ const state = {
   linksOpen: false,
   unlockedPassword: sessionStorage.getItem('cinestress_vault_key') || ''
 };
+
+// URL de la API de búsqueda en Vercel
+const API_SEARCH_URL = "https://stremio-cinestress.vercel.app/api/search";
+let searchDebounceTimer = null;
+let searchAbortController = null;
 
 // Hash SHA-256 de verificación (la contraseña en texto plano no se expone en el código web)
 const AUTH_HASH = "ce66024462bdc05cf6c58ce072a22d5b6772b8bda9aa82a1d93c7fdab57a8a30";
@@ -140,6 +147,12 @@ async function loadStats() {
 // Carga los datos de la pestaña seleccionada
 async function loadTabData(tabName) {
   state.currentTab = tabName;
+  state.searchQuery = '';
+  state.isRemoteResults = false;
+  state.isSearchingRemote = false;
+  if (elements.searchInput) elements.searchInput.value = '';
+  if (searchDebounceTimer) clearTimeout(searchDebounceTimer);
+  if (searchAbortController) searchAbortController.abort();
 
   elements.tabButtons.forEach(btn => {
     btn.classList.toggle('active', btn.dataset.tab === tabName);
@@ -168,20 +181,28 @@ async function loadTabData(tabName) {
 // Filtra y renderiza la cuadrícula de tarjetas
 function renderGrid() {
   const query = state.searchQuery.toLowerCase().trim();
-  const filtered = state.currentList.filter(item => {
-    if (!query) return true;
-    const matchTitle = item.title.toLowerCase().includes(query);
-    const matchGenre = item.genres.some(g => g.toLowerCase().includes(query));
-    const matchYear = item.year.includes(query);
-    return matchTitle || matchGenre || matchYear;
-  });
+  let listToDisplay = state.currentList;
 
-  if (filtered.length === 0) {
+  // Si no son resultados remotos y hay consulta, filtramos en local
+  if (!state.isRemoteResults && query) {
+    listToDisplay = state.currentList.filter(item => {
+      const matchTitle = (item.title || '').toLowerCase().includes(query);
+      const matchGenre = (item.genres || []).some(g => g.toLowerCase().includes(query));
+      const matchYear = (item.year || '').includes(query);
+      return matchTitle || matchGenre || matchYear;
+    });
+  }
+
+  if (listToDisplay.length === 0) {
+    if (state.isSearchingRemote) {
+      elements.grid.innerHTML = '<div style="grid-column: 1/-1; text-align: center; padding: 60px; color: #94a3b8;"><div style="font-size: 1.5rem; margin-bottom: 12px;">⏳</div>Buscando en toda la base de datos de Neon...</div>';
+      return;
+    }
     elements.grid.innerHTML = '<div style="grid-column: 1/-1; text-align: center; padding: 60px; color: #94a3b8;">No se encontraron resultados para tu búsqueda.</div>';
     return;
   }
 
-  elements.grid.innerHTML = filtered.map(item => {
+  elements.grid.innerHTML = listToDisplay.map(item => {
     const posterUrl = item.poster || FALLBACK_POSTER;
     const ratingDisplay = item.rating && item.rating !== '0' ? `★ ${item.rating}` : '';
     const typeLabel = item.type === 'series' ? 'Serie' : 'Película';
@@ -502,10 +523,75 @@ elements.tabButtons.forEach(btn => {
   });
 });
 
-elements.searchInput.addEventListener('input', (e) => {
-  state.searchQuery = e.target.value;
+// Manejador de búsqueda con debounce y consulta a la API de Vercel
+function onSearchInput(e) {
+  const query = (e.target.value || '').trim();
+  state.searchQuery = query;
+
+  if (searchDebounceTimer) {
+    clearTimeout(searchDebounceTimer);
+  }
+
+  // Si se vacía el campo de búsqueda, restauramos el catálogo de la pestaña activa
+  if (!query) {
+    if (searchAbortController) {
+      searchAbortController.abort();
+      searchAbortController = null;
+    }
+    state.isRemoteResults = false;
+    state.isSearchingRemote = false;
+    state.currentList = state.cache[state.currentTab] || [];
+    renderGrid();
+    return;
+  }
+
+  // Filtramos primero de forma local para dar respuesta inmediata en pantalla
+  state.isRemoteResults = false;
+  state.isSearchingRemote = query.length >= 2;
   renderGrid();
-});
+
+  // Si tiene al menos 2 letras, lanzamos la búsqueda global remota a Vercel
+  if (query.length >= 2) {
+    searchDebounceTimer = setTimeout(async () => {
+      if (searchAbortController) {
+        searchAbortController.abort();
+      }
+      searchAbortController = new AbortController();
+
+      // Determinamos el filtro de categoría según la pestaña
+      let typeFilter = 'all';
+      if (state.currentTab === 'series' || state.currentTab === 'retro') {
+        typeFilter = 'series';
+      } else if (state.currentTab === 'peliculas' || state.currentTab === 'musica') {
+        typeFilter = 'movie';
+      }
+
+      try {
+        const url = `${API_SEARCH_URL}?q=${encodeURIComponent(query)}&type=${typeFilter}&limit=30`;
+        const res = await fetch(url, { signal: searchAbortController.signal });
+        if (res.ok) {
+          const remoteResults = await res.json();
+          // Verificamos que la búsqueda siga siendo la misma
+          if (state.searchQuery.toLowerCase().trim() === query.toLowerCase()) {
+            state.isSearchingRemote = false;
+            if (Array.isArray(remoteResults) && remoteResults.length > 0) {
+              state.isRemoteResults = true;
+              state.currentList = remoteResults;
+            }
+            renderGrid();
+          }
+        }
+      } catch (err) {
+        if (err.name !== 'AbortError') {
+          state.isSearchingRemote = false;
+          renderGrid();
+        }
+      }
+    }, 350);
+  }
+}
+
+elements.searchInput.addEventListener('input', onSearchInput);
 
 if (elements.btnToggleLinks) {
   elements.btnToggleLinks.addEventListener('click', toggleLinksPanel);
