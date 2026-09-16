@@ -124,43 +124,48 @@ main {
   flex: 1;
 }
 
-/* Banner de estadísticas rápidas: 7 métricas en 2 filas equilibradas (4 arriba, 3 abajo) */
-.stats-banner {
-  display: grid;
-  grid-template-columns: repeat(12, 1fr);
-  gap: 12px;
-  margin-bottom: 24px;
+/* Métricas compactas en la cabecera (en la misma fila del título) */
+.header-stats-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
 }
 
-.stats-banner .stat-card:nth-child(-n+4) {
-  grid-column: span 3;
+.mini-stat-badge {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 5px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 5px 10px;
+  border-radius: 8px;
+  backdrop-filter: blur(8px);
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: all 0.2s ease;
 }
 
-.stats-banner .stat-card:nth-child(n+5) {
-  grid-column: span 4;
+.mini-stat-badge:hover {
+  background: rgba(99, 102, 241, 0.12);
+  border-color: rgba(99, 102, 241, 0.3);
+  transform: translateY(-1px);
 }
 
-.stat-card {
-  background: var(--bg-card);
-  border: 1px solid var(--card-border);
-  border-radius: var(--radius-md);
-  padding: 14px 10px;
-  text-align: center;
-  backdrop-filter: blur(10px);
-}
-
-.stat-value {
-  font-size: 1.35rem;
+.mini-stat-val {
+  font-size: 0.88rem;
   font-weight: 700;
-  color: var(--accent-light);
+  color: #a5b4fc;
+  font-variant-numeric: tabular-nums;
 }
 
-.stat-label {
-  font-size: 0.72rem;
+.mini-stat-lbl {
+  font-size: 0.68rem;
+  font-weight: 500;
   color: var(--text-muted);
   text-transform: uppercase;
-  letter-spacing: 0.5px;
-  margin-top: 4px;
+  letter-spacing: 0.3px;
 }
 
 /* Barra de control: Pestañas y Buscador */
@@ -878,23 +883,43 @@ footer {
     padding: 16px 12px 40px;
   }
 
-  /* Banner de 7 métricas en 2 filas en móvil */
-  .stats-banner {
-    gap: 6px;
-    margin-bottom: 18px;
+  .nav-container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
   }
 
-  .stat-card {
-    padding: 8px 3px;
+  .header-stats-group {
+    width: 100%;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    padding-bottom: 4px;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255, 255, 255, 0.15) transparent;
+    -webkit-overflow-scrolling: touch;
   }
 
-  .stat-value {
-    font-size: 1rem;
+  .header-stats-group::-webkit-scrollbar {
+    height: 3px;
   }
 
-  .stat-label {
+  .header-stats-group::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 3px;
+  }
+
+  .mini-stat-badge {
+    padding: 3px 7px;
+    border-radius: 6px;
+  }
+
+  .mini-stat-val {
+    font-size: 0.78rem;
+  }
+
+  .mini-stat-lbl {
     font-size: 0.6rem;
-    letter-spacing: 0.2px;
   }
 
   /* Cuadrícula de 2 películas/series por fila en móvil */
