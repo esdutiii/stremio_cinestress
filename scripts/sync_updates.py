@@ -271,8 +271,13 @@ def sync():
     init_tracking_table(conn, is_postgres)
 
     print("Consultando repositorio oficial de Kodi en GitHub (Maniac2017/Mipal2025)...")
+    headers = {"User-Agent": "CineStress-Sync/1.0"}
+    gh_token = os.environ.get("GITHUB_TOKEN")
+    if gh_token:
+        headers["Authorization"] = f"Bearer {gh_token}"
+
     try:
-        res = requests.get(GITHUB_REPO_URL, timeout=30)
+        res = requests.get(GITHUB_REPO_URL, headers=headers, timeout=30)
         res.raise_for_status()
         items = res.json()
     except Exception as e:

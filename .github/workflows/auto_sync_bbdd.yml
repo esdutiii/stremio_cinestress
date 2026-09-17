@@ -30,6 +30,7 @@ jobs:
       - name: Sincronizar actualizaciones de Kodi con la Base de Datos
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           if [ -z "$DATABASE_URL" ]; then
             echo "::warning ::El secreto DATABASE_URL no está configurado en GitHub Secrets. Saltando sincronización de Kodi."
