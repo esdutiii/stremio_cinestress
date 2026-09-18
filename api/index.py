@@ -4,7 +4,7 @@ import json
 import base64
 import time
 from collections import defaultdict
-from flask import Flask, jsonify, request, redirect, Response, render_template_string, send_from_directory
+from flask import Flask, jsonify, request, redirect, Response, render_template_string
 
 # Añadimos la raíz del proyecto al sys.path para importaciones relativas
 current_dir = os.path.dirname(os.path.abspath(__file__))
@@ -139,19 +139,6 @@ def configure_page():
         with open(static_file, "r", encoding="utf-8") as f:
             return f.read()
     return "<h3>Addon CineStress activo. Visita /manifest.json para instalarlo.</h3>"
-
-@app.route("/catalog/")
-@app.route("/catalog")
-def catalog_page():
-    # Servimos el catálogo web principal desde la carpeta docs
-    docs_dir = os.path.join(parent_dir, "docs")
-    return send_from_directory(docs_dir, "index.html")
-
-@app.route("/catalog/<path:filename>")
-def catalog_assets(filename):
-    # Servimos los recursos estáticos del catálogo (css, js, data/*.json)
-    docs_dir = os.path.join(parent_dir, "docs")
-    return send_from_directory(docs_dir, filename)
 
 @app.route("/manifest.json")
 @app.route("/<config>/manifest.json")
