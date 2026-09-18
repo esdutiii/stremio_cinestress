@@ -28,8 +28,8 @@ app = Flask(__name__)
 ADDON_MANIFEST = {
     "id": "org.cinestress.1fichier",
     "version": "1.0.2",
-    "name": "CineStress (Debrid)",
-    "description": "Películas y series procedentes de la BBDD de CineStress/Kodi, resueltas en streaming mediante Real-Debrid o AllDebrid.",
+    "name": "CineStress (AllDebrid)",
+    "description": "Películas y series procedentes de la BBDD de CineStress/Kodi, resueltas en streaming mediante AllDebrid.",
     "resources": [
         {
             "name": "stream",
@@ -67,10 +67,9 @@ def parse_config(config_str: str | None) -> dict:
 
 def get_effective_credentials(user_cfg: dict) -> tuple[str, dict]:
     # Determinamos el proveedor y las credenciales combinando la URL y las variables de entorno
-    provider = user_cfg.get("provider") or os.environ.get("DEBRID_PROVIDER", "1fichier")
+    provider = user_cfg.get("provider") or os.environ.get("DEBRID_PROVIDER", "alldebrid")
     credentials = {
         "1fichier_key": user_cfg.get("1fichier_key") or os.environ.get("ONEFICHIER_API_KEY", ""),
-        "rd_token": user_cfg.get("rd_token") or os.environ.get("REALDEBRID_API_KEY", ""),
         "ad_key": user_cfg.get("ad_key") or os.environ.get("ALLDEBRID_API_KEY", ""),
         "api_key": user_cfg.get("api_key") or ""
     }
@@ -109,7 +108,7 @@ def manifest_endpoint(config=None):
     # Devolvemos el manifiesto del addon para que Stremio lo reconozca
     manifest = ADDON_MANIFEST.copy()
     user_cfg = parse_config(config)
-    provider = user_cfg.get("provider", "1fichier")
+    provider = user_cfg.get("provider") or os.environ.get("DEBRID_PROVIDER", "1fichier")
     manifest["name"] = f"CineStress ({provider.capitalize()})"
     return jsonify(manifest)
 
@@ -236,7 +235,7 @@ def playback_endpoint(token, config=None):
         provider, credentials = get_effective_credentials(user_cfg)
 
         print(f"[Playback] Provider: {provider} (personalizado: {'sí' if config else 'no (servidor)'}) | URL: {raw_url[:80]}...")
-        print(f"[Playback] Credenciales disponibles: 1f={'si' if credentials['1fichier_key'] else 'no'}, rd={'si' if credentials['rd_token'] else 'no'}, ad={'si' if credentials['ad_key'] else 'no'}")
+        print(f"[Playback] Credenciales disponibles: 1f={'si' if credentials['1fichier_key'] else 'no'}, ad={'si' if credentials['ad_key'] else 'no'}")
 
         # Desrestringimos el enlace con el proveedor configurado
         result = resolve_stream_url(raw_url, provider, credentials)
@@ -266,7 +265,6 @@ def debug_config():
     # Endpoint de diagnóstico para verificar la configuración (sin exponer las claves completas)
     provider = os.environ.get("DEBRID_PROVIDER", "(no configurado)")
     ad_key = os.environ.get("ALLDEBRID_API_KEY", "")
-    rd_key = os.environ.get("REALDEBRID_API_KEY", "")
     of_key = os.environ.get("ONEFICHIER_API_KEY", "")
     db_url = os.environ.get("DATABASE_URL", "")
 
@@ -275,28 +273,9 @@ def debug_config():
             return "❌ NO CONFIGURADA"
         return f"✅ configurada ({key[:4]}...{key[-4:]})"
 
-    rd_info = "No configurada"
-    if rd_key:
-        try:
-            import requests as req
-            r_user = req.get(
-                "https://api.real-debrid.com/rest/1.0/user",
-                headers={"Authorization": f"Bearer {rd_key.strip()}"},
-                timeout=5
-            )
-            if r_user.status_code == 200:
-                udata = r_user.json()
-                rd_info = f"Usuario: {udata.get('username')}, Tipo: {udata.get('type')}, Expira: {udata.get('expiration')}"
-            else:
-                rd_info = f"Error HTTP {r_user.status_code}: {r_user.text}"
-        except Exception as e:
-            rd_info = f"Excepcion: {str(e)}"
-
     return jsonify({
         "provider": provider,
         "alldebrid_key": mask(ad_key),
-        "realdebrid_key": mask(rd_key),
-        "realdebrid_account": rd_info,
         "onefichier_key": mask(of_key),
         "database": "✅ configurada" if db_url else "❌ NO CONFIGURADA"
     })

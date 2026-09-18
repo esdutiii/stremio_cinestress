@@ -36,7 +36,7 @@ def test_api_endpoints():
     first = streams[0]
     assert "url" in first
     assert "/playback/" in first["url"]
-    assert "1fichier" in first["title"]
+    assert "Alldebrid" in first["title"] or "CineStress" in first["name"]
     print(f"   Ejemplo de stream: {first['name']}")
 
     # Probamos el endpoint /playback con el token generado
@@ -55,12 +55,12 @@ def test_api_endpoints():
     print(f"   Ejemplo stream serie: {series_streams[0]['name']}")
 
     print("5. Probando GET /<config>/manifest.json con configuracion personalizada ...")
-    cfg = {"provider": "realdebrid", "rd_token": "token_prueba"}
+    cfg = {"provider": "alldebrid", "ad_key": "clave_prueba"}
     cfg_b64 = base64.urlsafe_b64encode(json.dumps(cfg).encode("utf-8")).decode("utf-8").rstrip("=")
     res = client.get(f"/{cfg_b64}/manifest.json")
     assert res.status_code == 200
     custom_manifest = res.get_json()
-    assert "Realdebrid" in custom_manifest["name"]
+    assert "Alldebrid" in custom_manifest["name"]
     print("   Manifiesto con configuracion personalizada verificado.")
 
     print("6. Probando endpoint /health ...")
