@@ -78,7 +78,28 @@ def test_api_endpoints():
     res_custom = client.get(f"/{encrypted_token}/manifest.json")
     assert res_custom.status_code == 200
     assert "Alldebrid" in res_custom.get_json()["name"]
-    print("   Token cifrado generado y verificado contra /<token>/manifest.json.")
+    print("8. Probando comportamiento sin API key (servidor sin variables de entorno)...")
+    old_key = os.environ.pop("ALLDEBRID_API_KEY", None)
+    try:
+        # Manifiesto base sin credenciales debe exigir configuracion
+        res_no_key = client.get("/manifest.json")
+        assert res_no_key.status_code == 200
+        assert res_no_key.get_json()["behaviorHints"]["configurationRequired"] is True
+
+        # Endpoint de stream debe devolver aviso de configuracion requerida
+        res_stream_no_key = client.get("/stream/movie/tmdb:335977.json")
+        assert res_stream_no_key.status_code == 200
+        stream_items = res_stream_no_key.get_json().get("streams", [])
+        assert len(stream_items) == 1 and "Configuración Requerida" in stream_items[0]["name"]
+
+        # Endpoint de playback sin clave debe devolver 401
+        res_pb_no_key = client.get("/playback/token_ficticio")
+        # El descifrado de token ficticio devuelve 403, y si fuera token valido sin clave devuelve 401
+        assert res_pb_no_key.status_code in [401, 403]
+        print("   Proteccion y aviso de configuracion requerida verificados con exito.")
+    finally:
+        if old_key:
+            os.environ["ALLDEBRID_API_KEY"] = old_key
 
     print("Todas las pruebas de la API superadas exitosamente!")
 

@@ -139,8 +139,20 @@ def manifest_endpoint(config=None):
     # Devolvemos el manifiesto del addon para que Stremio lo reconozca
     manifest = ADDON_MANIFEST.copy()
     user_cfg = parse_config(config)
-    provider = user_cfg.get("provider") or os.environ.get("DEBRID_PROVIDER", "1fichier")
-    manifest["name"] = f"CineStress ({provider.capitalize()})"
+    provider_eff, credentials = get_effective_credentials(user_cfg)
+    
+    # Verificamos si se cuenta con credenciales activas
+    has_key = bool(credentials.get("ad_key"))
+    manifest["behaviorHints"] = {
+        "configurable": True,
+        "configurationRequired": not has_key
+    }
+    if not has_key:
+        manifest["description"] = "⚠️ Configuración requerida: Introduce tu API Key de AllDebrid en la web del complemento para activar el streaming."
+    else:
+        manifest["description"] = "Películas y series de CineStress resueltas en streaming mediante tu cuenta privada de AllDebrid."
+
+    manifest["name"] = f"CineStress ({provider_eff.capitalize()})"
     return jsonify(manifest)
 
 @app.route("/stream/movie/<path:id_str>")
@@ -159,8 +171,18 @@ def movie_stream_endpoint(id_str, config=None):
 
     host_url = get_request_base_url()
     user_cfg = parse_config(config)
-    provider_eff, _ = get_effective_credentials(user_cfg)
+    provider_eff, credentials = get_effective_credentials(user_cfg)
     provider_name = provider_eff.capitalize()
+
+    # Si no hay credenciales configuradas, informamos al usuario para que configure su clave
+    if not credentials.get("ad_key"):
+        return jsonify({
+            "streams": [{
+                "name": "CineStress [Configuración Requerida]",
+                "title": "⚠️ No has configurado tu API Key de AllDebrid.\nAccede a la web del addon e instala tu URL personalizada.",
+                "externalUrl": host_url
+            }]
+        })
 
     streams = []
     for i, item in enumerate(links):
@@ -219,8 +241,18 @@ def series_stream_endpoint(id_str, config=None):
 
     host_url = get_request_base_url()
     user_cfg = parse_config(config)
-    provider_eff, _ = get_effective_credentials(user_cfg)
+    provider_eff, credentials = get_effective_credentials(user_cfg)
     provider_name = provider_eff.capitalize()
+
+    # Si no hay credenciales configuradas, informamos al usuario para que configure su clave
+    if not credentials.get("ad_key"):
+        return jsonify({
+            "streams": [{
+                "name": "CineStress [Configuración Requerida]",
+                "title": "⚠️ No has configurado tu API Key de AllDebrid.\nAccede a la web del addon e instala tu URL personalizada.",
+                "externalUrl": host_url
+            }]
+        })
 
     streams = []
     for i, item in enumerate(links):
@@ -265,6 +297,9 @@ def playback_endpoint(token, config=None):
         # Obtenemos las credenciales: si el usuario configuró su propia clave en la URL, la usamos; si no, las del servidor
         user_cfg = parse_config(config) if config else {}
         provider, credentials = get_effective_credentials(user_cfg)
+
+        if not credentials.get("ad_key"):
+            return Response("API Key de AllDebrid no configurada. Introduce tu clave en la web del complemento para generar tu manifiesto privado.", status=401, mimetype="text/plain")
 
         print(f"[Playback] Provider: {provider} (personalizado: {'sí' if config else 'no (servidor)'}) | URL: {raw_url[:80]}...")
         print(f"[Playback] Credenciales disponibles: 1f={'si' if credentials['1fichier_key'] else 'no'}, ad={'si' if credentials['ad_key'] else 'no'}")

@@ -291,28 +291,29 @@
     </div>
 
     <div class="form-group" id="group-alldebrid">
-      <label for="key_ad">AllDebrid API Key (Opcional si el servidor ya la tiene configurada)</label>
+      <label for="key_ad">AllDebrid API Key</label>
       <input type="password" id="key_ad" placeholder="Introduce tu API Key de AllDebrid" oninput="onInputChange()">
-      <div class="help-text">Obtenla en los ajustes de API de tu cuenta en <a href="https://alldebrid.com/apikeys" target="_blank" style="color: #818cf8;">alldebrid.com/apikeys</a>.</div>
+      <div class="help-text">Cada usuario debe configurar su propia API Key privada. Obtenla en <a href="https://alldebrid.com/apikeys" target="_blank" style="color: #818cf8;">alldebrid.com/apikeys</a>.</div>
     </div>
 
     <!-- Aviso especial para modo local -->
     <div id="local-banner" class="local-notice">
       <strong>📌 Instalación en Stremio:</strong>
-      Para agregar el complemento a Stremio sigue estos 2 sencillos pasos:
+      Para agregar tu complemento privado a Stremio sigue estos 3 sencillos pasos:
       <ol>
-        <li>Pulsa el botón <strong>"Copiar URL del Manifiesto"</strong> de abajo.</li>
-        <li>En la app de Stremio, ve a <strong>Complementos (🧩)</strong>, pega la URL en la <strong>barra de búsqueda de complementos</strong> y pulsa <strong>Enter</strong>.</li>
+        <li>Introduce tu <strong>API Key de AllDebrid</strong> en el campo de arriba.</li>
+        <li>Pulsa el botón <strong>"Copiar URL del Manifiesto"</strong> (o "Instalar directamente").</li>
+        <li>En la app de Stremio, ve a <strong>Complementos (🧩)</strong>, pega la URL en la barra de búsqueda y pulsa <strong>Enter</strong>.</li>
       </ol>
       <div style="margin-top: 8px; font-size: 0.78rem; color: #94a3b8;">
-        *(En conexiones HTTPS el botón "Instalar directamente" abre Stremio con un solo clic).*
+        *(En conexiones HTTPS el botón "Instalar directamente" abre Stremio con un solo clic una vez introducida la clave).*
       </div>
     </div>
 
     <div class="form-group">
-      <label>URL del Manifiesto</label>
+      <label>URL del Manifiesto Personalizada (Privada)</label>
       <div class="url-box">
-        <input type="text" id="manifest-url-display" class="url-input" readonly value="">
+        <input type="text" id="manifest-url-display" class="url-input" readonly placeholder="Introduce tu API Key arriba para generar tu URL...">
         <button class="btn btn-secondary" style="width: auto; padding: 6px 12px; font-size: 0.8rem;" onclick="copyManifestUrl()">Copiar</button>
       </div>
     </div>
@@ -361,17 +362,22 @@
     }
 
     function updateManifestDisplay(token) {
-      const origin = getBaseUrl();
-      let manifestUrl = `${origin}/manifest.json`;
-      if (token) {
-        manifestUrl = `${origin}/${token}/manifest.json`;
-      }
-
-      document.getElementById('manifest-url-display').value = manifestUrl;
-
-      const isHttps = window.location.protocol === 'https:';
+      const display = document.getElementById('manifest-url-display');
       const installBtn = document.getElementById('install-btn');
       const localBanner = document.getElementById('local-banner');
+      const isHttps = window.location.protocol === 'https:';
+
+      if (!token) {
+        display.value = "";
+        display.placeholder = "Introduce tu API Key arriba para generar tu URL...";
+        installBtn.style.display = 'none';
+        localBanner.style.display = 'block';
+        return "";
+      }
+
+      const origin = getBaseUrl();
+      const manifestUrl = `${origin}/${token}/manifest.json`;
+      display.value = manifestUrl;
 
       if (isHttps) {
         localBanner.style.display = 'none';
@@ -430,15 +436,24 @@
     }
 
     function copyManifestUrl() {
+      const adKey = document.getElementById('key_ad').value.trim();
+      if (!adKey) {
+        showToast("⚠️ Introduce tu AllDebrid API Key arriba primero", true);
+        document.getElementById('key_ad').focus();
+        return;
+      }
+
       const input = document.getElementById('manifest-url-display');
-      const url = input ? input.value : updateManifestDisplay("");
-      copyToClipboard(url);
+      const url = input ? input.value : "";
+      if (url) {
+        copyToClipboard(url);
+      }
     }
 
     function copyToClipboard(text) {
       if (navigator.clipboard && window.isSecureContext) {
         navigator.clipboard.writeText(text).then(() => {
-          showToast("¡Enlace del manifiesto copiado!");
+          showToast("¡Enlace privado copiado al portapapeles!");
         }).catch(() => {
           fallbackCopy(text);
         });
@@ -464,9 +479,10 @@
       prompt("Copia manualmente este enlace de manifiesto:", text);
     }
 
-    function showToast(msg) {
+    function showToast(msg, isWarning = false) {
       const t = document.getElementById('toast');
       t.textContent = msg;
+      t.style.background = isWarning ? '#ef4444' : '#10b981';
       t.classList.add('show');
       setTimeout(() => {
         t.classList.remove('show');
