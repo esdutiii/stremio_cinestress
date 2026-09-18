@@ -42,3 +42,51 @@ def decode_p3_base64(value: str) -> bytes:
     half_index = int((len(value) + len(padding)) / 4)
     reordered = value[:half_index][::-1] + value[half_index:][::-1]
     return base64.b64decode(reordered + padding)
+
+# Clave derivada para proteger tokens de reproducción en memoria del servidor
+import os
+import hashlib
+
+_DEFAULT_SALT = b"cinestress_token_hardening_salt_2026"
+_SERVER_SECRET = (os.environ.get("SERVER_SECRET_KEY") or os.environ.get("DATABASE_URL") or "cinestress_default_secret_key").encode("utf-8")
+_DERIVED_KEY = hashlib.sha256(_SERVER_SECRET + _DEFAULT_SALT).digest()
+
+def encrypt_playback_token(raw_url: str) -> str:
+    # Ciframos el token usando AES-EAX autenticado para evitar exposición de URLs en texto plano
+    cipher = AES.new(_DERIVED_KEY, AES.MODE_EAX)
+    ciphertext, tag = cipher.encrypt_and_digest(raw_url.encode("utf-8"))
+    payload = cipher.nonce + tag + ciphertext
+    return base64.urlsafe_b64encode(payload).decode("utf-8").rstrip("=")
+
+def decrypt_playback_token(token: str) -> str | None:
+    # Desciframos y validamos la autenticidad del token
+    try:
+        padded = token + "=" * ((4 - len(token) % 4) % 4)
+        raw_bytes = base64.urlsafe_b64decode(padded)
+        if len(raw_bytes) < 32:
+            # Compatibilidad con tokens antiguos
+            try:
+                decoded = raw_bytes.decode("utf-8")
+                if "1fichier.com" in decoded:
+                    return decoded
+            except Exception:
+                pass
+            return None
+
+        nonce = raw_bytes[:16]
+        tag = raw_bytes[16:32]
+        ciphertext = raw_bytes[32:]
+
+        cipher = AES.new(_DERIVED_KEY, AES.MODE_EAX, nonce=nonce)
+        decrypted = cipher.decrypt_and_verify(ciphertext, tag)
+        return decrypted.decode("utf-8")
+    except Exception:
+        # Fallback de compatibilidad si el token antiguo era base64 simple
+        try:
+            padded = token + "=" * ((4 - len(token) % 4) % 4)
+            plain = base64.urlsafe_b64decode(padded).decode("utf-8")
+            if "1fichier.com" in plain:
+                return plain
+        except Exception:
+            pass
+        return None

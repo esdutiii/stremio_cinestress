@@ -333,6 +333,9 @@
   <div id="toast" class="toast">¡Enlace copiado al portapapeles!</div>
 
   <script>
+    let encryptedTokenCache = {};
+    let debounceTimer = null;
+
     function getConfigObject() {
       const config = { provider: "alldebrid" };
       const k = document.getElementById('key_ad').value.trim();
@@ -340,39 +343,32 @@
       return config;
     }
 
-    function getManifestUrl() {
-      const config = getConfigObject();
-
-      // En entornos locales usamos explícitamente 127.0.0.1 con su puerto
+    function getBaseUrl() {
       let host = window.location.hostname;
       if (host === 'localhost') {
         host = '127.0.0.1';
       }
       const port = window.location.port ? ':' + window.location.port : '';
-      const origin = `${window.location.protocol}//${host}${port}`;
+      return `${window.location.protocol}//${host}${port}`;
+    }
 
-      if (!config['ad_key']) {
-        return `${origin}/manifest.json`;
-      }
-
-      // Convertimos a base64 seguro para URLs
+    function getFallbackBase64(config) {
       const jsonStr = JSON.stringify(config);
-      const b64 = btoa(unescape(encodeURIComponent(jsonStr)))
+      return btoa(unescape(encodeURIComponent(jsonStr)))
         .replace(/\+/g, '-')
         .replace(/\//g, '_')
         .replace(/=+$/, '');
-
-      return `${origin}/${b64}/manifest.json`;
     }
 
-    function onInputChange() {
-      updateProviderVisibility();
-      const manifestUrl = getManifestUrl();
+    function updateManifestDisplay(token) {
+      const origin = getBaseUrl();
+      let manifestUrl = `${origin}/manifest.json`;
+      if (token) {
+        manifestUrl = `${origin}/${token}/manifest.json`;
+      }
 
-      // Actualizamos el campo de texto visible
       document.getElementById('manifest-url-display').value = manifestUrl;
 
-      // Si estamos en HTTPS (producción o Vercel), mostramos el botón directo de stremio://
       const isHttps = window.location.protocol === 'https:';
       const installBtn = document.getElementById('install-btn');
       const localBanner = document.getElementById('local-banner');
@@ -386,10 +382,56 @@
         localBanner.style.display = 'block';
         installBtn.style.display = 'none';
       }
+      return manifestUrl;
+    }
+
+    function onInputChange() {
+      const config = getConfigObject();
+      const adKey = config['ad_key'];
+
+      if (!adKey) {
+        updateManifestDisplay("");
+        return;
+      }
+
+      // Si ya tenemos el token cifrado en cache, lo aplicamos inmediatamente
+      if (encryptedTokenCache[adKey]) {
+        updateManifestDisplay(encryptedTokenCache[adKey]);
+        return;
+      }
+
+      // Generamos provisionalmente el token base64 para respuesta instantanea
+      const fallbackToken = getFallbackBase64(config);
+      updateManifestDisplay(fallbackToken);
+
+      // Solicitamos al servidor cifrar la clave (AES-EAX) para que no viaje visible en la URL
+      clearTimeout(debounceTimer);
+      debounceTimer = setTimeout(async () => {
+        try {
+          const res = await fetch('/api/encrypt-config', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ ad_key: adKey })
+          });
+          if (res.ok) {
+            const data = await res.json();
+            if (data.token) {
+              encryptedTokenCache[adKey] = data.token;
+              const currentKey = document.getElementById('key_ad').value.trim();
+              if (currentKey === adKey) {
+                updateManifestDisplay(data.token);
+              }
+            }
+          }
+        } catch (err) {
+          // En caso de fallo de red, se mantiene el fallback base64
+        }
+      }, 150);
     }
 
     function copyManifestUrl() {
-      const url = getManifestUrl();
+      const input = document.getElementById('manifest-url-display');
+      const url = input ? input.value : updateManifestDisplay("");
       copyToClipboard(url);
     }
 

@@ -56,10 +56,11 @@ def download_and_extract_moria(target_db_path: str) -> bool:
 
         print(f"Base de datos descomprimida con éxito ({len(db_content)} bytes).")
 
-        # Si hay archivos de actualización (.up1, .up2, etc.), los aplicamos a la base de datos
+        # Si hay archivos de actualización (.up1, .up2, etc.), los aplicamos de forma segura tras validarlos
         if up_files:
+            from core.sql_validator import sanitize_and_validate_statements
             up_files.sort()
-            print(f"Aplicando {len(up_files)} actualizaciones pendientes ({up_files})...")
+            print(f"Aplicando {len(up_files)} actualizaciones pendientes con validación ({up_files})...")
             conn = sqlite3.connect(target_db_path)
             cur = conn.cursor()
             for up in up_files:
@@ -68,8 +69,11 @@ def download_and_extract_moria(target_db_path: str) -> bool:
                     up_res = requests.get(up_url, timeout=30)
                     if up_res.ok:
                         sql_text = decode_p3_base64(up_res.text).decode('utf-8', errors='ignore')
-                        cur.executescript(sql_text)
-                        print(f"  Actualización {up} aplicada.")
+                        # Validamos cada sentencia contra la lista blanca antes de ejecutar
+                        safe_statements = sanitize_and_validate_statements(sql_text)
+                        for stmt in safe_statements:
+                            cur.execute(stmt)
+                        print(f"  Actualización {up} validada y aplicada con éxito ({len(safe_statements)} sentencias).")
                 except Exception as up_err:
                     print(f"  Error aplicando {up}: {up_err}")
             conn.commit()

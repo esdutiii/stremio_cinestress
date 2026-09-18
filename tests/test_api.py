@@ -68,6 +68,18 @@ def test_api_endpoints():
     assert res.status_code == 200
     print("   Health check OK.")
 
+    print("7. Probando endpoint /api/encrypt-config y flujo con token cifrado AES-EAX ...")
+    res_enc = client.post("/api/encrypt-config", json={"ad_key": "mi_api_key_secreta_alldebrid"})
+    assert res_enc.status_code == 200
+    enc_data = res_enc.get_json()
+    assert "token" in enc_data and len(enc_data["token"]) > 20
+    encrypted_token = enc_data["token"]
+    # Comprobamos que el manifiesto se obtiene correctamente con el token cifrado
+    res_custom = client.get(f"/{encrypted_token}/manifest.json")
+    assert res_custom.status_code == 200
+    assert "Alldebrid" in res_custom.get_json()["name"]
+    print("   Token cifrado generado y verificado contra /<token>/manifest.json.")
+
     print("Todas las pruebas de la API superadas exitosamente!")
 
 if __name__ == "__main__":

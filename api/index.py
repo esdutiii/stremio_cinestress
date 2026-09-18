@@ -17,7 +17,7 @@ except ImportError:
     pass
 
 from core.database import get_movie_links, get_series_links, get_movie_title
-from core.crypto import decrypt_link
+from core.crypto import decrypt_link, encrypt_playback_token, decrypt_playback_token
 from core.id_mapper import get_tmdb_id
 from core.resolvers import resolve_stream_url
 from core.catalog_search import search_catalog
@@ -50,20 +50,48 @@ def parse_config(config_str: str | None) -> dict:
     # Decodificamos la configuración que Stremio envía en la URL
     if not config_str:
         return {}
+
+    # 1. Intentamos descifrar como token seguro cifrado por el servidor (AES-EAX)
     try:
-        # Probamos decodificación base64 urlsafe
+        decrypted_json = decrypt_playback_token(config_str)
+        if decrypted_json:
+            parsed = json.loads(decrypted_json)
+            if isinstance(parsed, dict):
+                return parsed
+    except Exception:
+        pass
+
+    # 2. Si no viene cifrado, probamos decodificación base64 urlsafe tradicional
+    try:
         padded = config_str + "=" * ((4 - len(config_str) % 4) % 4)
         raw_json = base64.urlsafe_b64decode(padded).decode("utf-8")
         return json.loads(raw_json)
     except Exception:
-        # Si viene en formato clave=valor separado por comas
-        cfg = {}
-        parts = config_str.split(",")
-        for p in parts:
-            if "=" in p:
-                k, v = p.split("=", 1)
-                cfg[k.strip()] = v.strip()
-        return cfg
+        pass
+
+    # 3. Si viene en formato clave=valor separado por comas
+    cfg = {}
+    parts = config_str.split(",")
+    for p in parts:
+        if "=" in p:
+            k, v = p.split("=", 1)
+            cfg[k.strip()] = v.strip()
+    return cfg
+
+@app.route("/api/encrypt-config", methods=["POST"])
+def encrypt_config_endpoint():
+    # Cifra la configuración del usuario para que su API key no viaje en texto plano en la URL
+    try:
+        data = request.get_json(silent=True) or {}
+        ad_key = data.get("ad_key", "").strip()
+        if not ad_key:
+            return jsonify({"token": ""})
+        
+        cfg_payload = json.dumps({"provider": "alldebrid", "ad_key": ad_key})
+        encrypted_token = encrypt_playback_token(cfg_payload)
+        return jsonify({"token": encrypted_token})
+    except Exception as e:
+        return jsonify({"error": str(e)}), 500
 
 def get_effective_credentials(user_cfg: dict) -> tuple[str, dict]:
     # Determinamos el proveedor y las credenciales combinando la URL y las variables de entorno
@@ -81,16 +109,19 @@ def get_request_base_url() -> str:
     host = request.headers.get("X-Forwarded-Host", request.host)
     return f"{proto}://{host}".rstrip("/")
 
-def add_cors_headers(response: Response) -> Response:
-    # Añadimos cabeceras CORS para compatibilidad con Stremio Web y aplicaciones nativas
+def add_security_headers(response: Response) -> Response:
+    # Añadimos cabeceras CORS y de seguridad HTTP (Hardening)
     response.headers["Access-Control-Allow-Origin"] = "*"
     response.headers["Access-Control-Allow-Methods"] = "GET, POST, OPTIONS"
     response.headers["Access-Control-Allow-Headers"] = "*"
+    response.headers["X-Content-Type-Options"] = "nosniff"
+    response.headers["X-Frame-Options"] = "DENY"
+    response.headers["Referrer-Policy"] = "strict-origin-when-cross-origin"
     return response
 
 @app.after_request
 def after_request(response: Response):
-    return add_cors_headers(response)
+    return add_security_headers(response)
 
 @app.route("/")
 @app.route("/configure")
@@ -137,8 +168,8 @@ def movie_stream_endpoint(id_str, config=None):
         if not decrypted_url or "1fichier" not in decrypted_url:
             continue
 
-        # Embebemos la URL cifrada en el token
-        token = base64.urlsafe_b64encode(decrypted_url.encode("utf-8")).decode("utf-8")
+        # Embebemos la URL cifrada y autenticada en el token del servidor
+        token = encrypt_playback_token(decrypted_url)
         if config:
             playback_url = f"{host_url}/{config}/playback/{token}"
         else:
@@ -197,8 +228,8 @@ def series_stream_endpoint(id_str, config=None):
         if not decrypted_url or "1fichier" not in decrypted_url:
             continue
 
-        # Embebemos la URL cifrada en el token
-        token = base64.urlsafe_b64encode(decrypted_url.encode("utf-8")).decode("utf-8")
+        # Embebemos la URL cifrada y autenticada en el token del servidor
+        token = encrypt_playback_token(decrypted_url)
         if config:
             playback_url = f"{host_url}/{config}/playback/{token}"
         else:
@@ -226,9 +257,10 @@ def series_stream_endpoint(id_str, config=None):
 def playback_endpoint(token, config=None):
     # Endpoint invocado por el reproductor de vídeo de Stremio al pulsar Play
     try:
-        # Decodificamos la URL del fichero
-        padded = token + "=" * ((4 - len(token) % 4) % 4)
-        raw_url = base64.urlsafe_b64decode(padded).decode("utf-8")
+        # Desciframos y validamos la autenticidad del token
+        raw_url = decrypt_playback_token(token)
+        if not raw_url:
+            return Response("Token de reproducción inválido o manipulado.", status=403, mimetype="text/plain")
 
         # Obtenemos las credenciales: si el usuario configuró su propia clave en la URL, la usamos; si no, las del servidor
         user_cfg = parse_config(config) if config else {}
@@ -262,7 +294,15 @@ def playback_endpoint(token, config=None):
 
 @app.route("/debug/config")
 def debug_config():
-    # Endpoint de diagnóstico para verificar la configuración (sin exponer las claves completas)
+    # Protegemos el diagnóstico: solo accesible con la clave secreta ADMIN_SECRET
+    admin_secret = os.environ.get("ADMIN_SECRET")
+    auth_header = request.headers.get("Authorization", "")
+    secret_param = request.args.get("secret", "")
+    is_authorized = bool(admin_secret and (auth_header == f"Bearer {admin_secret}" or secret_param == admin_secret))
+    
+    if not is_authorized:
+        return jsonify({"error": "Endpoint de diagnóstico deshabilitado en producción por seguridad."}), 403
+
     provider = os.environ.get("DEBRID_PROVIDER", "(no configurado)")
     ad_key = os.environ.get("ALLDEBRID_API_KEY", "")
     of_key = os.environ.get("ONEFICHIER_API_KEY", "")

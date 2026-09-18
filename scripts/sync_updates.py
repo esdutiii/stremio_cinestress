@@ -226,11 +226,10 @@ def sync_sqlite_to_postgres(sqlite_path, pg_conn):
     total_changes = len(series_to_sync) + len(pelis_to_sync) + len(enlaces_pelis_to_sync) + len(enlaces_series_to_sync)
     return total_changes
 
-def apply_sql_to_postgres(pg_conn, sql_text):
-    # Adaptamos las sentencias SQLite 'INSERT OR REPLACE INTO' para PostgreSQL
+def apply_sql_to_postgres(pg_conn, safe_statements):
+    # Adaptamos las sentencias validadas de SQLite para PostgreSQL
     cur = pg_conn.cursor()
-    statements = sql_text.split(";\n")
-    for stmt in statements:
+    for stmt in safe_statements:
         stmt = stmt.strip()
         if not stmt:
             continue
@@ -350,16 +349,19 @@ def sync():
                 continue
 
             sql_text = decode_p3_base64(up_res.text).decode("utf-8", errors="ignore")
+            from core.sql_validator import sanitize_and_validate_statements
+            safe_statements = sanitize_and_validate_statements(sql_text)
 
             if is_postgres:
-                apply_sql_to_postgres(conn, sql_text)
+                apply_sql_to_postgres(conn, safe_statements)
             else:
                 cur = conn.cursor()
-                cur.executescript(sql_text)
+                for stmt in safe_statements:
+                    cur.execute(stmt)
                 conn.commit()
 
             mark_update_applied(conn, up_name, is_postgres)
-            print(f"  [OK] {up_name} aplicado con éxito.")
+            print(f"  [OK] {up_name} validado y aplicado con éxito ({len(safe_statements)} sentencias).")
             applied_changes += 1
         except Exception as err:
             print(f"  [ERROR] Error aplicando {up_name}: {err}")
