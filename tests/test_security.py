@@ -134,10 +134,14 @@ def test_media_options_and_download_endpoints_security():
     res = client.get("/api/media-options")
     assert res.status_code == 400
     
-    # /api/download sin ad_key debe responder 401
-    res_dl_no_key = client.get("/api/download?tmdb=335977&type=movie")
-    assert res_dl_no_key.status_code == 401
-    assert "Se requiere tu API Key" in res_dl_no_key.get_data(as_text=True)
+    # /api/download mediante GET debe ser rechazado (405) para impedir el paso de claves en query strings
+    res_get = client.get("/api/download?tmdb=335977&type=movie")
+    assert res_get.status_code == 405
+    
+    # /api/download mediante POST sin ad_key en el cuerpo debe responder 401
+    res_post_no_key = client.post("/api/download", data={"tmdb": 335977, "type": "movie"})
+    assert res_post_no_key.status_code == 401
+    assert "Se requiere tu API Key" in res_post_no_key.get_data(as_text=True)
 
 if __name__ == "__main__":
     print("Ejecutando pruebas de seguridad...")

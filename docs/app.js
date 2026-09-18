@@ -326,7 +326,7 @@ async function loadDownloadOptions(item) {
   }
 }
 
-// Inicia la descarga directa redirigiendo a la URL de AllDebrid
+// Inicia la descarga directa mediante formulario POST seguro (sin credenciales en URL)
 function startDirectDownload(tmdb, type, index = 0, season = 1, episode = 1) {
   const adKey = (localStorage.getItem('cinestress_ad_key') || '').trim();
   if (!adKey) {
@@ -334,16 +334,32 @@ function startDirectDownload(tmdb, type, index = 0, season = 1, episode = 1) {
     return;
   }
 
-  // Construimos la URL del endpoint seguro de descarga en Render
-  let url = `${API_DOWNLOAD_URL}?tmdb=${tmdb}&type=${type}&ad_key=${encodeURIComponent(adKey)}`;
-  if (type === 'series') {
-    url += `&season=${season}&episode=${episode}`;
-  } else {
-    url += `&index=${index}`;
+  // Creamos un formulario POST invisible para enviar la clave en el body (nunca en la URL ni en el historial)
+  const form = document.createElement('form');
+  form.method = 'POST';
+  form.action = API_DOWNLOAD_URL;
+  form.style.display = 'none';
+
+  const fields = {
+    tmdb: tmdb,
+    type: type,
+    ad_key: adKey,
+    index: index,
+    season: season,
+    episode: episode
+  };
+
+  for (const [key, val] of Object.entries(fields)) {
+    const input = document.createElement('input');
+    input.type = 'hidden';
+    input.name = key;
+    input.value = val;
+    form.appendChild(input);
   }
 
-  // Redirigimos el navegador para que Safari en iPad / Chrome active el diálogo de descarga directa
-  window.location.href = url;
+  document.body.appendChild(form);
+  form.submit();
+  setTimeout(() => form.remove(), 2000);
 }
 
 // Event Listeners para pestañas

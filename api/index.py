@@ -424,26 +424,36 @@ def media_options_endpoint():
             })
         return jsonify({"type": "movie", "options": options})
 
-@app.route("/api/download")
+@app.route("/api/download", methods=["POST"])
 def direct_download_endpoint():
-    # Resuelve la descarga directa con AllDebrid y redirige a Safari/navegadores para ver offline
-    ad_key = request.args.get("ad_key", "").strip()
+    # Resuelve la descarga directa con AllDebrid sin exponer credenciales en URL/query string
+    payload = request.get_json(silent=True) or request.form or {}
+    
+    # Extraemos la API key exclusivamente desde el body o cabecera Authorization
+    ad_key = payload.get("ad_key", "").strip() if isinstance(payload, dict) else ""
     if not ad_key:
-        return Response("Se requiere tu API Key de AllDebrid para generar la descarga directa.", status=401, mimetype="text/plain")
+        auth_header = request.headers.get("Authorization", "")
+        if auth_header.lower().startswith("bearer "):
+            ad_key = auth_header[7:].strip()
+        elif auth_header:
+            ad_key = auth_header.strip()
 
-    tmdb_str = request.args.get("tmdb", "").strip()
-    item_type = request.args.get("type", "movie").strip()
+    if not ad_key:
+        return Response("Se requiere tu API Key de AllDebrid en el cuerpo de la petición.", status=401, mimetype="text/plain")
+
+    tmdb_val = payload.get("tmdb")
+    item_type = str(payload.get("type", "movie")).strip()
     try:
-        tmdb_id = int(tmdb_str)
-    except ValueError:
+        tmdb_id = int(tmdb_val)
+    except (ValueError, TypeError):
         return Response("ID de TMDB no válido.", status=400, mimetype="text/plain")
 
     raw_link = None
     if item_type == "series":
         try:
-            season = int(request.args.get("season", 1))
-            episode = int(request.args.get("episode", 1))
-        except ValueError:
+            season = int(payload.get("season", 1))
+            episode = int(payload.get("episode", 1))
+        except (ValueError, TypeError):
             return Response("Temporada o episodio no válido.", status=400, mimetype="text/plain")
 
         links = get_series_links(tmdb_id, season, episode)
@@ -452,12 +462,12 @@ def direct_download_endpoint():
     else:
         links = get_movie_links(tmdb_id)
         try:
-            link_idx = int(request.args.get("index", 0))
+            link_idx = int(payload.get("index", 0))
             if 0 <= link_idx < len(links):
                 raw_link = links[link_idx]["link"]
             elif links:
                 raw_link = links[0]["link"]
-        except ValueError:
+        except (ValueError, TypeError):
             if links:
                 raw_link = links[0]["link"]
 
@@ -473,7 +483,13 @@ def direct_download_endpoint():
     if result.get("success") and result.get("stream_url"):
         stream_url = result["stream_url"]
         print(f"[Download OK] Redirigiendo descarga directa a: {stream_url[:100]}...")
-        resp = redirect(stream_url, code=302)
+
+        # Si el cliente solicita explícitamente JSON, devolvemos la URL en formato JSON
+        if request.headers.get("Accept") == "application/json":
+            return jsonify({"success": True, "stream_url": stream_url})
+
+        # Para formularios estándar de Safari/navegador usamos 303 See Other
+        resp = redirect(stream_url, code=303)
         resp.headers["Access-Control-Allow-Origin"] = "*"
         resp.headers["Location"] = stream_url
         return resp

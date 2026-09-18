@@ -353,14 +353,6 @@
       return `${window.location.protocol}//${host}${port}`;
     }
 
-    function getFallbackBase64(config) {
-      const jsonStr = JSON.stringify(config);
-      return btoa(unescape(encodeURIComponent(jsonStr)))
-        .replace(/\+/g, '-')
-        .replace(/\//g, '_')
-        .replace(/=+$/, '');
-    }
-
     function updateManifestDisplay(token) {
       const display = document.getElementById('manifest-url-display');
       const installBtn = document.getElementById('install-btn');
@@ -394,6 +386,7 @@
     function onInputChange() {
       const config = getConfigObject();
       const adKey = config['ad_key'];
+      const display = document.getElementById('manifest-url-display');
 
       if (!adKey) {
         updateManifestDisplay("");
@@ -406,9 +399,10 @@
         return;
       }
 
-      // Generamos provisionalmente el token base64 para respuesta instantanea
-      const fallbackToken = getFallbackBase64(config);
-      updateManifestDisplay(fallbackToken);
+      // Mostramos aviso de cifrado en proceso sin generar URLs inseguras provisionales
+      display.value = "";
+      display.placeholder = "🔒 Cifrando URL privada de forma segura...";
+      document.getElementById('install-btn').style.display = 'none';
 
       // Solicitamos al servidor cifrar la clave (AES-EAX) para que no viaje visible en la URL
       clearTimeout(debounceTimer);
@@ -427,12 +421,16 @@
               if (currentKey === adKey) {
                 updateManifestDisplay(data.token);
               }
+            } else {
+              display.placeholder = "⚠️ Error al proteger la clave. Inténtalo de nuevo.";
             }
+          } else {
+            display.placeholder = "⚠️ El servidor no pudo cifrar la clave.";
           }
         } catch (err) {
-          // En caso de fallo de red, se mantiene el fallback base64
+          display.placeholder = "⚠️ Sin conexión con el backend para cifrar la clave.";
         }
-      }, 150);
+      }, 200);
     }
 
     function copyManifestUrl() {
@@ -445,9 +443,11 @@
 
       const input = document.getElementById('manifest-url-display');
       const url = input ? input.value : "";
-      if (url) {
-        copyToClipboard(url);
+      if (!url) {
+        showToast("⚠️ Espera a que se complete el cifrado seguro de la URL", true);
+        return;
       }
+      copyToClipboard(url);
     }
 
     function copyToClipboard(text) {
