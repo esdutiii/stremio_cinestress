@@ -2,6 +2,8 @@ import os
 import sys
 import json
 import base64
+import time
+from collections import defaultdict
 from flask import Flask, jsonify, request, redirect, Response, render_template_string
 
 # Añadimos la raíz del proyecto al sys.path para importaciones relativas
@@ -16,7 +18,7 @@ try:
 except ImportError:
     pass
 
-from core.database import get_movie_links, get_series_links, get_movie_title
+from core.database import get_movie_links, get_series_links, get_movie_title, get_series_structure
 from core.crypto import decrypt_link, encrypt_playback_token, decrypt_playback_token
 from core.id_mapper import get_tmdb_id
 from core.resolvers import resolve_stream_url
@@ -359,9 +361,26 @@ def debug_config():
 def health_endpoint():
     return jsonify({"status": "ok", "service": "CineStress Stremio Addon"})
 
+# Control de frecuencia en memoria para peticiones de búsqueda
+_search_rate_limits = defaultdict(list)
+
+def is_search_rate_limited(client_ip: str, max_reqs: int = 30, window_secs: int = 60) -> bool:
+    # Comprobamos si la IP supera el límite de peticiones en la ventana temporal
+    now = time.time()
+    valid_times = [t for t in _search_rate_limits[client_ip] if now - t < window_secs]
+    if len(valid_times) >= max_reqs:
+        return True
+    valid_times.append(now)
+    _search_rate_limits[client_ip] = valid_times
+    return False
+
 @app.route("/api/search")
 def catalog_search_endpoint():
-    # Endpoint de búsqueda para el catálogo web conectado a Neon PostgreSQL
+    # Endpoint de búsqueda seguro para el catálogo web con control de frecuencia
+    client_ip = request.headers.get("X-Forwarded-For", request.remote_addr or "127.0.0.1").split(",")[0].strip()
+    if is_search_rate_limited(client_ip, max_reqs=30, window_secs=60):
+        return jsonify({"error": "Demasiadas peticiones. Por favor, espera un momento antes de volver a buscar."}), 429
+
     q = request.args.get("q", "").strip()
     item_type = request.args.get("type", "all").strip()
     try:
@@ -373,11 +392,94 @@ def catalog_search_endpoint():
         return jsonify([])
 
     try:
-        results = search_catalog(query=q, item_type=item_type, limit=limit)
+        # Buscamos metadatos limpios sin adjuntar enlaces debrid en la respuesta pública
+        results = search_catalog(query=q, item_type=item_type, limit=limit, include_links=False)
         return jsonify(results)
     except Exception as e:
         print(f"[Catalog Search Error] {e}")
         return jsonify({"error": str(e)}), 500
+
+@app.route("/api/media-options")
+def media_options_endpoint():
+    # Devolvemos las opciones de temporadas y capítulos o calidades sin exponer URLs directas
+    tmdb_str = request.args.get("tmdb", "").strip()
+    item_type = request.args.get("type", "movie").strip()
+    try:
+        tmdb_id = int(tmdb_str)
+    except ValueError:
+        return jsonify({"error": "ID de TMDB no válido"}), 400
+
+    if item_type == "series":
+        structure = get_series_structure(tmdb_id)
+        return jsonify({"type": "series", "structure": structure})
+    else:
+        links = get_movie_links(tmdb_id)
+        options = []
+        for idx, it in enumerate(links):
+            options.append({
+                "index": idx,
+                "calidad": it.get("calidad") or "1080p",
+                "audio": it.get("audio") or "Castellano",
+                "info": it.get("info") or ""
+            })
+        return jsonify({"type": "movie", "options": options})
+
+@app.route("/api/download")
+def direct_download_endpoint():
+    # Resuelve la descarga directa con AllDebrid y redirige a Safari/navegadores para ver offline
+    ad_key = request.args.get("ad_key", "").strip()
+    if not ad_key:
+        return Response("Se requiere tu API Key de AllDebrid para generar la descarga directa.", status=401, mimetype="text/plain")
+
+    tmdb_str = request.args.get("tmdb", "").strip()
+    item_type = request.args.get("type", "movie").strip()
+    try:
+        tmdb_id = int(tmdb_str)
+    except ValueError:
+        return Response("ID de TMDB no válido.", status=400, mimetype="text/plain")
+
+    raw_link = None
+    if item_type == "series":
+        try:
+            season = int(request.args.get("season", 1))
+            episode = int(request.args.get("episode", 1))
+        except ValueError:
+            return Response("Temporada o episodio no válido.", status=400, mimetype="text/plain")
+
+        links = get_series_links(tmdb_id, season, episode)
+        if links:
+            raw_link = links[0]["link"]
+    else:
+        links = get_movie_links(tmdb_id)
+        try:
+            link_idx = int(request.args.get("index", 0))
+            if 0 <= link_idx < len(links):
+                raw_link = links[link_idx]["link"]
+            elif links:
+                raw_link = links[0]["link"]
+        except ValueError:
+            if links:
+                raw_link = links[0]["link"]
+
+    if not raw_link:
+        return Response("No se encontraron enlaces para este contenido.", status=404, mimetype="text/plain")
+
+    decrypted_url = decrypt_link(raw_link)
+    if not decrypted_url or "1fichier" not in decrypted_url:
+        return Response("No se pudo descifrar el enlace original.", status=502, mimetype="text/plain")
+
+    # Desrestringimos el enlace directamente con AllDebrid
+    result = resolve_stream_url(decrypted_url, "alldebrid", {"ad_key": ad_key})
+    if result.get("success") and result.get("stream_url"):
+        stream_url = result["stream_url"]
+        print(f"[Download OK] Redirigiendo descarga directa a: {stream_url[:100]}...")
+        resp = redirect(stream_url, code=302)
+        resp.headers["Access-Control-Allow-Origin"] = "*"
+        resp.headers["Location"] = stream_url
+        return resp
+
+    error_msg = result.get("error", "No se pudo desrestringir el enlace.")
+    return Response(f"Error al generar descarga en AllDebrid: {error_msg}", status=502, mimetype="text/plain")
 
 if __name__ == "__main__":
     # Ejecución local de prueba

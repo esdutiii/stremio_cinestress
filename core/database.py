@@ -131,3 +131,28 @@ def get_movie_title(tmdb_id: int) -> str:
         return ""
     finally:
         conn.close()
+
+def get_series_structure(tmdb_id: int) -> dict[int, list[int]]:
+    # Obtenemos la relación de temporadas y episodios disponibles para una serie
+    conn = get_connection()
+    cursor = conn.cursor()
+    database_url = os.environ.get("DATABASE_URL")
+    placeholder = "%s" if database_url and POSTGRES_AVAILABLE else "?"
+    query = f"SELECT DISTINCT temporada, episodio FROM enlaces_series WHERE tmdb = {placeholder} ORDER BY temporada ASC, episodio ASC"
+    
+    structure = {}
+    try:
+        cursor.execute(query, (tmdb_id,))
+        rows = cursor.fetchall()
+        for r in rows:
+            s = int(r["temporada"] or 1)
+            e = int(r["episodio"] or 1)
+            if s not in structure:
+                structure[s] = []
+            if e not in structure[s]:
+                structure[s].append(e)
+        return structure
+    except Exception:
+        return {}
+    finally:
+        conn.close()

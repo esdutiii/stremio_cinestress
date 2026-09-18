@@ -24,13 +24,14 @@ except ImportError:
         except ImportError:
             PyCryptoAES = None
 
-CATALOG_PASSWORD = os.environ.get("CATALOG_PASSWORD", "03Edu24")
-AES_KEY = hashlib.sha256(CATALOG_PASSWORD.encode("utf-8")).digest()
-CIPHER_GCM = AESGCM(AES_KEY) if (HAS_CRYPTOGRAPHY and AESGCM) else None
+# Clave para cifrado del catálogo (solo si está configurada explícitamente en el entorno)
+CATALOG_PASSWORD = os.environ.get("CATALOG_PASSWORD", "")
+AES_KEY = hashlib.sha256(CATALOG_PASSWORD.encode("utf-8")).digest() if CATALOG_PASSWORD else None
+CIPHER_GCM = AESGCM(AES_KEY) if (HAS_CRYPTOGRAPHY and AESGCM and AES_KEY) else None
 
 def encrypt_links_payload(links_list: list) -> str:
-    # Ciframos la lista de enlaces con la clave derivada de la contraseña
-    if not links_list:
+    # Ciframos la lista de enlaces solo si existe clave configurada en el servidor
+    if not links_list or not AES_KEY:
         return ""
     plaintext = json.dumps(links_list, ensure_ascii=False).encode("utf-8")
     iv = os.urandom(12)
@@ -185,7 +186,7 @@ def attach_links_to_results(conn, items: list[dict[str, Any]]) -> list[dict[str,
 
     return items
 
-def search_catalog(query: str, item_type: str = "all", limit: int = 30) -> list[dict[str, Any]]:
+def search_catalog(query: str, item_type: str = "all", limit: int = 30, include_links: bool = False) -> list[dict[str, Any]]:
     # Realizamos la búsqueda en películas y/o series en la base de datos de Neon
     query = (query or "").strip()
     if len(query) < 2:
@@ -267,11 +268,12 @@ def search_catalog(query: str, item_type: str = "all", limit: int = 30) -> list[
                 "year": clean_year(r.get("fecha")),
                 "rating": str(r.get("rating") or "0")[:3],
                 "updated": str(r.get("updated") or ""),
-                "type": itype,
-                "links_enc": ""
+                "type": itype
             })
 
-        # Adjuntamos los enlaces protegidos con contraseña
-        return attach_links_to_results(conn, items)
+        # Solo adjuntamos enlaces si se solicita explícitamente y existe clave de cifrado configurada
+        if include_links and AES_KEY:
+            return attach_links_to_results(conn, items)
+        return items
     finally:
         conn.close()

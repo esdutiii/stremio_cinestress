@@ -1,16 +1,13 @@
 import re
 
-# Definimos la lista blanca de tablas permitidas en la base de datos (todas las secciones)
+# Definimos la lista blanca estricta de tablas de contenido permitidas
 ALLOWED_TABLES = {
     "pelis",
     "series",
     "enlaces_pelis",
     "enlaces_series",
     "colecciones_pelis",
-    "menus",
-    "keys",
-    "version",
-    "applied_updates"
+    "menus"
 }
 
 # Palabras clave y comandos peligrosos que jamás permitiremos ejecutar

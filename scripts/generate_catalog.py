@@ -49,27 +49,6 @@ def clean_db_url(url):
 DATABASE_URL = clean_db_url(os.environ.get("DATABASE_URL_DIRECT") or os.environ.get("DATABASE_URL"))
 DOCS_DATA_DIR = os.path.join(parent_dir, "docs", "data")
 
-# Contraseña para cifrar los enlaces (por defecto 03Edu24 o variable de entorno)
-CATALOG_PASSWORD = os.environ.get("CATALOG_PASSWORD", "03Edu24")
-AES_KEY = hashlib.sha256(CATALOG_PASSWORD.encode("utf-8")).digest()
-CIPHER_GCM = AESGCM(AES_KEY) if (HAS_CRYPTOGRAPHY and AESGCM) else None
-
-def encrypt_links_payload(links_list):
-    # Ciframos la lista de enlaces en AES-GCM con la clave derivada de la contraseña
-    if not links_list:
-        return ""
-    plaintext = json.dumps(links_list, ensure_ascii=False).encode("utf-8")
-    iv = os.urandom(12)
-    if CIPHER_GCM:
-        ciphertext = CIPHER_GCM.encrypt(iv, plaintext, None)
-    elif PyCryptoAES:
-        cipher = PyCryptoAES.new(AES_KEY, PyCryptoAES.MODE_GCM, nonce=iv)
-        ct, tag = cipher.encrypt_and_digest(plaintext)
-        ciphertext = ct + tag
-    else:
-        raise ImportError("No se encontró librería criptográfica disponible (cryptography o pycryptodome).")
-    return base64.b64encode(iv + ciphertext).decode("ascii")
-
 def format_poster(path):
     # Aseguramos que la URL del poster apunte a la CDN pública de TMDB
     if not path:
@@ -142,70 +121,8 @@ def process_rows(rows, default_type="movie"):
             "year": clean_year(r.get("fecha")),
             "rating": str(r.get("rating") or "0")[:3],
             "updated": str(r.get("updated") or ""),
-            "type": item_type,
-            "links_enc": ""
+            "type": item_type
         })
-    return items
-
-def attach_encrypted_links(cur, items):
-    # Obtenemos y ciframos los enlaces de 1fichier para las películas y series de la lista
-    if not items:
-        return items
-
-    movie_tmdbs = [it["tmdb"] for it in items if it.get("type") == "movie" and it.get("tmdb")]
-    series_tmdbs = [it["tmdb"] for it in items if it.get("type") == "series" and it.get("tmdb")]
-    links_by_tmdb = {}
-
-    if movie_tmdbs:
-        cur.execute("""
-            SELECT tmdb, link, calidad, audio, info 
-            FROM enlaces_pelis 
-            WHERE tmdb = ANY(%s)
-        """, (movie_tmdbs,))
-        for r in cur.fetchall():
-            t = r["tmdb"]
-            if t not in links_by_tmdb:
-                links_by_tmdb[t] = []
-            try:
-                dec_url = decrypt_link(r["link"])
-            except Exception:
-                dec_url = ""
-            links_by_tmdb[t].append({
-                "q": r.get("calidad") or "1080p",
-                "a": r.get("audio") or "Castellano",
-                "i": r.get("info") or "",
-                "u": dec_url
-            })
-
-    if series_tmdbs:
-        cur.execute("""
-            SELECT tmdb, temporada, episodio, link, calidad, audio, info 
-            FROM enlaces_series 
-            WHERE tmdb = ANY(%s)
-            ORDER BY temporada ASC, episodio ASC
-        """, (series_tmdbs,))
-        for r in cur.fetchall():
-            t = r["tmdb"]
-            if t not in links_by_tmdb:
-                links_by_tmdb[t] = []
-            try:
-                dec_url = decrypt_link(r["link"])
-            except Exception:
-                dec_url = ""
-            links_by_tmdb[t].append({
-                "s": r.get("temporada") or 1,
-                "e": r.get("episodio") or 1,
-                "q": r.get("calidad") or "1080p",
-                "a": r.get("audio") or "Castellano",
-                "i": r.get("info") or "",
-                "u": dec_url
-            })
-
-    for it in items:
-        t = it.get("tmdb")
-        it_links = links_by_tmdb.get(t, [])
-        it["links_enc"] = encrypt_links_payload(it_links)
-
     return items
 
 def generate_catalog():
@@ -277,7 +194,7 @@ def generate_catalog():
     print("Estadísticas guardadas con éxito.")
 
     # 1. Novedades globales combinadas
-    print("1. Generando novedades con enlaces cifrados...")
+    print("1. Generando novedades (metadatos limpios)...")
     cur.execute("""
         (SELECT tmdb, titulo, plot, poster, fondo, categoria, genero, updated, fecha, rating, 'movie' as type
          FROM pelis WHERE poster IS NOT NULL AND poster != ''
@@ -289,12 +206,11 @@ def generate_catalog():
         ORDER BY updated DESC LIMIT 100
     """)
     novedades = process_rows(cur.fetchall())
-    attach_encrypted_links(cur, novedades)
     with open(os.path.join(DOCS_DATA_DIR, "novedades.json"), "w", encoding="utf-8") as f:
         json.dump(novedades, f, ensure_ascii=False, indent=2)
 
     # 2. Películas
-    print("2. Generando películas con enlaces cifrados...")
+    print("2. Generando películas (metadatos limpios)...")
     cur.execute("""
         SELECT tmdb, titulo, plot, poster, fondo, categoria, genero, updated, fecha, rating, 'movie' as type
         FROM pelis
@@ -302,12 +218,11 @@ def generate_catalog():
         ORDER BY updated DESC LIMIT 100
     """)
     pelis = process_rows(cur.fetchall(), "movie")
-    attach_encrypted_links(cur, pelis)
     with open(os.path.join(DOCS_DATA_DIR, "peliculas.json"), "w", encoding="utf-8") as f:
         json.dump(pelis, f, ensure_ascii=False, indent=2)
 
     # 3. Series
-    print("3. Generando series con enlaces cifrados...")
+    print("3. Generando series (metadatos limpios)...")
     cur.execute("""
         SELECT tmdb, titulo, plot, poster, fondo, categoria, genero, updated, fecha, rating, 'series' as type
         FROM series
@@ -315,12 +230,11 @@ def generate_catalog():
         ORDER BY updated DESC LIMIT 100
     """)
     series = process_rows(cur.fetchall(), "series")
-    attach_encrypted_links(cur, series)
     with open(os.path.join(DOCS_DATA_DIR, "series.json"), "w", encoding="utf-8") as f:
         json.dump(series, f, ensure_ascii=False, indent=2)
 
     # 4. Anime (Películas + Series)
-    print("4. Generando anime con enlaces cifrados...")
+    print("4. Generando anime (metadatos limpios)...")
     cur.execute("""
         (SELECT tmdb, titulo, plot, poster, fondo, categoria, genero, updated, fecha, rating, 'movie' as type
          FROM pelis WHERE categoria ILIKE '%anime%' AND poster IS NOT NULL AND poster != ''
@@ -332,12 +246,11 @@ def generate_catalog():
         ORDER BY updated DESC LIMIT 100
     """)
     anime = process_rows(cur.fetchall())
-    attach_encrypted_links(cur, anime)
     with open(os.path.join(DOCS_DATA_DIR, "anime.json"), "w", encoding="utf-8") as f:
         json.dump(anime, f, ensure_ascii=False, indent=2)
 
     # 5. Dibujos / Animación (Películas + Series)
-    print("5. Generando dibujos animados con enlaces cifrados...")
+    print("5. Generando dibujos animados (metadatos limpios)...")
     cur.execute("""
         (SELECT tmdb, titulo, plot, poster, fondo, categoria, genero, updated, fecha, rating, 'movie' as type
          FROM pelis WHERE categoria ILIKE '%dibujo%' AND poster IS NOT NULL AND poster != ''
@@ -349,12 +262,11 @@ def generate_catalog():
         ORDER BY updated DESC LIMIT 100
     """)
     dibujos = process_rows(cur.fetchall())
-    attach_encrypted_links(cur, dibujos)
     with open(os.path.join(DOCS_DATA_DIR, "dibujos.json"), "w", encoding="utf-8") as f:
         json.dump(dibujos, f, ensure_ascii=False, indent=2)
 
     # 6. Documentales (Películas + Series)
-    print("6. Generando documentales con enlaces cifrados...")
+    print("6. Generando documentales (metadatos limpios)...")
     cur.execute("""
         (SELECT tmdb, titulo, plot, poster, fondo, categoria, genero, updated, fecha, rating, 'movie' as type
          FROM pelis WHERE categoria ILIKE '%docu%' AND poster IS NOT NULL AND poster != ''
@@ -366,12 +278,11 @@ def generate_catalog():
         ORDER BY updated DESC LIMIT 100
     """)
     docu = process_rows(cur.fetchall())
-    attach_encrypted_links(cur, docu)
     with open(os.path.join(DOCS_DATA_DIR, "documentales.json"), "w", encoding="utf-8") as f:
         json.dump(docu, f, ensure_ascii=False, indent=2)
 
     # 7. Música (Conciertos / Películas musicales)
-    print("7. Generando música con enlaces cifrados...")
+    print("7. Generando música (metadatos limpios)...")
     cur.execute("""
         SELECT tmdb, titulo, plot, poster, fondo, categoria, genero, updated, fecha, rating, 'movie' as type
         FROM pelis
@@ -379,12 +290,11 @@ def generate_catalog():
         ORDER BY updated DESC LIMIT 100
     """)
     musica = process_rows(cur.fetchall(), "movie")
-    attach_encrypted_links(cur, musica)
     with open(os.path.join(DOCS_DATA_DIR, "musica.json"), "w", encoding="utf-8") as f:
         json.dump(musica, f, ensure_ascii=False, indent=2)
 
     # 8. Retro, Reality y Telenovelas
-    print("8. Generando retro y telenovelas con enlaces cifrados...")
+    print("8. Generando retro y telenovelas (metadatos limpios)...")
     cur.execute("""
         SELECT tmdb, titulo, plot, poster, fondo, categoria, genero, updated, fecha, rating, 'series' as type
         FROM series
@@ -392,12 +302,11 @@ def generate_catalog():
         ORDER BY updated DESC LIMIT 100
     """)
     retro = process_rows(cur.fetchall(), "series")
-    attach_encrypted_links(cur, retro)
     with open(os.path.join(DOCS_DATA_DIR, "retro.json"), "w", encoding="utf-8") as f:
         json.dump(retro, f, ensure_ascii=False, indent=2)
 
     conn.close()
-    print("¡Todas las secciones generadas exitosamente con enlaces protegidos en docs/data/!")
+    print("¡Catálogo público generado exitosamente (metadatos limpios, 0 enlaces expuestos) en docs/data/!")
 
 if __name__ == "__main__":
     generate_catalog()
