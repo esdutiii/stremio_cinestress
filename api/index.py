@@ -18,18 +18,18 @@ try:
 except ImportError:
     pass
 
-from core.database import get_movie_links, get_series_links, get_movie_title, get_series_structure
+from core.database import get_movie_links, get_series_links, get_movie_title, get_series_structure, get_movie_meta, get_series_meta
 from core.crypto import decrypt_link, encrypt_playback_token, decrypt_playback_token
 from core.id_mapper import get_tmdb_id
 from core.resolvers import resolve_stream_url
-from core.catalog_search import search_catalog
+from core.catalog_search import search_catalog, format_poster, format_backdrop
 
 app = Flask(__name__)
 
 # Definimos el manifiesto base oficial de Stremio
 ADDON_MANIFEST = {
     "id": "org.cinestress.1fichier",
-    "version": "1.0.2",
+    "version": "1.0.3",
     "name": "CineStress (AllDebrid)",
     "description": "Películas y series procedentes de la BBDD de CineStress/Kodi, resueltas en streaming mediante AllDebrid.",
     "resources": [
@@ -37,6 +37,11 @@ ADDON_MANIFEST = {
             "name": "stream",
             "types": ["movie", "series"],
             "idPrefixes": ["tt", "tmdb:"]
+        },
+        {
+            "name": "meta",
+            "types": ["movie", "series"],
+            "idPrefixes": ["tmdb:"]
         }
     ],
     "types": ["movie", "series"],
@@ -285,6 +290,74 @@ def series_stream_endpoint(id_str, config=None):
         })
 
     return jsonify({"streams": streams})
+
+@app.route("/meta/<item_type>/<path:id_str>")
+@app.route("/<config>/meta/<item_type>/<path:id_str>")
+def meta_endpoint(item_type, id_str, config=None):
+    from urllib.parse import unquote
+    # Servimos los metadatos oficiales para que Stremio renderice la ficha sin depender de otros addons
+    clean_id = unquote(id_str).replace(".json", "")
+    tmdb_id = get_tmdb_id(clean_id, item_type=item_type)
+    if not tmdb_id:
+        return jsonify({"meta": None})
+
+    if item_type == "movie":
+        data = get_movie_meta(tmdb_id)
+        if not data:
+            return jsonify({"meta": None})
+
+        poster_url = format_poster(data.get("poster") or "")
+        backdrop_url = format_backdrop(data.get("fondo") or "")
+        genres = [g.strip() for g in (data.get("genero") or "").split(",") if g.strip()]
+
+        meta_obj = {
+            "id": f"tmdb:{tmdb_id}",
+            "type": "movie",
+            "name": data.get("titulo") or "Película",
+            "poster": poster_url,
+            "background": backdrop_url,
+            "description": data.get("plot") or "",
+            "releaseInfo": str(data.get("fecha") or ""),
+            "imdbRating": str(data.get("rating") or ""),
+            "genres": genres
+        }
+        return jsonify({"meta": meta_obj})
+
+    elif item_type == "series":
+        data = get_series_meta(tmdb_id)
+        if not data:
+            return jsonify({"meta": None})
+
+        poster_url = format_poster(data.get("poster") or "")
+        backdrop_url = format_backdrop(data.get("fondo") or "")
+        genres = [g.strip() for g in (data.get("genero") or "").split(",") if g.strip()]
+        structure = get_series_structure(tmdb_id)
+
+        videos = []
+        for s in sorted(structure.keys()):
+            for e in sorted(structure[s]):
+                videos.append({
+                    "id": f"tmdb:{tmdb_id}:{s}:{e}",
+                    "title": f"T{s}xE{e:02d}",
+                    "season": s,
+                    "episode": e
+                })
+
+        meta_obj = {
+            "id": f"tmdb:{tmdb_id}",
+            "type": "series",
+            "name": data.get("titulo") or "Serie",
+            "poster": poster_url,
+            "background": backdrop_url,
+            "description": data.get("plot") or "",
+            "releaseInfo": str(data.get("fecha") or ""),
+            "imdbRating": str(data.get("rating") or ""),
+            "genres": genres,
+            "videos": videos
+        }
+        return jsonify({"meta": meta_obj})
+
+    return jsonify({"meta": None})
 
 @app.route("/playback/<token>")
 @app.route("/<config>/playback/<token>")

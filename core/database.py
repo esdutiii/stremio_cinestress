@@ -156,3 +156,45 @@ def get_series_structure(tmdb_id: int) -> dict[int, list[int]]:
         return {}
     finally:
         conn.close()
+
+def get_movie_meta(tmdb_id: int) -> dict[str, Any] | None:
+    # Obtenemos los metadatos de una película para el recurso meta de Stremio
+    conn = get_connection()
+    cursor = conn.cursor()
+    database_url = os.environ.get("DATABASE_URL")
+    placeholder = "%s" if database_url and POSTGRES_AVAILABLE else "?"
+    query = (
+        f"SELECT tmdb, titulo, plot, poster, fondo, fecha, rating, genero "
+        f"FROM pelis WHERE tmdb = {placeholder} LIMIT 1"
+    )
+    try:
+        cursor.execute(query, (tmdb_id,))
+        row = cursor.fetchone()
+        if not row:
+            return None
+        return dict(row)
+    except Exception:
+        return None
+    finally:
+        conn.close()
+
+def get_series_meta(tmdb_id: int) -> dict[str, Any] | None:
+    # Obtenemos los metadatos de una serie para el recurso meta de Stremio
+    conn = get_connection()
+    cursor = conn.cursor()
+    database_url = os.environ.get("DATABASE_URL")
+    placeholder = "%s" if database_url and POSTGRES_AVAILABLE else "?"
+    query = (
+        f"SELECT tmdb, titulo, plot, poster, fondo, fecha, rating, genero "
+        f"FROM series WHERE tmdb = {placeholder} LIMIT 1"
+    )
+    try:
+        cursor.execute(query, (tmdb_id,))
+        row = cursor.fetchone()
+        if not row:
+            return None
+        return dict(row)
+    except Exception:
+        return None
+    finally:
+        conn.close()

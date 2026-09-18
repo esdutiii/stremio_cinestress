@@ -17,10 +17,19 @@ def test_api_endpoints():
     data = res.get_json()
     resource_names = [r if isinstance(r, str) else r.get("name") for r in data["resources"]]
     assert "stream" in resource_names
+    assert "meta" in resource_names
     assert "movie" in data["types"]
-    print("   Manifest base valido.")
+    print("   Manifest base valido con recursos stream y meta.")
 
-    print("2. Probando GET / con pagina de configuracion ...")
+    print("2. Probando GET /meta/movie/tmdb:335977.json ...")
+    res_meta = client.get("/meta/movie/tmdb:335977.json")
+    assert res_meta.status_code == 200
+    meta_data = res_meta.get_json().get("meta")
+    assert meta_data is not None and "name" in meta_data
+    assert "id" in meta_data and meta_data["id"] == "tmdb:335977"
+    print(f"   Metadatos devueltos correctamente: {meta_data['name']}")
+
+    print("3. Probando GET / con pagina de configuracion ...")
     res = client.get("/")
     assert res.status_code == 200
     assert "CineStress" in res.get_data(as_text=True)
