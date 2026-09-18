@@ -4,7 +4,7 @@ import json
 import base64
 import time
 from collections import defaultdict
-from flask import Flask, jsonify, request, redirect, Response, render_template_string
+from flask import Flask, jsonify, request, redirect, Response, render_template_string, send_from_directory
 
 # Añadimos la raíz del proyecto al sys.path para importaciones relativas
 current_dir = os.path.dirname(os.path.abspath(__file__))
@@ -24,7 +24,7 @@ from core.id_mapper import get_tmdb_id
 from core.resolvers import resolve_stream_url
 from core.catalog_search import search_catalog, format_poster, format_backdrop
 
-app = Flask(__name__)
+app = Flask(__name__, static_folder=os.path.join(parent_dir, "static"), static_url_path="/static")
 
 # Definimos el manifiesto base oficial de Stremio
 ADDON_MANIFEST = {
@@ -139,6 +139,11 @@ def configure_page():
         with open(static_file, "r", encoding="utf-8") as f:
             return f.read()
     return "<h3>Addon CineStress activo. Visita /manifest.json para instalarlo.</h3>"
+
+@app.route("/favicon.ico")
+def favicon():
+    # Servimos el favicon directamente si el navegador lo solicita en la raíz
+    return send_from_directory(os.path.join(parent_dir, "static"), "favicon.ico", mimetype="image/vnd.microsoft.icon")
 
 @app.route("/manifest.json")
 @app.route("/<config>/manifest.json")
