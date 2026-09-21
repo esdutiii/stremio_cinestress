@@ -302,7 +302,7 @@ async function loadDownloadOptions(item) {
         elements.downloadStatus.textContent = "ℹ️ No hay capítulos disponibles para esta serie.";
         return;
       }
-      elements.downloadStatus.textContent = "Selecciona temporada y capítulo para descargar:";
+      elements.downloadStatus.textContent = "Selecciona temporada y capítulo para descargar (prioridad 1080p, sin 4K y con rotación de espejos):";
       
       let html = '';
       seasons.forEach(s => {
@@ -311,7 +311,7 @@ async function loadDownloadOptions(item) {
         html += `<div style="display: flex; gap: 6px; flex-wrap: wrap; margin-top: 4px;">`;
         episodes.forEach(e => {
           html += `
-            <button type="button" class="dl-opt-btn" style="padding: 6px 10px; font-size: 0.8rem;" onclick="startDirectDownload(${item.tmdb}, 'series', 0, ${s}, ${e})">
+            <button type="button" class="dl-opt-btn" style="padding: 6px 10px; font-size: 0.8rem;" onclick="startDirectDownload(${item.tmdb}, 'series', 0, ${s}, ${e})" title="Descarga directa">
               T${s}xE${e.toString().padStart(2, '0')} 📥
             </button>
           `;

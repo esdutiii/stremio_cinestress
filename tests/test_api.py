@@ -112,5 +112,92 @@ def test_api_endpoints():
 
     print("Todas las pruebas de la API superadas exitosamente!")
 
+def test_series_download_rotation_and_1080p_filtering():
+    # Comprobamos la prioridad 1080p, la exclusión total de 4K y el fallback a calidades inferiores
+    from unittest.mock import patch
+    client = app.test_client()
+
+    def mock_decrypt(link):
+        return f"https://1fichier.com/?{link}"
+
+    # Caso 1: Se ignoran estrictamente enlaces 4K y se prioriza 1080p
+    mock_links_with_4k = [
+        {"link": "cifrado_4k", "calidad": "4K HDR10", "audio": "Castellano"},
+        {"link": "cifrado_1080", "calidad": "1080p", "audio": "Castellano"},
+        {"link": "cifrado_hd", "calidad": "HD", "audio": "Castellano"}
+    ]
+    resolved_urls = []
+    def mock_resolve_record(url, provider, creds):
+        resolved_urls.append(url)
+        return {"success": True, "stream_url": f"https://alldebrid.com/dl/{url.split('?')[-1]}.mkv"}
+
+    with patch("api.index.get_series_links", return_value=mock_links_with_4k), \
+         patch("api.index.decrypt_link", side_effect=mock_decrypt), \
+         patch("api.index.resolve_stream_url", side_effect=mock_resolve_record):
+        res = client.post("/api/download", data={
+            "tmdb": 1413, "type": "series", "season": 1, "episode": 1, "ad_key": "test_key"
+        }, headers={"Accept": "application/json"})
+        assert res.status_code == 200
+        # Comprobamos que el enlace 4K NUNCA fue probado ni resuelto
+        assert any("cifrado_1080" in u for u in resolved_urls)
+        assert not any("cifrado_4k" in u for u in resolved_urls)
+
+    # Caso 2: Sin 1080p disponible -> Fallback a HD/720p sin tocar 4K
+    mock_links_no_1080 = [
+        {"link": "cifrado_4k_dv", "calidad": "4K DV", "audio": "Castellano"},
+        {"link": "cifrado_hd", "calidad": "HD", "audio": "Castellano"},
+        {"link": "cifrado_sd", "calidad": "SD", "audio": "Castellano"}
+    ]
+    resolved_fallback = []
+    def mock_resolve_fallback(url, provider, creds):
+        resolved_fallback.append(url)
+        return {"success": True, "stream_url": f"https://alldebrid.com/dl/{url.split('?')[-1]}.mkv"}
+
+    with patch("api.index.get_series_links", return_value=mock_links_no_1080), \
+         patch("api.index.decrypt_link", side_effect=mock_decrypt), \
+         patch("api.index.resolve_stream_url", side_effect=mock_resolve_fallback):
+        res_fb = client.post("/api/download", data={
+            "tmdb": 1413, "type": "series", "season": 1, "episode": 1, "ad_key": "test_key"
+        }, headers={"Accept": "application/json"})
+        assert res_fb.status_code == 200
+        # Debe haber resuelto HD (sin tocar el 4K DV)
+        assert any("cifrado_hd" in u for u in resolved_fallback)
+        assert not any("cifrado_4k" in u for u in resolved_fallback)
+
+    # Caso 3: Primer espejo 1080p caído -> Rota automáticamente al segundo espejo 1080p
+    mock_links_rotation = [
+        {"link": "cifrado_1080_caido", "calidad": "1080p", "audio": "Castellano"},
+        {"link": "cifrado_1080_valido", "calidad": "1080p", "audio": "Castellano"}
+    ]
+    def mock_resolve_rotation(url, provider, creds):
+        if "caido" in url:
+            return {"error": "El enlace ha sido eliminado o está caído"}
+        return {"success": True, "stream_url": "https://alldebrid.com/dl/episodio_1080p.mkv"}
+
+    with patch("api.index.get_series_links", return_value=mock_links_rotation), \
+         patch("api.index.decrypt_link", side_effect=mock_decrypt), \
+         patch("api.index.resolve_stream_url", side_effect=mock_resolve_rotation):
+        res_rot = client.post("/api/download", data={
+            "tmdb": 1413, "type": "series", "season": 1, "episode": 1, "ad_key": "test_key"
+        }, headers={"Accept": "application/json"})
+        assert res_rot.status_code == 200
+        assert res_rot.get_json()["stream_url"] == "https://alldebrid.com/dl/episodio_1080p.mkv"
+
+    # Caso 4: Solo enlaces 4K existentes -> Debe rechazar con 404 descriptivo
+    mock_only_4k = [
+        {"link": "cifrado_4k_1", "calidad": "4K", "audio": "Castellano"},
+        {"link": "cifrado_4k_2", "calidad": "DV HDR10", "audio": "Castellano"}
+    ]
+    with patch("api.index.get_series_links", return_value=mock_only_4k):
+        res_4k = client.post("/api/download", data={
+            "tmdb": 1413, "type": "series", "season": 1, "episode": 1, "ad_key": "test_key"
+        })
+        assert res_4k.status_code == 404
+        assert "No hay enlaces compatibles (sin 4K)" in res_4k.get_data(as_text=True)
+
+    print("Pruebas de rotación, fallback y exclusión 4K superadas exitosamente!")
+
 if __name__ == "__main__":
     test_api_endpoints()
+    test_series_download_rotation_and_1080p_filtering()
+

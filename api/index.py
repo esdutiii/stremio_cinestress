@@ -526,7 +526,6 @@ def direct_download_endpoint():
     except (ValueError, TypeError):
         return Response("ID de TMDB no válido.", status=400, mimetype="text/plain")
 
-    raw_link = None
     if item_type == "series":
         try:
             season = int(payload.get("season", 1))
@@ -535,10 +534,67 @@ def direct_download_endpoint():
             return Response("Temporada o episodio no válido.", status=400, mimetype="text/plain")
 
         links = get_series_links(tmdb_id, season, episode)
-        if links:
-            raw_link = links[0]["link"]
+        if not links:
+            return Response(f"No se encontraron enlaces para la temporada {season} episodio {episode}.", status=404, mimetype="text/plain")
+
+        # Asignamos prioridades: 1080p > HD/720p > SD, y descartamos estrictamente enlaces 4K / UHD / DV
+        def quality_rank(calidad: str) -> int:
+            c = (calidad or "").lower().strip()
+            if "1080" in c:
+                return 1 if "3d" not in c else 2
+            if any(k in c for k in ["4k", "2160", "uhd", "dv"]):
+                return 999  # Excluimos 4K completamente
+            if "720" in c or "hd" in c:
+                return 3
+            return 4  # SD u otras calidades estándar inferiores
+
+        candidate_links = [it for it in links if quality_rank(it.get("calidad", "")) < 999]
+        candidate_links.sort(key=lambda it: quality_rank(it.get("calidad", "")))
+
+        if not candidate_links:
+            return Response(f"No hay enlaces compatibles (sin 4K) disponibles para la temporada {season} episodio {episode}.", status=404, mimetype="text/plain")
+
+        # Rotamos secuencialmente por cada espejo disponible hasta que uno resuelva correctamente
+        stream_url = None
+        last_error = None
+        for idx, candidate in enumerate(candidate_links):
+            raw = candidate.get("link")
+            if not raw:
+                continue
+            decrypted = decrypt_link(raw)
+            if not decrypted or "1fichier" not in decrypted:
+                last_error = "No se pudo descifrar el enlace o no pertenece a 1fichier"
+                print(f"[Download Series] Espejo #{idx+1}/{len(candidate_links)} ({candidate.get('calidad')}) no válido al descifrar, rotamos al siguiente...")
+                continue
+
+            cal = candidate.get("calidad") or "1080p"
+            print(f"[Download Series] Probando enlace #{idx+1}/{len(candidate_links)} ({cal}) para T{season}xE{episode}...")
+            result = resolve_stream_url(decrypted, "alldebrid", {"ad_key": ad_key})
+            if result.get("success") and result.get("stream_url"):
+                stream_url = result["stream_url"]
+                print(f"[Download Series OK] Espejo #{idx+1} ({cal}) resuelto con éxito: {stream_url[:100]}...")
+                break
+            else:
+                last_error = result.get("error", "Error al resolver con AllDebrid")
+                print(f"[Download Series Fail] Espejo #{idx+1} ({cal}) no disponible ({last_error}), rotamos al siguiente...")
+
+        if not stream_url:
+            return Response(f"No se pudo descargar el capítulo tras probar {len(candidate_links)} enlaces disponibles (último error: {last_error}).", status=502, mimetype="text/plain")
+
+        if request.headers.get("Accept") == "application/json":
+            return jsonify({"success": True, "stream_url": stream_url})
+
+        resp = redirect(stream_url, code=303)
+        resp.headers["Access-Control-Allow-Origin"] = "*"
+        resp.headers["Location"] = stream_url
+        return resp
+
     else:
         links = get_movie_links(tmdb_id)
+        if not links:
+            return Response("No se encontraron enlaces para esta película.", status=404, mimetype="text/plain")
+
+        raw_link = None
         try:
             link_idx = int(payload.get("index", 0))
             if 0 <= link_idx < len(links):
@@ -549,31 +605,31 @@ def direct_download_endpoint():
             if links:
                 raw_link = links[0]["link"]
 
-    if not raw_link:
-        return Response("No se encontraron enlaces para este contenido.", status=404, mimetype="text/plain")
+        if not raw_link:
+            return Response("No se encontraron enlaces para esta película.", status=404, mimetype="text/plain")
 
-    decrypted_url = decrypt_link(raw_link)
-    if not decrypted_url or "1fichier" not in decrypted_url:
-        return Response("No se pudo descifrar el enlace original.", status=502, mimetype="text/plain")
+        decrypted_url = decrypt_link(raw_link)
+        if not decrypted_url or "1fichier" not in decrypted_url:
+            return Response("No se pudo descifrar el enlace original.", status=502, mimetype="text/plain")
 
-    # Desrestringimos el enlace directamente con AllDebrid
-    result = resolve_stream_url(decrypted_url, "alldebrid", {"ad_key": ad_key})
-    if result.get("success") and result.get("stream_url"):
-        stream_url = result["stream_url"]
-        print(f"[Download OK] Redirigiendo descarga directa a: {stream_url[:100]}...")
+        # Desrestringimos el enlace directamente con AllDebrid
+        result = resolve_stream_url(decrypted_url, "alldebrid", {"ad_key": ad_key})
+        if result.get("success") and result.get("stream_url"):
+            stream_url = result["stream_url"]
+            print(f"[Download OK] Redirigiendo descarga directa a: {stream_url[:100]}...")
 
-        # Si el cliente solicita explícitamente JSON, devolvemos la URL en formato JSON
-        if request.headers.get("Accept") == "application/json":
-            return jsonify({"success": True, "stream_url": stream_url})
+            # Si el cliente solicita explícitamente JSON, devolvemos la URL en formato JSON
+            if request.headers.get("Accept") == "application/json":
+                return jsonify({"success": True, "stream_url": stream_url})
 
-        # Para formularios estándar de Safari/navegador usamos 303 See Other
-        resp = redirect(stream_url, code=303)
-        resp.headers["Access-Control-Allow-Origin"] = "*"
-        resp.headers["Location"] = stream_url
-        return resp
+            # Para formularios estándar de Safari/navegador usamos 303 See Other
+            resp = redirect(stream_url, code=303)
+            resp.headers["Access-Control-Allow-Origin"] = "*"
+            resp.headers["Location"] = stream_url
+            return resp
 
-    error_msg = result.get("error", "No se pudo desrestringir el enlace.")
-    return Response(f"Error al generar descarga en AllDebrid: {error_msg}", status=502, mimetype="text/plain")
+        error_msg = result.get("error", "No se pudo desrestringir el enlace.")
+        return Response(f"Error al generar descarga en AllDebrid: {error_msg}", status=502, mimetype="text/plain")
 
 if __name__ == "__main__":
     # Ejecución local de prueba
