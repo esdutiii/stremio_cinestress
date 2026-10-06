@@ -1,5 +1,61 @@
 [
   {
+    "tmdb": 291270,
+    "title": "Anomalisa",
+    "plot": "La película tiene por protagonista a un motivador profesional que, cuanto más ayuda a la gente, más monótona y anodina es su vida; todo el mundo le parece y le suena igual. Hasta que la voz de una chica le suena diferente y está dispuesto abandonarlo todo y a todos por alcanzar la felicidad con ella.",
+    "poster": "https://image.tmdb.org/t/p/w500/iNu6kc0C99hP29JRmg1uDUGmtrw.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/xNykrL50OsygNTtFuHCw9U0D3eu.jpg",
+    "category": "Anime",
+    "genres": [
+      "Drama",
+      "Animación",
+      "Comedia",
+      "Romance"
+    ],
+    "year": "2015",
+    "rating": "7.1",
+    "updated": "2026-10-06 17:58:11",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1063,
+    "title": "Samurai Champloo",
+    "plot": "Dos guerreros samurai rivales están lejos de ser amigos, pero sus caminos se cruzan cuando se embarcan en una búsqueda con Fuu, una camarera, para encontrar un misterioso samurai.",
+    "poster": "https://image.tmdb.org/t/p/w500/t6x0fNlD89oOKDJDfgjYDNGLp5R.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/aZRGh7ccNAdqQWhHypvlT9UuXjZ.jpg",
+    "category": "Anime",
+    "genres": [
+      "Animación",
+      "Acción",
+      "Comedia",
+      "Drama"
+    ],
+    "year": "2004",
+    "rating": "8.3",
+    "updated": "2026-10-06 17:58:11",
+    "type": "series"
+  },
+  {
+    "tmdb": 21712,
+    "title": "Mind Game",
+    "plot": "'Mindgame' es un surrealista cóctel audiovisual, catálogo de cuántas técnicas de animación existen a día de hoy (desde 'stop motion' a la infografía poligonal, pasando por la caricaturización extrema o la imagen real manipulada). El film narra la historia de Nishi, quien conoce en un tren a Myon, la mujer de sus sueños.",
+    "poster": "https://image.tmdb.org/t/p/w500/f8CbqeFILuSOFC6KgtufdJZTw4j.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/19SRSM2ybfVpCBxBFLXwyD18WkM.jpg",
+    "category": "Anime",
+    "genres": [
+      "Romance",
+      "Drama",
+      "Aventura",
+      "Comedia",
+      "Fantasía",
+      "Animación"
+    ],
+    "year": "2004",
+    "rating": "7.5",
+    "updated": "2026-10-06 17:58:02",
+    "type": "movie"
+  },
+  {
     "tmdb": 208067,
     "title": "Yamada-kun to Lv999 no Koi wo Suru",
     "plot": "Akane Kinoshita, una estudiante universitaria, se enfrenta a la peor de las situaciones cuando acaba rompiendo con su novio después de que este tenga una aventura con una mujer que conoció jugando a un juego online.\n\nMientras alivia su estrés arrasando los cotos de caza abiertos de un juego online, Akane le cuenta todo a 'Yamada', un jugador que conoció por casualidad y que pertenece al mismo gremio.",
@@ -83,24 +139,6 @@
     "type": "series"
   },
   {
-    "tmdb": 259140,
-    "title": "Ranma1/2",
-    "plot": "Akane Tendô conoce a su prometido, Ranma Saotome, un prodigio de las artes marciales con una peculiaridad: se transforma mágicamente en chica al tocar el agua fría.",
-    "poster": "https://image.tmdb.org/t/p/w500/4RMFcyl0Jwib1XQlaZEQlHNUcGR.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/xMgzRUA1RjxLQn05oJ8IFbf06AO.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Acción",
-      "Ciencia ficción"
-    ],
-    "year": "2024",
-    "rating": "8.2",
-    "updated": "2026-10-04 09:19:30",
-    "type": "series"
-  },
-  {
     "tmdb": 94664,
     "title": "Mushoku Tensei Jobless Reincarnation",
     "plot": "Cuando un autobús atropella a un joven de 34 años que no ha logrado mucho en su vida, su historia no termina ahí. Habiendo reencarnado en un niño, Rudy aprovechará cada oportunidad para vivir la vida que siempre quiso.",
@@ -131,6 +169,24 @@
     ],
     "year": "2024",
     "rating": "7.2",
+    "updated": "2026-10-04 09:19:30",
+    "type": "series"
+  },
+  {
+    "tmdb": 259140,
+    "title": "Ranma1/2",
+    "plot": "Akane Tendô conoce a su prometido, Ranma Saotome, un prodigio de las artes marciales con una peculiaridad: se transforma mágicamente en chica al tocar el agua fría.",
+    "poster": "https://image.tmdb.org/t/p/w500/4RMFcyl0Jwib1XQlaZEQlHNUcGR.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/xMgzRUA1RjxLQn05oJ8IFbf06AO.jpg",
+    "category": "Anime",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "year": "2024",
+    "rating": "8.2",
     "updated": "2026-10-04 09:19:30",
     "type": "series"
   },
@@ -221,6 +277,21 @@
     "type": "series"
   },
   {
+    "tmdb": 154396,
+    "title": "¡Chicas Monstruo a Domicilio!",
+    "plot": "Una animación de 18 minutos protagonizada por Bell! Una de las chicas monstruo de la obra original de @J_u_n_  'Kemonokusatsu Tsushin -Animal girls hotline-'",
+    "poster": "https://image.tmdb.org/t/p/w500/xb2rAhVIZPraztaEBpyFxfEwiIB.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/mdItpVjKkyi3oPXZt29yp8CcpcT.jpg",
+    "category": "Anime",
+    "genres": [
+      "Animación"
+    ],
+    "year": "2021",
+    "rating": "8.7",
+    "updated": "2026-10-02 20:35:32",
+    "type": "series"
+  },
+  {
     "tmdb": 12971,
     "title": "Dragon Ball Z",
     "plot": "Es la continuación de la serie de anime 'Dragon Ball'. Se divide básicamente en cuatro sagas: la llegada de los Saiyajins, la batalla contra Freezer, el nacimiento de Célula y el despertar de Monstruo Bu.",
@@ -234,23 +305,6 @@
     ],
     "year": "1989",
     "rating": "8.3",
-    "updated": "2026-10-02 20:35:32",
-    "type": "series"
-  },
-  {
-    "tmdb": 196950,
-    "title": "Witch Hat Atelier",
-    "plot": "Coco es una niña que vive en un pequeño pueblo y que siempre ha soñado con convertirse en maga. Pero haber nacido sin aptitud mágica significaba que nunca podría convertirse en maga y nunca podría presenciar la chispa de la magia.",
-    "poster": "https://image.tmdb.org/t/p/w500/1qGSBnrANHLX8C7KqGuPDCylns2.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/7zSko8MBo8UxJi2fPwglXFz7gV.jpg",
-    "category": "Anime",
-    "genres": [
-      "Drama",
-      "Ciencia ficción",
-      "Animación"
-    ],
-    "year": "2026",
-    "rating": "8.6",
     "updated": "2026-10-02 20:35:32",
     "type": "series"
   },
@@ -273,17 +327,19 @@
     "type": "series"
   },
   {
-    "tmdb": 154396,
-    "title": "¡Chicas Monstruo a Domicilio!",
-    "plot": "Una animación de 18 minutos protagonizada por Bell! Una de las chicas monstruo de la obra original de @J_u_n_  'Kemonokusatsu Tsushin -Animal girls hotline-'",
-    "poster": "https://image.tmdb.org/t/p/w500/xb2rAhVIZPraztaEBpyFxfEwiIB.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/mdItpVjKkyi3oPXZt29yp8CcpcT.jpg",
+    "tmdb": 196950,
+    "title": "Witch Hat Atelier",
+    "plot": "Coco es una niña que vive en un pequeño pueblo y que siempre ha soñado con convertirse en maga. Pero haber nacido sin aptitud mágica significaba que nunca podría convertirse en maga y nunca podría presenciar la chispa de la magia.",
+    "poster": "https://image.tmdb.org/t/p/w500/1qGSBnrANHLX8C7KqGuPDCylns2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/7zSko8MBo8UxJi2fPwglXFz7gV.jpg",
     "category": "Anime",
     "genres": [
+      "Drama",
+      "Ciencia ficción",
       "Animación"
     ],
-    "year": "2021",
-    "rating": "8.7",
+    "year": "2026",
+    "rating": "8.6",
     "updated": "2026-10-02 20:35:32",
     "type": "series"
   },
@@ -336,21 +392,6 @@
     "type": "series"
   },
   {
-    "tmdb": 234495,
-    "title": "Taimanin Shiranui: Inyoku no Dorei Shoufu",
-    "plot": "Durante una misión encubierta en NOMAD, Shiranui Mizuki cayó en la trampa de sus enemigos. La capturaron y le lavaron el cerebro para convertirla en esclava sexual.",
-    "poster": "https://image.tmdb.org/t/p/w500/nIUMILA7FcBOD305ZVGZ60HgFoW.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/1tF2bqhY5BKqKm3tcGgBuIli3O9.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación"
-    ],
-    "year": "2021",
-    "rating": "9.0",
-    "updated": "2026-10-02 20:35:28",
-    "type": "series"
-  },
-  {
     "tmdb": 85147,
     "title": "Taimanin Asagi",
     "plot": "Igawa Asagi es una veterana Shinobi. Después de mucho tiempo derroto a su archienemigo y ella pensó que finalmente podría instalarse.",
@@ -362,6 +403,21 @@
     ],
     "year": "2007",
     "rating": "8.9",
+    "updated": "2026-10-02 20:35:28",
+    "type": "series"
+  },
+  {
+    "tmdb": 234495,
+    "title": "Taimanin Shiranui: Inyoku no Dorei Shoufu",
+    "plot": "Durante una misión encubierta en NOMAD, Shiranui Mizuki cayó en la trampa de sus enemigos. La capturaron y le lavaron el cerebro para convertirla en esclava sexual.",
+    "poster": "https://image.tmdb.org/t/p/w500/nIUMILA7FcBOD305ZVGZ60HgFoW.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/1tF2bqhY5BKqKm3tcGgBuIli3O9.jpg",
+    "category": "Anime",
+    "genres": [
+      "Animación"
+    ],
+    "year": "2021",
+    "rating": "9.0",
     "updated": "2026-10-02 20:35:28",
     "type": "series"
   },
@@ -778,19 +834,22 @@
     "type": "series"
   },
   {
-    "tmdb": 97528,
-    "title": "Ero Zemi Ecchi ni Yaruki ni ABC",
-    "plot": "Kyoji Kusukuni es un joven maestro con métodos poco usuales de enseñanza basados en el Amor, el Juego y el Sexo. Es invitado para enseñar en un curso de verano en la Preparatoria Amakamihara dónde estudian solo mujeres.",
-    "poster": "https://image.tmdb.org/t/p/w500/6c6TTM5vhV82Ke3WyqzvIetaVkT.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/61aAl6THiTl8vSpxEryYtsteHeZ.jpg",
+    "tmdb": 980431,
+    "title": "La leyenda de Aang: El último Airbender",
+    "plot": "Película de animación que seguirá a Aang y sus amigos, ahora como jóvenes adultos, varios años después de los acontecimientos del final de 'Avatar: The Last Airbender'.",
+    "poster": "https://image.tmdb.org/t/p/w500/iMsORWhD8MawINagL6kvpDVAtS.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/qPNG2riEQLBknaa20RhUCr8QtWA.jpg",
     "category": "Anime",
     "genres": [
-      "Animación"
+      "Aventura",
+      "Acción",
+      "Animación",
+      "Fantasía"
     ],
-    "year": "2017",
-    "rating": "10.",
-    "updated": "2026-10-02 20:35:00",
-    "type": "series"
+    "year": "2026",
+    "rating": "9.3",
+    "updated": "2026-10-02 20:34:34",
+    "type": "movie"
   },
   {
     "tmdb": 910850,
@@ -807,24 +866,6 @@
     ],
     "year": "2026",
     "rating": "6.9",
-    "updated": "2026-10-02 20:34:34",
-    "type": "movie"
-  },
-  {
-    "tmdb": 980431,
-    "title": "La leyenda de Aang: El último Airbender",
-    "plot": "Película de animación que seguirá a Aang y sus amigos, ahora como jóvenes adultos, varios años después de los acontecimientos del final de 'Avatar: The Last Airbender'.",
-    "poster": "https://image.tmdb.org/t/p/w500/iMsORWhD8MawINagL6kvpDVAtS.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/qPNG2riEQLBknaa20RhUCr8QtWA.jpg",
-    "category": "Anime",
-    "genres": [
-      "Aventura",
-      "Acción",
-      "Animación",
-      "Fantasía"
-    ],
-    "year": "2026",
-    "rating": "9.3",
     "updated": "2026-10-02 20:34:34",
     "type": "movie"
   },
@@ -864,23 +905,6 @@
     "type": "movie"
   },
   {
-    "tmdb": 1311031,
-    "title": "Guardianes de la noche: Kimetsu no Yaiba La fortaleza infinita",
-    "plot": "El Cuerpo de Cazadores de Demonios se enfrenta a los Doce Kizuki restantes antes de enfrentarse a Muzan en el Castillo del Infinito para derrotarlo de una vez por todas.",
-    "poster": "https://image.tmdb.org/t/p/w500/iWLV12z9oexSRLz2WKyqCZbKoPA.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
-    "category": "Anime",
-    "genres": [
-      "Acción",
-      "Animación",
-      "Fantasía"
-    ],
-    "year": "2025",
-    "rating": "8.4",
-    "updated": "2026-10-02 16:38:51",
-    "type": "movie"
-  },
-  {
     "tmdb": 1322562,
     "title": "Mononoke III: La maldición de la serpiente",
     "plot": "Tras el regreso de una frágil paz al palacio interior, un nuevo terror se enrosca bajo sus cimientos. Cuando la Emperatriz muere desesperada tras dar a luz a un heredero, un resentimiento profundo y ancestral despierta.",
@@ -894,6 +918,23 @@
     ],
     "year": "2026",
     "rating": "10.",
+    "updated": "2026-10-02 16:38:51",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1311031,
+    "title": "Guardianes de la noche: Kimetsu no Yaiba La fortaleza infinita",
+    "plot": "El Cuerpo de Cazadores de Demonios se enfrenta a los Doce Kizuki restantes antes de enfrentarse a Muzan en el Castillo del Infinito para derrotarlo de una vez por todas.",
+    "poster": "https://image.tmdb.org/t/p/w500/iWLV12z9oexSRLz2WKyqCZbKoPA.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
+    "category": "Anime",
+    "genres": [
+      "Acción",
+      "Animación",
+      "Fantasía"
+    ],
+    "year": "2025",
+    "rating": "8.4",
     "updated": "2026-10-02 16:38:51",
     "type": "movie"
   },
@@ -1630,40 +1671,6 @@
     "year": "1997",
     "rating": "7.1",
     "updated": "2026-08-30 08:45:00",
-    "type": "movie"
-  },
-  {
-    "tmdb": 919,
-    "title": "Blood: El último vampiro",
-    "plot": "Una nueva raza de vampiros ha surgido de la oscuridad. Están entre nosotros, acechando, sedientos de sangre en busca de nuevas víctimas.",
-    "poster": "https://image.tmdb.org/t/p/w500/zG4woL5SKyjKUrRq5GIjkyJlaBe.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/17s9ojb8j8QnBGCfqDUJraXLlFi.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "Fantasía",
-      "Terror"
-    ],
-    "year": "2000",
-    "rating": "6.8",
-    "updated": "2026-08-30 08:44:55",
-    "type": "movie"
-  },
-  {
-    "tmdb": 118266,
-    "title": "Las fabulosas aventuras del barón Munchausen",
-    "plot": "El Barón Munchausen, personaje aventurero y atrevido, tiene por costumbre reunir en grandes banquetes a sus mejores amigos, para contarles maravillosas aventuras, como la de la liebre de ocho patas, la del ciervo que ve crecer un cerezo en medio de sus astas o la vez que cazó una bandada de patos con trozos de tocino. Sin embargo la gran aventura del Barón da comienzo ahora, cuando un mensajero del Rey llega para confiarle una misión muy delicada.",
-    "poster": "https://image.tmdb.org/t/p/w500/qgUlWPxCFMvhy3Jtbw5gjImUSmV.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/kVAHjIxnBKHkxDh1FKdtRjNWiab.jpg",
-    "category": "Anime",
-    "genres": [
-      "Fantasía",
-      "Familia",
-      "Animación"
-    ],
-    "year": "1979",
-    "rating": "6.4",
-    "updated": "2026-08-30 08:44:46",
     "type": "movie"
   }
 ]
