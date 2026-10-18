@@ -1,20 +1,879 @@
 [
   {
-    "tmdb": 93899,
-    "title": "Levius",
-    "plot": "Guiado por su tío, el joven Levius asciende de categoría en el brutal mundo del boxeo mecánico. Mientras tanto, fuera del cuadrilátero, lo acechan nuevos problemas.",
-    "poster": "https://image.tmdb.org/t/p/w500/xLYt9rDYs4LmAiqe8hPvPVno0xa.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/iO04pxGGLU8PYQGaru2kEbmM71s.jpg",
+    "tmdb": 324326,
+    "title": "Los siete caballeros del Reino Marronnier",
+    "plot": "En el corazón de un continente con ocho reinos, se encuentra el Reino Marronnier. Su general, Baribara, tiene siete hijos, y cada uno de ellos posee un don diferente y ostenta el título de caballero comandante.",
+    "poster": "https://image.tmdb.org/t/p/w500/g3G9DHjjRBKdm8SbHVU2w3Cmp51.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/59oBbiLeG3jeDOUmx6zF6Qfmea3.jpg",
+    "category": "Anime",
+    "genres": [
+      "Ciencia ficción",
+      "Animación",
+      "Comedia"
+    ],
+    "year": "2026",
+    "rating": "--/",
+    "updated": "2026-10-18 10:16:25",
+    "type": "series"
+  },
+  {
+    "tmdb": 71360,
+    "title": "Yu-Gi-Oh! VRAINS",
+    "plot": "Spin-off y sexta temporada de la serie Yu-Gi-Oh! Yusaku Fujiki es un estudiante de secundaria al que no le gusta estar entre multitudes. En su tiempo libre actúa como un hacker que resuelve misterios, pero debido a ciertas circunstancias se ve obligado a tener un Duelo de Monstruos.",
+    "poster": "https://image.tmdb.org/t/p/w500/f05J9joLN57YAKMlorFVtzlTOYN.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/fpTzXuP25gO02sAIrSGnjSA9tuX.jpg",
+    "category": "Anime",
+    "genres": [
+      "Acción",
+      "Ciencia ficción",
+      "Animación"
+    ],
+    "year": "2017",
+    "rating": "7.1",
+    "updated": "2026-10-18 10:16:24",
+    "type": "series"
+  },
+  {
+    "tmdb": 77694,
+    "title": "Uma Musume: Pretty Derby",
+    "plot": "Las protagonistas de la franquicia son las Uma Musume (chicas caballo), jóvenes con grandes aptitudes para correr que buscan convertirse en idols y competir en un concurso de deportes nacionales conocido como “Twinkle Series.”",
+    "poster": "https://image.tmdb.org/t/p/w500/vMbcwRU8xeI63udEz6yk90X4rjb.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/cajfXQTrg03cLyveHh9CraVWurW.jpg",
+    "category": "Anime",
+    "genres": [
+      "Animación",
+      "Drama",
+      "Comedia"
+    ],
+    "year": "2018",
+    "rating": "8.2",
+    "updated": "2026-10-18 10:16:23",
+    "type": "series"
+  },
+  {
+    "tmdb": 280078,
+    "title": "The All-devouring Whale：Homecoming",
+    "plot": "Fan Lingxiao, un maestro de mascotas espirituales con talentos excepcionales, fue conspirado durante la competencia de promoción de la secta de nivel A y fue devorado por Kun, su propia mascota espiritual. Cuando volvió a abrir los ojos, se encontró reencarnado en un joven llamado 'Liu Fengmang' y fue encarcelado en la mazmorra de la Mansión Blanca.",
+    "poster": "https://image.tmdb.org/t/p/w500/e14Zu75OTIYLyvYAz5UQqwrOJli.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/9Mnmsmp7UkIdv3bzQzGbWY0H7gU.jpg",
+    "category": "Anime",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Ciencia ficción",
+      "Acción"
+    ],
+    "year": "2025",
+    "rating": "8.5",
+    "updated": "2026-10-18 10:16:23",
+    "type": "series"
+  },
+  {
+    "tmdb": 17149,
+    "title": "Vampire Knight",
+    "plot": "Lo único que Yūki recuerda de su infancia es que a los 5 años, perdida en el invierno, fue atacada por un vampiro fuera de control, situación en la que fue rescatada por otro vampiro, llamado Kaname Kuran. Él la llevó con Kaien Cross, quien se convierte en su padre adoptivo y más adelante, en el director de la Academia Privada Cross.",
+    "poster": "https://image.tmdb.org/t/p/w500/cD7fAY2SKCQYbFPQ2tU02MctDO5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ty7HU48KEZzvoLuUVraUQSTsnbF.jpg",
+    "category": "Anime",
+    "genres": [
+      "Acción",
+      "Ciencia ficción",
+      "Drama",
+      "Animación",
+      "Misterio"
+    ],
+    "year": "2008",
+    "rating": "8.3",
+    "updated": "2026-10-18 10:16:23",
+    "type": "series"
+  },
+  {
+    "tmdb": 101668,
+    "title": "Umayon",
+    "plot": "Serie paródica protagonizada por los personajes de Uma Musume: Pretty Derby.",
+    "poster": "https://image.tmdb.org/t/p/w500/3dtBarye9iI7RTaHojJLQHDeE0K.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/gmFHtxsDPap5tpKQGwHZj2oDuVm.jpg",
+    "category": "Anime",
+    "genres": [
+      "Comedia",
+      "Animación"
+    ],
+    "year": "2020",
+    "rating": "6.3",
+    "updated": "2026-10-18 10:16:23",
+    "type": "series"
+  },
+  {
+    "tmdb": 293629,
+    "title": "Yoroi-Shinden Samurai Troopers",
+    "plot": "Cuando se rompió el sello que protegía el reino demoníaco que una vez sumió al mundo humano en el terror, innumerables soldados demoníacos lanzaron su invasión. Para salvar a la humanidad, aparecieron cinco jóvenes samuráis.",
+    "poster": "https://image.tmdb.org/t/p/w500/gTJXC84z3pq9VxVGjbStvMP0I2g.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/wKILy6ADkaCIbfnam27jWWwlzx9.jpg",
+    "category": "Anime",
+    "genres": [
+      "Acción",
+      "Ciencia ficción",
+      "Animación"
+    ],
+    "year": "2026",
+    "rating": "8.0",
+    "updated": "2026-10-18 10:16:23",
+    "type": "series"
+  },
+  {
+    "tmdb": 37305,
+    "title": "Soul Eater",
+    "plot": "En el Mundo de los Muertos, los altos cargos portan armas llamadas 'Guadañas Mortales'. Éstas se consiguen cuando el alma de una Guadaña (creada por un Técnico especialista) consigue comerse 99 almas humanas y 1 alma de bruja.",
+    "poster": "https://image.tmdb.org/t/p/w500/qAHpIPbbnrso2ngfjHpVoKdwUQI.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/yOkNYWCOWLh3HFtUlo3QT1g5pHG.jpg",
+    "category": "Anime",
+    "genres": [
+      "Animación",
+      "Acción",
+      "Comedia",
+      "Ciencia ficción"
+    ],
+    "year": "2008",
+    "rating": "7.8",
+    "updated": "2026-10-18 10:16:22",
+    "type": "series"
+  },
+  {
+    "tmdb": 217404,
+    "title": "Stardust Telepath",
+    "plot": "Umika es una dulce pero tímida estudiante de instituto. Le cuesta mucho hablar con los demás y sueña con tener un amigo de otro planeta.",
+    "poster": "https://image.tmdb.org/t/p/w500/qaTjwDjHypYpVIwiRMGUKWELKWE.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/fwyZMW98Zf8w10oXn7KNIDmJ7qU.jpg",
+    "category": "Anime",
+    "genres": [
+      "Comedia",
+      "Ciencia ficción",
+      "Animación"
+    ],
+    "year": "2023",
+    "rating": "6.8",
+    "updated": "2026-10-18 10:16:22",
+    "type": "series"
+  },
+  {
+    "tmdb": 279182,
+    "title": "Super Cubo",
+    "plot": "Accidentalmente, Wang Xiaoxiu, un chico corriente, obtiene un sistema espacial llamado «Cubo de Superpoderes» de una lejana civilización cósmica, y adquiere poderes extraordinarios. Cuando Shen Yao, la chica de la escuela de la que Wang Xiaoxiu está enamorado desde hace mucho tiempo, le confiesa su amor, el delincuente Sun Jun, que también está enamorado de ella, se siente provocado.",
+    "poster": "https://image.tmdb.org/t/p/w500/8nJV1CEh2eLK5fL3puEOE2tIEQI.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/89qSKhLrJOUhp6xgbqgSTpzblbA.jpg",
+    "category": "Anime",
+    "genres": [
+      "Acción",
+      "Ciencia ficción",
+      "Animación"
+    ],
+    "year": "2025",
+    "rating": "8.1",
+    "updated": "2026-10-18 10:16:22",
+    "type": "series"
+  },
+  {
+    "tmdb": 62273,
+    "title": "Shokugeki no Soma",
+    "plot": "Shokugeki no Soma se centra en la vida de Soma Yukihira, un estudiante de secundaria con el sueño de superar las habilidades culinarias de su padre. Un día, su padre decide cerrar el restaurante de la familia para marcharse a pulir sus habilidades en el extranjero.",
+    "poster": "https://image.tmdb.org/t/p/w500/txThYw4WP7XUFbcj5BEX2qjkVfL.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/bx5aQGsWOYfvNhVGmuLD0ztGqX3.jpg",
+    "category": "Anime",
+    "genres": [
+      "Drama",
+      "Animación",
+      "Comedia"
+    ],
+    "year": "2015",
+    "rating": "8.5",
+    "updated": "2026-10-18 10:16:19",
+    "type": "series"
+  },
+  {
+    "tmdb": 34208,
+    "title": "Paradise Kiss",
+    "plot": "Paradise Kiss nos narra la historia de una chica llamada Yukari, estudiante de secundaria. Vive estresada por su madre para que tenga éxito con sus notas.",
+    "poster": "https://image.tmdb.org/t/p/w500/xcKNx9rih1u7OEGS6yJrmvy16yt.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/bGUQFK9GWbATsIo2fkMVQeBk1DE.jpg",
+    "category": "Anime",
+    "genres": [
+      "Drama",
+      "Comedia",
+      "Animación"
+    ],
+    "year": "2005",
+    "rating": "7.1",
+    "updated": "2026-10-18 10:16:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 27647,
+    "title": "R.O.D the TV",
+    "plot": "Han pasado cinco años desde la ocurrencia del incidente conocido como la 'Misión de Aniquilación Humana'. En Japón, un novelista lidia con el bloqueo del escritor después de que su amigo ha desaparecido.",
+    "poster": "https://image.tmdb.org/t/p/w500/ot4O34hVdVn5P7WZ0On4MI5oOgv.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/wnjsP6SuyJRPr1OwhwDXLFw3cv8.jpg",
     "category": "Anime",
     "genres": [
       "Acción",
       "Animación",
       "Ciencia ficción"
     ],
-    "year": "2019",
-    "rating": "7.7",
-    "updated": "2026-10-14 17:34:48",
+    "year": "2004",
+    "rating": "7.3",
+    "updated": "2026-10-18 10:16:18",
     "type": "series"
+  },
+  {
+    "tmdb": 96326,
+    "title": "R.O.D: Read or Die",
+    "plot": "Yomiko Readman es una bibliomaníaca adorable y miope que trabaja como profesora suplente en una escuela secundaria japonesa. Su verdadera identidad, sin embargo, es la de un agente secreto de la División de Operaciones Especiales de la Biblioteca Británica.",
+    "poster": "https://image.tmdb.org/t/p/w500/n8OCeGOhBswo3F9v3gndcjK5odA.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/5Q3RGHSXZ7WDHhWT0RGtjafPN0K.jpg",
+    "category": "Anime",
+    "genres": [
+      "Misterio",
+      "Animación",
+      "Ciencia ficción"
+    ],
+    "year": "2001",
+    "rating": "8.0",
+    "updated": "2026-10-18 10:16:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 249907,
+    "title": "Sentenced to Be a Hero",
+    "plot": "Ser un 'Héroe' es el peor castigo: criminales condenados son enviados a luchar contra los Señores Demonio, resucitando una y otra vez para continuar la batalla. Xylo Forbartz, exlíder de los Caballeros Sagrados, lidera una unidad de estos condenados.",
+    "poster": "https://image.tmdb.org/t/p/w500/juGNOhRx7MXg3i2NuZ9lR6arVQw.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/k8uBEraJWZf9o7oJbaVHrECwvjC.jpg",
+    "category": "Anime",
+    "genres": [
+      "Animación",
+      "Ciencia ficción",
+      "Acción"
+    ],
+    "year": "2026",
+    "rating": "9.2",
+    "updated": "2026-10-18 10:16:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 13375,
+    "title": "RahXephon",
+    "plot": "Ayato Kamina es un joven de 17 años que vive en un Japón completamente aislado del mundo exterior. A pesar de que en Tokio la vida transcurre en aparente normalidad, más allá de sus muros lo que queda de la raza humana lleva quince años librando una batalla desesperada contra las fuerzas invasoras que han devastado en el resto del mundo.",
+    "poster": "https://image.tmdb.org/t/p/w500/sQhAs3I1nqZusc5y7s0KiaFmju3.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/bAop1vzsanrBUT8t4dmY55DnYTd.jpg",
+    "category": "Anime",
+    "genres": [
+      "Acción",
+      "Animación",
+      "Ciencia ficción"
+    ],
+    "year": "2002",
+    "rating": "7.3",
+    "updated": "2026-10-18 10:16:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 42953,
+    "title": "Rin: Las Hijas de Mnemosyne",
+    "plot": "Rin Asôgi podría parecer una oficinista normal, pero en realidad es una investigadora privada que se ocupa de cualquier caso, desde encontrar un gato perdido a infiltrarse en una organización de alta seguridad. Es más, parece literalmente indestructible, y se recupera de forma sobrenatural de heridas y mutilaciones.",
+    "poster": "https://image.tmdb.org/t/p/w500/6ItODHDwxebnkBJcQW4iwgpNx6g.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/k05Z6el4zqXLBa6WUjwlkb83RCG.jpg",
+    "category": "Anime",
+    "genres": [
+      "Animación",
+      "Ciencia ficción",
+      "Drama",
+      "Acción",
+      "Misterio"
+    ],
+    "year": "2008",
+    "rating": "6.4",
+    "updated": "2026-10-18 10:16:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 243743,
+    "title": "Elfo de talla grande",
+    "plot": "Naoe, un masajista terapéutico, está a punto de volver a casa cuando le toca hacerse cargo de una paciente bastante extraña. Esta encantadora mujer tiene ojos esmeralda, orejas puntiagudas y creció en el bosque; todo en ella grita 'elfo', excepto una cosa: su cuerpo audaz.",
+    "poster": "https://image.tmdb.org/t/p/w500/c7bg5IYgWAKUztHQB0q3jwV3OrG.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/pyjYaz2q6UyUGljdgiCr42vmiyO.jpg",
+    "category": "Anime",
+    "genres": [
+      "Animación",
+      "Comedia"
+    ],
+    "year": "2024",
+    "rating": "10.",
+    "updated": "2026-10-18 10:16:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 154743,
+    "title": "Otonari no Tenshi-sama ni Itsu no Ma ni ka Dame Ningen ni Sareteita Ken",
+    "plot": "Después de resfriarse al darle su único paraguas a una chica sentada bajo la lluvia, Amane Fujimiya solo espera que eventualmente se lo devuelva. Sin embargo, Mahiru Shiina, el 'Ángel' de la escuela de Amane y su vecino, le da mucho más que eso.",
+    "poster": "https://image.tmdb.org/t/p/w500/hXhtuSNOpOrLV734jPsTRhiuu2C.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/xT61K3zhGTix0O3H5BEcDLGDkk9.jpg",
+    "category": "Anime",
+    "genres": [
+      "Comedia",
+      "Animación"
+    ],
+    "year": "2023",
+    "rating": "7.7",
+    "updated": "2026-10-18 10:16:17",
+    "type": "series"
+  },
+  {
+    "tmdb": 94756,
+    "title": "Nozo x Kimi",
+    "plot": "Suga Kimio se encuentra escondido en el vestuario de chicas, incapaz de moverse o escapar de la situación mientras las chicas de su escuela entran. Aunque originalmente no tenía motivos ocultos, entró en pánico cuando escuchó a las chicas entran y se esconde en un armario.",
+    "poster": "https://image.tmdb.org/t/p/w500/oclCPq877rsxF62thAdNAQW8bRM.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/wljycu4UYrcIU49m6hPSOvmXPGT.jpg",
+    "category": "Anime",
+    "genres": [
+      "Animación",
+      "Comedia"
+    ],
+    "year": "2014",
+    "rating": "5.0",
+    "updated": "2026-10-18 10:16:17",
+    "type": "series"
+  },
+  {
+    "tmdb": 56568,
+    "title": "Nana",
+    "plot": "Dos chicas de la misma edad y mismo nombre se conocieron en el tren para ir a Tokio. Sus nombres son NANA.",
+    "poster": "https://image.tmdb.org/t/p/w500/aqdwwMbM3dczEPHrbPnkIY1bGLI.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/oDjjcXWIWBbeb6hDE28y4LpTaJd.jpg",
+    "category": "Anime",
+    "genres": [
+      "Animación",
+      "Drama",
+      "Comedia"
+    ],
+    "year": "2006",
+    "rating": "8.5",
+    "updated": "2026-10-18 10:16:14",
+    "type": "series"
+  },
+  {
+    "tmdb": 42556,
+    "title": "Nazo no Kanojo X",
+    "plot": "Trata de la vida de Akira Tsubaki un chico de secundaria, que un día se da cuenta de que la nueva estudiante transferida y anti-social de su clase, Mikoto Urabe, le ha dejado el escritorio lleno de babas mientras dormía, con lo que decide probar a qué saben sus babas. Al día siguiente este ha entrado en una terrible fiebre inexplicable, lo cual lo ha llevado a faltar varios días a la escuela.",
+    "poster": "https://image.tmdb.org/t/p/w500/3nArPf5onE0civt6hEuRjw6fD0K.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/e5MXkoUauOZilyhIozS5rnsnDUd.jpg",
+    "category": "Anime",
+    "genres": [
+      "Animación",
+      "Ciencia ficción",
+      "Comedia",
+      "Drama"
+    ],
+    "year": "2012",
+    "rating": "5.1",
+    "updated": "2026-10-18 10:16:13",
+    "type": "series"
+  },
+  {
+    "tmdb": 45154,
+    "title": "Mazinkaiser",
+    "plot": "OVA de 7 episodios. En una de sus batallas épicas, el Equipo de Mazinger sufre una aplastante derrota a manos del Dr.",
+    "poster": "https://image.tmdb.org/t/p/w500/3byNcxPTE1fvi53tU54RY1HtKyI.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/wTbeBbqbRvUKLs2cYwbqXiTOpHW.jpg",
+    "category": "Anime",
+    "genres": [
+      "Animación",
+      "Ciencia ficción",
+      "Acción"
+    ],
+    "year": "2001",
+    "rating": "8.2",
+    "updated": "2026-10-18 10:16:13",
+    "type": "series"
+  },
+  {
+    "tmdb": 34092,
+    "title": "Louie, el guerrero de las runas",
+    "plot": "Cuenta la profecia que, en cada generación, nace un elegido destinado a comvertirse en el defensor del mundo contra las fuerzas del mal. Por desgracia para el mundo, en esta generación, la responsabilidad de tan dura tarea ha caido sobre Loui.",
+    "poster": "https://image.tmdb.org/t/p/w500/scjCPGp0uCfQhgFoTvNzPvgEvc0.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/1d8ySNgfOCT5xz6lGKkqQxCyjkT.jpg",
+    "category": "Anime",
+    "genres": [
+      "Acción",
+      "Ciencia ficción",
+      "Animación",
+      "Comedia"
+    ],
+    "year": "2001",
+    "rating": "6.5",
+    "updated": "2026-10-18 10:16:12",
+    "type": "series"
+  },
+  {
+    "tmdb": 35993,
+    "title": "Los cinco samuráis",
+    "plot": "Talpa, el señor demonio del Netherworld, está empeñado en conquistar el mundo mortal. Junto con sus cuatro señores oscuros de la guerra son los cinco samurais, cada uno en posesión de armas y armaduras místicas.",
+    "poster": "https://image.tmdb.org/t/p/w500/tcqqCFkG1ImU4DIG40PMQYrNoXy.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/njzwGw2JwoMnwNbntW6CK3EqQql.jpg",
+    "category": "Anime",
+    "genres": [
+      "Acción",
+      "Animación"
+    ],
+    "year": "1988",
+    "rating": "8.0",
+    "updated": "2026-10-18 10:16:12",
+    "type": "series"
+  },
+  {
+    "tmdb": 71834,
+    "title": "Manyu Hiken-Cho",
+    "plot": "En la era Taiheimeji, había un reino gobernado por el shogunato Tokugawa. Dentro de éste, existía un grupo de guerreros que apoyaban al gobierno: el clan Manyuu.",
+    "poster": "https://image.tmdb.org/t/p/w500/mgcFnQp2abIMtJYrNR0GlrW9eUL.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/x4OMxgyqaHnKLNsKuZpJ9jme7m7.jpg",
+    "category": "Anime",
+    "genres": [
+      "Comedia",
+      "Animación",
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "year": "2011",
+    "rating": "8.0",
+    "updated": "2026-10-18 10:16:12",
+    "type": "series"
+  },
+  {
+    "tmdb": 67199,
+    "title": "Los Caballeros del Zodiaco: La saga de Hades",
+    "plot": "Al parecer el dios Hades ha reencarnado en el presente y planea, como en los tiempos de guerra santa, darle batalla a los demás dioses y generar el caos entre los mortales, por lo que envía a sus espectros y a caballeros de Atena -resucitados por él- a atacar el santuario de ella. Atena y sus caballeros, incluso los resucitados por Hades, tienen planes ocultos al respecto.",
+    "poster": "https://image.tmdb.org/t/p/w500/8ei7e7s6lESV4alLpS35SwOrXSl.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/wJYkWiVcrBIAsZjyyLt46wDyngU.jpg",
+    "category": "Anime",
+    "genres": [
+      "Acción",
+      "Animación"
+    ],
+    "year": "2002",
+    "rating": "8.0",
+    "updated": "2026-10-18 10:16:11",
+    "type": "series"
+  },
+  {
+    "tmdb": 153482,
+    "title": "Koukyuu no Karasu",
+    "plot": "¿Cuál es la verdadera identidad de la solitaria Consorte Cuervo? La Consorte Cuervo es una concubina imperial que vive en lo profundo del palacio interior y que, a pesar de su título, nunca ha sido llamada a la alcoba del emperador. Algunos de los que la han visto dicen que tiene la apariencia de una anciana, mientras que otros la describen como una hermosa joven.",
+    "poster": "https://image.tmdb.org/t/p/w500/eJI1hJsSJNkKeIBs34qaDCSFbb5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/tSMA78z6CVKdn4dleQUElFsks08.jpg",
+    "category": "Anime",
+    "genres": [
+      "Drama",
+      "Misterio",
+      "Ciencia ficción",
+      "Animación"
+    ],
+    "year": "2022",
+    "rating": "6.4",
+    "updated": "2026-10-18 10:16:10",
+    "type": "series"
+  },
+  {
+    "tmdb": 208493,
+    "title": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru - Level Up wa Jinsei wo Kaeta",
+    "plot": "Una puerta misteriosa está abierta, invitando a un niño que ha sido brutalmente acosado toda su vida a dar un valiente paso hacia lo desconocido. Por otro lado, encuentra un tesoro de artefactos invaluables y un mundo tan lleno de magia como de monstruos.",
+    "poster": "https://image.tmdb.org/t/p/w500/50OsbGp6AWw4za2aAM82vKburcg.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/xi5O2Cxmss0pY7QgTBzUvSu9Ugk.jpg",
+    "category": "Anime",
+    "genres": [
+      "Acción",
+      "Ciencia ficción",
+      "Animación"
+    ],
+    "year": "2023",
+    "rating": "8.2",
+    "updated": "2026-10-18 10:16:10",
+    "type": "series"
+  },
+  {
+    "tmdb": 36134,
+    "title": "La espada sagrada",
+    "plot": "Tras una guerra legendaria, el mundo se recupera de las heridas de tal contienda. Cecily, una aspirante a la Orden de caballeros, busca un herrero legendario capaz de arreglar su espada, dada por su padre que se dice que contiene un poder sagrado oculto.",
+    "poster": "https://image.tmdb.org/t/p/w500/cP3KmUi1m0Dnc8OqhPaL2NACyvF.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/dI1eAHX69mZGwDPmTNsKSUj06St.jpg",
+    "category": "Anime",
+    "genres": [
+      "Acción",
+      "Drama",
+      "Ciencia ficción",
+      "Animación"
+    ],
+    "year": "2009",
+    "rating": "6.9",
+    "updated": "2026-10-18 10:16:10",
+    "type": "series"
+  },
+  {
+    "tmdb": 203040,
+    "title": "Kono Subarashii Sekai ni Bakuen wo!",
+    "plot": "Megumin y Yunyun, miembros del Crimson Magic Clan, son los mejores de su clase, pero todavía tienen mucho que aprender. Yunyun ha comenzado a aprender magia avanzada, pero Megumin ha seguido un camino diferente: ¡el camino de la magia de explosión! A pesar de haber sido advertida de su utilidad limitada, Megumin cree que la magia de explosión es la manera de convertirse en una maga grandiosa y voluptuosa, ¡y no se dejará convencer de lo contrario!",
+    "poster": "https://image.tmdb.org/t/p/w500/eHueHMcdlxFv4Ky8ZPeVXAdieMF.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/aHlwx8jI3xkK2oFaByAptm2CtPM.jpg",
+    "category": "Anime",
+    "genres": [
+      "Acción",
+      "Comedia",
+      "Animación"
+    ],
+    "year": "2023",
+    "rating": "7.4",
+    "updated": "2026-10-18 10:16:10",
+    "type": "series"
+  },
+  {
+    "tmdb": 201091,
+    "title": "Interrogator",
+    "plot": "Un drama detectivesco de estilo negro, ambientado en el lado sombrío y sucio del 41o Milenio. El personaje principal es nuestro interrogador homónimo, un agente inquisitorial con mala suerte cuyo amo ha muerto y ahora se enfrenta a un futuro incierto.",
+    "poster": "https://image.tmdb.org/t/p/w500/ex9NwZW07bBWdVt48gSWRp7NP0v.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/oXcd1IPBrkP9U73Xu3Be5ZS3nYw.jpg",
+    "category": "Anime",
+    "genres": [
+      "Drama",
+      "Animación"
+    ],
+    "year": "2022",
+    "rating": "6.8",
+    "updated": "2026-10-18 10:16:09",
+    "type": "series"
+  },
+  {
+    "tmdb": 205743,
+    "title": "Isekai Shikkaku",
+    "plot": "En una aventura de otro mundo con simpáticos compañeros y superpoderes, uno pensaría que Osamu se ha ganado el premio gordo. ¡No! Procedente de una época anterior a los píxeles, el sombrío autor de principios del siglo XX solo quiere encontrar un lugar tranquilo para encontrarse con su creador, no acumular XP.",
+    "poster": "https://image.tmdb.org/t/p/w500/v3uwUtThi2ey5wBauXuHnPP8Eu2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/fsixiWjOzdfkkbgYFLD13qP48I4.jpg",
+    "category": "Anime",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Animación",
+      "Ciencia ficción"
+    ],
+    "year": "2024",
+    "rating": "7.0",
+    "updated": "2026-10-18 10:16:09",
+    "type": "series"
+  },
+  {
+    "tmdb": 259558,
+    "title": "Hitoribocchi no Isekai Kouryaku",
+    "plot": "Después de ser transportados a otro mundo con toda su clase de la escuela secundaria, «Dios» ofrece a Haruka y a sus compañeros la posibilidad de elegir poderes especiales para que puedan convertirse en héroes de fantasía. Pero Haruka se salta accidentalmente el periodo de selección de poderes y ahora cuenta con las habilidades sobrantes que sus compañeros rechazaron.",
+    "poster": "https://image.tmdb.org/t/p/w500/nwRPRg2J8pQyUNnJFg4QIZiW3oX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/a6wRbL6hj0bpU8dK1EAZkJDdyIV.jpg",
+    "category": "Anime",
+    "genres": [
+      "Acción",
+      "Ciencia ficción",
+      "Animación"
+    ],
+    "year": "2024",
+    "rating": "7.0",
+    "updated": "2026-10-18 10:16:08",
+    "type": "series"
+  },
+  {
+    "tmdb": 44883,
+    "title": "Holy Knight",
+    "plot": "Mizumura es un huérfano cualquiera que va a una escuela de misionarios en Tokyo. Su vida parece de lo más normal, al menos hasta que una misteriosa chica medio Rumana es transferida a su misma escuela.",
+    "poster": "https://image.tmdb.org/t/p/w500/nbwIp2gdfWofIyu3qk1vH5Sy5qK.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/cOnMJpAMNX5iXpDIoCE15nHx7Ot.jpg",
+    "category": "Anime",
+    "genres": [
+      "Acción",
+      "Drama",
+      "Animación",
+      "Ciencia ficción"
+    ],
+    "year": "2012",
+    "rating": "4.8",
+    "updated": "2026-10-18 10:16:08",
+    "type": "series"
+  },
+  {
+    "tmdb": 9519,
+    "title": "Excel Saga",
+    "plot": "La protagonista del anime es una chica llamada Excel (el anime lleva su nombre) que es una joven hiperactiva que trabaja para una organización secreta que quiere dominar el mundo. El jefe de esa organización secreta es Il Palazzo y Excel le tiene tanta admiración a el que haría cualquier cosa por el.",
+    "poster": "https://image.tmdb.org/t/p/w500/twJC120FmiPcAxcVQQkceSRF23W.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/hThrYYffpW1vKHSQSBvP3Fp1Pyh.jpg",
+    "category": "Anime",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "year": "1999",
+    "rating": "7.7",
+    "updated": "2026-10-18 10:16:08",
+    "type": "series"
+  },
+  {
+    "tmdb": 120155,
+    "title": "Shijou Saikyou no Daimaou, Murabito A ni Tensei suru",
+    "plot": "El señor de los demonios más grande de toda la historia, Varvatos, ha reinado durante varios milenios como gobernante absoluto. Ahora, solo le queda una cosa por hacer: disfrutar de la vida de un plebeyo promedio.",
+    "poster": "https://image.tmdb.org/t/p/w500/oDmhdUnR7tatB4s2NmmmwUrpv2e.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/7PqkW8dr5WV6VcU3UeWOlx0cQP8.jpg",
+    "category": "Anime",
+    "genres": [
+      "Animación",
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "year": "2022",
+    "rating": "6.6",
+    "updated": "2026-10-18 10:16:08",
+    "type": "series"
+  },
+  {
+    "tmdb": 238892,
+    "title": "I Parry Everything!",
+    "plot": "Noor está decidido a convertirse en un aventurero, incluso si las únicas habilidades que posee son inútiles. Claro, puede [parar] miles de espadas en el lapso de un solo aliento, ¡pero necesitas más que eso si quieres ser un aventurero! ¿Verdad?",
+    "poster": "https://image.tmdb.org/t/p/w500/r21KUjSKMYImlgDLWdEO9gUCKVK.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/t324alfKvsj3OnLULib7jud9k8m.jpg",
+    "category": "Anime",
+    "genres": [
+      "Animación",
+      "Acción"
+    ],
+    "year": "2024",
+    "rating": "6.8",
+    "updated": "2026-10-18 10:16:08",
+    "type": "series"
+  },
+  {
+    "tmdb": 61901,
+    "title": "Death Parade",
+    "plot": "Después de la muerte, los humanos van al cielo o al infierno. Pero para algunos, en el instante de su muerte, llegan a 'Queen Dekim', un bar atendido por un misterioso personaje de pelo blanco, quien recibe a dos humanos.",
+    "poster": "https://image.tmdb.org/t/p/w500/pgnHXXTn2Uy0unuNCKFKHhL7BHR.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ptt4UVsyV32OcTBjbkuH3mQHGmx.jpg",
+    "category": "Anime",
+    "genres": [
+      "Animación",
+      "Drama",
+      "Misterio"
+    ],
+    "year": "2015",
+    "rating": "8.0",
+    "updated": "2026-10-18 10:16:07",
+    "type": "series"
+  },
+  {
+    "tmdb": 83100,
+    "title": "Dororo",
+    "plot": "Un señor samurai ha regalado los órganos de su hijo recién nacido a cuarenta y ocho demonios a cambio del dominio en el campo de batalla. Sin embargo, el niño abandonado sobrevive gracias a un curandero que lo equipa con prótesis primitivas, letales con las que el hijo maltratado usará para cazar a la multitud de demonios para reclamar su cuerpo pieza por pieza, antes de enfrentarse a su padre.",
+    "poster": "https://image.tmdb.org/t/p/w500/6TX5aQHlJKdRZqV9nFPty3dOdfe.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2Wb3LB2LIRmGrFbGTgpQsTOCPhS.jpg",
+    "category": "Anime",
+    "genres": [
+      "Animación",
+      "Acción"
+    ],
+    "year": "2019",
+    "rating": "8.5",
+    "updated": "2026-10-18 10:16:07",
+    "type": "series"
+  },
+  {
+    "tmdb": 107974,
+    "title": "Cardfight!! Vanguard",
+    "plot": "El protagonista principal, Sendou Aichi, es un chico tímido y mundano de tercer año de secundaria. Lo que apoyó el corazón de Aichi fue la tarjeta 'Blaster Blade' que recibió cuando era niño.",
+    "poster": "https://image.tmdb.org/t/p/w500/5tYloJLLU5Lefd4nKlAxVDyMYNb.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/xI7h69GCjMVrRNZxL0jBoiEFTpP.jpg",
+    "category": "Anime",
+    "genres": [
+      "Acción",
+      "Comedia",
+      "Animación",
+      "Peques"
+    ],
+    "year": "2018",
+    "rating": "6.0",
+    "updated": "2026-10-18 10:16:07",
+    "type": "series"
+  },
+  {
+    "tmdb": 271003,
+    "title": "Chotto Dake Ai ga Omoi Dark Elf ga Isekai Kara Oikakete Kita",
+    "plot": "Hinata, tras derrotar al Rey Demonio en otro mundo, regresa a la Tierra para llevar una vida normal. Sin embargo, su compañera, la elfa oscura Mariabelle, lo sigue y usa su magia para espantar a cualquier rival y ganarse su amor.",
+    "poster": "https://image.tmdb.org/t/p/w500/br6b3hhZQYOyN6zKS3INNxuLjla.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/goz9KqwTKy8pCW2iOycBLMBtJ0y.jpg",
+    "category": "Anime",
+    "genres": [
+      "Comedia",
+      "Ciencia ficción",
+      "Animación"
+    ],
+    "year": "2025",
+    "rating": "8.8",
+    "updated": "2026-10-18 10:16:07",
+    "type": "series"
+  },
+  {
+    "tmdb": 96120,
+    "title": "Dokyuu Hentai HxEros",
+    "plot": "Unos extraterrestres conocidos como “Kiseichū” (“parásito”) invaden la Tierra y comienzan a robar a las personas la fuente de su erótica “energía H”, quitandoles de esa forma la voluntad de vivir. Retto Enjō, un chico de instituto, se une a la organización de héroes HxEros, y junto a cuatro hermosas chicas de instituto, salvarán a la Tierra de la amenaza alienígena.",
+    "poster": "https://image.tmdb.org/t/p/w500/jwh8eRPJPhE6XXgwlkRf6RFoKUq.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/kDssH6sbp3cL3qogtTBLp7s9g63.jpg",
+    "category": "Anime",
+    "genres": [
+      "Acción",
+      "Comedia",
+      "Animación"
+    ],
+    "year": "2020",
+    "rating": "6.6",
+    "updated": "2026-10-18 10:16:07",
+    "type": "series"
+  },
+  {
+    "tmdb": 38811,
+    "title": "Dragon Crisis!",
+    "plot": "Un chico normal de secundaria lleva una vida pacífica Kisaragi Ryuji le espera una aventura por el regreso de su prima segunda Eriko. Ryuji y Eriko deben apoderarse de un relicario de un corredor negro.",
+    "poster": "https://image.tmdb.org/t/p/w500/xKxlszugzZK9CV1xbGxiDTfvBVs.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/twbJNqy9ST1WiVKnSEkWZKcOtHC.jpg",
+    "category": "Anime",
+    "genres": [
+      "Acción",
+      "Ciencia ficción",
+      "Animación"
+    ],
+    "year": "2011",
+    "rating": "5.6",
+    "updated": "2026-10-18 10:16:07",
+    "type": "series"
+  },
+  {
+    "tmdb": 43167,
+    "title": "Accel World",
+    "plot": "En el año 2046, Neuro-sincronización, un sistema de tecnología que permite a los humanos manipular sus cinco sentidos en un entorno de realidad aumentada, se ha generalizado de modo que la gente puede acceder a Internet y también entrar en mundos virtuales. Haruyuki Arita es un chico bajito, gordo, que debido a la intimidación constante, tiene baja autoestima.",
+    "poster": "https://image.tmdb.org/t/p/w500/lUatfX1FkANXzyCLbymsWuwFGEx.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/clNR2BABiVEcaPRQbCT1y1bHz0R.jpg",
+    "category": "Anime",
+    "genres": [
+      "Acción",
+      "Animación",
+      "Ciencia ficción",
+      "Drama"
+    ],
+    "year": "2012",
+    "rating": "7.7",
+    "updated": "2026-10-18 10:16:06",
+    "type": "series"
+  },
+  {
+    "tmdb": 91768,
+    "title": "Ascendance of a Bookworm",
+    "plot": "Urano Motuso es una joven amante de los libros que va a cumplir su sueño de trabajar como bibliotecaria. Sin embargo, durante un terremoto, muere aplastada por el colapso de una estantería de la biblioteca.",
+    "poster": "https://image.tmdb.org/t/p/w500/cBgA4PdYNr0EqXB1naRe1ndrC33.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2ta3O7D1Nh42nTZof9qxJCVAvwk.jpg",
+    "category": "Anime",
+    "genres": [
+      "Drama",
+      "Ciencia ficción",
+      "Animación"
+    ],
+    "year": "2019",
+    "rating": "8.1",
+    "updated": "2026-10-18 10:16:06",
+    "type": "series"
+  },
+  {
+    "tmdb": 251053,
+    "title": "A Peephole",
+    "plot": "Kido Tatsuhiko se mudó a Tokio para asistir a una escuela de arte y comenzar su nueva vida. En su nueva habitación hay un pequeño agujero en la pared, que al principio ignoró.",
+    "poster": "https://image.tmdb.org/t/p/w500/2VbmfRaLU5qLZZlg4pceq925Tj2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2Cbq5LXkIxBqKzKpIUnfltUaUmq.jpg",
+    "category": "Anime",
+    "genres": [
+      "Animación"
+    ],
+    "year": "2013",
+    "rating": "5.5",
+    "updated": "2026-10-18 10:16:06",
+    "type": "series"
+  },
+  {
+    "tmdb": 29117,
+    "title": "Ah! Mi diosa",
+    "plot": "Keiichi, víctima de su mala suerte, marca por error la Línea de ayuda de las Diosas y es atendido por Belldandy, quien le concede un deseo. Incrédulo, pide que una chica como ella esté siempre a su lado, sin saber que su deseo será sellado por la Fuerza Suprema, uniendo sus destinos para siempre.",
+    "poster": "https://image.tmdb.org/t/p/w500/oUY3K0q23mZwjIuPdhwSHwpBy8j.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/d15ckPUVWP8F107sueP8ePWH42H.jpg",
+    "category": "Anime",
+    "genres": [
+      "Animación",
+      "Drama",
+      "Comedia"
+    ],
+    "year": "1993",
+    "rating": "6.1",
+    "updated": "2026-10-18 10:16:06",
+    "type": "series"
+  },
+  {
+    "tmdb": 212963,
+    "title": "Buddy Daddies",
+    "plot": "Un equipo de asesinos que jamás dejan escapar a su presa acaban cuidando de una niña de cinco años. Así da inicio la vida familiar de un equipo de mortales asesinos a sueldo compuesto por un hombre muy serio y frío y otro muy abierto e impulsivo, y de una pequeña niña inocente.",
+    "poster": "https://image.tmdb.org/t/p/w500/qjRWZ1Ak9Ag6EvcA5LNhphqX8oV.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/bu3JtuP6kbRaaT5wpBpCUKOrhTY.jpg",
+    "category": "Anime",
+    "genres": [
+      "Comedia",
+      "Crimen",
+      "Animación",
+      "Acción"
+    ],
+    "year": "2023",
+    "rating": "8.0",
+    "updated": "2026-10-18 10:16:06",
+    "type": "series"
+  },
+  {
+    "tmdb": 238846,
+    "title": "Brave Bang Bravern!",
+    "plot": "En este mundo, en la guerra se utilizan armas blindadas con forma humanoide conocidas como 'Titatonostrider' ('TS' para abreviar). Tropas de varios países se reúnen en la isla de Oahu (Hawái), entre ellas Ao Isami, de las Fuerzas de Autodefensa Terrestre de Japón, y Lewis Smith, del cuerpo de marines de los Estados Unidos.",
+    "poster": "https://image.tmdb.org/t/p/w500/jNhBJBwAb6trZeYdbmIyTJLQEbS.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/yhU9HHf9sZIJpCycqHQPyjJ7LMx.jpg",
+    "category": "Anime",
+    "genres": [
+      "Ciencia ficción",
+      "Animación",
+      "Acción"
+    ],
+    "year": "2024",
+    "rating": "8.0",
+    "updated": "2026-10-18 10:16:06",
+    "type": "series"
+  },
+  {
+    "tmdb": 21712,
+    "title": "Mind Game",
+    "plot": "'Mindgame' es un surrealista cóctel audiovisual, catálogo de cuántas técnicas de animación existen a día de hoy (desde 'stop motion' a la infografía poligonal, pasando por la caricaturización extrema o la imagen real manipulada). El film narra la historia de Nishi, quien conoce en un tren a Myon, la mujer de sus sueños.",
+    "poster": "https://image.tmdb.org/t/p/w500/f8CbqeFILuSOFC6KgtufdJZTw4j.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/19SRSM2ybfVpCBxBFLXwyD18WkM.jpg",
+    "category": "Anime",
+    "genres": [
+      "Romance",
+      "Drama",
+      "Aventura",
+      "Comedia",
+      "Fantasía",
+      "Animación"
+    ],
+    "year": "2004",
+    "rating": "7.5",
+    "updated": "2026-10-15 17:15:35",
+    "type": "movie"
   },
   {
     "tmdb": 326148,
@@ -31,70 +890,6 @@
     "rating": "6.7",
     "updated": "2026-10-13 18:01:04",
     "type": "movie"
-  },
-  {
-    "tmdb": 312359,
-    "title": "Dragon Ball Super: Beerus",
-    "plot": "Años después de la derrota de Majin Buu, la Tierra ha recuperado la paz. Sin embargo, cuando Beerus, el Dios de la Destrucción, despierta, dicha paz se ve truncada.",
-    "poster": "https://image.tmdb.org/t/p/w500/sGuCmIy8kEmx3FWZyMj654rF6g8.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/8phLVFEXOe02JgFmH9ldn3j4tXW.jpg",
-    "category": "Anime",
-    "genres": [
-      "Ciencia ficción",
-      "Animación",
-      "Acción"
-    ],
-    "year": "2026",
-    "rating": "9.7",
-    "updated": "2026-10-13 18:01:03",
-    "type": "series"
-  },
-  {
-    "tmdb": 80665,
-    "title": "High Score Girl",
-    "plot": "Haruo Yaguchi es un chico de 12 años con un único talento: los videojuegos. En comparación con su aburrida vida, Haruo es toda una leyenda en las salas de arcade, donde pasa las horas en vez de estudiar.",
-    "poster": "https://image.tmdb.org/t/p/w500/sdKuSMfgzdeJqQ50sEcGfYne22v.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/7hqQU3PDMwUaRlnNNeYY8DjIqIR.jpg",
-    "category": "Anime",
-    "genres": [
-      "Comedia",
-      "Animación"
-    ],
-    "year": "2018",
-    "rating": "8.1",
-    "updated": "2026-10-13 18:01:01",
-    "type": "series"
-  },
-  {
-    "tmdb": 320377,
-    "title": "TANK CHAIR",
-    "plot": "Shizuka acepta los trabajos de asesinato más peligrosos, pero no es ella quien ejecuta los golpes. En realidad, es su hermano Nagi, un asesino formidable que recibió una bala al protegerla, dejándolo en estado de coma y obligado a usar una silla de ruedas.",
-    "poster": "https://image.tmdb.org/t/p/w500/8nRWyGcv6y200JSaOBSUmFh9wp3.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/cFxouAuLIa54PEwYlCFdJwCm0lc.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación"
-    ],
-    "year": "2026",
-    "rating": "3.0",
-    "updated": "2026-10-13 18:00:58",
-    "type": "series"
-  },
-  {
-    "tmdb": 93241,
-    "title": "Uzumaki",
-    "plot": "La historia de terror sigue a los habitantes de una ciudad en la que ocurren fenómenos extraños relacionados con una figura en forma de espiral.",
-    "poster": "https://image.tmdb.org/t/p/w500/naBGhZqOdhLzPuXWbx1JdjWZvQy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/1mXVbBAjyfPm601kTmSMGAppOmW.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "Misterio"
-    ],
-    "year": "2024",
-    "rating": "8.5",
-    "updated": "2026-10-12 15:44:39",
-    "type": "series"
   },
   {
     "tmdb": 13479,
@@ -150,41 +945,6 @@
     "type": "movie"
   },
   {
-    "tmdb": 236994,
-    "title": "Dragon Ball Daima",
-    "plot": "Misteriosamente transformados en mini versiones de sí mismos, Goku y sus amigos viajan al Reino de los Demonios para descubrir la verdad y encontrar una cura.",
-    "poster": "https://image.tmdb.org/t/p/w500/brd9Bp1MlH8oK2nzR6VV9imY46k.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/oUmWLyeko3kYdUr8DBLIsxwcugl.jpg",
-    "category": "Anime",
-    "genres": [
-      "Acción",
-      "Ciencia ficción",
-      "Comedia",
-      "Animación"
-    ],
-    "year": "2024",
-    "rating": "8.2",
-    "updated": "2026-10-12 15:44:33",
-    "type": "series"
-  },
-  {
-    "tmdb": 324502,
-    "title": "Overgeared",
-    "plot": "Escapa de la vida cotidiana en SATISFY, un juego de realidad virtual donde los jugadores ganan fama y fortuna en el mundo real. Un jugador, Grid, parece no poder tomar un descanso en el juego o en la vida real.",
-    "poster": "https://image.tmdb.org/t/p/w500/fmAQ2lOtLAoEU2p6wQ12wXbIgLM.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/745xqHbiUWwO51TM60MXRCR4Onm.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "Ciencia ficción",
-      "Acción"
-    ],
-    "year": "2026",
-    "rating": "--/",
-    "updated": "2026-10-12 15:44:33",
-    "type": "series"
-  },
-  {
     "tmdb": 1083862,
     "title": "Resident Evil: Death Island",
     "plot": "El agente Leon S. Kennedy tiene la misión de rescatar al Dr.",
@@ -200,161 +960,6 @@
     "rating": "7.4",
     "updated": "2026-10-12 15:44:32",
     "type": "movie"
-  },
-  {
-    "tmdb": 61663,
-    "title": "Your Lie in April",
-    "plot": "Kōsei Arima vio truncada su carrera musical como pianista a la edad de 11 años a causa del fallecimiento de su madre. Kōsei sufrió un shock emocional durante un recital y desde entonces fue incapaz de oír el sonido que producían las teclas al tocar.",
-    "poster": "https://image.tmdb.org/t/p/w500/iGzMy1OzneEMHiAetGInopAU4Kr.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/x6jWDL4H9TaBLGEvyej0qKiirBU.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "Drama",
-      "Comedia"
-    ],
-    "year": "2014",
-    "rating": "8.6",
-    "updated": "2026-10-12 12:13:24",
-    "type": "series"
-  },
-  {
-    "tmdb": 208067,
-    "title": "Yamada-kun to Lv999 no Koi wo Suru",
-    "plot": "Akane Kinoshita, una estudiante universitaria, se enfrenta a la peor de las situaciones cuando acaba rompiendo con su novio después de que este tenga una aventura con una mujer que conoció jugando a un juego online.\n\nMientras alivia su estrés arrasando los cotos de caza abiertos de un juego online, Akane le cuenta todo a 'Yamada', un jugador que conoció por casualidad y que pertenece al mismo gremio.",
-    "poster": "https://image.tmdb.org/t/p/w500/qsanOnxFaZAwhR3zbXx3woWSXyN.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/4U5cJTbXBzW1WxDUZErqU3VNNWl.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "Comedia"
-    ],
-    "year": "2023",
-    "rating": "8.0",
-    "updated": "2026-10-12 12:13:24",
-    "type": "series"
-  },
-  {
-    "tmdb": 35236,
-    "title": "Bobobo",
-    "plot": "En el siglo XXXI la Tierra cae bajo el dominio del malvado emperador  Bola de Billar IV, que odia a la gente con pelo, probablemente por  envidia. Por eso decide crear un ejército de Cazadores de Pelo, que se  dedica a rapar a la gente de todo el mundo.",
-    "poster": "https://image.tmdb.org/t/p/w500/92jw3GcbwtgBMiL4n7HHNQVXu2s.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/sZpV2xQwf9lREUuWTobmzXoOcJA.jpg",
-    "category": "Anime",
-    "genres": [
-      "Acción",
-      "Animación",
-      "Comedia"
-    ],
-    "year": "2005",
-    "rating": "5.1",
-    "updated": "2026-10-12 12:13:23",
-    "type": "series"
-  },
-  {
-    "tmdb": 139060,
-    "title": "Mato Seihei no Slave",
-    "plot": "Cuando las entradas a una dimensión diferente conocida como el “Mato” surgen por todo Japón, se descubre un nuevo recurso conocido como “Peaches” que otorga habilidades únicas sólo a las mujeres. Sin embargo, unos peligrosos monstruos llamados “Yomotsu Shuuki” también rondan por el Mato y son responsables de varios desastres desde entonces.",
-    "poster": "https://image.tmdb.org/t/p/w500/ieI3bn3oBKkqbJtYEPiaCV22Gps.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/t02dITrzFNNFEaogaxSOgibpZfp.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "Ciencia ficción",
-      "Acción"
-    ],
-    "year": "2024",
-    "rating": "7.6",
-    "updated": "2026-10-12 12:13:23",
-    "type": "series"
-  },
-  {
-    "tmdb": 207347,
-    "title": "La caja azul",
-    "plot": "Taiki, que juega a bádminton, siempre ha admirado a la estrella del baloncesto Chinatsu desde la distancia. Pero un día de primavera, un giro inesperado une sus caminos.",
-    "poster": "https://image.tmdb.org/t/p/w500/nnlM7h3IH0P5fl5V5FMkp8ddjxw.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/8p39Ud6ZKMixBQ7R4frg2o3idzc.jpg",
-    "category": "Anime",
-    "genres": [
-      "Drama",
-      "Comedia",
-      "Animación"
-    ],
-    "year": "2024",
-    "rating": "8.0",
-    "updated": "2026-10-12 12:13:23",
-    "type": "series"
-  },
-  {
-    "tmdb": 20353,
-    "title": "Do-Re-Mi",
-    "plot": "Doremi Harukaze es una estudiante muy enamoradiza. Sin embargo, debido a sus fatalidades, ella se autonombra 'la niña más desafortunada del mundo'.",
-    "poster": "https://image.tmdb.org/t/p/w500/fAyfa74mXc9lduc2NQ7reFJbpiD.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/zJi8eaweBRbCjQU5C1HxucUCW6i.jpg",
-    "category": "Anime",
-    "genres": [
-      "Acción",
-      "Ciencia ficción",
-      "Peques",
-      "Animación",
-      "Comedia"
-    ],
-    "year": "1999",
-    "rating": "8.4",
-    "updated": "2026-10-12 12:13:23",
-    "type": "series"
-  },
-  {
-    "tmdb": 325052,
-    "title": "KAMUI: He's Behind You",
-    "plot": "Shizuka es una chica normal de secundaria con la capacidad de ver fantasmas. Debido a su peculiar tendencia a atraer fantasmas, trabaja como asistente de Kamui, un famoso psíquico.",
-    "poster": "https://image.tmdb.org/t/p/w500/1Ehe9vDtdUzGaIDkHXYFWHAi8xl.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/xpTBqtyMY6YZuWuvE3yMQ2G68Fq.jpg",
-    "category": "Anime",
-    "genres": [
-      "Comedia",
-      "Animación"
-    ],
-    "year": "2026",
-    "rating": "9.0",
-    "updated": "2026-10-11 17:03:43",
-    "type": "series"
-  },
-  {
-    "tmdb": 69346,
-    "title": "Youjo Senki",
-    "plot": "La serie gira en torno a una joven chica que lucha en los frentes de una guerra. Tiene el pelo rubio, ojos azules y una piel blanca, casi transparente, y es conocida por moverse como el viento en el campo de batalla.",
-    "poster": "https://image.tmdb.org/t/p/w500/dcb3KTCA3LDLB0tiZBQQKCoT3tK.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/gI3rLwLZ9fHuqcEXYiCBvVpUHb0.jpg",
-    "category": "Anime",
-    "genres": [
-      "Bélica",
-      "Animación",
-      "Ciencia ficción",
-      "Drama"
-    ],
-    "year": "2017",
-    "rating": "8.4",
-    "updated": "2026-10-11 17:03:43",
-    "type": "series"
-  },
-  {
-    "tmdb": 1063,
-    "title": "Samurai Champloo",
-    "plot": "Dos guerreros samurai rivales están lejos de ser amigos, pero sus caminos se cruzan cuando se embarcan en una búsqueda con Fuu, una camarera, para encontrar un misterioso samurai.",
-    "poster": "https://image.tmdb.org/t/p/w500/t6x0fNlD89oOKDJDfgjYDNGLp5R.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/aZRGh7ccNAdqQWhHypvlT9UuXjZ.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "Acción",
-      "Comedia",
-      "Drama"
-    ],
-    "year": "2004",
-    "rating": "8.3",
-    "updated": "2026-10-11 17:03:43",
-    "type": "series"
   },
   {
     "tmdb": 371236,
@@ -390,177 +995,6 @@
     "rating": "6.5",
     "updated": "2026-10-11 17:03:42",
     "type": "movie"
-  },
-  {
-    "tmdb": 222623,
-    "title": "The Elusive Samurai",
-    "plot": "Año 1333, el shogunato de Kamakura se desmorona. Ashikaga Takauji, uno de los vasallos de confianza del shogunato, lo traiciona y organiza una rebelión.",
-    "poster": "https://image.tmdb.org/t/p/w500/3ff9ZIZJmBr9rhMkdTgeewH6v0e.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/mykQLiVUdeRsJ9M6M8nuGKCGypU.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "Acción"
-    ],
-    "year": "2024",
-    "rating": "9.5",
-    "updated": "2026-10-11 17:03:42",
-    "type": "series"
-  },
-  {
-    "tmdb": 21729,
-    "title": "Tengen Toppa Gurren-Lagann",
-    "plot": "El pueblo de Jiiha es uno de los tantos pueblos subterráneos que hay en el mundo. Muchos de sus habitantes se dedican a excavar con sus taladros, expandiendo horizontalmente el territorio del pueblo, ya que desde hace mucho tiempo, existe una prohibición por la cual nadie puede subir a la 'superficie'.",
-    "poster": "https://image.tmdb.org/t/p/w500/qi95uLQLilxxwR829qxwUFgOhFf.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/9IAfHmcPcQjKEzlAwnY777iItbi.jpg",
-    "category": "Anime",
-    "genres": [
-      "Acción",
-      "Ciencia ficción",
-      "Animación"
-    ],
-    "year": "2007",
-    "rating": "8.1",
-    "updated": "2026-10-11 17:03:42",
-    "type": "series"
-  },
-  {
-    "tmdb": 126181,
-    "title": "Maze",
-    "plot": "Transportado a través del tiempo y el espacio, Maze ha adquirido poderes increíbles..",
-    "poster": "https://image.tmdb.org/t/p/w500/rhajrzNOoc8C8jAuytih4bEqr83.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/rhajrzNOoc8C8jAuytih4bEqr83.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "Ciencia ficción"
-    ],
-    "year": "1996",
-    "rating": "6.7",
-    "updated": "2026-10-11 17:03:42",
-    "type": "series"
-  },
-  {
-    "tmdb": 278635,
-    "title": "Backstabbed in a Backwater Dungeon",
-    "plot": "Cuando Light es expulsado de la Concordia de las Tribus, sus antiguos camaradas se vuelven contra él al instante. Light escapa por los pelos de esta diabólica traición.",
-    "poster": "https://image.tmdb.org/t/p/w500/pGNBYEae87H8iLRF3AoztonnZkp.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/c18riMetjfxzaSwnylcAnyPgUm0.jpg",
-    "category": "Anime",
-    "genres": [
-      "Ciencia ficción",
-      "Drama",
-      "Acción",
-      "Animación"
-    ],
-    "year": "2025",
-    "rating": "8.2",
-    "updated": "2026-10-11 17:03:42",
-    "type": "series"
-  },
-  {
-    "tmdb": 82684,
-    "title": "Tensei shitara Slime Datta Ken",
-    "plot": "Satoru Mikami es un hombre de 37 años que tiene un trabajo que no le gusta, sin salida y que no es feliz con la vida que lleva, pero cuando muere a manos de un ladrón y piensa que es su fin, se despierta descubriendo que se ha reencarnado en un mundo de magia y espada… ¡pero como un slime! Ahora tendrá que acostumbrarse a su nueva vida, aunque por suerte contará con dos habilidades únicas que le ayudarán a sobrevivir: una que le proporciona una gran comprensión de todo lo que le rodea, y otra que le permite copiar las habilidades de sus oponentes.",
-    "poster": "https://image.tmdb.org/t/p/w500/h4eV627pdywnGkre3WXUBqs6qF.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/xzjZDyqUobuJtkBljhgLH4Fdnye.jpg",
-    "category": "Anime",
-    "genres": [
-      "Acción",
-      "Ciencia ficción",
-      "Comedia",
-      "Animación"
-    ],
-    "year": "2018",
-    "rating": "8.5",
-    "updated": "2026-10-11 17:03:42",
-    "type": "series"
-  },
-  {
-    "tmdb": 65930,
-    "title": "My Hero Academia",
-    "plot": "Las personas no nacen igual. El protagonista de esta historia es uno de esos casos raros que nacen sin superpoderes, pero esto no le impedirá perseguir su sueño: ser un gran héroe como el legendario All-Might.",
-    "poster": "https://image.tmdb.org/t/p/w500/dmUuNVWAJumRkDNuauFaLSvga00.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/jsXKG9uppnPrhqFNhImllyCfLhl.jpg",
-    "category": "Anime",
-    "genres": [
-      "Ciencia ficción",
-      "Animación",
-      "Acción"
-    ],
-    "year": "2016",
-    "rating": "8.6",
-    "updated": "2026-10-11 17:03:42",
-    "type": "series"
-  },
-  {
-    "tmdb": 260463,
-    "title": "Espíritus del Inframundo",
-    "plot": "En un mundo donde ciertos humanos controlan poderosos dúos sobrenaturales llamados tsugai, gobernar sobre estas entidades es el derecho de nacimiento de 'los hijos que separan el día y la noche': los gemelos Yoru y Asa. Separados desde pequeños y ajenos a la verdad sobre su origen, hermano y hermana deberán luchar para reencontrarse, reclamar lo que les pertenece y salvar el mundo…",
-    "poster": "https://image.tmdb.org/t/p/w500/mNqW2jnAogZa0nJ94q1LUum8Hos.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/qc30hdrxHQgN5wiopU4bkRZow5L.jpg",
-    "category": "Anime",
-    "genres": [
-      "Ciencia ficción",
-      "Acción",
-      "Animación"
-    ],
-    "year": "2026",
-    "rating": "8.9",
-    "updated": "2026-10-11 17:03:41",
-    "type": "series"
-  },
-  {
-    "tmdb": 260823,
-    "title": "De campesino cuarentón a espadachín legendario",
-    "plot": "Beryl Gardenant, un espadachín de mediana edad que dirige un dojo en un lugar remoto, lleva una vida tranquila, hasta que aparece Allucia, exalumna y Comandante de la Real Orden de Caballeros. ¡La vida de Beryl está a punto de dar un giro radical! Vida en la ciudad.",
-    "poster": "https://image.tmdb.org/t/p/w500/7PWkmn864jAlTYoSX5lNIc5n4ZZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/sEagMcuLL3beaHc3ToiZicMuYSb.jpg",
-    "category": "Anime",
-    "genres": [
-      "Acción",
-      "Animación",
-      "Comedia",
-      "Ciencia ficción"
-    ],
-    "year": "2025",
-    "rating": "8.3",
-    "updated": "2026-10-11 17:03:41",
-    "type": "series"
-  },
-  {
-    "tmdb": 73223,
-    "title": "Black Clover",
-    "plot": "La historia de Black Clover nos pone en la piel de un joven llamado Asta, el cual quiere convertirse en el mago más grande del reino. Sin embargo, hay un inconveniente: ¡no puede usar magia! Por suerte, Asta recibe el grimorio trébol de cinco hojas, que le otorga el poder de la anti-magia.",
-    "poster": "https://image.tmdb.org/t/p/w500/xoqmJpO3jGxEldDCItXuGj2MVTV.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/4RzRtLMlTeJvpvvdXDe854VLEG8.jpg",
-    "category": "Anime",
-    "genres": [
-      "Acción",
-      "Animación",
-      "Comedia"
-    ],
-    "year": "2017",
-    "rating": "8.5",
-    "updated": "2026-10-11 17:03:41",
-    "type": "series"
-  },
-  {
-    "tmdb": 153217,
-    "title": "Destellos del mañana",
-    "plot": "En un pasado alternativo, un dúo un tanto peculiar se alía para buscar un catálogo perdido que podría llevar la electricidad a las calles de Kioto.",
-    "poster": "https://image.tmdb.org/t/p/w500/plIdrypzsCXRGE3xF6A0UH742LY.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/fx5JyhFvPn1GSm5ITtNNM6hmpUa.jpg",
-    "category": "Anime",
-    "genres": [
-      "Ciencia ficción",
-      "Drama",
-      "Animación"
-    ],
-    "year": "2026",
-    "rating": "8.0",
-    "updated": "2026-10-11 17:03:41",
-    "type": "series"
   },
   {
     "tmdb": 1542877,
@@ -618,415 +1052,6 @@
     "type": "movie"
   },
   {
-    "tmdb": 324326,
-    "title": "Los siete caballeros del Reino Marronnier",
-    "plot": "En el corazón de un continente con ocho reinos, se encuentra el Reino Marronnier. Su general, Baribara, tiene siete hijos, y cada uno de ellos posee un don diferente y ostenta el título de caballero comandante.",
-    "poster": "https://image.tmdb.org/t/p/w500/g3G9DHjjRBKdm8SbHVU2w3Cmp51.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/59oBbiLeG3jeDOUmx6zF6Qfmea3.jpg",
-    "category": "Anime",
-    "genres": [
-      "Ciencia ficción",
-      "Animación",
-      "Comedia"
-    ],
-    "year": "2026",
-    "rating": "--/",
-    "updated": "2026-10-11 17:02:36",
-    "type": "series"
-  },
-  {
-    "tmdb": 259140,
-    "title": "Ranma1/2",
-    "plot": "Akane Tendô conoce a su prometido, Ranma Saotome, un prodigio de las artes marciales con una peculiaridad: se transforma mágicamente en chica al tocar el agua fría.",
-    "poster": "https://image.tmdb.org/t/p/w500/4RMFcyl0Jwib1XQlaZEQlHNUcGR.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/xMgzRUA1RjxLQn05oJ8IFbf06AO.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Acción",
-      "Ciencia ficción"
-    ],
-    "year": "2024",
-    "rating": "8.2",
-    "updated": "2026-10-11 17:02:36",
-    "type": "series"
-  },
-  {
-    "tmdb": 65942,
-    "title": "Re: Zero - Empezar de cero en un mundo diferente",
-    "plot": "En la historia, Subaru Natsuki es un estudiante corriente de instituto que se pierde en un mundo alternativo, donde una preciosa chica de pelo plateado lo rescata. Para devolverle el favor decide quedarse con ella, pero el destino con el que carga la muchacha es mucho más pesado de lo que Subaru puede imaginar.",
-    "poster": "https://image.tmdb.org/t/p/w500/aBArXqZA6zuNV1mwBH5UP8aiQoP.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ai8bVS8Suvu4ErBhmgBvtESirBY.jpg",
-    "category": "Anime",
-    "genres": [
-      "Drama",
-      "Acción",
-      "Comedia",
-      "Animación",
-      "Ciencia ficción"
-    ],
-    "year": "2016",
-    "rating": "7.8",
-    "updated": "2026-10-11 17:02:29",
-    "type": "series"
-  },
-  {
-    "tmdb": 45790,
-    "title": "JoJo´s Bizarre Adventure",
-    "plot": "La trama se desarrolla en torno a la historia del linaje Joestar, una poderosa familia de origen británico destinada a combatir fuerzas sobrenaturales malvadas usando poderes adquiridos; la obra abarca varias generaciones de dicho linaje, las cuales son adaptadas en cada parte poniendo un descendiente como protagonista, empezando con Jonathan en el año 1880.  El nombre «JoJo», presente en el título de la obra, consiste en un juego de palabras compuesto por el nombre de los protagonistas de cada parte, los cuales pueden abreviarse como «Jojo» y usarse a forma de apodo; sin embargo, en las últimas partes de la obra se hacen juegos de palabras más complejos: por ejemplo, Josuke es un juego de palabras en japonés en que la sílaba «suke» (助) se puede leer también como «jo», y el diminutivo de Giorno Giovana (Gio.",
-    "poster": "https://image.tmdb.org/t/p/w500/ieP7Q9z24sNUfVNFC38rYBw6yxq.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/mLKN1dsimKPiXCZ48KED0X8a02t.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "Ciencia ficción",
-      "Acción"
-    ],
-    "year": "2012",
-    "rating": "8.6",
-    "updated": "2026-10-11 17:02:28",
-    "type": "series"
-  },
-  {
-    "tmdb": 283428,
-    "title": "Rompiendo el hielo",
-    "plot": "A Koyuki le cuesta relacionarse y le parece bien pasar sus años de instituto sola..",
-    "poster": "https://image.tmdb.org/t/p/w500/n2DMlpO3DPqSmW1r8atuhcIgl7A.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/jtNK9327cHSVOIvFoNkHz6G3TE7.jpg",
-    "category": "Anime",
-    "genres": [
-      "Comedia",
-      "Drama",
-      "Animación"
-    ],
-    "year": "2026",
-    "rating": "8.0",
-    "updated": "2026-10-11 17:02:28",
-    "type": "series"
-  },
-  {
-    "tmdb": 312949,
-    "title": "Chainsmoker Cat",
-    "plot": "Yani es una chica gato con un hábito de fumar realmente terrible. Fuma tanto que su apartamento huele a ceniza y está lleno de colillas de cigarrillos… ¡y de mucha otra basura! Cada vez que intenta dejarlo, sucumbe a las ganas y cede casi al instante.",
-    "poster": "https://image.tmdb.org/t/p/w500/1OEYjA3bpPlXNPwV51WJhGWx8Mk.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/4ei68OmZr0XHnN82OjiV8GBqfyN.jpg",
-    "category": "Anime",
-    "genres": [
-      "Comedia",
-      "Animación",
-      "Ciencia ficción"
-    ],
-    "year": "2026",
-    "rating": "8.5",
-    "updated": "2026-10-11 17:02:18",
-    "type": "series"
-  },
-  {
-    "tmdb": 604,
-    "title": "Teen Titans",
-    "plot": "La serie gira en torno a un grupo de superhéroes adolescentes llamado los Teen Titans formado por Robin, Cyborg, Raven, Starfire, Chico Bestia y Terra (se unió al equipo sólo por un breve tiempo). El equipo tiene sus cuarteles generales en la Torre de los Titanes (un edificio con forma de T) y protegen Jump City, una ciudad que tiene un vago parecido con San Francisco y que está en la costa oeste de Estados Unidos.",
-    "poster": "https://image.tmdb.org/t/p/w500/7DCq6XbJx5WGKPvSMBxYK9uJQWQ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/42EKMY5mr6cnugZJ4oVzIPL1aaH.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "Acción"
-    ],
-    "year": "2003",
-    "rating": "8.3",
-    "updated": "2026-10-11 15:33:16",
-    "type": "series"
-  },
-  {
-    "tmdb": 195530,
-    "title": "Tekken: Linaje",
-    "plot": "De muy joven, Jin Kazama aprendió de su madre las artes marciales tradicionales en su familia. Sin embargo, no pudo hacer nada cuando una fuerza malvada destruyó lo que más quería y cambió su vida para siempre.",
-    "poster": "https://image.tmdb.org/t/p/w500/nBkG310la4XzjwnFkG3ffaZDrPB.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/gm2IfEvI6wphjmLbAwV32LopadU.jpg",
-    "category": "Anime",
-    "genres": [
-      "Acción",
-      "Ciencia ficción",
-      "Animación"
-    ],
-    "year": "2022",
-    "rating": "7.5",
-    "updated": "2026-10-11 15:33:16",
-    "type": "series"
-  },
-  {
-    "tmdb": 272059,
-    "title": "TO BE HERO X",
-    "plot": "Este es un mundo en el que los mejores héroes son aclamados. El 'Valor de Confianza' es lo que crea superhéroes.",
-    "poster": "https://image.tmdb.org/t/p/w500/3SHNexaAClQL3CjhCESIJnGQGwf.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/4b0oKiGtlwX19b0y6tQQC1ea0o5.jpg",
-    "category": "Anime",
-    "genres": [
-      "Ciencia ficción",
-      "Acción",
-      "Animación"
-    ],
-    "year": "2025",
-    "rating": "8.7",
-    "updated": "2026-10-11 15:33:12",
-    "type": "series"
-  },
-  {
-    "tmdb": 225180,
-    "title": "Samurái de ojos azules",
-    "plot": "La convirtieron en una paria en el Japón del periodo Edo. Ahora, una joven espadachina sedienta de venganza recorre un camino sangriento hacia su destino.",
-    "poster": "https://image.tmdb.org/t/p/w500/fXm3JT4WLQVnwukdvghtAblc1wc.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/oGkh6ByqaSKXlW6SkIOBXJWvLan.jpg",
-    "category": "Anime",
-    "genres": [
-      "Acción",
-      "Animación",
-      "Drama"
-    ],
-    "year": "2023",
-    "rating": "8.6",
-    "updated": "2026-10-11 15:32:38",
-    "type": "series"
-  },
-  {
-    "tmdb": 90855,
-    "title": "Saint Seiya: Los Caballeros del Zodiaco",
-    "plot": "Seiya y los demás Caballeros del Zodiaco juran proteger a la reencarnación de la diosa griega Atenea en su lucha contra los malvados que pretenden destruir la humanidad.",
-    "poster": "https://image.tmdb.org/t/p/w500/tuxfCX9IX70GJBV2JNn8gXlUJlj.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/lA3MKdT3QOrYGe5dg7Uzuceu8zZ.jpg",
-    "category": "Anime",
-    "genres": [
-      "Acción",
-      "Ciencia ficción",
-      "Drama",
-      "Animación"
-    ],
-    "year": "2019",
-    "rating": "7.4",
-    "updated": "2026-10-11 15:32:37",
-    "type": "series"
-  },
-  {
-    "tmdb": 259819,
-    "title": "Rooster Fighter",
-    "plot": "Cuando extrañas criaturas atacan, Keiji las enfrenta con su feroz grito de batalla: ¡Kokekokko!",
-    "poster": "https://image.tmdb.org/t/p/w500/iCtbr0sIdaKZjhQH3Wr7hW6A1IU.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/nTDL4UmMLDBCeMtYh8F1LZtgmLV.jpg",
-    "category": "Anime",
-    "genres": [
-      "Ciencia ficción",
-      "Acción",
-      "Animación"
-    ],
-    "year": "2026",
-    "rating": "8.9",
-    "updated": "2026-10-11 15:32:34",
-    "type": "series"
-  },
-  {
-    "tmdb": 202282,
-    "title": "Rick y Morty: El anime",
-    "plot": "La vida sigue para la familia Smith. Rick se relaja en un pseudomundo entre multiversos, Summer ayuda a Beth Espacial y Morty se enamora.",
-    "poster": "https://image.tmdb.org/t/p/w500/t8afaHdK5mlc7TUkYn4JqL8zBww.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/dhb5lfSpElYIaLLyJjeswn2dfnl.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "Acción",
-      "Ciencia ficción"
-    ],
-    "year": "2024",
-    "rating": "5.3",
-    "updated": "2026-10-11 15:32:29",
-    "type": "series"
-  },
-  {
-    "tmdb": 124584,
-    "title": "Pigmalión",
-    "plot": "Pigmalión (ピグマリオ Pigumario?) es una serie de manga creada por Shinji Wada, fue publicado en la revista Hana to Yume desde 1978 a 1990. Una adaptación de anime fue emitida en Japón desde el 5 de noviembre de 1990 al 16 de septiembre de 1991.",
-    "poster": "https://image.tmdb.org/t/p/w500/xXBIZErK2fQvEx0J1CvU3envbc0.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/xXBIZErK2fQvEx0J1CvU3envbc0.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "Comedia"
-    ],
-    "year": "1990",
-    "rating": "0",
-    "updated": "2026-10-11 15:32:12",
-    "type": "series"
-  },
-  {
-    "tmdb": 204154,
-    "title": "Planeta de recolectores",
-    "plot": "Cuando un carguero del espacio profundo es dañado por una llamarada solar, su tripulación sobreviviente queda varada en un planeta hermoso e implacable. Comienzan a entender la verdadera naturaleza de este planeta mientras intentan sobrevivir el tiempo suficiente para escapar o ser rescatados.",
-    "poster": "https://image.tmdb.org/t/p/w500/iMGhp7CG8pwt3o5VdeVjUEvhzfT.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/rrREM1cowfMZ8SmrJ9KCFO3y4j6.jpg",
-    "category": "Anime",
-    "genres": [
-      "Drama",
-      "Animación",
-      "Ciencia ficción"
-    ],
-    "year": "2023",
-    "rating": "8.5",
-    "updated": "2026-10-11 15:32:12",
-    "type": "series"
-  },
-  {
-    "tmdb": 202284,
-    "title": "Ninja Kamui",
-    "plot": "El deseo de venganza del exmiembro de un clan ninja lo lleva a colaborar con los agentes del FBI para investigar el asesinato de su mujer e hijo.",
-    "poster": "https://image.tmdb.org/t/p/w500/A7mYSloFonDcQtHTqyLqEg9rIkh.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/3nmDXGCDcHbtP3Rw4vi9RD3cmmX.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "Acción"
-    ],
-    "year": "2024",
-    "rating": "8.6",
-    "updated": "2026-10-11 15:31:52",
-    "type": "series"
-  },
-  {
-    "tmdb": 211051,
-    "title": "Mi Daimon",
-    "plot": "Para salvar a su madre, un niño con un corazón de oro y su diminuta amiga diabla recorren un Japón postapocalíptico acechados por fuerzas muy oscuras.",
-    "poster": "https://image.tmdb.org/t/p/w500/xN3i6kH84Z0100AWWmitvmnFqCH.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/sWbzxsnLKWdBXvfGBkJIC5k9U00.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "Ciencia ficción",
-      "Acción"
-    ],
-    "year": "2023",
-    "rating": "8.3",
-    "updated": "2026-10-11 15:31:24",
-    "type": "series"
-  },
-  {
-    "tmdb": 232230,
-    "title": "Lord of Mysteries",
-    "plot": "En un mundo victoriano de vapor, barcos de guerra y horrores ocultos, Zhou Mingrui despierta como Klein Moretti. Transita entre la luz y la oscuridad, enzarzado con Iglesias en guerra.",
-    "poster": "https://image.tmdb.org/t/p/w500/cR5KiAdVeZLG4nDUiCyqfvGzZ3f.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/AdWWrcYKNXlpeWNJlmK4HCJ6Dj9.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "Misterio",
-      "Ciencia ficción"
-    ],
-    "year": "2025",
-    "rating": "8.8",
-    "updated": "2026-10-11 15:30:41",
-    "type": "series"
-  },
-  {
-    "tmdb": 123542,
-    "title": "Link Click",
-    "plot": "Se dice que una imagen vale más que mil palabras. En este caso, guarda una cantidad infinita de secretos.",
-    "poster": "https://image.tmdb.org/t/p/w500/gNeI4fA172iKOals4zP7e5Lqy6J.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/hXQCqScrJ7OvH0al484FW9R7VGk.jpg",
-    "category": "Anime",
-    "genres": [
-      "Ciencia ficción",
-      "Misterio",
-      "Animación"
-    ],
-    "year": "2021",
-    "rating": "8.1",
-    "updated": "2026-10-11 15:30:36",
-    "type": "series"
-  },
-  {
-    "tmdb": 135934,
-    "title": "La leyenda de Vox Machina",
-    "plot": "Son un hatajo de pendencieros inadaptados reconvertidos en mercenarios. A Vox Machina le interesa más el dinero fácil y la cerveza barata que proteger el reino.",
-    "poster": "https://image.tmdb.org/t/p/w500/j1wOSnBfbNwIISD7dFz9Qv5lPZj.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/zsy6D6MXkROv6ESN4i0cz7nCEb5.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "Ciencia ficción"
-    ],
-    "year": "2022",
-    "rating": "8.2",
-    "updated": "2026-10-11 15:30:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 74387,
-    "title": "Final Space",
-    "plot": "Tras conocer a un simpático extraterrestre destructor de planetas, un humano prisionero en el espacio se embarca en una aventura interestelar para salvar el universo.",
-    "poster": "https://image.tmdb.org/t/p/w500/zT6tXWsJoBOWJT1PeUEKLTFOoHh.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/vEMl9RED1HelffdKWxToa3fmyo2.jpg",
-    "category": "Anime",
-    "genres": [
-      "Acción",
-      "Animación",
-      "Comedia",
-      "Ciencia ficción"
-    ],
-    "year": "2018",
-    "rating": "8.4",
-    "updated": "2026-10-11 15:28:28",
-    "type": "series"
-  },
-  {
-    "tmdb": 106480,
-    "title": "Kaizoku Oujo",
-    "plot": "La historia se centra en Fena Houtman, una huérfana que creció en una isla donde no hay esperanza de convertirse en otra cosa que un objeto, utilizado y descartado por los soldados del Imperio Británico. Sin embargo, Fena es mucho más que una esclava indefensa.",
-    "poster": "https://image.tmdb.org/t/p/w500/4YdYbOSVMdTgJno7Y7wsY3hDWJm.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/xBYfKcbDY0NktGn9f7QW8qaV96g.jpg",
-    "category": "Anime",
-    "genres": [
-      "Acción",
-      "Ciencia ficción",
-      "Animación"
-    ],
-    "year": "2021",
-    "rating": "7.3",
-    "updated": "2026-10-11 15:28:27",
-    "type": "series"
-  },
-  {
-    "tmdb": 1097,
-    "title": "Ergo Proxy",
-    "plot": "La historia comienza en la ciudad en forma de domo llamada Romdou, construida para proteger a sus habitantes del ambiente devastante en el cual el planeta ha caído. Es aquí donde los humanos y androides, llamados Autoraves, conviven en paz bajo un complejo sistema de leyes.",
-    "poster": "https://image.tmdb.org/t/p/w500/ctq3DBf7t3qtgVPlm8CO2x1Zj4v.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/pocqO2L8PW9xh1oA7ZG3iXh62FL.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "Ciencia ficción",
-      "Misterio"
-    ],
-    "year": "2006",
-    "rating": "7.5",
-    "updated": "2026-10-11 15:28:16",
-    "type": "series"
-  },
-  {
-    "tmdb": 97333,
-    "title": "El ocaso de los dioses",
-    "plot": "Zack Snyder propone una audaz y cruenta visión de la mitología nórdica en esta serie de animación para adultos con una heroína alzada en pie de guerra contra los dioses.",
-    "poster": "https://image.tmdb.org/t/p/w500/zyHO0baC2VYFTjP8AIqcnVY2Wm.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/vMfMJLdy9NVPTBpQVMWKV4Qcua7.jpg",
-    "category": "Anime",
-    "genres": [
-      "Acción",
-      "Animación",
-      "Ciencia ficción"
-    ],
-    "year": "2024",
-    "rating": "7.8",
-    "updated": "2026-10-11 15:28:00",
-    "type": "series"
-  },
-  {
     "tmdb": 910850,
     "title": "Mobile Suit Gundam Hathaway: La hechicería de la ninfa Circe",
     "plot": "Continúa la lucha de Hathaway Noa contra la Federación Terrestre, culminando en un ataque terrorista a la conferencia gubernamental de Adelaide. Gigi Andalucia sigue siendo clave, su influencia encarna la figura de la \"bruja\".",
@@ -1042,42 +1067,6 @@
     "year": "2026",
     "rating": "6.9",
     "updated": "2026-10-11 15:11:32",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1679730,
-    "title": "La heroína del lazo",
-    "plot": "Cuando el monstruoso Nergal arrasa su reino, la princesa Zafiro despierta de nuevo como la heroína del lazo y lucha para evitar que su nuevo hogar corra la misma suerte.",
-    "poster": "https://image.tmdb.org/t/p/w500/sV2HxWbEn4J0Y9CKyZqG4pLmjOP.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/8SEb8rEZ9DYqBT7U3FI5nBOS1lV.jpg",
-    "category": "Anime",
-    "genres": [
-      "Fantasía",
-      "Acción",
-      "Animación",
-      "Drama"
-    ],
-    "year": "2026",
-    "rating": "6.6",
-    "updated": "2026-10-11 15:11:31",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1530941,
-    "title": "Gintama: Yoshiwara en llamas",
-    "plot": "Al conocer a un joven llamado Seita, que se gana la vida como carterista, Gintoki descubre que roba con la esperanza de poder reencontrarse con su madre, Hinowa, a quien perdió hace mucho tiempo y que es la cortesana número uno de Yoshiwara. Gintoki y sus amigos se dirigen a Yoshiwara para cumplir el deseo de Seita, pero en su camino se interpone Housen, el Rey de la Noche que gobierna Yoshiwara.",
-    "poster": "https://image.tmdb.org/t/p/w500/uYuTKuOLv7urfoBlDLcbPM93Pf8.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/8qSFFK9AcMl2Ecp249f5J3Nr8MK.jpg",
-    "category": "Anime",
-    "genres": [
-      "Acción",
-      "Ciencia ficción",
-      "Comedia",
-      "Animación"
-    ],
-    "year": "2026",
-    "rating": "9.6",
-    "updated": "2026-10-11 15:11:31",
     "type": "movie"
   },
   {
@@ -1113,6 +1102,42 @@
     ],
     "year": "2026",
     "rating": "--/",
+    "updated": "2026-10-11 15:11:31",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1530941,
+    "title": "Gintama: Yoshiwara en llamas",
+    "plot": "Al conocer a un joven llamado Seita, que se gana la vida como carterista, Gintoki descubre que roba con la esperanza de poder reencontrarse con su madre, Hinowa, a quien perdió hace mucho tiempo y que es la cortesana número uno de Yoshiwara. Gintoki y sus amigos se dirigen a Yoshiwara para cumplir el deseo de Seita, pero en su camino se interpone Housen, el Rey de la Noche que gobierna Yoshiwara.",
+    "poster": "https://image.tmdb.org/t/p/w500/uYuTKuOLv7urfoBlDLcbPM93Pf8.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/8qSFFK9AcMl2Ecp249f5J3Nr8MK.jpg",
+    "category": "Anime",
+    "genres": [
+      "Acción",
+      "Ciencia ficción",
+      "Comedia",
+      "Animación"
+    ],
+    "year": "2026",
+    "rating": "9.6",
+    "updated": "2026-10-11 15:11:31",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1679730,
+    "title": "La heroína del lazo",
+    "plot": "Cuando el monstruoso Nergal arrasa su reino, la princesa Zafiro despierta de nuevo como la heroína del lazo y lucha para evitar que su nuevo hogar corra la misma suerte.",
+    "poster": "https://image.tmdb.org/t/p/w500/sV2HxWbEn4J0Y9CKyZqG4pLmjOP.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/8SEb8rEZ9DYqBT7U3FI5nBOS1lV.jpg",
+    "category": "Anime",
+    "genres": [
+      "Fantasía",
+      "Acción",
+      "Animación",
+      "Drama"
+    ],
+    "year": "2026",
+    "rating": "6.6",
     "updated": "2026-10-11 15:11:31",
     "type": "movie"
   },
@@ -1241,24 +1266,6 @@
     "type": "movie"
   },
   {
-    "tmdb": 942881,
-    "title": "El castillo a través del espejo",
-    "plot": "En un tranquilo barrio de Tokio, siete adolescentes se despiertan y descubren que los espejos de sus habitaciones brillan. Con un simple toque, se ven arrastrados de sus solitarias vidas a un maravilloso castillo lleno de escaleras de caracol, retratos vigilantes y lámparas de araña centelleantes.",
-    "poster": "https://image.tmdb.org/t/p/w500/rinnHex54R0MdkFnSTVQvP7noLH.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/sxgIHRBgmJgSt7jByEM1WUk2bJt.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "Drama",
-      "Misterio",
-      "Fantasía"
-    ],
-    "year": "2022",
-    "rating": "7.1",
-    "updated": "2026-10-11 15:11:02",
-    "type": "movie"
-  },
-  {
     "tmdb": 865767,
     "title": "Blue Thermal",
     "plot": "Blue Thermal nos lleva al mundo de los planeadores y el vuelo sin motor a través de una joven que los descubre al llegar a la universidad.",
@@ -1273,6 +1280,24 @@
     ],
     "year": "2022",
     "rating": "6.3",
+    "updated": "2026-10-11 15:11:02",
+    "type": "movie"
+  },
+  {
+    "tmdb": 942881,
+    "title": "El castillo a través del espejo",
+    "plot": "En un tranquilo barrio de Tokio, siete adolescentes se despiertan y descubren que los espejos de sus habitaciones brillan. Con un simple toque, se ven arrastrados de sus solitarias vidas a un maravilloso castillo lleno de escaleras de caracol, retratos vigilantes y lámparas de araña centelleantes.",
+    "poster": "https://image.tmdb.org/t/p/w500/rinnHex54R0MdkFnSTVQvP7noLH.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/sxgIHRBgmJgSt7jByEM1WUk2bJt.jpg",
+    "category": "Anime",
+    "genres": [
+      "Animación",
+      "Drama",
+      "Misterio",
+      "Fantasía"
+    ],
+    "year": "2022",
+    "rating": "7.1",
     "updated": "2026-10-11 15:11:02",
     "type": "movie"
   },
@@ -1330,23 +1355,6 @@
     "type": "movie"
   },
   {
-    "tmdb": 741335,
-    "title": "Canta con una chispa de armonía",
-    "plot": "Gira en torno a la hermosa y misteriosa Shion Ashimori, una nueva estudiante que es transferida al instituto Keibu, donde rápidamente se vuelve popular por ser tan extrovertida y buena en los deportes. Pero Shion tiene un gran secreto: ¡en realidad es una IA en fase de pruebas! Su objetivo es tratar hacer feliz a la solitaria Satomi Amano, aunque su forma de hacerlo es totalmente inesperada: ¡se arranca a cantarle en mitad de clase! Pronto Shion se hace amiga de Satomi y su amigo Tôma, además de Gocchan, Aya y Thunder, y no parará hasta encontrar una canción que traiga felicidad absoluta a ella y sus compañeros de clase, pero lo que hace por Satomi acaba metiendo a todos en un buen lío",
-    "poster": "https://image.tmdb.org/t/p/w500/cWMOmYE23aWOi3LKxwlWOYA9fgq.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/2hkyfxdJkBRR75msNs6V7Y9hd8k.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "Drama",
-      "Ciencia ficción"
-    ],
-    "year": "2021",
-    "rating": "7.7",
-    "updated": "2026-10-11 15:10:58",
-    "type": "movie"
-  },
-  {
     "tmdb": 784500,
     "title": "Pretty Guardian Sailor Moon Eternal: La película - 2.ª parte",
     "plot": "Hotaru comienza a envejecer rápidamente mientras se encuentra al cuidado de las Guardianas Exteriores. Después, ¡es el momento de que todas las Guardianas se reúnan!",
@@ -1364,6 +1372,23 @@
     ],
     "year": "2021",
     "rating": "8.1",
+    "updated": "2026-10-11 15:10:58",
+    "type": "movie"
+  },
+  {
+    "tmdb": 741335,
+    "title": "Canta con una chispa de armonía",
+    "plot": "Gira en torno a la hermosa y misteriosa Shion Ashimori, una nueva estudiante que es transferida al instituto Keibu, donde rápidamente se vuelve popular por ser tan extrovertida y buena en los deportes. Pero Shion tiene un gran secreto: ¡en realidad es una IA en fase de pruebas! Su objetivo es tratar hacer feliz a la solitaria Satomi Amano, aunque su forma de hacerlo es totalmente inesperada: ¡se arranca a cantarle en mitad de clase! Pronto Shion se hace amiga de Satomi y su amigo Tôma, además de Gocchan, Aya y Thunder, y no parará hasta encontrar una canción que traiga felicidad absoluta a ella y sus compañeros de clase, pero lo que hace por Satomi acaba metiendo a todos en un buen lío",
+    "poster": "https://image.tmdb.org/t/p/w500/cWMOmYE23aWOi3LKxwlWOYA9fgq.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2hkyfxdJkBRR75msNs6V7Y9hd8k.jpg",
+    "category": "Anime",
+    "genres": [
+      "Animación",
+      "Drama",
+      "Ciencia ficción"
+    ],
+    "year": "2021",
+    "rating": "7.7",
     "updated": "2026-10-11 15:10:58",
     "type": "movie"
   },
@@ -1473,19 +1498,18 @@
     "type": "movie"
   },
   {
-    "tmdb": 573699,
-    "title": "La serpiente blanca",
-    "plot": "Blanca, una mujer que ha perdido la memoria, recibe la ayuda de Sean, un cazador de serpientes junto al que intentará conocer su identidad. Por el camino, tendrán que superar diversos obstáculos, a la vez que el afecto va creciendo entre ellos.",
-    "poster": "https://image.tmdb.org/t/p/w500/yqRNgQy12np7UDIDFAai4nliN3y.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/jIAyjJMrEIDjojxQDdZemDwqr82.jpg",
+    "tmdb": 706720,
+    "title": "El verdadero Norte",
+    "plot": "Una denuncia de la tragedia de la dictadura de Corea del Norte a través de los ojos de un niño.La vida de una familia normal de Pyongyang se ve interrumpida cuando desaparece el padre.",
+    "poster": "https://image.tmdb.org/t/p/w500/oudelNsE48EH9d0nzuxo2BlffWP.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/uSa1yUnkQK7QnXMhw90esx92j9I.jpg",
     "category": "Anime",
     "genres": [
-      "Romance",
-      "Animación",
-      "Fantasía"
+      "Drama",
+      "Animación"
     ],
-    "year": "2019",
-    "rating": "7.7",
+    "year": "2020",
+    "rating": "7.4",
     "updated": "2026-10-11 15:10:52",
     "type": "movie"
   },
@@ -1508,6 +1532,23 @@
     "type": "movie"
   },
   {
+    "tmdb": 573699,
+    "title": "La serpiente blanca",
+    "plot": "Blanca, una mujer que ha perdido la memoria, recibe la ayuda de Sean, un cazador de serpientes junto al que intentará conocer su identidad. Por el camino, tendrán que superar diversos obstáculos, a la vez que el afecto va creciendo entre ellos.",
+    "poster": "https://image.tmdb.org/t/p/w500/yqRNgQy12np7UDIDFAai4nliN3y.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/jIAyjJMrEIDjojxQDdZemDwqr82.jpg",
+    "category": "Anime",
+    "genres": [
+      "Romance",
+      "Animación",
+      "Fantasía"
+    ],
+    "year": "2019",
+    "rating": "7.7",
+    "updated": "2026-10-11 15:10:52",
+    "type": "movie"
+  },
+  {
     "tmdb": 532067,
     "title": "KonoSuba. La Película. La Leyenda del Carmesí",
     "plot": "La vida del amante de los videojuegos, Satou Kazuma, termina cuando es arrollado por un camión. En un inesperado giro del destino reencarna en otro mundo gracias a la diosa Aqua, a una torpe hechicera llamada Megumin y a una delirante caballero llamada Darkness.",
@@ -1522,22 +1563,6 @@
     ],
     "year": "2019",
     "rating": "8.1",
-    "updated": "2026-10-11 15:10:52",
-    "type": "movie"
-  },
-  {
-    "tmdb": 706720,
-    "title": "El verdadero Norte",
-    "plot": "Una denuncia de la tragedia de la dictadura de Corea del Norte a través de los ojos de un niño.La vida de una familia normal de Pyongyang se ve interrumpida cuando desaparece el padre.",
-    "poster": "https://image.tmdb.org/t/p/w500/oudelNsE48EH9d0nzuxo2BlffWP.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/uSa1yUnkQK7QnXMhw90esx92j9I.jpg",
-    "category": "Anime",
-    "genres": [
-      "Drama",
-      "Animación"
-    ],
-    "year": "2020",
-    "rating": "7.4",
     "updated": "2026-10-11 15:10:52",
     "type": "movie"
   },
@@ -1633,23 +1658,6 @@
     "type": "movie"
   },
   {
-    "tmdb": 521296,
-    "title": "Okko, el hostal y sus fantasmas",
-    "plot": "Después de perder a sus padres en un accidente de coche, Okko empieza a vivir en el campo con su abuela que lleva una posada japonesa tradicional. Mientras se prepara para ser la propietaria de la posada, empezará a ver fantasmas amistosos.",
-    "poster": "https://image.tmdb.org/t/p/w500/dHm7Aynb2r3kbGZzJBp5ZLJwdl3.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/uUKJIMuBwVDMfTZt2M3PqvOxbxV.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Fantasía"
-    ],
-    "year": "2018",
-    "rating": "7.2",
-    "updated": "2026-10-11 15:10:49",
-    "type": "movie"
-  },
-  {
     "tmdb": 474395,
     "title": "Teen Titans Go! La película",
     "plot": "Cuando los Jóvenes Titanes se enteran de que otros superhéroes de DC han realizado sus propias películas, estos buscaran encontrar en un viaje épico un director perfecto para su debut en la gran pantalla, pero un viejo enemigo tiene otras ideas planeadas para ellos.",
@@ -1661,6 +1669,23 @@
       "Acción",
       "Comedia",
       "Ciencia ficción"
+    ],
+    "year": "2018",
+    "rating": "7.2",
+    "updated": "2026-10-11 15:10:49",
+    "type": "movie"
+  },
+  {
+    "tmdb": 521296,
+    "title": "Okko, el hostal y sus fantasmas",
+    "plot": "Después de perder a sus padres en un accidente de coche, Okko empieza a vivir en el campo con su abuela que lleva una posada japonesa tradicional. Mientras se prepara para ser la propietaria de la posada, empezará a ver fantasmas amistosos.",
+    "poster": "https://image.tmdb.org/t/p/w500/dHm7Aynb2r3kbGZzJBp5ZLJwdl3.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/uUKJIMuBwVDMfTZt2M3PqvOxbxV.jpg",
+    "category": "Anime",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Fantasía"
     ],
     "year": "2018",
     "rating": "7.2",
@@ -1719,25 +1744,6 @@
     "year": "2018",
     "rating": "7.9",
     "updated": "2026-10-11 15:10:47",
-    "type": "movie"
-  },
-  {
-    "tmdb": 428288,
-    "title": "Ancien y el mundo mágico",
-    "plot": "Tokio, 2020. Kokone es una estudiante con problemas de somnolencia que, cuando se sumerge en su mundo onírico, se convierte en la princesa de un reino mágico.",
-    "poster": "https://image.tmdb.org/t/p/w500/yFCwkeCvuRdBeMnabtYdoLgjOqA.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/6PmpKyToUGRheNKfnRRHQToPxSm.jpg",
-    "category": "Anime",
-    "genres": [
-      "Fantasía",
-      "Aventura",
-      "Animación",
-      "Drama",
-      "Ciencia ficción"
-    ],
-    "year": "2017",
-    "rating": "6.7",
-    "updated": "2026-10-11 15:10:45",
     "type": "movie"
   }
 ]
