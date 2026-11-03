@@ -1,18 +1,660 @@
 [
   {
-    "tmdb": 333533,
-    "title": "The One About Matthew Perry",
-    "plot": "Contado a través de testimonios íntimos de familiares y amigos cercanos, este evento documental revela al verdadero Matthew Perry: generoso, divertido, vulnerable, más grande que la vida, y las batallas que libró para convertirse en el hombre detrás del icono. Un registro crudo de una vida vivida en su totalidad, y la honestidad que se convirtió en su mayor legado.",
-    "poster": "https://image.tmdb.org/t/p/w500/zDSjGvywwyWUqnMIpYYwFDyA7Az.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/3nJL65FgsUpmBEIMXc0kt0h5uay.jpg",
+    "tmdb": 1766419,
+    "title": "El Tricicle, 40 años y punto final",
+    "plot": "Relato vibrante y lleno de humor de la última gran compañía de teatro gestual, un mito de la comedia que, tras 40 años de carrera y miles de funciones, se preparan para despedirse de los escenarios.",
+    "poster": "https://image.tmdb.org/t/p/w500/79Ory7445DFE1jHTMxMdV6mjDP4.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/79Ory7445DFE1jHTMxMdV6mjDP4.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2020",
+    "rating": "0",
+    "updated": "2026-11-03 18:37:50",
+    "type": "movie"
+  },
+  {
+    "tmdb": 340285,
+    "title": "Poeta caníbal",
+    "plot": "Una miniserie documental que reconstruye los hechos y examina las preguntas que aún rodean a José Luis Calva Zepeda 'el asesino de la guerrero'.",
+    "poster": "https://image.tmdb.org/t/p/w500/aFi1RH255riu0CgbEW4zdjm6yNx.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/wHT5h6r3cv9udP2qQFAIrIkLlX.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental",
+      "Crimen"
+    ],
+    "year": "2026",
+    "rating": "--/",
+    "updated": "2026-11-03 17:57:08",
+    "type": "series"
+  },
+  {
+    "tmdb": 1814027,
+    "title": "Triana. El faro que no cesa",
+    "plot": "La historia de uno de los grupos más influyentes de la música de nuestro país. Eduardo Rodríguez, único componente hoy vivo de la banda, junto a grandes artistas del momento como Kiko Veneno, Miguel Ríos, José Mercé, Annie B.",
+    "poster": "https://image.tmdb.org/t/p/w500/vLbzZdp7PZ1Bt6T7voJI8KQMubj.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/vBidnwpGGuW9SW8UCqXyfHYdcRG.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2026",
+    "rating": "--/",
+    "updated": "2026-11-03 17:57:07",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1811114,
+    "title": "Vecinos de hormigón",
+    "plot": "En España hay una ciudad que desafía la lógica y la historia. Badia del Vallès fue diseñada por el franquismo sobre campos vacíos para alojar a miles de inmigrantes que llegaban a Cataluña en busca de un futuro mejor.",
+    "poster": "https://image.tmdb.org/t/p/w500/xoz9tKOBfueWhSyz7qPMJNocKHP.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/qJSWd4fRL45cSGhpZDoqWZmwFJE.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2026",
+    "rating": "0",
+    "updated": "2026-11-03 17:57:06",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1812483,
+    "title": "Los hijos olvidados de Indochina",
+    "plot": "Más de 200.000 niños nacieron durante la ocupación francesa en Indochina entre soldados franceses y mujeres nativas: algunos, fruto de encuentros fugaces, otros de relaciones románticas y muchos de carácter comercial.",
+    "poster": "https://image.tmdb.org/t/p/w500/s4Hbb27vktPl1ZCydeFK7ZTb01b.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/s4Hbb27vktPl1ZCydeFK7ZTb01b.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2026",
+    "rating": "0",
+    "updated": "2026-11-03 17:57:06",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1558078,
+    "title": "Encontrar la paz",
+    "plot": "'Encontrar la paz' comienza con la ilusión del control, una creencia que se desmorona cuando una mujer en crisis emprende la búsqueda de la verdadera paz a través de la sabiduría ancestral. Guiada por el monje budista Mathieu Ricard-'el hombre más feliz del mundo'-viaja por los majestuosos paisajes de Islandia, aprendiendo lecciones atemporales sobre la resiliencia y el mindfulness.",
+    "poster": "https://image.tmdb.org/t/p/w500/rGqFr2nUFIIJX2GvTR7KxWNttSu.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/uN2zeGA4LMb6PWUMlssfTgwNQyC.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2025",
+    "rating": "--/",
+    "updated": "2026-11-03 17:57:06",
+    "type": "movie"
+  },
+  {
+    "tmdb": 206246,
+    "title": "Fiasco total: Woodstock 99",
+    "plot": "El festival de Woodstock de 1969 fue una celebración de paz y música, pero la edición de 1999 quedó marcada por la ira, los disturbios y la destrucción. ¿Por qué?",
+    "poster": "https://image.tmdb.org/t/p/w500/hFWNQTiJ2VXfZeKrsykem0o9nWc.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2K1qU488CD5beY0dPa3l0AJRqMi.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2022",
+    "rating": "7.2",
+    "updated": "2026-11-03 17:57:02",
+    "type": "series"
+  },
+  {
+    "tmdb": 21525,
+    "title": "Tupac: Resurrection",
+    "plot": "Películas caseras, fotografías y poesía recitada ilustran la vida de Tupac Shakur, uno de los MC de hip-hop más queridos, revolucionarios y volátiles de todos los tiempos.",
+    "poster": "https://image.tmdb.org/t/p/w500/dGJxjq8npqFZtuAtGsyjntip7uh.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/7J1uNQ2pGvHMzXzD2uePRUBI63m.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental",
+      "Música"
+    ],
+    "year": "2003",
+    "rating": "7.9",
+    "updated": "2026-11-03 17:56:57",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1704846,
+    "title": "Instadocus: Alex Murdaugh, condena anulada",
+    "plot": "¿Por qué se anuló la condena de Alex Murdaugh? La primera entrega de ‘Instadocs’ indaga las escandalosas acusaciones de injerencia del jurado en su juicio por doble asesinato.",
+    "poster": "https://image.tmdb.org/t/p/w500/iP9b3NBxJKtyzLf7CKFWl3MpgKS.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/gxQ2lstfNVrzoawF3Z2S77YpTWR.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2026",
+    "rating": "8.0",
+    "updated": "2026-11-03 17:56:57",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1760262,
+    "title": "Instadocus: El avión señuelo",
+    "plot": "En julio de 2026, el presidente Trump desapareció y abordó otro avión sin que nadie se diera cuenta. La última entrega de Instadocs reconstruye lo que realmente sucedió, tal como lo contaron las personas que estuvieron allí.",
+    "poster": "https://image.tmdb.org/t/p/w500/uItPhP1Joq94T8BYCqQbIyZ73kE.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/4VFZeH7VDPZaVqv1d7w2jTpbRsy.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2026",
+    "rating": "0",
+    "updated": "2026-11-03 17:56:57",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1790935,
+    "title": "Instadocs: AI Gone Wild",
+    "plot": "¿Acaba de cometer un delito grave? 'Instadocs' investiga el hack de Hugging Face y por qué este ciberataque puede ser un aviso para el futuro de la humanidad.",
+    "poster": "https://image.tmdb.org/t/p/w500/ybMAd7Tkd3T7XlCv4Ps54r1yC1M.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ybMAd7Tkd3T7XlCv4Ps54r1yC1M.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2026",
+    "rating": "0",
+    "updated": "2026-11-03 17:56:57",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1736916,
+    "title": "Instadocs: Los juegos de predicción",
+    "plot": "Los mercados de predicción permiten a cualquiera apostar sobre cualquier cosa, desde el Mundial de Fútbol hasta invasiones extraterrestres. «Instadocs» investiga el explosivo auge de las apuestas a nivel mundial.",
+    "poster": "https://image.tmdb.org/t/p/w500/cFy3ShFy7tJLOrjXRHetQEpTAO5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/hFKxAbTf5j3RJWFTuqCchn1vzsl.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2026",
+    "rating": "6.4",
+    "updated": "2026-11-03 17:56:57",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1599180,
+    "title": "Daughters of the Forest",
+    "plot": "En lo profundo de los bosques ricos en hongos de México, dos mujeres de comunidades indígenas se han convertido en micólogas. Este documental inmersivo de ciencia ficción sigue sus caminos inusuales, impulsados ​​por hongos, mientras buscan reconciliar el pasado y el presente mientras reimaginan el futuro para ellos y el mundo cambiante que habitan.",
+    "poster": "https://image.tmdb.org/t/p/w500/bZILBxUaBmytpYlHvmgNnTf55IE.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/1vzHnppqiKcoy8ItoDowoDn5qUb.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2026",
+    "rating": "10.",
+    "updated": "2026-11-03 17:56:56",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1108782,
+    "title": "Le sang et la boue",
+    "plot": "Numbi, un pequeño pueblo escondido en lo profundo de las montañas de la República Democrática del Congo, se encuentra, no obstante, en el corazón de nuestro mundo. Aquí, con sus propias manos, los mineros extraen el coltán que llegará –legalmente o no– a nuestro mundo industrializado.",
+    "poster": "https://image.tmdb.org/t/p/w500/nrlLcvB9xi2MjXP8UjGEIygkEoE.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/n1tdBc0YCF64TJUJGWLL0Mjm1Ws.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2025",
+    "rating": "7.0",
+    "updated": "2026-11-03 17:56:56",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1619668,
+    "title": "Rural",
+    "plot": "Édouard Bergeon nos sumerge en la vida de Jérôme Bayle, un carismático agricultor del suroeste de Francia y figura nacional de la vida rural. Con humor y ternura, pinta un retrato sensible de la agricultura familiar francesa actual y de quienes luchan por mantenerla viva.",
+    "poster": "https://image.tmdb.org/t/p/w500/b7nXDd85XsXfbGZb25PxmiWH0Bo.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/uPwTv0rZFg5SCCR9AXz2jirubNV.jpg",
     "category": "Documental",
     "genres": [
       "Documental"
     ],
     "year": "2026",
     "rating": "7.3",
-    "updated": "2026-10-28 15:58:08",
-    "type": "series"
+    "updated": "2026-11-03 17:56:56",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1576748,
+    "title": "El Humo que Truena",
+    "plot": "En uno de los rincones más bellos y fascinantes del planeta —entre las majestuosas Cataratas Victoria y las imponentes aguas del río Zambeze— el conflicto entre humanos y fauna salvaje ha alcanzado niveles alarmantes. Elefantes, babuinos, cocodrilos y otras especies peligrosas salen de las áreas protegidas e irrumpen en la ciudad en busca de alimento.",
+    "poster": "https://image.tmdb.org/t/p/w500/dJdP1QWgr0D1Yfnbccj6J4Jd0DH.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/dJdP1QWgr0D1Yfnbccj6J4Jd0DH.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2025",
+    "rating": "0",
+    "updated": "2026-11-03 17:56:56",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1684408,
+    "title": "We, the Hated",
+    "plot": "Un retrato íntimo de los manifestantes de Just Stop Oil pregunta cuánto cuesta realmente adoptar una postura en una sociedad supuestamente democrática.",
+    "poster": "https://image.tmdb.org/t/p/w500/2RAgfwiqZnKWDQriuDyfbkfyKlG.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2RAgfwiqZnKWDQriuDyfbkfyKlG.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2026",
+    "rating": "0",
+    "updated": "2026-11-03 17:56:56",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1587994,
+    "title": "Christiania",
+    "plot": "Christiania es uno de los experimentos sociales más emblemáticos del mundo. Después de 50 años de grandes sueños, tabaco fuerte y anarquía, este colorido barrio finalmente obtuvo la película que su colorida historia merece.",
+    "poster": "https://image.tmdb.org/t/p/w500/iiRV2Ks6eV0PHAUyO7SET1BAp7f.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ArYsGmXtNv8AFfxxSsdvKbiBCBV.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2026",
+    "rating": "--/",
+    "updated": "2026-11-03 17:56:56",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1648662,
+    "title": "La Pietà",
+    "plot": "Al pie del glaciar más grande de Europa, siete hermanos islandeses vivieron en un tiempo deliberadamente aislados, dedicando sus vidas a observar el hielo y la naturaleza mucho antes de que el cambio climático tuviera nombre. Su masía abandonada se convierte en un archivo vivo, animado por fotografías, objetos y una película de 16 mm que restaura gestos, espacios y una forma desaparecida de estar en el mundo.",
+    "poster": "https://image.tmdb.org/t/p/w500/tiAHeGxOLLeXqNTRvd47WBVvYHG.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/rPbH1X2ZuDLCgSY0woa9EoYSX1y.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2026",
+    "rating": "0",
+    "updated": "2026-11-03 17:56:56",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1465585,
+    "title": "Yanuni",
+    "plot": "El jefe indígena Juma Xipaia lucha para proteger las tierras tribales a pesar de los intentos de asesinato. Su lucha se intensifica después de enterarse de que está embarazada, mientras su marido, el guardabosques de las Fuerzas Especiales Hugo Loss, está a su lado.",
+    "poster": "https://image.tmdb.org/t/p/w500/toz4Yglz79bGmAJK8JOzZjF2F1A.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/uSUcdwjn2mqo2YiAirpxEFKOk2h.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental",
+      "Drama"
+    ],
+    "year": "2026",
+    "rating": "5.0",
+    "updated": "2026-11-03 17:56:56",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1604443,
+    "title": "Social Landscapes",
+    "plot": "En un mundo donde a menudo experimentamos lugares en las pantallas antes de visitarlos, la película cuestiona la delgada línea entre percepción y realidad.",
+    "poster": "https://image.tmdb.org/t/p/w500/xj9bXo41goDOz5FQ6xR8TrbASUe.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/xj9bXo41goDOz5FQ6xR8TrbASUe.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2026",
+    "rating": "0",
+    "updated": "2026-11-03 17:56:56",
+    "type": "movie"
+  },
+  {
+    "tmdb": 979170,
+    "title": "Parias de la Tierra",
+    "plot": "Este documental es un retrato de los 100 años de historia del Partido Comunista de España pero, sobre todo, es un homenaje a los condenados de la tierra, a los oprimidos y olvidados, a los que dieron su vida por la libertad y la democracia.",
+    "poster": "https://image.tmdb.org/t/p/w500/hs37w9ahJxLE1KFN1ZRAxcNoqXv.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/hs37w9ahJxLE1KFN1ZRAxcNoqXv.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2021",
+    "rating": "--/",
+    "updated": "2026-11-03 17:56:56",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1533907,
+    "title": "Elements of(f) Balance",
+    "plot": "Interdependencia ecológica, cocreación, resiliencia y colaboración en la naturaleza: estos son los temas que se tratan en este documental, visto en el contexto de nuestro medio ambiente cada vez más amenazado.  Más allá de los polos de la nostalgia y el tecnofuturismo, las impresionantes imágenes de la película ofrecen una visión de los procesos y sistemas naturales.",
+    "poster": "https://image.tmdb.org/t/p/w500/ewirT8DE4UOftAief2ftTfTzKl5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ewirT8DE4UOftAief2ftTfTzKl5.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2025",
+    "rating": "0",
+    "updated": "2026-11-03 17:56:56",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1635584,
+    "title": "La fjella leve",
+    "plot": "Los pastores de renos sami obtienen una victoria en la Corte Suprema contra el parque eólico más grande de Europa, pero cuando el Estado se niega a actuar, su lucha revela una crisis más profunda de justicia y confianza.",
+    "poster": "https://image.tmdb.org/t/p/w500/iBVQanqlWl0ccBoFyZpkJ82Qcdj.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/jQsGx0v85O3QgS6fzjjKbSQftR7.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2026",
+    "rating": "--/",
+    "updated": "2026-11-03 17:56:56",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1630298,
+    "title": "Armas nucleares: planeta y sangre",
+    "plot": "Entre 1945 y 1996 las grandes potencias realizaron más de 2.000 pruebas nucleares, exponiendo a medio millón de militares y contaminando a millones de civiles.",
+    "poster": "https://image.tmdb.org/t/p/w500/zPgjQtkIHcFr1PBeK4jN2pZEDVL.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/eSM0S1WTESsRXjo8p8neNCSLdpC.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2026",
+    "rating": "--/",
+    "updated": "2026-11-03 17:53:40",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1783920,
+    "title": "Jack Bruce - Harmony Row",
+    "plot": "grabaciones de vídeo: concierto de Jack Bruce & Friends – *Out Front*, Granada TV, 1971; Programa de televisión alemán *Swing In*, WDR, 1972.",
+    "poster": "https://image.tmdb.org/t/p/w500/19ScNfin3M7cMKjRqbJvUMBmj4c.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/19ScNfin3M7cMKjRqbJvUMBmj4c.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2025",
+    "rating": "0",
+    "updated": "2026-11-03 17:53:33",
+    "type": "movie"
+  },
+  {
+    "tmdb": 79690,
+    "title": "J. J. Cale: To Tulsa And Back (On Tour with J. J. Cale)",
+    "plot": "Por primera vez en más de tres décadas, este artista solitario deja entrar una cámara en su vida en esta increíble oportunidad de conocer al misterioso hombre detrás de la guitarra. En una serie de sinceras entrevistas, Cale describe su infancia y sus años salvajes en la psicodélica California.",
+    "poster": "https://image.tmdb.org/t/p/w500/mPR0RYqh2W7jXnMp7mrPjrtqzkg.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/r4hYO8upbWFXbgxi8q3nj3NZk53.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental",
+      "Música"
+    ],
+    "year": "2006",
+    "rating": "6.5",
+    "updated": "2026-11-03 17:53:33",
+    "type": "movie"
+  },
+  {
+    "tmdb": 653746,
+    "title": "El disidente",
+    "plot": "El 2 de octubre de 2018, el periodista del Washington Post Jamal Khashoggi, muy crítico con la política de su país, Arabia Saudí, entró en el consulado saudita de Estambul. Tras 17 días sin noticias de él, la  Casa de Saud confirmó su muerte.",
+    "poster": "https://image.tmdb.org/t/p/w500/bayFSo6izaRAyQipQAMQxuZNPlA.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/jOpJZjxC7ixLySefhBRhGCBr9m6.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2020",
+    "rating": "7.2",
+    "updated": "2026-11-03 17:53:28",
+    "type": "movie"
+  },
+  {
+    "tmdb": 127509,
+    "title": "Michael Jackson Bad 25",
+    "plot": "Un documental sobre Michael Jackson y el legado de su disco 'Bad', que cuenta con más de 40 entrevistas realizadas por Spike Lee, con amigos, colaboradores y músicos que participaron en la gira de 'Bad', desde Kanye West a Mariah Carey y Sheryl Crow.",
+    "poster": "https://image.tmdb.org/t/p/w500/NexnTuyXokEYori4efMBZRE1Cg.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/3q2cUhf1aAwuF5eGFsijdJr5Ngz.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental",
+      "Música"
+    ],
+    "year": "2012",
+    "rating": "7.3",
+    "updated": "2026-11-03 17:53:28",
+    "type": "movie"
+  },
+  {
+    "tmdb": 716419,
+    "title": "Coronavirus: El origen",
+    "plot": "Este documental muestra los aspectos científicos que desencadenaron en el brote global de coronavirus, a través de testimonios de expertos y gráficos reveladores, lo cual proporciona una idea clara sobre los peligros del COVID-19 y sus desafíos para la supervivencia.",
+    "poster": "https://image.tmdb.org/t/p/w500/oIQ73LKnf1b1YqG9ZYZy19voSMD.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/egL7gKDfoMHndgYtmp3HfnEAfhB.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2020",
+    "rating": "7.9",
+    "updated": "2026-11-03 17:53:28",
+    "type": "movie"
+  },
+  {
+    "tmdb": 654754,
+    "title": "Billie Eilish: The World's a Little Blurry",
+    "plot": "Una mirada íntima a la trayectoria de Billie Eilish a través de la lente de R.J.",
+    "poster": "https://image.tmdb.org/t/p/w500/iSaM0hRbCqi65NAWTD5HgK21H4W.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/8ys6VgwZCIQ7nN4Nv4z7GPPuFMv.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental",
+      "Música"
+    ],
+    "year": "2021",
+    "rating": "8.2",
+    "updated": "2026-11-03 17:53:28",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1521388,
+    "title": "El caso Diana Quer, 500 dias",
+    "plot": "Diana Quer desapareció el 22 de agosto de 2016 mientras regresaba a casa de su madre.",
+    "poster": "https://image.tmdb.org/t/p/w500/eHiQlWILbV8hxmhLYgjdUgfH1nu.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/eHiQlWILbV8hxmhLYgjdUgfH1nu.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2018",
+    "rating": "0",
+    "updated": "2026-11-03 17:53:28",
+    "type": "movie"
+  },
+  {
+    "tmdb": 610596,
+    "title": "ZZ Top: That Little Ol' Band from Texas",
+    "plot": "La historia de cómo tres jóvenes chalados se convirtieron en uno de los grupos más aclamados del planeta.",
+    "poster": "https://image.tmdb.org/t/p/w500/jN4lG0lLre6wWECSmW0x1hHgZgt.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/jgejC6PdKSCaiYn2JTt2TAHUVKr.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental",
+      "Música"
+    ],
+    "year": "2019",
+    "rating": "7.5",
+    "updated": "2026-11-03 17:53:28",
+    "type": "movie"
+  },
+  {
+    "tmdb": 773736,
+    "title": "Tina",
+    "plot": "En otoño de 1981, Tina Turner concedió una entrevista al editor musical de la revista People. Cinco años antes, se había divorciado de Ike Turner, su marido y compañero musical durante 16 años, y casi nadie sabía por qué.",
+    "poster": "https://image.tmdb.org/t/p/w500/uYhCOMQk5XO4rwoq83iiGPZV78t.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/wuEiqcDu4Y0kQO6nXGVarKJGLtG.jpg",
+    "category": "Documental",
+    "genres": [
+      "Música",
+      "Documental"
+    ],
+    "year": "2021",
+    "rating": "7.7",
+    "updated": "2026-11-03 17:53:27",
+    "type": "movie"
+  },
+  {
+    "tmdb": 752073,
+    "title": "Songs for While I'm Away",
+    "plot": "Un documental sobre la vida y la música de Phil Lynott, que cuenta la historia de cómo un joven negro de la clase trabajadora de Dublín de los años 50 se convirtió en la mayor estrella del rock de Irlanda. Como cantante principal de Thin Lizzy, Phil Lynott fue un compositor, un poeta, un soñador, un hombre salvaje.",
+    "poster": "https://image.tmdb.org/t/p/w500/u7w8c1S9jvva1uwF1hpOtjaIFNM.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/hXigwABsyT3fwRWghDoRimXDROY.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2020",
+    "rating": "7.3",
+    "updated": "2026-11-03 17:53:27",
+    "type": "movie"
+  },
+  {
+    "tmdb": 627081,
+    "title": "Somebody Up There Likes Me",
+    "plot": "El fascinante documental de Mike Figgis sobre la turbulenta vida y carrera de Ronnie Wood, legendario guitarrista de rock y miembro de The Rolling Stones desde hace mucho tiempo.",
+    "poster": "https://image.tmdb.org/t/p/w500/wwG9HKV3FB3hvZ3hcWie9YXKimv.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/rtavGkYdXMBJzDFhcQtmKMdPmaK.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental",
+      "Música"
+    ],
+    "year": "2020",
+    "rating": "7.4",
+    "updated": "2026-11-03 17:53:26",
+    "type": "movie"
+  },
+  {
+    "tmdb": 41120,
+    "title": "Rush: Beyond the Lighted Stage",
+    "plot": "Una mirada profunda a la banda de rock canadiense Rush, que narra la evolución musical de la banda desde su sonido progresivo de rock de los años 70 hasta su actual estilo heavy rock.",
+    "poster": "https://image.tmdb.org/t/p/w500/dcR3qPCc3F2xkgejnaUnvA3VxQB.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/eUZHhgwv0zwR3LPadxeBNfh7VCw.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental",
+      "Música"
+    ],
+    "year": "2010",
+    "rating": "7.5",
+    "updated": "2026-11-03 17:53:25",
+    "type": "movie"
+  },
+  {
+    "tmdb": 586534,
+    "title": "Mystify: Michael Hutchence",
+    "plot": "Un documental sobre el corazón y el alma con problemas de Michael Hutchence, cantante y compositor de INXS.",
+    "poster": "https://image.tmdb.org/t/p/w500/qpxLFHp9B9EHKM96JZXJ8uf7ObG.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/w6S5oV26ehgLe5QbGKlAd4NdAab.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental",
+      "Música"
+    ],
+    "year": "2019",
+    "rating": "7.2",
+    "updated": "2026-11-03 17:53:25",
+    "type": "movie"
+  },
+  {
+    "tmdb": 596980,
+    "title": "Linda Ronstadt: The Sound of My Voice",
+    "plot": "Con una de las voces más impresionantes que jamás haya aparecido en las ondas, Linda Ronstadt irrumpió en la escena de la música folk rock de los años 60 cuando tenía poco más de veinte años.",
+    "poster": "https://image.tmdb.org/t/p/w500/qesNFICo3d9oj044hXK5qHjmovI.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ciRQXaaxWkEOL6HE3zB4ILkYKCF.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2019",
+    "rating": "7.6",
+    "updated": "2026-11-03 17:53:24",
+    "type": "movie"
+  },
+  {
+    "tmdb": 111700,
+    "title": "Justin Bieber - Éste es mi mundo",
+    "plot": "Documental que recorre la vida de la joven estrella del pop e ídolo juvenil Justin Bieber; incluyendo testimonios de artistas consagrados y también presentaciones en vivo de sus grandes éxitos. El documental nos enseña su particular don para la música, la revolución en Internet, su salto a la fama y el éxito repentino, y detalles tan importantes para sus fanáticas adolescentes como el secreto de su peinado, siempre dejando en claro que a Justin le gustan las mujeres.",
+    "poster": "https://image.tmdb.org/t/p/w500/fZsYDHdzYBYPktQtcllA9V8bLLC.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/fZsYDHdzYBYPktQtcllA9V8bLLC.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2010",
+    "rating": "3.2",
+    "updated": "2026-11-03 17:53:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 445065,
+    "title": "Eric Clapton: Life in 12 Bars",
+    "plot": "Un viaje profundo y personal a la vida y obra del guitarrista Eric Clapton contado a través de sus propias palabras y canciones.",
+    "poster": "https://image.tmdb.org/t/p/w500/9LWL1rf6q4O2KdupubePnrgCedp.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/pdqJIyEGUNai6M1sCM30twwJB6m.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental",
+      "Música"
+    ],
+    "year": "2018",
+    "rating": "7.1",
+    "updated": "2026-11-03 17:53:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1580181,
+    "title": "La Bahía de Mi Vida (Conexiones invisibles)",
+    "plot": "La Bahía de Mi Vida es un documental que muestra la belleza natural de Puerto Vallarta, explorando los paisajes de la ciudad costera mexicana desde las montañas de la Sierra Madre hasta sus playas del Pacífico. La película captura la cultura, el estilo de vida y los elementos de la región que han hecho de la Bahía de Banderas un destino para quienes buscan aventura y tranquilidad a lo largo de la costa oeste de México.",
+    "poster": "https://image.tmdb.org/t/p/w500/lo9AksKvU6Eo7b4CCejaMrNDpPW.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/aBw56cs1d0LZKukPtVXXpq86vjS.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2025",
+    "rating": "0",
+    "updated": "2026-11-03 17:53:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 292109,
+    "title": "Tempestad",
+    "plot": "Dos mujeres, víctimas de la violencia y la impunidad en México. Miriam, encarcelada injustamente por el delito de tráfico de personas, y Adela, trabajadora de un circo ambulante y que busca a su hija desaparecida desde hace dos años, cuentan su historia a través de un viaje.",
+    "poster": "https://image.tmdb.org/t/p/w500/uU14lGYBtY4FnsorF08JSlzDneU.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/7wQzHrcZILMRr4MKSWOl5GQt3TF.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2017",
+    "rating": "7.8",
+    "updated": "2026-11-03 17:53:14",
+    "type": "movie"
   },
   {
     "tmdb": 1739960,
@@ -26,8 +668,115 @@
     ],
     "year": "2026",
     "rating": "--/",
-    "updated": "2026-10-28 15:58:07",
+    "updated": "2026-11-03 17:53:09",
     "type": "movie"
+  },
+  {
+    "tmdb": 1446080,
+    "title": "The Mad Dog of Europe",
+    "plot": "Un documental que explora el guión de 1933 del mismo nombre del coguionista de Citizen Kane Herman Mankiewicz, que advertía sobre el ascenso de Adolf Hitler al poder, pero fue rechazado por los estudios de Hollywood en ese momento.",
+    "poster": "https://image.tmdb.org/t/p/w500/3LetvxZ8gWd3fCYAbym8Bq4mrKg.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ujEmJC8k90zn4jVMDtGFZOwRaOq.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2026",
+    "rating": "7.0",
+    "updated": "2026-11-03 17:53:09",
+    "type": "movie"
+  },
+  {
+    "tmdb": 252644,
+    "title": "Historias malditas",
+    "plot": "No hay por qué creerlas, pero deberías tener cuidado..",
+    "poster": "https://image.tmdb.org/t/p/w500/jcfzaNsKbwTNh3EXyJ1o41uKqKs.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/vJhSpM39ijIJoRuxB7L3afrpGIh.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2024",
+    "rating": "--/",
+    "updated": "2026-11-03 17:52:44",
+    "type": "series"
+  },
+  {
+    "tmdb": 126929,
+    "title": "Bienvenidos al Wrexham Football Club",
+    "plot": "Rob McElhenney y Ryan Reynolds dirigen el Wrexham Football Club mientras intentan contar una historia de superación que el mundo apoyaría. Desde Hollywood hasta Gales, esta serie documental retrata el curso intensivo que hicieron para dirigir el club y el destino de un equipo y un pueblo cuyos destinos están relacionados.",
+    "poster": "https://image.tmdb.org/t/p/w500/5vNFP1fu5y6xbnN61XLlVfTlnKc.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/uMLMBPRBAs3OUmiyLrLxtT34yEg.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2022",
+    "rating": "7.8",
+    "updated": "2026-11-03 17:52:16",
+    "type": "series"
+  },
+  {
+    "tmdb": 338689,
+    "title": "La Caída de El Mayo",
+    "plot": "Co-fundador del Cártel de Sinaloa, socio de larga data de 'El Chapo', y un fantasma para las autoridades durante más de tres décadas. El documental que cuenta la historia de su caída.",
+    "poster": "https://image.tmdb.org/t/p/w500/ugzaqDYPrlrV7NnpKrTmaB2YeGC.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ugzaqDYPrlrV7NnpKrTmaB2YeGC.jpg",
+    "category": "Documental",
+    "genres": [
+      "Crimen",
+      "Documental"
+    ],
+    "year": "2026",
+    "rating": "0",
+    "updated": "2026-11-03 17:52:03",
+    "type": "series"
+  },
+  {
+    "tmdb": 333533,
+    "title": "The One About Matthew Perry",
+    "plot": "Contado a través de testimonios íntimos de familiares y amigos cercanos, este evento documental revela al verdadero Matthew Perry: generoso, divertido, vulnerable, más grande que la vida, y las batallas que libró para convertirse en el hombre detrás del icono. Un registro crudo de una vida vivida en su totalidad, y la honestidad que se convirtió en su mayor legado.",
+    "poster": "https://image.tmdb.org/t/p/w500/zDSjGvywwyWUqnMIpYYwFDyA7Az.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/3nJL65FgsUpmBEIMXc0kt0h5uay.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2026",
+    "rating": "7.3",
+    "updated": "2026-11-03 17:52:03",
+    "type": "series"
+  },
+  {
+    "tmdb": 1765407,
+    "title": "Blas Cabrera y la Historia de la Física",
+    "plot": "El documental “BLAS CABRERA Y LA HISTORIA DE LA FÍSICA” es un fascinante viaje a través de la vida y las contribuciones del ilustre físico canario universal Blas Cabrera Felipe. Desde sus humildes comienzos en Lanzarote y La Laguna y su consolidación en Madrid, hasta convertirse en un destacado físico consagrado a nivel internacional.",
+    "poster": "https://image.tmdb.org/t/p/w500/ycNmI23OQtpMZV94KicTAw101eR.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ycNmI23OQtpMZV94KicTAw101eR.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2025",
+    "rating": "0",
+    "updated": "2026-10-29 15:35:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 331616,
+    "title": "La muerte de la esposa del pastor",
+    "plot": "¿Qué le pasó a Mica Miller? Esta serie documental reconstruye su prometedora vida, su conflictivo matrimonio y las incógnitas que rodearon su misteriosa muerte.",
+    "poster": "https://image.tmdb.org/t/p/w500/1vY2JjWOKQefWFos9XQ20lqgmtZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/gXX5VDz1jh0Adqo8a8QPHJthiEl.jpg",
+    "category": "Documental",
+    "genres": [
+      "Crimen",
+      "Documental"
+    ],
+    "year": "2026",
+    "rating": "0",
+    "updated": "2026-10-29 15:35:22",
+    "type": "series"
   },
   {
     "tmdb": 577265,
@@ -123,38 +872,6 @@
     "type": "movie"
   },
   {
-    "tmdb": 21525,
-    "title": "Tupac: Resurrection",
-    "plot": "Películas caseras, fotografías y poesía recitada ilustran la vida de Tupac Shakur, uno de los MC de hip-hop más queridos, revolucionarios y volátiles de todos los tiempos.",
-    "poster": "https://image.tmdb.org/t/p/w500/dGJxjq8npqFZtuAtGsyjntip7uh.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/7J1uNQ2pGvHMzXzD2uePRUBI63m.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental",
-      "Música"
-    ],
-    "year": "2003",
-    "rating": "7.9",
-    "updated": "2026-10-28 15:32:48",
-    "type": "movie"
-  },
-  {
-    "tmdb": 148266,
-    "title": "Doe Maar: Symphonica in Rosso",
-    "plot": "Un registro del legendario concierto de reunión Symphonica in Rosso de la banda de reggae Doe Maar acompañado por la Orquesta de Guido.",
-    "poster": "https://image.tmdb.org/t/p/w500/vATESngnAQy6jQcl3JlZSITVuCf.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/t3XTb3TEitkUSZKobXolZrl2UV9.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental",
-      "Música"
-    ],
-    "year": "2012",
-    "rating": "8.0",
-    "updated": "2026-10-28 15:32:46",
-    "type": "movie"
-  },
-  {
     "tmdb": 334190,
     "title": "Los Mayas La Guerra De Los Reinos",
     "plot": "Nunca existió un Imperio maya. En el siglo VI, Centroamérica estaba dividida en reinos enfrascados en una feroz lucha por el dominio.",
@@ -185,6 +902,21 @@
     "type": "series"
   },
   {
+    "tmdb": 1292,
+    "title": "¿Cómo lo hacen?",
+    "plot": "Luego de observar la serie, las personas nuca podrían ver los objetos ordinarios de la misma forma en que lo hacían. Entre las cosas se incluyen: un tubo de pasta de dientes, llantas de autos y bolsas de té, entre otros.",
+    "poster": "https://image.tmdb.org/t/p/w500/kH4NDOUagtj0J5hau95QGBcy4FQ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/gFBHzqK4zRT0lFZkvPtLYSGJOWU.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2006",
+    "rating": "7.6",
+    "updated": "2026-10-28 15:32:43",
+    "type": "series"
+  },
+  {
     "tmdb": 274363,
     "title": "¿Se pudo haber detenido a Hitler?",
     "plot": "Esta miniserie analiza el fracaso de los políticos y los ciudadanos a la hora de comprender la amenaza real que suponía Hitler, y plantea una pregunta controvertida: ¿la Segunda Guerra Mundial pudo haberse evitado con acciones más firmes y audaces?",
@@ -200,18 +932,18 @@
     "type": "series"
   },
   {
-    "tmdb": 1292,
-    "title": "¿Cómo lo hacen?",
-    "plot": "Luego de observar la serie, las personas nuca podrían ver los objetos ordinarios de la misma forma en que lo hacían. Entre las cosas se incluyen: un tubo de pasta de dientes, llantas de autos y bolsas de té, entre otros.",
-    "poster": "https://image.tmdb.org/t/p/w500/kH4NDOUagtj0J5hau95QGBcy4FQ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/gFBHzqK4zRT0lFZkvPtLYSGJOWU.jpg",
+    "tmdb": 262794,
+    "title": "Modern Warfare 2.0: Spy Weapons Declassified",
+    "plot": "Modern Warfare 2.0 te adentra en el mundo de las armas mortales, gran parte de él como un universo aparte que se ha mantenido en secreto hasta ahora.",
+    "poster": "https://image.tmdb.org/t/p/w500/kaVoJacJigaeAaOlGDduo9i27Co.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/iki2ZcwatlrzVP64olmZk2ht2u7.jpg",
     "category": "Documental",
     "genres": [
       "Documental"
     ],
-    "year": "2006",
-    "rating": "7.6",
-    "updated": "2026-10-28 15:32:43",
+    "year": "2024",
+    "rating": "5.9",
+    "updated": "2026-10-28 15:32:41",
     "type": "series"
   },
   {
@@ -231,17 +963,17 @@
     "type": "series"
   },
   {
-    "tmdb": 157021,
-    "title": "The Last Movie Stars",
-    "plot": "Una celebración de las carreras icónicas de Paul Newman y Joanne Woodward y su asociación de décadas. El director Ethan Hawke le da vida y color a esta historia definitiva de su amor, vidas y filantropía.",
-    "poster": "https://image.tmdb.org/t/p/w500/9L6AkTv9CDdxqwWICIB4OuLeNdM.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/imaV887OG9xU2FWa9P8baNESC43.jpg",
+    "tmdb": 249605,
+    "title": "Ramsés el Grande",
+    "plot": "Seti I se encontraba aún en la flor de la vida cuando murió inesperadamente en 1279 a. C.",
+    "poster": "https://image.tmdb.org/t/p/w500/xp5kUQSNSaZTezQGO2VRBeKjAwI.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/jbgCmM5THOqxU2Y9nfjBS2KlIA.jpg",
     "category": "Documental",
     "genres": [
       "Documental"
     ],
-    "year": "2022",
-    "rating": "6.8",
+    "year": "2024",
+    "rating": "7.7",
     "updated": "2026-10-28 15:32:41",
     "type": "series"
   },
@@ -291,33 +1023,48 @@
     "type": "series"
   },
   {
-    "tmdb": 262794,
-    "title": "Modern Warfare 2.0: Spy Weapons Declassified",
-    "plot": "Modern Warfare 2.0 te adentra en el mundo de las armas mortales, gran parte de él como un universo aparte que se ha mantenido en secreto hasta ahora.",
-    "poster": "https://image.tmdb.org/t/p/w500/kaVoJacJigaeAaOlGDduo9i27Co.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/iki2ZcwatlrzVP64olmZk2ht2u7.jpg",
+    "tmdb": 157021,
+    "title": "The Last Movie Stars",
+    "plot": "Una celebración de las carreras icónicas de Paul Newman y Joanne Woodward y su asociación de décadas. El director Ethan Hawke le da vida y color a esta historia definitiva de su amor, vidas y filantropía.",
+    "poster": "https://image.tmdb.org/t/p/w500/9L6AkTv9CDdxqwWICIB4OuLeNdM.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/imaV887OG9xU2FWa9P8baNESC43.jpg",
     "category": "Documental",
     "genres": [
       "Documental"
     ],
-    "year": "2024",
-    "rating": "5.9",
+    "year": "2022",
+    "rating": "6.8",
     "updated": "2026-10-28 15:32:41",
     "type": "series"
   },
   {
-    "tmdb": 249605,
-    "title": "Ramsés el Grande",
-    "plot": "Seti I se encontraba aún en la flor de la vida cuando murió inesperadamente en 1279 a. C.",
-    "poster": "https://image.tmdb.org/t/p/w500/xp5kUQSNSaZTezQGO2VRBeKjAwI.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/jbgCmM5THOqxU2Y9nfjBS2KlIA.jpg",
+    "tmdb": 303793,
+    "title": "La Trevi sin filtro",
+    "plot": "Gloria se prepara para la gira mundial más ambiciosa de su carrera: “Mi Soundtrack” por Estados Unidos, Europa y México, mientras equilibra su carrera, la vida familiar y desafíos legales.",
+    "poster": "https://image.tmdb.org/t/p/w500/f0u9Aae2YtdUq9kP7mYcFJOgaoq.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ahGjuSKwBfJJmqmEFA5HjkW1JyP.jpg",
     "category": "Documental",
     "genres": [
       "Documental"
     ],
-    "year": "2024",
-    "rating": "7.7",
-    "updated": "2026-10-28 15:32:41",
+    "year": "2025",
+    "rating": "9.0",
+    "updated": "2026-10-28 15:32:40",
+    "type": "series"
+  },
+  {
+    "tmdb": 119815,
+    "title": "La vida a todo color, con David Attenborough",
+    "plot": "Explorando el papel vital que desempeña el color en la vida cotidiana de muchas especies.",
+    "poster": "https://image.tmdb.org/t/p/w500/mIanPgm20EZyASoPayPUrDmeEH1.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/jSBu2PKzLx3Lf1foTMxUMKDkjG5.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2021",
+    "rating": "7.6",
+    "updated": "2026-10-28 15:32:40",
     "type": "series"
   },
   {
@@ -332,6 +1079,36 @@
     ],
     "year": "2010",
     "rating": "8.2",
+    "updated": "2026-10-28 15:32:40",
+    "type": "series"
+  },
+  {
+    "tmdb": 46516,
+    "title": "La Gran Barrera de Coral",
+    "plot": "Es el arrecife de coral más grande del mundo, la mayor estructura viva del planeta y una de las maravillas del mundo natural. Los tres episodios de esta serie documental exploran este milagro biológico situado en el Mar de Coral, al noreste de Australia.",
+    "poster": "https://image.tmdb.org/t/p/w500/cBwYbF8YBtqHkvlODLc6elpNxFL.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/zh4ybdKzZFfUcuGgUTQvgxiWzHR.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2012",
+    "rating": "7.6",
+    "updated": "2026-10-28 15:32:40",
+    "type": "series"
+  },
+  {
+    "tmdb": 27281,
+    "title": "Los Misterios de Egipto",
+    "plot": "Contando con un acceso especial a emplazamientos de todo el país, la serie nos lleva desde las pirámides, la Esfinge de Giza y Saqqara hasta el Valle de los Reyes cerca de Luxor y los grandes templos excavados en la roca de Abu Simbel en el sur de Egipto. Esta serie investiga los orígenes de la civilización egipcia y la verdadera historia que se esconde tras la leyenda del Rey Escorpión.",
+    "poster": "https://image.tmdb.org/t/p/w500/moRI0HBsJEWNdc62GI2nAcwBGms.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/vaSV1rl6LrVuvzJrpdLBp6RdKnO.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2008",
+    "rating": "7.0",
     "updated": "2026-10-28 15:32:40",
     "type": "series"
   },
@@ -366,51 +1143,6 @@
     "type": "series"
   },
   {
-    "tmdb": 27281,
-    "title": "Los Misterios de Egipto",
-    "plot": "Contando con un acceso especial a emplazamientos de todo el país, la serie nos lleva desde las pirámides, la Esfinge de Giza y Saqqara hasta el Valle de los Reyes cerca de Luxor y los grandes templos excavados en la roca de Abu Simbel en el sur de Egipto. Esta serie investiga los orígenes de la civilización egipcia y la verdadera historia que se esconde tras la leyenda del Rey Escorpión.",
-    "poster": "https://image.tmdb.org/t/p/w500/moRI0HBsJEWNdc62GI2nAcwBGms.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/vaSV1rl6LrVuvzJrpdLBp6RdKnO.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2008",
-    "rating": "7.0",
-    "updated": "2026-10-28 15:32:40",
-    "type": "series"
-  },
-  {
-    "tmdb": 303793,
-    "title": "La Trevi sin filtro",
-    "plot": "Gloria se prepara para la gira mundial más ambiciosa de su carrera: “Mi Soundtrack” por Estados Unidos, Europa y México, mientras equilibra su carrera, la vida familiar y desafíos legales.",
-    "poster": "https://image.tmdb.org/t/p/w500/f0u9Aae2YtdUq9kP7mYcFJOgaoq.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ahGjuSKwBfJJmqmEFA5HjkW1JyP.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2025",
-    "rating": "9.0",
-    "updated": "2026-10-28 15:32:40",
-    "type": "series"
-  },
-  {
-    "tmdb": 119815,
-    "title": "La vida a todo color, con David Attenborough",
-    "plot": "Explorando el papel vital que desempeña el color en la vida cotidiana de muchas especies.",
-    "poster": "https://image.tmdb.org/t/p/w500/mIanPgm20EZyASoPayPUrDmeEH1.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/jSBu2PKzLx3Lf1foTMxUMKDkjG5.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2021",
-    "rating": "7.6",
-    "updated": "2026-10-28 15:32:40",
-    "type": "series"
-  },
-  {
     "tmdb": 241771,
     "title": "Lolla: The Story of Lollapalooza",
     "plot": "Explora el emblemático festival, Lollapalooza, que comenzó como un circo itinerante de bandas como Jane's Addiction, Nine Inch Nails, Butthole Surfers, Rollins Band y Violent Femmes en 1991.",
@@ -441,21 +1173,6 @@
     "type": "series"
   },
   {
-    "tmdb": 46516,
-    "title": "La Gran Barrera de Coral",
-    "plot": "Es el arrecife de coral más grande del mundo, la mayor estructura viva del planeta y una de las maravillas del mundo natural. Los tres episodios de esta serie documental exploran este milagro biológico situado en el Mar de Coral, al noreste de Australia.",
-    "poster": "https://image.tmdb.org/t/p/w500/cBwYbF8YBtqHkvlODLc6elpNxFL.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/zh4ybdKzZFfUcuGgUTQvgxiWzHR.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2012",
-    "rating": "7.6",
-    "updated": "2026-10-28 15:32:40",
-    "type": "series"
-  },
-  {
     "tmdb": 89040,
     "title": "Dentro de las SS",
     "plot": "Serie documental de dos partes que narra la historia de la organización paramilitar más mortífera del Tercer Reich, contada a través de los hombres que sirvieron en ella.",
@@ -468,21 +1185,6 @@
     ],
     "year": "2017",
     "rating": "6.8",
-    "updated": "2026-10-28 15:32:39",
-    "type": "series"
-  },
-  {
-    "tmdb": 252644,
-    "title": "Historias malditas",
-    "plot": "No hay por qué creerlas, pero deberías tener cuidado..",
-    "poster": "https://image.tmdb.org/t/p/w500/jcfzaNsKbwTNh3EXyJ1o41uKqKs.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/vJhSpM39ijIJoRuxB7L3afrpGIh.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2024",
-    "rating": "--/",
     "updated": "2026-10-28 15:32:39",
     "type": "series"
   },
@@ -517,37 +1219,6 @@
     "type": "series"
   },
   {
-    "tmdb": 304477,
-    "title": "Franco, el último dictador de Europa",
-    "plot": "Este documental traza un retrato claro y directo de Franco, el dictador que gobernó España casi cuarenta años y cuyo legado aún deja heridas visibles. A través de testimonios y archivos, se muestra cómo su frialdad, fanatismo y afán de control marcaron a un país que tuvo que reconstruirse camino a la democracia.",
-    "poster": "https://image.tmdb.org/t/p/w500/hmreDOUJ3NhIfUhs9tAWcJ2vwwG.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/hdn8k187gOJTsF5gYTIaNFYo3rz.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2025",
-    "rating": "8.0",
-    "updated": "2026-10-28 15:32:39",
-    "type": "series"
-  },
-  {
-    "tmdb": 136725,
-    "title": "Diario de un detective",
-    "plot": "Inspectores estadounidenses revelan sus casos de homicidios más perturbadores y trágicos",
-    "poster": "https://image.tmdb.org/t/p/w500/iPW50W2wYFvBvwXCBWDGPH1jAQs.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/7gLTSvpIAuZ8VhRS6c4w6k9Lpmn.jpg",
-    "category": "Documental",
-    "genres": [
-      "Crimen",
-      "Documental"
-    ],
-    "year": "2021",
-    "rating": "8.5",
-    "updated": "2026-10-28 15:32:39",
-    "type": "series"
-  },
-  {
     "tmdb": 82953,
     "title": "Dinastías",
     "plot": "Chimpancés, pingüinos, leones, perros salvajes africanos y tigres son las especies que protagonizan esta serie documental narrada por Sir David Attenborough. Durante cuatro años se ha seguido a estas familias de animales por lugares como Zambia, Senegal, Kenia, India y La Antártida para mostrar cómo viven, sus momentos más íntimos y cómo reaccionan a las situaciones más extremas.",
@@ -578,6 +1249,21 @@
     "type": "series"
   },
   {
+    "tmdb": 304477,
+    "title": "Franco, el último dictador de Europa",
+    "plot": "Este documental traza un retrato claro y directo de Franco, el dictador que gobernó España casi cuarenta años y cuyo legado aún deja heridas visibles. A través de testimonios y archivos, se muestra cómo su frialdad, fanatismo y afán de control marcaron a un país que tuvo que reconstruirse camino a la democracia.",
+    "poster": "https://image.tmdb.org/t/p/w500/hmreDOUJ3NhIfUhs9tAWcJ2vwwG.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/hdn8k187gOJTsF5gYTIaNFYo3rz.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2025",
+    "rating": "8.0",
+    "updated": "2026-10-28 15:32:39",
+    "type": "series"
+  },
+  {
     "tmdb": 255616,
     "title": "Día D: la historia de los soldados",
     "plot": "El Día D fue la mayor invasión marítima de la Historia: esta serie inmersiva sigue el desarrollo de los acontecimientos a través de las experiencias de quienes estuvieron en primera línea de batalla, aliados y nazis.",
@@ -590,6 +1276,21 @@
     ],
     "year": "2024",
     "rating": "4.3",
+    "updated": "2026-10-28 15:32:39",
+    "type": "series"
+  },
+  {
+    "tmdb": 247932,
+    "title": "Cazadores de enigmas",
+    "plot": "A lo largo de la historia ha habido civilizaciones, acontecimientos y objetos que nos han fascinado e inspirado para profundizar más en ellos y ser los primeros en descubrir la verdad. En esta serie analizaremos algunos de estos misterios",
+    "poster": "https://image.tmdb.org/t/p/w500/jNFYavzZDZllMqinomct9mY3N4O.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/m3jHUG3E9ZqyBF1IV8jT4GkCYcj.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2022",
+    "rating": "5.0",
     "updated": "2026-10-28 15:32:39",
     "type": "series"
   },
@@ -610,17 +1311,18 @@
     "type": "series"
   },
   {
-    "tmdb": 247932,
-    "title": "Cazadores de enigmas",
-    "plot": "A lo largo de la historia ha habido civilizaciones, acontecimientos y objetos que nos han fascinado e inspirado para profundizar más en ellos y ser los primeros en descubrir la verdad. En esta serie analizaremos algunos de estos misterios",
-    "poster": "https://image.tmdb.org/t/p/w500/jNFYavzZDZllMqinomct9mY3N4O.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/m3jHUG3E9ZqyBF1IV8jT4GkCYcj.jpg",
+    "tmdb": 136725,
+    "title": "Diario de un detective",
+    "plot": "Inspectores estadounidenses revelan sus casos de homicidios más perturbadores y trágicos",
+    "poster": "https://image.tmdb.org/t/p/w500/iPW50W2wYFvBvwXCBWDGPH1jAQs.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/7gLTSvpIAuZ8VhRS6c4w6k9Lpmn.jpg",
     "category": "Documental",
     "genres": [
+      "Crimen",
       "Documental"
     ],
-    "year": "2022",
-    "rating": "5.0",
+    "year": "2021",
+    "rating": "8.5",
     "updated": "2026-10-28 15:32:39",
     "type": "series"
   },
@@ -641,17 +1343,17 @@
     "type": "series"
   },
   {
-    "tmdb": 230239,
-    "title": "Antiguas civilizaciones",
-    "plot": "Una serie documental de BBC que aporta un nuevo enfoque global de la historia antigua enlazando el devenir de cinco poderosas civilizaciones: Egipto, China, Grecia, Roma y la India. En este relato que une las historias de oriente y occidente se muestran los desafíos sociales, tecnológicos y físicos a los que tuvieron que enfrentarse estas sociedades en su batalla por la supervivencia y la dominación del mundo antiguo.",
-    "poster": "https://image.tmdb.org/t/p/w500/sEaGD21q9ncd9nfe3IvlX4rhq1t.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/1UTgyFa8PD6jL6QjopvDzem6ZTC.jpg",
+    "tmdb": 274905,
+    "title": "900 días sin Anabel",
+    "plot": "Narra el secuestro de Anabel Segura, una joven estudiante que salió a correr en los alrededores de su casa en La Moraleja (Alcobendas, Madrid) un 12 de abril de 1993. El rapto duró casi tres años, en los que toda España vivió conmocionada esperando la liberación de Anabel.",
+    "poster": "https://image.tmdb.org/t/p/w500/lNTjIHrDWbeVMih8xK7SUP94rDY.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/jCQOJy8GipYvb6m4rymOOUi3Mkd.jpg",
     "category": "Documental",
     "genres": [
       "Documental"
     ],
-    "year": "2023",
-    "rating": "7.5",
+    "year": "2024",
+    "rating": "8.5",
     "updated": "2026-10-28 15:32:38",
     "type": "series"
   },
@@ -671,22 +1373,6 @@
     "type": "series"
   },
   {
-    "tmdb": 337800,
-    "title": "La masacre de Flores",
-    "plot": "La historia de Matías Bagnato, el único sobreviviente de la Masacre de Flores, uno de los casos criminales más impactantes de la historia argentina.",
-    "poster": "https://image.tmdb.org/t/p/w500/859hxUCwgo4V9a6Fjx0QSe4tb88.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/oc6OMFUQooMKg74qtvOWUjufUsU.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental",
-      "Crimen"
-    ],
-    "year": "2026",
-    "rating": "7.0",
-    "updated": "2026-10-28 15:32:38",
-    "type": "series"
-  },
-  {
     "tmdb": 210761,
     "title": "Informe+",
     "plot": "Este programa muestra el lado menos visible del espectáculo deportivo: historias sorprendentes, entrevistas en profundidad y las mejores imágenes serán sus ingredientes. Elaborado por el equipo de Informe Robinson y presentado por Dani Garrido, en el programa tienen cabida las leyendas del pasado, nombres propios de la actualidad y también deportistas anónimos.",
@@ -702,17 +1388,33 @@
     "type": "series"
   },
   {
-    "tmdb": 274905,
-    "title": "900 días sin Anabel",
-    "plot": "Narra el secuestro de Anabel Segura, una joven estudiante que salió a correr en los alrededores de su casa en La Moraleja (Alcobendas, Madrid) un 12 de abril de 1993. El rapto duró casi tres años, en los que toda España vivió conmocionada esperando la liberación de Anabel.",
-    "poster": "https://image.tmdb.org/t/p/w500/lNTjIHrDWbeVMih8xK7SUP94rDY.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/jCQOJy8GipYvb6m4rymOOUi3Mkd.jpg",
+    "tmdb": 230239,
+    "title": "Antiguas civilizaciones",
+    "plot": "Una serie documental de BBC que aporta un nuevo enfoque global de la historia antigua enlazando el devenir de cinco poderosas civilizaciones: Egipto, China, Grecia, Roma y la India. En este relato que une las historias de oriente y occidente se muestran los desafíos sociales, tecnológicos y físicos a los que tuvieron que enfrentarse estas sociedades en su batalla por la supervivencia y la dominación del mundo antiguo.",
+    "poster": "https://image.tmdb.org/t/p/w500/sEaGD21q9ncd9nfe3IvlX4rhq1t.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/1UTgyFa8PD6jL6QjopvDzem6ZTC.jpg",
     "category": "Documental",
     "genres": [
       "Documental"
     ],
-    "year": "2024",
-    "rating": "8.5",
+    "year": "2023",
+    "rating": "7.5",
+    "updated": "2026-10-28 15:32:38",
+    "type": "series"
+  },
+  {
+    "tmdb": 337800,
+    "title": "La masacre de Flores",
+    "plot": "La historia de Matías Bagnato, el único sobreviviente de la Masacre de Flores, uno de los casos criminales más impactantes de la historia argentina.",
+    "poster": "https://image.tmdb.org/t/p/w500/859hxUCwgo4V9a6Fjx0QSe4tb88.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/oc6OMFUQooMKg74qtvOWUjufUsU.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental",
+      "Crimen"
+    ],
+    "year": "2026",
+    "rating": "7.0",
     "updated": "2026-10-28 15:32:38",
     "type": "series"
   },
@@ -749,21 +1451,6 @@
     "type": "series"
   },
   {
-    "tmdb": 328814,
-    "title": "La feria",
-    "plot": "Durante los días previos al inicio de la Feria de Abril, Marina, Natalia, Manu y Carlos se preparan para vivir la semana más importante del año. Mientras ultiman los preparativos del Pescaíto y compaginan sus compromisos como creadores de contenido, afloran tanto ilusiones como inseguridades.",
-    "poster": "https://image.tmdb.org/t/p/w500/koSdl7tYq5c5bzrMtutAyAxfuu2.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/kHurcJyxfBUMVOkLJthJMqu37PJ.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2026",
-    "rating": "0",
-    "updated": "2026-10-27 15:09:30",
-    "type": "series"
-  },
-  {
     "tmdb": 158088,
     "title": "800 metros",
     "plot": "El 17 de agosto de 2017, en Barcelona, una furgoneta recorrió a toda velocidad los 800 metros que separan la plaza Cataluña del mosaico de Joan Miró, atropellando a una multitud de personas. Unas horas después, tuvo lugar otro atentado en Cambrils (Tarragona).",
@@ -775,6 +1462,21 @@
     ],
     "year": "2022",
     "rating": "6.4",
+    "updated": "2026-10-27 15:09:30",
+    "type": "series"
+  },
+  {
+    "tmdb": 328814,
+    "title": "La feria",
+    "plot": "Durante los días previos al inicio de la Feria de Abril, Marina, Natalia, Manu y Carlos se preparan para vivir la semana más importante del año. Mientras ultiman los preparativos del Pescaíto y compaginan sus compromisos como creadores de contenido, afloran tanto ilusiones como inseguridades.",
+    "poster": "https://image.tmdb.org/t/p/w500/koSdl7tYq5c5bzrMtutAyAxfuu2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/kHurcJyxfBUMVOkLJthJMqu37PJ.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2026",
+    "rating": "0",
     "updated": "2026-10-27 15:09:30",
     "type": "series"
   },
@@ -793,307 +1495,6 @@
     "rating": "7.4",
     "updated": "2026-10-27 15:09:30",
     "type": "series"
-  },
-  {
-    "tmdb": 1669597,
-    "title": "1939-1975 La España de Franco en color",
-    "plot": "A través de imágenes de archivo coloreadas, se explica el decisivo período comprendido entre el final de la Guerra Civil y la muerte de Franco.",
-    "poster": "https://image.tmdb.org/t/p/w500/2S16XgigZkyYTxPQb2YLoCjICyE.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/eDGrScmqBNKrwLOXHlRrYzDBLQA.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2019",
-    "rating": "5.0",
-    "updated": "2026-10-27 15:09:27",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1567798,
-    "title": "Farruquito A Flamenco Dynasty",
-    "plot": "SERÁS FARRUQUITO cuenta la historia del ascenso, caída y redención del para muchos el mejor bailaor de flamenco de todos los tiempos, que pertenece a una dinastía familiar marcada por acontecimientos trágicos. Un viaje hacia el espíritu turbulento y mágico del baile a través de un icono del flamenco.",
-    "poster": "https://image.tmdb.org/t/p/w500/gvngLSMaawqZY5NcRqHz5pwr2n3.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/gvngLSMaawqZY5NcRqHz5pwr2n3.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2026",
-    "rating": "0",
-    "updated": "2026-10-27 15:09:25",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1576748,
-    "title": "El Humo que Truena",
-    "plot": "En uno de los rincones más bellos y fascinantes del planeta —entre las majestuosas Cataratas Victoria y las imponentes aguas del río Zambeze— el conflicto entre humanos y fauna salvaje ha alcanzado niveles alarmantes. Elefantes, babuinos, cocodrilos y otras especies peligrosas salen de las áreas protegidas e irrumpen en la ciudad en busca de alimento.",
-    "poster": "https://image.tmdb.org/t/p/w500/dJdP1QWgr0D1Yfnbccj6J4Jd0DH.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/dJdP1QWgr0D1Yfnbccj6J4Jd0DH.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2025",
-    "rating": "0",
-    "updated": "2026-10-26 15:37:46",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1465585,
-    "title": "Yanuni",
-    "plot": "El jefe indígena Juma Xipaia lucha para proteger las tierras tribales a pesar de los intentos de asesinato. Su lucha se intensifica después de enterarse de que está embarazada, mientras su marido, el guardabosques de las Fuerzas Especiales Hugo Loss, está a su lado.",
-    "poster": "https://image.tmdb.org/t/p/w500/toz4Yglz79bGmAJK8JOzZjF2F1A.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/uSUcdwjn2mqo2YiAirpxEFKOk2h.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental",
-      "Drama"
-    ],
-    "year": "2026",
-    "rating": "5.0",
-    "updated": "2026-10-26 15:37:44",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1684408,
-    "title": "We, the Hated",
-    "plot": "Un retrato íntimo de los manifestantes de Just Stop Oil pregunta cuánto cuesta realmente adoptar una postura en una sociedad supuestamente democrática.",
-    "poster": "https://image.tmdb.org/t/p/w500/2RAgfwiqZnKWDQriuDyfbkfyKlG.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/2RAgfwiqZnKWDQriuDyfbkfyKlG.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2026",
-    "rating": "0",
-    "updated": "2026-10-26 15:37:43",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1604443,
-    "title": "Social Landscapes",
-    "plot": "En un mundo donde a menudo experimentamos lugares en las pantallas antes de visitarlos, la película cuestiona la delgada línea entre percepción y realidad.",
-    "poster": "https://image.tmdb.org/t/p/w500/xj9bXo41goDOz5FQ6xR8TrbASUe.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/xj9bXo41goDOz5FQ6xR8TrbASUe.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2026",
-    "rating": "0",
-    "updated": "2026-10-26 15:37:41",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1619668,
-    "title": "Rural",
-    "plot": "Édouard Bergeon nos sumerge en la vida de Jérôme Bayle, un carismático agricultor del suroeste de Francia y figura nacional de la vida rural. Con humor y ternura, pinta un retrato sensible de la agricultura familiar francesa actual y de quienes luchan por mantenerla viva.",
-    "poster": "https://image.tmdb.org/t/p/w500/b7nXDd85XsXfbGZb25PxmiWH0Bo.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/uPwTv0rZFg5SCCR9AXz2jirubNV.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2026",
-    "rating": "7.3",
-    "updated": "2026-10-26 15:37:41",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1480450,
-    "title": "Power Station",
-    "plot": "Dos artistas de Walthamstow se propusieron sacar su calle de la red, iniciando una revolución energética basada en energía solar.",
-    "poster": "https://image.tmdb.org/t/p/w500/5y8ew4IDlT9RRLFZAKNBfIZxSSq.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/8kteTHWvxtL6UZuKkCwW0AcYEXx.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2025",
-    "rating": "0",
-    "updated": "2026-10-26 15:37:40",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1323322,
-    "title": "Los sueños que compartimos",
-    "plot": "Imaginemos que para 2050 logremos detener el deterioro del planeta. Este documental sigue a grupos de México, España y Alemania mientras defienden ferozmente sus tierras de la destrucción industrial y construyen una red global de resistencia.",
-    "poster": "https://image.tmdb.org/t/p/w500/1SQ9oAUAqQYYVD0mvfNItPYTJA3.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/7uxGaz7kXzjoHgeOJsKDA96F2Ed.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2025",
-    "rating": "0",
-    "updated": "2026-10-26 15:37:39",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1108782,
-    "title": "Le sang et la boue",
-    "plot": "Numbi, un pequeño pueblo escondido en lo profundo de las montañas de la República Democrática del Congo, se encuentra, no obstante, en el corazón de nuestro mundo. Aquí, con sus propias manos, los mineros extraen el coltán que llegará –legalmente o no– a nuestro mundo industrializado.",
-    "poster": "https://image.tmdb.org/t/p/w500/nrlLcvB9xi2MjXP8UjGEIygkEoE.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/n1tdBc0YCF64TJUJGWLL0Mjm1Ws.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2025",
-    "rating": "7.0",
-    "updated": "2026-10-26 15:37:38",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1648662,
-    "title": "La Pietà",
-    "plot": "Al pie del glaciar más grande de Europa, siete hermanos islandeses vivieron en un tiempo deliberadamente aislados, dedicando sus vidas a observar el hielo y la naturaleza mucho antes de que el cambio climático tuviera nombre. Su masía abandonada se convierte en un archivo vivo, animado por fotografías, objetos y una película de 16 mm que restaura gestos, espacios y una forma desaparecida de estar en el mundo.",
-    "poster": "https://image.tmdb.org/t/p/w500/tiAHeGxOLLeXqNTRvd47WBVvYHG.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/rPbH1X2ZuDLCgSY0woa9EoYSX1y.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2026",
-    "rating": "0",
-    "updated": "2026-10-26 15:37:37",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1635584,
-    "title": "La fjella leve",
-    "plot": "Los pastores de renos sami obtienen una victoria en la Corte Suprema contra el parque eólico más grande de Europa, pero cuando el Estado se niega a actuar, su lucha revela una crisis más profunda de justicia y confianza.",
-    "poster": "https://image.tmdb.org/t/p/w500/iBVQanqlWl0ccBoFyZpkJ82Qcdj.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/jQsGx0v85O3QgS6fzjjKbSQftR7.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2026",
-    "rating": "--/",
-    "updated": "2026-10-26 15:37:36",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1533907,
-    "title": "Elements of(f) Balance",
-    "plot": "Interdependencia ecológica, cocreación, resiliencia y colaboración en la naturaleza: estos son los temas que se tratan en este documental, visto en el contexto de nuestro medio ambiente cada vez más amenazado.  Más allá de los polos de la nostalgia y el tecnofuturismo, las impresionantes imágenes de la película ofrecen una visión de los procesos y sistemas naturales.",
-    "poster": "https://image.tmdb.org/t/p/w500/ewirT8DE4UOftAief2ftTfTzKl5.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ewirT8DE4UOftAief2ftTfTzKl5.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2025",
-    "rating": "0",
-    "updated": "2026-10-26 15:37:35",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1599180,
-    "title": "Daughters of the Forest",
-    "plot": "En lo profundo de los bosques ricos en hongos de México, dos mujeres de comunidades indígenas se han convertido en micólogas. Este documental inmersivo de ciencia ficción sigue sus caminos inusuales, impulsados ​​por hongos, mientras buscan reconciliar el pasado y el presente mientras reimaginan el futuro para ellos y el mundo cambiante que habitan.",
-    "poster": "https://image.tmdb.org/t/p/w500/bZILBxUaBmytpYlHvmgNnTf55IE.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/1vzHnppqiKcoy8ItoDowoDn5qUb.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2026",
-    "rating": "10.",
-    "updated": "2026-10-26 15:37:34",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1587994,
-    "title": "Christiania",
-    "plot": "Christiania es uno de los experimentos sociales más emblemáticos del mundo. Después de 50 años de grandes sueños, tabaco fuerte y anarquía, este colorido barrio finalmente obtuvo la película que su colorida historia merece.",
-    "poster": "https://image.tmdb.org/t/p/w500/iiRV2Ks6eV0PHAUyO7SET1BAp7f.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ArYsGmXtNv8AFfxxSsdvKbiBCBV.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2026",
-    "rating": "--/",
-    "updated": "2026-10-26 15:37:33",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1736916,
-    "title": "Instadocs: Los juegos de predicción",
-    "plot": "Los mercados de predicción permiten a cualquiera apostar sobre cualquier cosa, desde el Mundial de Fútbol hasta invasiones extraterrestres. «Instadocs» investiga el explosivo auge de las apuestas a nivel mundial.",
-    "poster": "https://image.tmdb.org/t/p/w500/cFy3ShFy7tJLOrjXRHetQEpTAO5.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/hFKxAbTf5j3RJWFTuqCchn1vzsl.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2026",
-    "rating": "6.4",
-    "updated": "2026-10-25 11:25:50",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1790935,
-    "title": "Instadocs: AI Gone Wild",
-    "plot": "¿Acaba de cometer un delito grave? 'Instadocs' investiga el hack de Hugging Face y por qué este ciberataque puede ser un aviso para el futuro de la humanidad.",
-    "poster": "https://image.tmdb.org/t/p/w500/ybMAd7Tkd3T7XlCv4Ps54r1yC1M.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ybMAd7Tkd3T7XlCv4Ps54r1yC1M.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2026",
-    "rating": "0",
-    "updated": "2026-10-25 11:25:50",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1760262,
-    "title": "Instadocus: El avión señuelo",
-    "plot": "En julio de 2026, el presidente Trump desapareció y abordó otro avión sin que nadie se diera cuenta. La última entrega de Instadocs reconstruye lo que realmente sucedió, tal como lo contaron las personas que estuvieron allí.",
-    "poster": "https://image.tmdb.org/t/p/w500/uItPhP1Joq94T8BYCqQbIyZ73kE.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/4VFZeH7VDPZaVqv1d7w2jTpbRsy.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2026",
-    "rating": "0",
-    "updated": "2026-10-25 11:25:50",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1704846,
-    "title": "Instadocus: Alex Murdaugh, condena anulada",
-    "plot": "¿Por qué se anuló la condena de Alex Murdaugh? La primera entrega de ‘Instadocs’ indaga las escandalosas acusaciones de injerencia del jurado en su juicio por doble asesinato.",
-    "poster": "https://image.tmdb.org/t/p/w500/iP9b3NBxJKtyzLf7CKFWl3MpgKS.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/gxQ2lstfNVrzoawF3Z2S77YpTWR.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2026",
-    "rating": "8.0",
-    "updated": "2026-10-25 11:25:50",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1525176,
-    "title": "No Mercy",
-    "plot": "A partir de su admiración por la pionera cineasta ucraniana Kira Muratova (1934-2018), la directora plantea una pregunta: ¿es realmente el cine hecho por mujeres más duro, más violento? En busca de respuestas, habla con grandes cineastas contemporáneos como Catherine Breillat, Virginie Despentes, Alice Diop, Céline Sciamma, Ana Lily Amirpour y Monika Treut, entre otras. Resulta obvio que la pantalla de cine es un espacio para la proyección de problemas sociales reales y relaciones de poder.",
-    "poster": "https://image.tmdb.org/t/p/w500/1gPUuYRtZKVjEKzGuHjLv7YlIuj.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/7aYdCaTS2U2WaucRbUdbUjr2XK2.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2026",
-    "rating": "--/",
-    "updated": "2026-10-24 10:05:25",
-    "type": "movie"
   },
   {
     "tmdb": 327254,
@@ -1123,407 +1524,6 @@
     "year": "2026",
     "rating": "9.0",
     "updated": "2026-10-23 16:47:38",
-    "type": "series"
-  },
-  {
-    "tmdb": 325709,
-    "title": "La casa que construyeron los dragones",
-    "plot": "Una docuserie de 10 partes que se sumerge en la realización de la primera temporada de 'La casa del dragón'. Con más de 100 entrevistas, ofrece cuatro horas y media de contenido exclusivo detrás de las cámaras, que documenta el viaje de la producción, el elenco y el equipo a lo largo de 10 meses a través de cuatro países",
-    "poster": "https://image.tmdb.org/t/p/w500/tWZSIjUZj1UtSpLiNTE2z39cEFN.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/3U70N3xp5HFXDFVCgEfAjicktf4.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2024",
-    "rating": "7.0",
-    "updated": "2026-10-23 16:47:38",
-    "type": "series"
-  },
-  {
-    "tmdb": 1446706,
-    "title": "Apolo 1. Misión a la Luna",
-    "plot": "Un documental con acceso excepcional que narra una historia de peligro, tragedia y superación contada por quienes estuvieron más cerca de la tripulación, con imágenes inéditas de archivos personales. Tres astronautas pioneros perdieron la vida en un desastre en la plataforma de lanzamiento durante una prueba, marcando para siempre al programa espacial estadounidense.",
-    "poster": "https://image.tmdb.org/t/p/w500/kgSkx1yVyPzxS6uqZeY1ojGXcCP.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/9Lr47WXD0ZcbOPmXcpHykPnl4Yl.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental",
-      "Historia"
-    ],
-    "year": "2025",
-    "rating": "7.5",
-    "updated": "2026-10-22 16:33:14",
-    "type": "movie"
-  },
-  {
-    "tmdb": 339177,
-    "title": "Paga o muere. ETA en la caverna",
-    "plot": "El 21 de marzo de 1983, dos terroristas secuestran a las 9.00 am en el garaje de su empresa en Azkoitia (Gipuzkoa) al empresario Jesús Guibert.",
-    "poster": "https://image.tmdb.org/t/p/w500/qFdAjQxK6AedzuNMycYpcXiH9gY.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/63ruAangbNYhUFhYfggIOcgLymx.jpg",
-    "category": "Documental",
-    "genres": [
-      "Drama",
-      "Documental"
-    ],
-    "year": "2026",
-    "rating": "0",
-    "updated": "2026-10-22 16:33:09",
-    "type": "series"
-  },
-  {
-    "tmdb": 335536,
-    "title": "TYSON",
-    "plot": "Explora la vida trepidante del boxeador Mike Tyson, una de las figuras más temidas y fascinantes de la historia del deporte.",
-    "poster": "https://image.tmdb.org/t/p/w500/mdtpJEWW1j5Ns7bIcbw1UeIdvhp.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/qFNAWAHCXWtS4EMlLxTAetTpZAR.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2026",
-    "rating": "--/",
-    "updated": "2026-10-21 17:27:17",
-    "type": "series"
-  },
-  {
-    "tmdb": 1357351,
-    "title": "Waldo",
-    "plot": "La mañana del 28 de marzo del 77 saltaba la noticia: el prestigioso compositor del Himno de la Alegría, Waldo de los Ríos, aparecía muerto con dos disparos de escopeta en la cara. El documental intenta descifrar todos los secretos detrás de la figura pública del célebre músico argentino afincado en España desde los años 60.",
-    "poster": "https://image.tmdb.org/t/p/w500/vOUDAMaaTHA9AEnCHEbrE1WF7fA.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/hbwp1fFH1GZ78JoQdtWwlGphRJ2.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2024",
-    "rating": "7.0",
-    "updated": "2026-10-21 15:28:21",
-    "type": "movie"
-  },
-  {
-    "tmdb": 731454,
-    "title": "Yo quise hacer Los bingueros 2",
-    "plot": "Charlie Garci es un director novel que trata levantar el proyecto de su vida, la segunda parte de 'Los bingueros', la mítica comedia de Mariano Ozores.",
-    "poster": "https://image.tmdb.org/t/p/w500/unGxPKvk4xkdykKf8BM0dESCFtb.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/263LqS6dHfbvYJ34EN9KCjMxtWb.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental",
-      "Comedia"
-    ],
-    "year": "2016",
-    "rating": "3.7",
-    "updated": "2026-10-21 15:28:21",
-    "type": "movie"
-  },
-  {
-    "tmdb": 719889,
-    "title": "Piel",
-    "plot": "La actriz Beverly Naya viaja a Nigeria, su país de origen, para ver la belleza en todos los tonos de cutis y explorar el impacto del color de la piel en la sociedad.",
-    "poster": "https://image.tmdb.org/t/p/w500/lM29TiR0H0NT3aSErBNPH7pmRtf.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/xF1zpCaNL2GbdaguI4bmg4YVgsZ.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2019",
-    "rating": "8.0",
-    "updated": "2026-10-21 15:28:19",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1437701,
-    "title": "Leaving Neverland 2",
-    "plot": "Una década después de romper su silencio, Wade Robson y James Safechuck siguen luchando en los tribunales por justicia. Esta entrega retoma sus denuncias contra las empresas de Michael Jackson, tras años de rechazos judiciales.",
-    "poster": "https://image.tmdb.org/t/p/w500/klf2szDlHckM9AXVcL8mSJjeYQ6.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/h9aNzKmfbu9Gft2VUyHqnTE1Tqi.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2025",
-    "rating": "3.6",
-    "updated": "2026-10-21 15:28:18",
-    "type": "movie"
-  },
-  {
-    "tmdb": 594082,
-    "title": "Mosul",
-    "plot": "Cuando ISIS tomó su ciudad, un grupo de hombres lucharon contra ellos para recuperarla. Basada en hechos reales, esta es la historia del equipo SWAT de Nínive, que libró una operación de guerrilla contra ISIS en una lucha desesperada por salvar su ciudad natal de Mosul.",
-    "poster": "https://image.tmdb.org/t/p/w500/cOaq0MJNf3cCZsPeXWjw95CI0qv.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/xmBIS48kPpwGMh7tKb85Rt7Wq2O.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2019",
-    "rating": "7.0",
-    "updated": "2026-10-21 15:28:18",
-    "type": "movie"
-  },
-  {
-    "tmdb": 753325,
-    "title": "Los Verdaderos Elegidos para la Gloria",
-    "plot": "La historia de los primeros astronautas de Estados Unidos, conocidos como Mercury 7, contada a través de noticias de archivo e informes de radio, grabaciones de audio de misiones de la NASA recientemente transferidas y nunca antes escuchadas, y material más raro e invisible.",
-    "poster": "https://image.tmdb.org/t/p/w500/yuI9cJc7NqVLKDIh7MQejcpuRl1.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/cMtEhyQsamhxzKRsPblhx4WE9jp.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental",
-      "Historia"
-    ],
-    "year": "2020",
-    "rating": "6.4",
-    "updated": "2026-10-21 15:28:18",
-    "type": "movie"
-  },
-  {
-    "tmdb": 685264,
-    "title": "Pray Away: Reza y dejarás de ser gay",
-    "plot": "Una poderosa exposición sobre los programas de conversión gay, que revela el daño infligido por la vergüenza y la represión a través de testimonios íntimos de miembros actuales y ex líderes del movimiento reza por el alejamiento gay.",
-    "poster": "https://image.tmdb.org/t/p/w500/1wikrtZZZoThwnHulB7klQek4Ai.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/G3vrVlsqsNPSYvyoG2lTRxVGom.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2021",
-    "rating": "6.6",
-    "updated": "2026-10-21 15:28:18",
-    "type": "movie"
-  },
-  {
-    "tmdb": 960477,
-    "title": "Sagrada Familia: el desafío de Gaudí",
-    "plot": "La Sagrada Familia es uno de los monumentos más visitados de España. Esta es la historia, paso a paso, de la construcción de la catedral en Barcelona y de su creador, el genial Antonio Gaudí.",
-    "poster": "https://image.tmdb.org/t/p/w500/uCeijukUXUYpVNEuRKQ2FBu2fD3.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/yQKK2uUkbzGDefgctRKsoi4B9oC.jpg",
-    "category": "Documental",
-    "genres": [
-      "Película de TV",
-      "Documental"
-    ],
-    "year": "2022",
-    "rating": "6.8",
-    "updated": "2026-10-21 15:28:18",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1224953,
-    "title": "El viaje de un héroe: Así se hizo Percy Jackson y los dioses del Olimpo",
-    "plot": "No es fácil ser semidiós..",
-    "poster": "https://image.tmdb.org/t/p/w500/4zvvm0RA2bKGNTORGfLvuj7fn7G.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/1U1xK1qYUqiTEJfuizZJYWPFzfA.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2024",
-    "rating": "6.3",
-    "updated": "2026-10-21 15:28:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1583759,
-    "title": "Homo Plasticus",
-    "plot": "Los micro y nanoplásticos están en todas partes, y lo sorprendente es que los científicos han encontrado estas pequeñas partículas en nuestros órganos vitales.",
-    "poster": "https://image.tmdb.org/t/p/w500/hlI8OSij1wKPV1hcYBnljjq2Kpa.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/cMKWnPLlyetRNSBegbCDzsZY3dv.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2025",
-    "rating": "9.0",
-    "updated": "2026-10-21 15:28:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1419669,
-    "title": "El universo de David Lynch",
-    "plot": "David Lynch ha sido considerado un director de culto desde sus primeras películas y revolucionó el mundo de las series de televisión con 'Twin Peaks'. ¿Cómo logró convertirse en uno de los cineastas más influyentes de su generación al margen de Hollywood? Siguiendo su vida y obra, este documental explora el significado oculto de su filmografía.",
-    "poster": "https://image.tmdb.org/t/p/w500/rbUZcIMqHO9xmVFuMXAgeELHrGR.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/g08zLiRd6bBPgKuCKsqX5FCAOtq.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2024",
-    "rating": "6.0",
-    "updated": "2026-10-21 15:28:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 759461,
-    "title": "Entre dos tierras",
-    "plot": "Entre Dos Tierras es un documental que trata sobre los retos emocionales de vivir en el extranjero, lo que los expertos denominan Duelo Migratorio.\r A través de varios testimonios de jóvenes españoles hacemos un recorrido por la aventura migratoria de los millennials, aquellos nacidos a partir de los 80, que por diferentes motivos tuvieron que abandonar España y empezar una nueva vida en Reino Unido.",
-    "poster": "https://image.tmdb.org/t/p/w500/3QWcdO98DrbmikzLou3Dp0LYWzl.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/viEqMmwbjFs1FKafXY6ItiRhnWE.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2019",
-    "rating": "--/",
-    "updated": "2026-10-21 15:28:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1425862,
-    "title": "Informe+Raül Torras: Man of Man",
-    "plot": "Raül Torras trabajaba como Mosso D’Esquadra en Vic (Barcelona), pero vivía por y para cumplir su sueño: subirse a una moto en la carrera más antigua, rápida y peligrosa del mundo, el TT de la Isla de Man. Allí perdió la vida hace más de un año y medio, pero dejó una huella imborrable.",
-    "poster": "https://image.tmdb.org/t/p/w500/8NJc9IzxfQqYX324xwxUxtnfvQb.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/8NJc9IzxfQqYX324xwxUxtnfvQb.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2025",
-    "rating": "0",
-    "updated": "2026-10-21 15:28:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 757388,
-    "title": "Audrey: más allá del icono",
-    "plot": "Una mirada íntima y sin precedentes a la vida, la obra y el legado imperecedero de la actriz británica Audrey Hepburn (1929-1993).",
-    "poster": "https://image.tmdb.org/t/p/w500/ikAgImz1rkedYM2mW0TeGZP1xdi.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/wwqqve2nxCehew4CM9KavQxCd4q.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental",
-      "Película de TV",
-      "Historia"
-    ],
-    "year": "2020",
-    "rating": "7.2",
-    "updated": "2026-10-21 15:28:16",
-    "type": "movie"
-  },
-  {
-    "tmdb": 874511,
-    "title": "Domingo Domingo",
-    "plot": "Domingo Domingo, un ingenioso cultivador de naranjas valenciano, intenta plantar cara a las multinacionales que oprimen a los humildes trabajadores de la tierra.",
-    "poster": "https://image.tmdb.org/t/p/w500/8xkTYgSXEdVw7Tj3HNSMOEbgeUE.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/hZG53e1esFlW7CqFdMys6lfOOew.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2023",
-    "rating": "6.0",
-    "updated": "2026-10-21 15:28:16",
-    "type": "movie"
-  },
-  {
-    "tmdb": 453757,
-    "title": "Dame veneno",
-    "plot": "Es una historia de encuentros: del rock con el flamenco, de Camarón con Veneno y Pata Negra, y de unos personajes que, incomprendidos en su tiempo, tomaron conciencia de que estaban cambiando la música popular del último cuarto de siglo.",
-    "poster": "https://image.tmdb.org/t/p/w500/jNT1qOCp4HaMjLAqcGBERw5QINf.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/jNT1qOCp4HaMjLAqcGBERw5QINf.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2007",
-    "rating": "6.0",
-    "updated": "2026-10-21 15:28:16",
-    "type": "movie"
-  },
-  {
-    "tmdb": 329274,
-    "title": "MOURINHO",
-    "plot": "Este documental narra con testimonios de primera mano el ascenso meteórico de José Mourinho hasta convertirse en uno de los mejores entrenadores de fútbol del mundo.",
-    "poster": "https://image.tmdb.org/t/p/w500/uUgrxU3Gjl7HeaAlYa4glHWFbO5.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/tUd9QHKQJG2vZUfyPtelZqgBIq1.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2026",
-    "rating": "--/",
-    "updated": "2026-10-21 15:28:09",
-    "type": "series"
-  },
-  {
-    "tmdb": 438523,
-    "title": "Big Stars Third - Thank You Friends And More",
-    "plot": "Una celebración del legado musical del secreto más conocido de Memphis, Big Star, interpretada por un colectivo que incluye miembros de Big Star, the dB’s, Let’s Active, the Posies, R.E.",
-    "poster": "https://image.tmdb.org/t/p/w500/et8BXiirWgbIbdCg5fYtj08Lkq1.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/Ahnymyi3NgzFxR1A2KqR68F9yJp.jpg",
-    "category": "Documental",
-    "genres": [
-      "Música",
-      "Documental"
-    ],
-    "year": "2017",
-    "rating": "5.0",
-    "updated": "2026-10-20 17:26:49",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1587359,
-    "title": "Telegram: el gran disruptor",
-    "plot": "En agosto de 2024, el fundador de Telegram, Pavel Durov, fue detenido en un aeropuerto de París, acaparando titulares en todo el mundo. Su caso reabrió un gran debate: ¿hasta qué punto responde una plataforma de lo que comparten sus usuarios? ¿Es Durov un héroe defensor de la libertad de expresión o un refugio para extremistas y propaganda?",
-    "poster": "https://image.tmdb.org/t/p/w500/kHzFIRaIMnivUjYdNGxFUMlYVEK.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/2k2U1IDvMjBdvdNQooRINuhKaJ4.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2025",
-    "rating": "8.0",
-    "updated": "2026-10-20 17:26:47",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1251636,
-    "title": "Escuadrón maldito",
-    "plot": "Conoce a los aviadores de carne y hueso que inspiraron Los amos del aire mientras comparten los angustiosos y transformadores acontecimientos que vivió el Grupo de bombarderos número 100.",
-    "poster": "https://image.tmdb.org/t/p/w500/eTTmTnGxIcdjtAzj1uzPyu1GY0R.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/4m8yq8vEVGVcmOxO39j1Yz8ry1s.jpg",
-    "category": "Documental",
-    "genres": [
-      "Bélica",
-      "Historia",
-      "Documental"
-    ],
-    "year": "2024",
-    "rating": "7.6",
-    "updated": "2026-10-20 17:26:47",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1507151,
-    "title": "SFDK: Concierto 30 aniversario",
-    "plot": "Gira 30 aniversario es la gira de SFDK, que realizará durante 2024 debido a la celebración del 30 aniversario. En ella se presentarán las canciones del último disco Inkebrantable y los mayores éxitos de la banda sevillana",
-    "poster": "https://image.tmdb.org/t/p/w500/wa6ucGeGrcRZlkHx4JtP6pqdni.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/wa6ucGeGrcRZlkHx4JtP6pqdni.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2025",
-    "rating": "0",
-    "updated": "2026-10-20 17:26:47",
-    "type": "movie"
-  },
-  {
-    "tmdb": 121718,
-    "title": "John Wayne Gacy: Devil in Disguise",
-    "plot": "La escalofriante historia de uno de los asesinos en serie más famosos del mundo contada a través de las palabras del propio Gacy, de aquellos que fueron cambiados para siempre por sus atroces actos y de aquellos que creen que toda la verdad permanece oculta hasta el día de hoy.",
-    "poster": "https://image.tmdb.org/t/p/w500/3LZHmVND6WyY0bhoLlyWPRl5Pa1.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/tvt0tNVUdQLZoabP5B7n4VRGrWf.jpg",
-    "category": "Documental",
-    "genres": [
-      "Crimen",
-      "Documental"
-    ],
-    "year": "2021",
-    "rating": "7.0",
-    "updated": "2026-10-18 10:16:10",
     "type": "series"
   }
 ]
