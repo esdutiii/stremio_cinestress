@@ -1,5 +1,110 @@
 [
   {
+    "tmdb": 184322,
+    "title": "Cheech & Chong's Animated Movie!",
+    "plot": "'Cheech and Chong's Smokin' Animated Movie' se basa en los intercambios de los comediantes Cheech Marín y Tommy Chong, descubiertos a principios de los 70 por el empresario musical Lou Adler, dueño de la biblioteca clásica del dúo. (FILMAFFINITY)",
+    "poster": "https://image.tmdb.org/t/p/w500/8mKqjklFjLZXsjA4bhMCdOrxa8d.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/gf35Z14VTGfwI9mmgSMeNEoq99O.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Comedia",
+      "Animación"
+    ],
+    "year": "2013",
+    "rating": "5.2",
+    "updated": "2026-11-05 18:53:25",
+    "type": "movie"
+  },
+  {
+    "tmdb": 9463,
+    "title": "Vampire Hunter D",
+    "plot": "En un mundo de oscuridad y muerte, sólo un cazador se atreve a poner fin al control que los vampiros ejercen sobre los humanos. Una bella muchacha, Doris, ha sido escogida por el conde Magnus Lee para ser su entretenimiento temporal.",
+    "poster": "https://image.tmdb.org/t/p/w500/xx7EBASpMOuQIGoGQqT4C5O0TUl.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/1zs8iKZMKrtIh2MulIwwU6Gs9EK.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Fantasía",
+      "Terror"
+    ],
+    "year": "1985",
+    "rating": "6.6",
+    "updated": "2026-11-05 18:53:21",
+    "type": "movie"
+  },
+  {
+    "tmdb": 160,
+    "title": "Las Tortugas Ninja",
+    "plot": "Son grandes, son verdes, son auténticas máquinas de combate y les encanta la pizza..",
+    "poster": "https://image.tmdb.org/t/p/w500/xYMOCsMw8OkaNndVskkSO9NXmcY.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/6u51epAshvovaJSG5AWsCoooPPQ.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Peques",
+      "Acción"
+    ],
+    "year": "1987",
+    "rating": "7.6",
+    "updated": "2026-11-05 18:53:21",
+    "type": "series"
+  },
+  {
+    "tmdb": 1465063,
+    "title": "La isla olvidada",
+    "plot": "Dos amigas se quedan varadas en el místico mundo de Nakali, donde su único escape podría costarles su vida compartida de recuerdos.",
+    "poster": "https://image.tmdb.org/t/p/w500/s6zlUeVNSZcIFt0nBLGdrDbBMMH.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/cNICUho5uiAGkfCAQq1ihyaMla4.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Aventura",
+      "Fantasía",
+      "Comedia"
+    ],
+    "year": "2026",
+    "rating": "8.0",
+    "updated": "2026-11-05 18:53:08",
+    "type": "movie"
+  },
+  {
+    "tmdb": 10199,
+    "title": "El valiente Despereaux",
+    "plot": "Es la historia de tres heroes que no se parecen: un ratón que no encaja, que prefiere leer libros que comérselos y que está terriblemente enamorado de una princesa, una infeliz rata quien planea dejar la oscuridad del calabozo, y una sirvienta con orejas de coliflor, cuyos destinos están entrelazados con el de la princesa del castillo.",
+    "poster": "https://image.tmdb.org/t/p/w500/uvzCRdX3zFf8ouwzIBmblrSK3PC.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/sKEp4GBfG13YCMDtf2Q4JgTF7az.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Aventura",
+      "Animación",
+      "Familia"
+    ],
+    "year": "2008",
+    "rating": "6.1",
+    "updated": "2026-11-05 18:53:07",
+    "type": "movie"
+  },
+  {
+    "tmdb": 32118,
+    "title": "Generator Rex",
+    "plot": "Serie de TV (2010-2013). Generator Rex (en Latinoamerica Generador Rex) es una serie de animación estadounidense creada por 'Man of Action' (grupo formado por Duncan Rouleau, Joe Casey, Joe Kelly y Steven T.",
+    "poster": "https://image.tmdb.org/t/p/w500/3F93j1Yuu9wtPO06BlPSVbLdxaP.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/jXiKtz7PPWOI4zKl5CdtrKyLUh8.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Peques",
+      "Ciencia ficción",
+      "Acción"
+    ],
+    "year": "2010",
+    "rating": "8.5",
+    "updated": "2026-11-05 18:53:05",
+    "type": "series"
+  },
+  {
     "tmdb": 314271,
     "title": "Bass X Machina",
     "plot": "En un Oeste ‘steampunk’ invadido por forajidos, máquinas y fuerzas sobrenaturales, un padre se ve obligado a ser juez, jurado y verdugo para proteger a su familia.",
@@ -13,7 +118,7 @@
     ],
     "year": "2026",
     "rating": "7.0",
-    "updated": "2026-11-03 17:57:09",
+    "updated": "2026-11-05 18:53:04",
     "type": "series"
   },
   {
@@ -47,25 +152,6 @@
     ],
     "year": "2024",
     "rating": "7.3",
-    "updated": "2026-11-03 17:57:06",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1465063,
-    "title": "La isla olvidada",
-    "plot": "Dos amigas se quedan varadas en el místico mundo de Nakali, donde su único escape podría costarles su vida compartida de recuerdos.",
-    "poster": "https://image.tmdb.org/t/p/w500/s6zlUeVNSZcIFt0nBLGdrDbBMMH.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/cNICUho5uiAGkfCAQq1ihyaMla4.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Familia",
-      "Aventura",
-      "Fantasía",
-      "Comedia"
-    ],
-    "year": "2026",
-    "rating": "8.0",
     "updated": "2026-11-03 17:57:06",
     "type": "movie"
   },
@@ -125,21 +211,37 @@
     "type": "movie"
   },
   {
-    "tmdb": 55301,
-    "title": "Alvin y las ardillas 3",
-    "plot": "Tercera entrega de la saga Alvin y las ardillas. Las ardillas se embarcan en un crucero de lujo y acaban en una isla desierta, pero pronto averiguarán que no está tan desierta como parece.",
-    "poster": "https://image.tmdb.org/t/p/w500/ipy52l2X0sj5cLuuA6DggMdx8yW.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/iHDgL6vulhP9j8ygG47gnOEyybf.jpg",
+    "tmdb": 6477,
+    "title": "Alvin y las ardillas",
+    "plot": "La vida de Dave Seville, un compositor sin éxito, es monótona y frustrante, hasta que encuentra con tres ardillas (Alvin, Simon y Theodore) que vienen del bosque. Dave las expulsa de su casa al no encontrar natural que las ardillas hablen, pero cambia de opinión cuando las oye cantar y los invita a cantar sus letras.",
+    "poster": "https://image.tmdb.org/t/p/w500/xpInKihOnJZ9QePD5letvwDV9W8.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/lKkkogTlIQT8o83GFQZZ3CA9MzB.jpg",
     "category": "Dibujos",
     "genres": [
       "Comedia",
-      "Fantasía",
       "Familia",
-      "Música",
+      "Fantasía",
       "Animación"
     ],
-    "year": "2011",
-    "rating": "5.7",
+    "year": "2007",
+    "rating": "5.8",
+    "updated": "2026-11-03 17:56:57",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1187326,
+    "title": "Tadeo Jones y La Lámpara Maravillosa",
+    "plot": "Tadeo y Sara son ahora padres de Olimpia (Oli), una adorable e intrépida niña de dos años. Y Momia no lleva nada bien haber dejado de ser el centro de atención.",
+    "poster": "https://image.tmdb.org/t/p/w500/71G1b8bqa7gzP9yU7q2fgNf2t0D.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/zbpimMxf6Ms96v3Zypuv8WltMSO.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Familia"
+    ],
+    "year": "2026",
+    "rating": "8.1",
     "updated": "2026-11-03 17:56:57",
     "type": "movie"
   },
@@ -180,41 +282,6 @@
     "type": "movie"
   },
   {
-    "tmdb": 1187326,
-    "title": "Tadeo Jones y La Lámpara Maravillosa",
-    "plot": "Tadeo y Sara son ahora padres de Olimpia (Oli), una adorable e intrépida niña de dos años. Y Momia no lleva nada bien haber dejado de ser el centro de atención.",
-    "poster": "https://image.tmdb.org/t/p/w500/71G1b8bqa7gzP9yU7q2fgNf2t0D.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/zbpimMxf6Ms96v3Zypuv8WltMSO.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Familia"
-    ],
-    "year": "2026",
-    "rating": "8.1",
-    "updated": "2026-11-03 17:56:57",
-    "type": "movie"
-  },
-  {
-    "tmdb": 6477,
-    "title": "Alvin y las ardillas",
-    "plot": "La vida de Dave Seville, un compositor sin éxito, es monótona y frustrante, hasta que encuentra con tres ardillas (Alvin, Simon y Theodore) que vienen del bosque. Dave las expulsa de su casa al no encontrar natural que las ardillas hablen, pero cambia de opinión cuando las oye cantar y los invita a cantar sus letras.",
-    "poster": "https://image.tmdb.org/t/p/w500/xpInKihOnJZ9QePD5letvwDV9W8.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/lKkkogTlIQT8o83GFQZZ3CA9MzB.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Comedia",
-      "Familia",
-      "Fantasía",
-      "Animación"
-    ],
-    "year": "2007",
-    "rating": "5.8",
-    "updated": "2026-11-03 17:56:57",
-    "type": "movie"
-  },
-  {
     "tmdb": 23398,
     "title": "Alvin y las ardillas 2",
     "plot": "Las ardillas más famosas y divertidas del cine regresan a la gran pantalla para protagonizar una nueva aventura. En ella, Alvin y sus compañeros deben enfrentarse a la presión de la escuela, a los problemas de la celebridad y a un grupo de chicas ardilla que les está haciendo la competencia",
@@ -230,6 +297,25 @@
     ],
     "year": "2009",
     "rating": "5.6",
+    "updated": "2026-11-03 17:56:57",
+    "type": "movie"
+  },
+  {
+    "tmdb": 55301,
+    "title": "Alvin y las ardillas 3",
+    "plot": "Tercera entrega de la saga Alvin y las ardillas. Las ardillas se embarcan en un crucero de lujo y acaban en una isla desierta, pero pronto averiguarán que no está tan desierta como parece.",
+    "poster": "https://image.tmdb.org/t/p/w500/ipy52l2X0sj5cLuuA6DggMdx8yW.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/iHDgL6vulhP9j8ygG47gnOEyybf.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Comedia",
+      "Fantasía",
+      "Familia",
+      "Música",
+      "Animación"
+    ],
+    "year": "2011",
+    "rating": "5.7",
     "updated": "2026-11-03 17:56:57",
     "type": "movie"
   },
@@ -268,23 +354,6 @@
     "type": "movie"
   },
   {
-    "tmdb": 29826,
-    "title": "La leyenda de la Nahuala",
-    "plot": "Leo San Juan, un niño inseguro de nueve años de edad, vive eternamente asustado por las historias de terror que Nando le cuenta a su hermano mayor. Dentro de estas historias es 'La leyenda de Nahuala', según la cual, una vieja casona abandonada es poseída por el alcohol de una bruja malvada conocida como el Nahuala.",
-    "poster": "https://image.tmdb.org/t/p/w500/nQ94eTRXQogJTDwlbq0R8VXSNMZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/umAxZQoJ0I6YlwYB5NqLqD7NjdX.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Fantasía",
-      "Familia"
-    ],
-    "year": "2007",
-    "rating": "8.2",
-    "updated": "2026-11-03 17:53:40",
-    "type": "movie"
-  },
-  {
     "tmdb": 494656,
     "title": "La Leyenda del Charro Negro",
     "plot": "Conoce la historia del Charro Negro, el hombre que pasa las noches a caballo buscando a sus víctimas.  Después de liberar al Chupacabras, Leo San Juan, decide que es el momento de regresar junto con su hermano Nando a casa de su abuela.",
@@ -300,6 +369,23 @@
     ],
     "year": "2018",
     "rating": "8.1",
+    "updated": "2026-11-03 17:53:40",
+    "type": "movie"
+  },
+  {
+    "tmdb": 29826,
+    "title": "La leyenda de la Nahuala",
+    "plot": "Leo San Juan, un niño inseguro de nueve años de edad, vive eternamente asustado por las historias de terror que Nando le cuenta a su hermano mayor. Dentro de estas historias es 'La leyenda de Nahuala', según la cual, una vieja casona abandonada es poseída por el alcohol de una bruja malvada conocida como el Nahuala.",
+    "poster": "https://image.tmdb.org/t/p/w500/nQ94eTRXQogJTDwlbq0R8VXSNMZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/umAxZQoJ0I6YlwYB5NqLqD7NjdX.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Fantasía",
+      "Familia"
+    ],
+    "year": "2007",
+    "rating": "8.2",
     "updated": "2026-11-03 17:53:40",
     "type": "movie"
   },
@@ -357,24 +443,6 @@
     "type": "movie"
   },
   {
-    "tmdb": 721656,
-    "title": "¡Feliz Halloween, Scooby Doo!",
-    "plot": "Con toda clase de monstruos falsos y montones de caramelos por doquier, Halloween es un paraíso para los amantes de la comida. Este año, sin embargo, su fiesta por excelencia se transforma en una pesadilla a causa de un huerto de calabazas que ha sido infectado por un extraño flujo tóxico, generando un ejército imparable de 'jack-o-lanterns' que arrasan todo lo que encuentran a su paso.",
-    "poster": "https://image.tmdb.org/t/p/w500/vDKCG4Qt8Tm0ot5zOVSVwZRR3Yc.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/5gTQmnGYKxDfmUWJ9GUWqrszRxN.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Familia",
-      "Animación",
-      "Misterio",
-      "Comedia"
-    ],
-    "year": "2020",
-    "rating": "7.8",
-    "updated": "2026-11-03 17:53:36",
-    "type": "movie"
-  },
-  {
     "tmdb": 388045,
     "title": "La Leyenda del Chupacabras",
     "plot": "Después de su aventura con las Momias de Guanajuato y en plena guerra de independencia, Leo San Juan, es confundido con un rebelde insurgente por los soldados del ejército realista en su camino de regreso a Puebla, por lo que es hecho prisionero. Al estar encerrado en un viejo convento abandonado junto con otros rebeldes aparece un espantoso monstruo alado: el Chupacabras, quién ataca a presos y guardias por igual.",
@@ -390,6 +458,24 @@
     ],
     "year": "2016",
     "rating": "7.2",
+    "updated": "2026-11-03 17:53:36",
+    "type": "movie"
+  },
+  {
+    "tmdb": 721656,
+    "title": "¡Feliz Halloween, Scooby Doo!",
+    "plot": "Con toda clase de monstruos falsos y montones de caramelos por doquier, Halloween es un paraíso para los amantes de la comida. Este año, sin embargo, su fiesta por excelencia se transforma en una pesadilla a causa de un huerto de calabazas que ha sido infectado por un extraño flujo tóxico, generando un ejército imparable de 'jack-o-lanterns' que arrasan todo lo que encuentran a su paso.",
+    "poster": "https://image.tmdb.org/t/p/w500/vDKCG4Qt8Tm0ot5zOVSVwZRR3Yc.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/5gTQmnGYKxDfmUWJ9GUWqrszRxN.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Familia",
+      "Animación",
+      "Misterio",
+      "Comedia"
+    ],
+    "year": "2020",
+    "rating": "7.8",
     "updated": "2026-11-03 17:53:36",
     "type": "movie"
   },
@@ -428,24 +514,6 @@
     "type": "movie"
   },
   {
-    "tmdb": 32118,
-    "title": "Generator Rex",
-    "plot": "Serie de TV (2010-2013). Generator Rex (en Latinoamerica Generador Rex) es una serie de animación estadounidense creada por 'Man of Action' (grupo formado por Duncan Rouleau, Joe Casey, Joe Kelly y Steven T.",
-    "poster": "https://image.tmdb.org/t/p/w500/3F93j1Yuu9wtPO06BlPSVbLdxaP.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/jXiKtz7PPWOI4zKl5CdtrKyLUh8.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Peques",
-      "Ciencia ficción",
-      "Acción"
-    ],
-    "year": "2010",
-    "rating": "8.5",
-    "updated": "2026-11-03 17:52:59",
-    "type": "series"
-  },
-  {
     "tmdb": 279921,
     "title": "Toonimals!",
     "plot": "TOONIMALS nos habla de la vida de los animales, tratada bajo un prisma totalmente humorístico. Durante cada capítulo se explica de una manera muy rigurosa, los rasgos y anécdotas más remarcables del animal escogido.",
@@ -458,6 +526,23 @@
     "year": "2000",
     "rating": "0",
     "updated": "2026-11-03 17:52:59",
+    "type": "series"
+  },
+  {
+    "tmdb": 1789,
+    "title": "Jones, el robot",
+    "plot": "Robot Jones es un autómata de baja estatura que vive en una pequeña ciudad en Delaware a principios de 1980. Robot intenta aprender las costumbres humanas en la escuela secundaria, donde se hace tres nuevos amigos: Socks, Mitch y Cubey.",
+    "poster": "https://image.tmdb.org/t/p/w500/pLl9mC1Kkb0VLAmsJqJletKexv.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/3Iu6f6OcKpwsiunwBp0JVpNywa5.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Comedia",
+      "Animación",
+      "Peques"
+    ],
+    "year": "2002",
+    "rating": "7.5",
+    "updated": "2026-11-03 17:52:58",
     "type": "series"
   },
   {
@@ -492,23 +577,6 @@
     ],
     "year": "1961",
     "rating": "0",
-    "updated": "2026-11-03 17:52:58",
-    "type": "series"
-  },
-  {
-    "tmdb": 1789,
-    "title": "Jones, el robot",
-    "plot": "Robot Jones es un autómata de baja estatura que vive en una pequeña ciudad en Delaware a principios de 1980. Robot intenta aprender las costumbres humanas en la escuela secundaria, donde se hace tres nuevos amigos: Socks, Mitch y Cubey.",
-    "poster": "https://image.tmdb.org/t/p/w500/pLl9mC1Kkb0VLAmsJqJletKexv.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/3Iu6f6OcKpwsiunwBp0JVpNywa5.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Comedia",
-      "Animación",
-      "Peques"
-    ],
-    "year": "2002",
-    "rating": "7.5",
     "updated": "2026-11-03 17:52:58",
     "type": "series"
   },
@@ -564,40 +632,6 @@
     "type": "series"
   },
   {
-    "tmdb": 43938,
-    "title": "Sonrisas y lágrimas",
-    "plot": "Torappu ikka monogatari (トラップ一家物語 lit., «Historia de la familia Trapp»), conocida como La novicia rebelde en Hispanoamérica o Sonrisas y lágrimas en España, es un anime basado en la novela Vom Kloster zum Welterfolg (Desde el convento al éxito mundial) de Maria Augusta Trapp.",
-    "poster": "https://image.tmdb.org/t/p/w500/7BARZK6w7A4HZAUzdvbO6XFrkT.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/t4UKL648jkEtdGpyQAkeeSNPiqb.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Comedia",
-      "Animación",
-      "Familia",
-      "Drama"
-    ],
-    "year": "1991",
-    "rating": "5.6",
-    "updated": "2026-11-03 17:52:55",
-    "type": "series"
-  },
-  {
-    "tmdb": 2568,
-    "title": "The Oblongs",
-    "plot": "Los oblongos no son tanto disfuncionales como ligeramente no funcionales. Vivir al lado de un pantano contaminado los ha dejado con una extremidad faltante ocasional o un crecimiento misterioso, pero a través de todo, esta familia muy unida se une, a veces literalmente.",
-    "poster": "https://image.tmdb.org/t/p/w500/zHgUbiQnYhU7F4GSPv2yBU8GrRo.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/eEWRUbqNgaHhcJLfqr473D15clB.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Comedia",
-      "Animación"
-    ],
-    "year": "2001",
-    "rating": "7.3",
-    "updated": "2026-11-03 17:52:55",
-    "type": "series"
-  },
-  {
     "tmdb": 235913,
     "title": "Takagi-san: Experta en bromas pesadas",
     "plot": "A Takagi le encanta gastarle bromas inocentes a Nishikata, su compañero de clase. Pero por mucho que lo intente, él es incapaz de devolvérselas.",
@@ -630,21 +664,53 @@
     "type": "series"
   },
   {
-    "tmdb": 926,
-    "title": "¡Scooby-Doo, dónde estás!",
-    "plot": "Clásica serie de televisión creada en 1969 y que ha continuado emitiéndose y realizándose en diferentes versiones hasta la actualidad. La original, 'Scooby-Doo, ¿dónde estás tú?' fue creada para Hanna-Barbera Productions por los guionistas Joe Ruby y Ken Spears, el ejecutivo Fred Silvermann y el diseñador de personajes Iwao Takamoto.",
-    "poster": "https://image.tmdb.org/t/p/w500/lTzUSCtXR77CmGmEHcaxpxu2b4h.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/m8xpVIsZlCVndlDxLrM8AUIg5GG.jpg",
+    "tmdb": 2568,
+    "title": "The Oblongs",
+    "plot": "Los oblongos no son tanto disfuncionales como ligeramente no funcionales. Vivir al lado de un pantano contaminado los ha dejado con una extremidad faltante ocasional o un crecimiento misterioso, pero a través de todo, esta familia muy unida se une, a veces literalmente.",
+    "poster": "https://image.tmdb.org/t/p/w500/zHgUbiQnYhU7F4GSPv2yBU8GrRo.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/eEWRUbqNgaHhcJLfqr473D15clB.jpg",
     "category": "Dibujos",
     "genres": [
       "Comedia",
-      "Familia",
-      "Misterio",
-      "Peques",
       "Animación"
     ],
-    "year": "1969",
-    "rating": "7.8",
+    "year": "2001",
+    "rating": "7.3",
+    "updated": "2026-11-03 17:52:55",
+    "type": "series"
+  },
+  {
+    "tmdb": 43938,
+    "title": "Sonrisas y lágrimas",
+    "plot": "Torappu ikka monogatari (トラップ一家物語 lit., «Historia de la familia Trapp»), conocida como La novicia rebelde en Hispanoamérica o Sonrisas y lágrimas en España, es un anime basado en la novela Vom Kloster zum Welterfolg (Desde el convento al éxito mundial) de Maria Augusta Trapp.",
+    "poster": "https://image.tmdb.org/t/p/w500/7BARZK6w7A4HZAUzdvbO6XFrkT.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/t4UKL648jkEtdGpyQAkeeSNPiqb.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Comedia",
+      "Animación",
+      "Familia",
+      "Drama"
+    ],
+    "year": "1991",
+    "rating": "5.6",
+    "updated": "2026-11-03 17:52:55",
+    "type": "series"
+  },
+  {
+    "tmdb": 61520,
+    "title": "Sanjay y Craig",
+    "plot": "Recuerda que puedes ver esta serie en http://www.wopelis.",
+    "poster": "https://image.tmdb.org/t/p/w500/uFBWQcMe79V5xKWML8HX6dYRwG8.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/d37TQ68rmmBm195mF2WOGYfEDYz.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Peques",
+      "Animación",
+      "Comedia"
+    ],
+    "year": "2013",
+    "rating": "5.2",
     "updated": "2026-11-03 17:52:54",
     "type": "series"
   },
@@ -666,23 +732,6 @@
     "type": "series"
   },
   {
-    "tmdb": 61520,
-    "title": "Sanjay y Craig",
-    "plot": "Recuerda que puedes ver esta serie en http://www.wopelis.",
-    "poster": "https://image.tmdb.org/t/p/w500/uFBWQcMe79V5xKWML8HX6dYRwG8.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/d37TQ68rmmBm195mF2WOGYfEDYz.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Peques",
-      "Animación",
-      "Comedia"
-    ],
-    "year": "2013",
-    "rating": "5.2",
-    "updated": "2026-11-03 17:52:54",
-    "type": "series"
-  },
-  {
     "tmdb": 88367,
     "title": "Scooby Doo y compañía",
     "plot": "El equipo regresa tan valiente, aventurero y obsesionado con casos como antes. Fred, Daphne, Velma, Shaggy y Scooby-Doo se unen a celebridades para resolver misterios.",
@@ -697,6 +746,25 @@
     ],
     "year": "2019",
     "rating": "8.0",
+    "updated": "2026-11-03 17:52:54",
+    "type": "series"
+  },
+  {
+    "tmdb": 926,
+    "title": "¡Scooby-Doo, dónde estás!",
+    "plot": "Clásica serie de televisión creada en 1969 y que ha continuado emitiéndose y realizándose en diferentes versiones hasta la actualidad. La original, 'Scooby-Doo, ¿dónde estás tú?' fue creada para Hanna-Barbera Productions por los guionistas Joe Ruby y Ken Spears, el ejecutivo Fred Silvermann y el diseñador de personajes Iwao Takamoto.",
+    "poster": "https://image.tmdb.org/t/p/w500/lTzUSCtXR77CmGmEHcaxpxu2b4h.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/m8xpVIsZlCVndlDxLrM8AUIg5GG.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Comedia",
+      "Familia",
+      "Misterio",
+      "Peques",
+      "Animación"
+    ],
+    "year": "1969",
+    "rating": "7.8",
     "updated": "2026-11-03 17:52:54",
     "type": "series"
   },
@@ -855,23 +923,6 @@
     "type": "series"
   },
   {
-    "tmdb": 73488,
-    "title": "Los cuentos de la calle broca",
-    "plot": "Los cuentos de la calle Broca está inspirada la antología de cuentos homónima escrita por Pierre Gripari en 1967.",
-    "poster": "https://image.tmdb.org/t/p/w500/5VTg3kAcDcbOgxbm7D9mY2KFGJG.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/jAgJZ3D1QVk06oeevKpLggmW1Fc.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Comedia",
-      "Peques",
-      "Animación"
-    ],
-    "year": "1996",
-    "rating": "8.5",
-    "updated": "2026-11-03 17:52:41",
-    "type": "series"
-  },
-  {
     "tmdb": 65016,
     "title": "Los descendientes: Wicked World",
     "plot": "La historia de los chicos malos continúa con nuevos cortos de animación, ¡'Los Descendientes Wicked World'! Acompañad a Mal, Evie, Jay y Carlos mientras descubren lo que les depara el futuro en la Academia Áuradon. Conoceréis a nuevos personajes de la isla de los Perdidos y Auradon, disfrutaréis con más divertidas y malvadas aventuras y podréis ver los Descendientes de una manera totalmente nueva.",
@@ -904,6 +955,23 @@
     ],
     "year": "2011",
     "rating": "7.9",
+    "updated": "2026-11-03 17:52:41",
+    "type": "series"
+  },
+  {
+    "tmdb": 73488,
+    "title": "Los cuentos de la calle broca",
+    "plot": "Los cuentos de la calle Broca está inspirada la antología de cuentos homónima escrita por Pierre Gripari en 1967.",
+    "poster": "https://image.tmdb.org/t/p/w500/5VTg3kAcDcbOgxbm7D9mY2KFGJG.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/jAgJZ3D1QVk06oeevKpLggmW1Fc.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Comedia",
+      "Peques",
+      "Animación"
+    ],
+    "year": "1996",
+    "rating": "8.5",
     "updated": "2026-11-03 17:52:41",
     "type": "series"
   },
@@ -1121,6 +1189,22 @@
     "type": "series"
   },
   {
+    "tmdb": 128037,
+    "title": "Hullabalooba",
+    "plot": "Tres piratas con patas de palo, dos gaviotas y un loro surcan los siete mares a bordo de un galeón. Se encuentran buscando un tesoro inmesurable con la ayuda de un mapa de segunda mano, así que ya podéis imaginar cómo será su búsqueda: llena de accidentes disparatados, atropellos para partirse de risa y mucha confusión a bordo.",
+    "poster": "https://image.tmdb.org/t/p/w500/as6EX2vOpCdIFu9Gr0qFmR9hwo6.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/aNwoLEYIqAk3kAaCWgV2tSQjsdq.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Peques",
+      "Animación"
+    ],
+    "year": "2015",
+    "rating": "2.0",
+    "updated": "2026-11-03 17:52:28",
+    "type": "series"
+  },
+  {
     "tmdb": 299085,
     "title": "Hover Champs (2011)",
     "plot": "Un chico llamado Matthew de 13 años conoce a una chica llamada Zoe, en el Parque RC con grandes habilidades en el manejo de helicópteros teledirigidos después de haber vuelto a su ciudad natal durante su infancia por el trabajo de su madre.",
@@ -1150,38 +1234,6 @@
     "year": "2001",
     "rating": "7.4",
     "updated": "2026-11-03 17:52:28",
-    "type": "series"
-  },
-  {
-    "tmdb": 128037,
-    "title": "Hullabalooba",
-    "plot": "Tres piratas con patas de palo, dos gaviotas y un loro surcan los siete mares a bordo de un galeón. Se encuentran buscando un tesoro inmesurable con la ayuda de un mapa de segunda mano, así que ya podéis imaginar cómo será su búsqueda: llena de accidentes disparatados, atropellos para partirse de risa y mucha confusión a bordo.",
-    "poster": "https://image.tmdb.org/t/p/w500/as6EX2vOpCdIFu9Gr0qFmR9hwo6.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/aNwoLEYIqAk3kAaCWgV2tSQjsdq.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Peques",
-      "Animación"
-    ],
-    "year": "2015",
-    "rating": "2.0",
-    "updated": "2026-11-03 17:52:28",
-    "type": "series"
-  },
-  {
-    "tmdb": 215806,
-    "title": "Hello Kitty: Super Style!",
-    "plot": "En esta serie divertida y llena de acción, Hello Kitty protagoniza como la cara más amable de Cherry Town: un héroe de pueblo pequeño que no se detendrá ante nada para ayudar a un amigo necesitado y hacerlo sonreír. Ya sea ayudando a alguien a superar un miedo, compartiendo con una amiga o encontrando la confianza para probar algo nuevo, Kitty utiliza pinzas de bondad, muchísimo corazón y una dosis de poder con arco.",
-    "poster": "https://image.tmdb.org/t/p/w500/7UHhvqLFmCwIAxDh7acMFInA0B2.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/wftBzNuSWJT7zWg8qQ0uTIiy1d.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Peques",
-      "Animación"
-    ],
-    "year": "2022",
-    "rating": "8.8",
-    "updated": "2026-11-03 17:52:27",
     "type": "series"
   },
   {
@@ -1236,22 +1288,6 @@
     "type": "movie"
   },
   {
-    "tmdb": 292821,
-    "title": "Thomas & Friends: Misterio en las vías",
-    "plot": "Thomas y sus amigos se enfrentan a sus miedos en su aventura más audaz todavía! Después de una tormenta monstruosa en la isla de Sodor, un deslizamiento de tierra desentierra algunas huellas muy inusuales. Thomas y Percy están ansiosos por saber lo que podría haber hecho estas marcas pero los obstáculos y peligros parecen aparecer alrededor de cada curva en la pista.",
-    "poster": "https://image.tmdb.org/t/p/w500/7Kz4BPqZqMb272oO5Bfxf874iQk.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/6bGf0nPIf9QRibcvEE8tAd4LY9v.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Familia"
-    ],
-    "year": "2014",
-    "rating": "6.5",
-    "updated": "2026-10-28 15:58:05",
-    "type": "movie"
-  },
-  {
     "tmdb": 470370,
     "title": "Thomas y sus amigos: viaje más allá de Sodor",
     "plot": "Thomas está decidido a probar suerte fuera de Sodor y emprende una nueva y gran aventura en el continente. En el camino hará grandes amigos, aunque no todo le sale como la locomotora esperaba.",
@@ -1265,6 +1301,22 @@
     ],
     "year": "2017",
     "rating": "7.3",
+    "updated": "2026-10-28 15:58:05",
+    "type": "movie"
+  },
+  {
+    "tmdb": 292821,
+    "title": "Thomas & Friends: Misterio en las vías",
+    "plot": "Thomas y sus amigos se enfrentan a sus miedos en su aventura más audaz todavía! Después de una tormenta monstruosa en la isla de Sodor, un deslizamiento de tierra desentierra algunas huellas muy inusuales. Thomas y Percy están ansiosos por saber lo que podría haber hecho estas marcas pero los obstáculos y peligros parecen aparecer alrededor de cada curva en la pista.",
+    "poster": "https://image.tmdb.org/t/p/w500/7Kz4BPqZqMb272oO5Bfxf874iQk.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/6bGf0nPIf9QRibcvEE8tAd4LY9v.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Familia"
+    ],
+    "year": "2014",
+    "rating": "6.5",
     "updated": "2026-10-28 15:58:05",
     "type": "movie"
   },
@@ -1340,6 +1392,24 @@
     "type": "movie"
   },
   {
+    "tmdb": 13640,
+    "title": "La muerte de Superman",
+    "plot": "Adaptación del cómic 'The Death of Superman' que DC comics lanzó en los años 90s donde supuestamente Superman era asesinado por uno de los más temibles villanos a los que se ha enfrentado, una bestia llamada Doomsday. Tanto en Estados Unidos como en España fue lanzada directamente al mercado del vídeo y DVD.",
+    "poster": "https://image.tmdb.org/t/p/w500/4Lv3rhwgSgnPlWaTfv6V7VHWmgC.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/oTPSjQyETTFYDehdbiG8yi2oDmL.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Familia",
+      "Animación"
+    ],
+    "year": "2007",
+    "rating": "6.7",
+    "updated": "2026-10-28 15:32:50",
+    "type": "movie"
+  },
+  {
     "tmdb": 1185806,
     "title": "La Patrulla Canina: La dino película",
     "plot": "Cuando una fuerte tormenta deja a la patrulla canina varada en una isla inexplorada llena de dinosaurios vivos, los cachorros deben unirse a su nuevo aliado, Rex, para detener al alcalde Humdinger antes de que la codicia de este provoque una catastrófica erupción volcánica.",
@@ -1355,24 +1425,6 @@
     ],
     "year": "2026",
     "rating": "7.0",
-    "updated": "2026-10-28 15:32:50",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1040148,
-    "title": "Ruby, aventuras de una kraken adolescente",
-    "plot": "Una tímida adolescente descubre que forma parte de la legendaria realeza de los míticos Kraken, los señores del mar, y que su destino en las profundidades del océano es mucho mayor de lo que jamás había soñado.",
-    "poster": "https://image.tmdb.org/t/p/w500/kAU8CSAY5aCS91dSD5oky5TZcJU.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/f7UI3dYpr7ZUHGo0iIr1Qvy1VPe.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Familia",
-      "Fantasía",
-      "Comedia"
-    ],
-    "year": "2023",
-    "rating": "7.3",
     "updated": "2026-10-28 15:32:50",
     "type": "movie"
   },
@@ -1394,24 +1446,6 @@
     "type": "movie"
   },
   {
-    "tmdb": 13640,
-    "title": "La muerte de Superman",
-    "plot": "Adaptación del cómic 'The Death of Superman' que DC comics lanzó en los años 90s donde supuestamente Superman era asesinado por uno de los más temibles villanos a los que se ha enfrentado, una bestia llamada Doomsday. Tanto en Estados Unidos como en España fue lanzada directamente al mercado del vídeo y DVD.",
-    "poster": "https://image.tmdb.org/t/p/w500/4Lv3rhwgSgnPlWaTfv6V7VHWmgC.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/oTPSjQyETTFYDehdbiG8yi2oDmL.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Ciencia ficción",
-      "Acción",
-      "Familia",
-      "Animación"
-    ],
-    "year": "2007",
-    "rating": "6.7",
-    "updated": "2026-10-28 15:32:50",
-    "type": "movie"
-  },
-  {
     "tmdb": 21316,
     "title": "Leroy y Stitch: La película",
     "plot": "Como recompensa por recuperar los 625 experimentos, Lilo, Stitch, Jumba y Peakley han sido enviados a los distintos lugares de la galaxia donde cada uno cree pertenecer, pero sus vidas pronto se ven altreradas cuando el malévolo Dr. Hamsterviel escapa de prisión y obliga a Jumba a crear un nuevo experimento: Leroy, el malvado gemelo de Stitch.",
@@ -1425,6 +1459,24 @@
     ],
     "year": "2006",
     "rating": "6.6",
+    "updated": "2026-10-28 15:32:50",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1040148,
+    "title": "Ruby, aventuras de una kraken adolescente",
+    "plot": "Una tímida adolescente descubre que forma parte de la legendaria realeza de los míticos Kraken, los señores del mar, y que su destino en las profundidades del océano es mucho mayor de lo que jamás había soñado.",
+    "poster": "https://image.tmdb.org/t/p/w500/kAU8CSAY5aCS91dSD5oky5TZcJU.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/f7UI3dYpr7ZUHGo0iIr1Qvy1VPe.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Fantasía",
+      "Comedia"
+    ],
+    "year": "2023",
+    "rating": "7.3",
     "updated": "2026-10-28 15:32:50",
     "type": "movie"
   },
@@ -1676,59 +1728,6 @@
     "year": "2022",
     "rating": "8.1",
     "updated": "2026-10-21 15:28:18",
-    "type": "movie"
-  },
-  {
-    "tmdb": 268690,
-    "title": "La leyenda de las momias de Guanajuato",
-    "plot": "Secuela del filme animado 'La leyenda de la llorona'. En esta ocasión Leo San Juan, Don Andrés, Teodora y el Alebrije llegan a Guanajuato para intentar detener a las momias - que han despertado inexplicablemente - y recuperar a su amiga Xóchitl.",
-    "poster": "https://image.tmdb.org/t/p/w500/j2szysGPr5F3pYZNcT83sMBLkP.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/cwHQRDAqkz92TyFbE9Cp5sUvVyA.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Familia",
-      "Terror",
-      "Animación",
-      "Aventura",
-      "Comedia"
-    ],
-    "year": "2014",
-    "rating": "8.1",
-    "updated": "2026-10-21 15:28:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 506761,
-    "title": "El grito del fuego",
-    "plot": "Parque Güell, Barcelona. Llúria, un niño moderno, retrocede setecientos años al pasado —con la ayuda de Xiulet y Allioli, dos seres fantásticos—, para conocer a los feroces almogávares, una compañía de guerreros mercenarios al servicio de la Corona de Aragón, señores del mar Mediterráneo y cruel azote de las despiadadas hordas sarracenas.",
-    "poster": "https://image.tmdb.org/t/p/w500/rCy0D8HcdKhIjmD3dLbyzRAXG3q.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/rCy0D8HcdKhIjmD3dLbyzRAXG3q.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Aventura",
-      "Animación",
-      "Drama",
-      "Fantasía"
-    ],
-    "year": "1990",
-    "rating": "5.5",
-    "updated": "2026-10-21 15:28:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 680813,
-    "title": "Flee",
-    "plot": "Un refugiado afgano acepta contar su historia personal con la condición de que no se revele su identidad. Para lograr tal propósito, el director decide emplear un estilo de animación que no sólo protege al narrador, sino que potencia su historia, combinando el tiempo y la memoria de forma visceral y poética.",
-    "poster": "https://image.tmdb.org/t/p/w500/24DJO27BlzJXJgYe4ny1O8lUXYn.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/CKGSEnFTpcxPJM5TzTFUJz53s.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Documental",
-      "Animación"
-    ],
-    "year": "2021",
-    "rating": "7.8",
-    "updated": "2026-10-21 15:28:17",
     "type": "movie"
   }
 ]
