@@ -16,7 +16,7 @@ MAX_CALIDAD = 1080
 DESCARTAR_SIN_CALIDAD = False
 CACHE_TTL = 600
 CACHE_TTL_VACIO = 60
-CACHE_VERSION = 3
+CACHE_VERSION = 4
 IMDB_CACHE_TTL = 86400
 REQUEST_TIMEOUT = 15
 
@@ -129,12 +129,22 @@ def hash_de_url(url: str) -> str:
 
 def es_episodio(texto: str, season: int, episode: int) -> bool:
     # Comprobamos que el stream apunta al episodio pedido y no a otro capítulo del pack.
+    texto = texto or ""
     patrones = (
         rf"(?i)s0*{season}[\W_]?e0*{episode}(?!\d)",
-        rf"(?<!\d){season}[x.]0*{episode}(?!\d)",
+        rf"(?i)(?<!\d){season}[x.]0*{episode}(?!\d)",
         rf"(?i)season\s*0*{season}\s*episode\s*0*{episode}",
     )
-    return any(re.search(patron, texto or "") for patron in patrones)
+    if any(re.search(patron, texto) for patron in patrones):
+        return True
+
+    # Las webs españolas numeran como "Cap.101" (T1E01) o "Cap.1109" (T11E09).
+    for match in re.finditer(r"(?i)cap\.?\s*(\d{3,4})(?:\s*[-_]\s*(\d{3,4}))?", texto):
+        for grupo in match.groups():
+            if grupo:
+                if int(grupo[:-2]) == season and int(grupo[-2:]) == episode:
+                    return True
+    return False
 
 
 def es_castellano(texto: str) -> bool:
@@ -231,7 +241,9 @@ def parse_streams(payload: dict, source: str, season: int | None = None, episode
         # Una película no debe recibir capítulos sueltos o packs de una serie con el mismo nombre.
         if season is None and _SERIE_RX.search(f"{name} {title} {filename}"):
             continue
-        calidad = calidad_de(f"{name} {title}")
+        # La calidad se lee del nombre y de la primera línea; el tracker puede llamarse "Wolfmax4k".
+        primera_linea = title.split("\n", 1)[0]
+        calidad = calidad_de(f"{name} {primera_linea} {filename}")
         if calidad > MAX_CALIDAD:
             continue
         if calidad == 0 and DESCARTAR_SIN_CALIDAD:

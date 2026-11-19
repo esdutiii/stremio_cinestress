@@ -146,6 +146,16 @@ def test_series_acepta_pack_con_archivo_elegido():
     assert [hit["hash"] for hit in hits] == [_hash(11)]
 
 
+def test_series_reconoce_formato_capitulo_espanol():
+    from core.extra_sources import es_episodio
+
+    assert es_episodio("Tierra de mafiosos [HDTV 1080p][Cap.101]", 1, 1)
+    assert es_episodio("Tierra de mafiosos [HDTV 1080p][Cap.1109]", 11, 9)
+    assert not es_episodio("Tierra de mafiosos [HDTV 1080p][Cap.101]", 10, 1)
+    assert es_episodio("Tierra de mafiosos 1X1 HDTV XviD Castellano", 1, 1)
+    assert not es_episodio("Breaking.Bad.S01.COMPLETE.1080p", 1, 1)
+
+
 def test_torrentio_solo_consulta_webs_en_castellano():
     url = url_de_fuente("torrentio", "movie", "tt0133093", "clave")
 
@@ -212,6 +222,22 @@ def test_torrentio_no_filtra_idioma_por_su_cuenta():
     payload = {"streams": [_stream("[AD+] Torrentio 1080p", "English.Release.1080p", 25)]}
 
     assert len(parse_streams(payload, "Torrentio")) == 1
+
+
+def test_tracker_con_4k_no_marca_la_calidad():
+    payload = {
+        "streams": [
+            _stream(
+                "[AD+] Torrentio\n1080p",
+                "Tierra de mafiosos [HDTV 1080p][Cap.101]\n👤 1 💾 3.56 GB ⚙️ Wolfmax4k",
+                28,
+            )
+        ]
+    }
+
+    hits = parse_streams(payload, "Torrentio", season=1, episode=1)
+
+    assert hits[0]["quality"] == 1080
 
 
 def test_pelicula_descarta_capitulos_de_serie():
