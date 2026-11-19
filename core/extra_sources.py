@@ -1,0 +1,383 @@
+import hashlib
+import os
+import re
+import threading
+import time
+from concurrent.futures import ThreadPoolExecutor
+from urllib.parse import quote, urlparse
+
+import requests
+
+# Fuentes extra tipo Bambi: se consultan los addons de Stremio con la clave de
+# AllDebrid en la URL, así solo devuelven lo que ya está en caché del debrid.
+MAX_POR_FUENTE = 6
+MAX_TOTAL = 12
+MAX_CALIDAD = 1080
+DESCARTAR_SIN_CALIDAD = False
+CACHE_TTL = 600
+IMDB_CACHE_TTL = 86400
+REQUEST_TIMEOUT = 10
+
+TORRENTIO_BASE = "https://torrentio.strem.fun"
+PEERFLIX_BASE = "https://addon.peerflix.mov"
+CINEMETA_BASE = "https://v3-cinemeta.strem.io"
+
+FUENTES = {
+    "torrentio": ("Torrentio", TORRENTIO_BASE),
+    "peerflix": ("Peerflix", PEERFLIX_BASE),
+}
+
+USER_AGENT = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+)
+
+# Marcadores de error que devuelven los addons cuando la clave del debrid no vale.
+_ERROR_RX = re.compile(
+    r"invalid\s+alldebrid|invalid\s+api\s*key|apikey|api\s+key|not\s+cached|"
+    r"no\s+cacheado|debrid\s+error|torrent\s+not\s+cached|expired|blocked|"
+    r"failed_access",
+    re.IGNORECASE,
+)
+
+_RESOLUCIONES = (
+    (2160, re.compile(r"(?<!\d)(?:2160p?|4k|uhd)(?!\d)", re.IGNORECASE)),
+    (1080, re.compile(r"(?<!\d)(?:1080p?|fhd)(?!\d)", re.IGNORECASE)),
+    (720, re.compile(r"(?<!\d)720p?(?!\d)", re.IGNORECASE)),
+    (576, re.compile(r"(?<!\d)576p?(?!\d)", re.IGNORECASE)),
+    (480, re.compile(r"(?<!\d)480p?(?!\d)", re.IGNORECASE)),
+    (360, re.compile(r"(?<!\d)360p?(?!\d)", re.IGNORECASE)),
+)
+
+_SIZE_RX = re.compile(r"([\d.,]+)\s*(tb|gib|gb|mib|mb)\b", re.IGNORECASE)
+_SEEDERS_RX = (
+    re.compile(r"👤\s*(\d+)"),
+    re.compile(r"👥\s*(\d+)"),
+    re.compile(r"seeders?\s*[:=]?\s*(\d+)", re.IGNORECASE),
+    re.compile(r"semillas?\s*[:=]?\s*(\d+)", re.IGNORECASE),
+)
+
+_CACHE: dict[tuple, tuple[float, list[dict]]] = {}
+_IMDB_CACHE: dict[tuple, tuple[float, str | None]] = {}
+_LOCK = threading.Lock()
+
+
+def calidad_de(texto: str) -> int:
+    # Sacamos la resolución del nombre o del título del stream; 0 si no la dice.
+    for valor, patron in _RESOLUCIONES:
+        if patron.search(texto or ""):
+            return valor
+    return 0
+
+
+def tamano_en_bytes(texto: str) -> int:
+    # Convertimos el tamaño que muestran los addons a bytes para poder ordenar.
+    match = _SIZE_RX.search(texto or "")
+    if not match:
+        return 0
+    try:
+        valor = float(match.group(1).replace(",", "."))
+    except ValueError:
+        return 0
+    unidad = match.group(2).lower()
+    multiplicador = {
+        "tb": 1024 ** 4,
+        "gib": 1024 ** 3,
+        "gb": 1024 ** 3,
+        "mib": 1024 ** 2,
+        "mb": 1024 ** 2,
+    }.get(unidad, 0)
+    return int(valor * multiplicador)
+
+
+def seeders_de(texto: str) -> int:
+    # Los addons no tienen un campo de seeds: lo leemos del texto del título.
+    for patron in _SEEDERS_RX:
+        match = patron.search(texto or "")
+        if match:
+            return int(match.group(1))
+    return 0
+
+
+def hash_de_url(url: str) -> str:
+    # En modo debrid la URL es /resolve/alldebrid/<token>/<hash>/...: el hash va en la ruta.
+    match = re.search(r"/([a-fA-F0-9]{40})(?:/|$)", url or "")
+    return match.group(1).lower() if match else ""
+
+
+def es_episodio(texto: str, season: int, episode: int) -> bool:
+    # Comprobamos que el stream apunta al episodio pedido y no a otro capítulo del pack.
+    patrones = (
+        rf"(?i)s0*{season}[\W_]?e0*{episode}(?!\d)",
+        rf"(?<!\d){season}[x.]0*{episode}(?!\d)",
+        rf"(?i)season\s*0*{season}\s*episode\s*0*{episode}",
+    )
+    return any(re.search(patron, texto or "") for patron in patrones)
+
+
+def es_error(name: str, title: str, url: str) -> bool:
+    # Descartamos los avisos que los addons devuelven como si fueran una fuente.
+    texto = f"{name or ''} {title or ''}".strip()
+    if "/videos/" in (url or "") and "error" in texto.lower():
+        return True
+    return bool(_ERROR_RX.search(texto))
+
+
+def esta_cacheado(name: str, title: str) -> bool:
+    # Con la clave del debrid en la URL, Torrentio y Peerflix marcan lo cacheado
+    # con [AD+] o ⚡; todo lo demás ([AD download]) habría que descargarlo antes.
+    texto = f"{name or ''} {title or ''}"
+    return "[ad+]" in texto.lower() or "⚡" in texto
+
+
+def parse_streams(payload: dict, source: str, season: int | None = None, episode: int | None = None) -> list[dict]:
+    # Convertimos la respuesta de un addon en fuentes ya filtradas y ordenables.
+    hits = []
+    for raw in (payload or {}).get("streams") or []:
+        name = raw.get("name") or ""
+        title = raw.get("title") or ""
+        url = raw.get("url") or ""
+        filename = (raw.get("behaviorHints") or {}).get("filename") or ""
+        if es_error(name, title, url) or not esta_cacheado(name, title):
+            continue
+        if not url.startswith("http"):
+            continue
+        # Torrentio elige el archivo dentro del pack y lo deja en behaviorHints.filename.
+        if season is not None and episode is not None and not es_episodio(f"{name} {title} {filename}", season, episode):
+            continue
+        calidad = calidad_de(f"{name} {title}")
+        if calidad > MAX_CALIDAD:
+            continue
+        if calidad == 0 and DESCARTAR_SIN_CALIDAD:
+            continue
+        info_hash = hash_de_url(url) or (raw.get("infoHash") or "").lower()
+        if len(info_hash) != 40:
+            continue
+        hits.append(
+            {
+                "source": source,
+                "hash": info_hash,
+                "name": name.strip(),
+                "title": title.strip(),
+                "url": url,
+                "quality": calidad,
+                "seeders": seeders_de(title),
+                "size": tamano_en_bytes(title),
+            }
+        )
+    return hits
+
+
+def _peso(hit: dict) -> tuple[int, int, int]:
+    return (hit.get("quality") or 0, hit.get("seeders") or 0, hit.get("size") or 0)
+
+
+def deduplicar(hits: list[dict]) -> list[dict]:
+    # Un mismo torrent puede salir en varias fuentes: nos quedamos con la mejor copia.
+    mejores: dict[str, dict] = {}
+    for hit in hits:
+        clave = hit["hash"]
+        anterior = mejores.get(clave)
+        if anterior is None or _peso(hit) > _peso(anterior):
+            mejores[clave] = hit
+    return list(mejores.values())
+
+
+def clasificar(hits: list[dict]) -> list[dict]:
+    # De mejor a peor: calidad, seeds y tamaño. Lo que no dice resolución va al final.
+    return sorted(
+        hits,
+        key=lambda h: (-(h.get("quality") or 0), -(h.get("seeders") or 0), -(h.get("size") or 0), h.get("title", "")),
+    )
+
+
+def _pedir(
+    base: str,
+    media: str,
+    stream_id: str,
+    ad_key: str,
+    label: str,
+    season: int | None = None,
+    episode: int | None = None,
+) -> list[dict]:
+    # Consulta de una fuente concreta, con la clave del debrid en la ruta.
+    url = f"{base}/alldebrid={quote(ad_key, safe='')}/stream/{media}/{stream_id}.json"
+    try:
+        res = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=REQUEST_TIMEOUT)
+        if not res.ok:
+            print(f"[Extras] {label}: HTTP {res.status_code}")
+            return []
+        payload = res.json()
+    except Exception as exc:
+        print(f"[Extras] {label}: fallo de red ({type(exc).__name__})")
+        return []
+    return parse_streams(payload, label, season=season, episode=episode)
+
+
+def _imdb_desde_tmdb(tmdb_id: int, item_type: str) -> str | None:
+    # Si hay clave de TMDB, la conversión es directa y fiable.
+    api_key = os.environ.get("TMDB_API_KEY", "").strip()
+    if not api_key:
+        return None
+    tipo = "tv" if item_type in ("series", "tv") else "movie"
+    try:
+        res = requests.get(
+            f"https://api.themoviedb.org/3/{tipo}/{tmdb_id}/external_ids",
+            params={"api_key": api_key},
+            timeout=8,
+        )
+        if res.ok:
+            return (res.json().get("imdb_id") or "").strip() or None
+    except Exception:
+        pass
+    return None
+
+
+def _imdb_desde_cinemeta(tmdb_id: int, item_type: str, title: str, year: str) -> str | None:
+    # Sin clave de TMDB, buscamos en Cinemeta y confirmamos el moviedb_id de la ficha.
+    tipo = "series" if item_type in ("series", "tv") else "movie"
+    try:
+        res = requests.get(
+            f"{CINEMETA_BASE}/catalog/{tipo}/top/search={quote(title, safe='')}.json",
+            headers={"User-Agent": USER_AGENT},
+            timeout=8,
+        )
+        metas = (res.json().get("metas") or []) if res.ok else []
+    except Exception:
+        return None
+
+    def coincide_anio(meta: dict) -> bool:
+        return not year or str(meta.get("releaseInfo") or "")[:4] == str(year)[:4]
+
+    candidatos = sorted(metas[:8], key=lambda m: 0 if coincide_anio(m) else 1)[:5]
+    for meta in candidatos:
+        imdb_id = (meta.get("id") or "").strip()
+        if not imdb_id.startswith("tt"):
+            continue
+        try:
+            ficha = requests.get(
+                f"{CINEMETA_BASE}/meta/{tipo}/{imdb_id}.json",
+                headers={"User-Agent": USER_AGENT},
+                timeout=8,
+            )
+            detalle = (ficha.json().get("meta") or {}) if ficha.ok else {}
+        except Exception:
+            continue
+        if str(detalle.get("moviedb_id") or "") == str(tmdb_id):
+            return imdb_id
+    return None
+
+
+def imdb_id_for(tmdb_id: int, item_type: str, request_id: str | None, title: str | None, year: str | None) -> str | None:
+    # Torrentio y Peerflix piden IMDb: reutilizamos el tt de la petición o lo resolvemos.
+    request_id = (request_id or "").strip()
+    if re.fullmatch(r"tt\d+", request_id):
+        return request_id
+    if not tmdb_id:
+        return None
+
+    clave = (item_type, int(tmdb_id))
+    ahora = time.time()
+    with _LOCK:
+        guardado = _IMDB_CACHE.get(clave)
+        if guardado and ahora - guardado[0] < IMDB_CACHE_TTL:
+            return guardado[1]
+
+    imdb_id = _imdb_desde_tmdb(int(tmdb_id), item_type)
+    if not imdb_id and title:
+        imdb_id = _imdb_desde_cinemeta(int(tmdb_id), item_type, title, year or "")
+
+    with _LOCK:
+        _IMDB_CACHE[clave] = (ahora, imdb_id)
+    return imdb_id
+
+
+def recortar_por_fuente(hits: list[dict], activas: list[str]) -> list[dict]:
+    # Agrupamos por buscador y dejamos como mucho MAX_POR_FUENTE de cada uno.
+    por_fuente: dict[str, list[dict]] = {}
+    for hit in hits:
+        por_fuente.setdefault(hit["source"], []).append(hit)
+
+    salida: list[dict] = []
+    for fuente in activas:
+        etiqueta = FUENTES[fuente][0]
+        salida.extend(clasificar(por_fuente.get(etiqueta, []))[:MAX_POR_FUENTE])
+    return salida[:MAX_TOTAL]
+
+
+def get_extra_streams(
+    *,
+    tmdb_id: int,
+    item_type: str,
+    request_id: str | None = None,
+    title: str | None = None,
+    year: str | None = None,
+    season: int | None = None,
+    episode: int | None = None,
+    ad_key: str = "",
+    sources: list[str] | None = None,
+) -> list[dict]:
+    # Devuelve las fuentes extra ya filtradas, deduplicadas y recortadas por buscador.
+    activas = [s for s in (sources or []) if s in FUENTES]
+    if not ad_key or not activas:
+        return []
+
+    imdb_id = imdb_id_for(tmdb_id, item_type, request_id, title, year)
+    if not imdb_id:
+        return []
+
+    media = "series" if item_type in ("series", "tv") else "movie"
+    stream_id = f"{imdb_id}:{season}:{episode}" if media == "series" else imdb_id
+    # La caché va por clave: los enlaces resueltos llevan el token del debrid de cada usuario.
+    huella_clave = hashlib.sha256(ad_key.encode("utf-8")).hexdigest()[:16]
+    clave_cache = (media, stream_id, tuple(sorted(activas)), huella_clave)
+    ahora = time.time()
+    with _LOCK:
+        guardado = _CACHE.get(clave_cache)
+        if guardado and ahora - guardado[0] < CACHE_TTL:
+            return guardado[1]
+
+    resultados: list[dict] = []
+    with ThreadPoolExecutor(max_workers=len(activas)) as pool:
+        tareas = [
+            pool.submit(
+                _pedir,
+                FUENTES[fuente][1],
+                media,
+                stream_id,
+                ad_key,
+                FUENTES[fuente][0],
+                season,
+                episode,
+            )
+            for fuente in activas
+        ]
+        for tarea in tareas:
+            try:
+                resultados.extend(tarea.result())
+            except Exception as exc:
+                print(f"[Extras] Fallo al recoger una fuente: {type(exc).__name__}")
+
+    unicos = deduplicar(resultados)
+    salida = recortar_por_fuente(unicos, activas)
+    conteo = {FUENTES[f][0]: sum(1 for h in unicos if h["source"] == FUENTES[f][0]) for f in activas}
+    print(
+        "[Extras] "
+        + " | ".join(f"{nombre}: {total}" for nombre, total in conteo.items())
+        + f" -> {len(salida)} mostradas"
+    )
+    with _LOCK:
+        _CACHE[clave_cache] = (ahora, salida)
+    return salida
+
+
+def es_url_permitida(url: str) -> bool:
+    # Solo redirigimos a los addons que consultamos, nunca a una URL arbitraria.
+    try:
+        partes = urlparse(url)
+    except Exception:
+        return False
+    return partes.scheme == "https" and partes.hostname in {
+        "torrentio.strem.fun",
+        "addon.peerflix.mov",
+    }

@@ -149,6 +149,27 @@ Para pruebas locales o si prefieres utilizar tu conexión doméstica con IP resi
 
 ---
 
+## 🔎 Fuentes Extra (estilo Bambi)
+
+Desde la web de configuración se pueden activar dos buscadores adicionales:
+
+- **Torrentio**: el agregador clásico de Stremio.
+- **Peerflix**: webs en castellano (MejorTorrent, Wolfmax4k, Cinecalidad…).
+
+Las fuentes extra se añaden **después** de las de CineStress y siguen estas reglas:
+
+- Solo se muestran resultados **en caché** de AllDebrid (`[AD+]`).
+- Se descarta todo lo que supere **1080p**; se conservan 1080p, 720p, 576p, 480p y 360p.
+- Un **máximo de 6 por buscador** y 12 en total.
+- Se eliminan duplicados por `infoHash` y los avisos de error que devuelven los addons.
+- En series se comprueba que el archivo elegido sea el episodio pedido, para no abrir otro capítulo de un pack.
+
+La clave de AllDebrid viaja en la URL que el addon consulta en el servidor, nunca en los streams que recibe Stremio. Cada enlace se envuelve en un token cifrado y se resuelve en `/ext/<token>`.
+
+> La conversión `tmdb_id → imdb_id` se hace con Cinemeta. Si defines `TMDB_API_KEY`, se usa la API oficial de TMDB, que es más fiable.
+
+---
+
 ## 💾 Descarga de Contenidos (Ver sin conexión)
 
 Además de la reproducción directa en streaming, los contenidos resueltos por CineStress se pueden descargar al disco o dispositivo a la máxima velocidad de tu conexión:

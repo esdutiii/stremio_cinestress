@@ -22,6 +22,7 @@ from core.database import get_movie_links, get_series_links, get_movie_title, ge
 from core.crypto import decrypt_link, encrypt_playback_token, decrypt_playback_token
 from core.id_mapper import get_tmdb_id
 from core.resolvers import resolve_stream_url
+from core.extra_sources import get_extra_streams, es_url_permitida
 from core.catalog_search import search_catalog, format_poster, format_backdrop
 
 app = Flask(__name__, static_folder=os.path.join(parent_dir, "static"), static_url_path="/static")
@@ -29,7 +30,7 @@ app = Flask(__name__, static_folder=os.path.join(parent_dir, "static"), static_u
 # Definimos el manifiesto base oficial de Stremio
 ADDON_MANIFEST = {
     "id": "org.cinestress.1fichier",
-    "version": "1.0.3",
+    "version": "1.1.0",
     "name": "CineStress (AllDebrid)",
     "description": "Películas y series procedentes de la BBDD de CineStress/Kodi, resueltas en streaming mediante AllDebrid.",
     "resources": [
@@ -94,7 +95,14 @@ def encrypt_config_endpoint():
         if not ad_key:
             return jsonify({"token": ""})
         
-        cfg_payload = json.dumps({"provider": "alldebrid", "ad_key": ad_key})
+        cfg_payload = json.dumps({
+            "provider": "alldebrid",
+            "ad_key": ad_key,
+            "extras": {
+                "torrentio": bool((data.get("extras") or {}).get("torrentio")),
+                "peerflix": bool((data.get("extras") or {}).get("peerflix")),
+            },
+        })
         encrypted_token = encrypt_playback_token(cfg_payload)
         return jsonify({"token": encrypted_token})
     except Exception as e:
@@ -109,6 +117,60 @@ def get_effective_credentials(user_cfg: dict) -> tuple[str, dict]:
         "api_key": user_cfg.get("api_key") or ""
     }
     return provider, credentials
+
+def get_enabled_extra_sources(user_cfg: dict) -> list[str]:
+    # Las fuentes extra se activan desde la web; sin ese ajuste no se consulta nada.
+    extras = user_cfg.get("extras")
+    if not isinstance(extras, dict):
+        return []
+    return [nombre for nombre in ("torrentio", "peerflix") if extras.get(nombre) is True]
+
+
+def build_extra_streams(
+    *,
+    tmdb_id: int,
+    item_type: str,
+    request_id: str,
+    title: str,
+    year: str,
+    season: int | None,
+    episode: int | None,
+    ad_key: str,
+    sources: list[str],
+    host_url: str,
+    config: str | None,
+) -> list[dict]:
+    # Consultamos los addons extra y envolvemos sus enlaces para no exponerlos en la URL.
+    try:
+        hits = get_extra_streams(
+            tmdb_id=tmdb_id,
+            item_type=item_type,
+            request_id=request_id,
+            title=title,
+            year=year,
+            season=season,
+            episode=episode,
+            ad_key=ad_key,
+            sources=sources,
+        )
+    except Exception as exc:
+        print(f"[Extras] No se pudieron obtener: {type(exc).__name__}")
+        return []
+
+    streams = []
+    base = f"{host_url}/{config}" if config else host_url
+    for hit in hits:
+        token = encrypt_playback_token(json.dumps({"u": hit["url"]}))
+        etiqueta = f"{hit['quality']}p" if hit.get("quality") else "HD"
+        streams.append({
+            "name": f"{hit['source']} [{etiqueta}]",
+            "title": f"{hit.get('title') or ''}\n⚡ En caché · vía {hit['source']}",
+            "url": f"{base}/ext/{token}",
+            "behaviorHints": {
+                "notWebReady": True
+            }
+        })
+    return streams
 
 def get_request_base_url() -> str:
     # Obtenemos la URL base respetando proxies y túneles (HTTPS)
@@ -161,6 +223,8 @@ def manifest_endpoint(config=None):
     }
     if not has_key:
         manifest["description"] = "⚠️ Configuración requerida: Introduce tu API Key de AllDebrid en la web del complemento para activar el streaming."
+    elif get_enabled_extra_sources(user_cfg):
+        manifest["description"] = "Películas y series de CineStress resueltas con AllDebrid, más fuentes extra de Torrentio y Peerflix en caché (1080p o inferior)."
     else:
         manifest["description"] = "Películas y series de CineStress resueltas en streaming mediante tu cuenta privada de AllDebrid."
 
@@ -177,9 +241,7 @@ def movie_stream_endpoint(id_str, config=None):
     if not tmdb_id:
         return jsonify({"streams": []})
 
-    links = get_movie_links(tmdb_id)
-    if not links:
-        return jsonify({"streams": []})
+    links = get_movie_links(tmdb_id) or []
 
     host_url = get_request_base_url()
     user_cfg = parse_config(config)
@@ -224,6 +286,24 @@ def movie_stream_endpoint(id_str, config=None):
             }
         })
 
+    # Las fuentes extra van siempre después de las de CineStress
+    extra_sources = get_enabled_extra_sources(user_cfg)
+    if extra_sources:
+        meta = get_movie_meta(tmdb_id) or {}
+        streams.extend(build_extra_streams(
+            tmdb_id=tmdb_id,
+            item_type="movie",
+            request_id=clean_id,
+            title=meta.get("titulo") or get_movie_title(tmdb_id) or "",
+            year=str(meta.get("fecha") or "")[:4],
+            season=None,
+            episode=None,
+            ad_key=credentials["ad_key"],
+            sources=extra_sources,
+            host_url=host_url,
+            config=config,
+        ))
+
     return jsonify({"streams": streams})
 
 @app.route("/stream/series/<path:id_str>")
@@ -247,9 +327,7 @@ def series_stream_endpoint(id_str, config=None):
     if not tmdb_id:
         return jsonify({"streams": []})
 
-    links = get_series_links(tmdb_id, season, episode)
-    if not links:
-        return jsonify({"streams": []})
+    links = get_series_links(tmdb_id, season, episode) or []
 
     host_url = get_request_base_url()
     user_cfg = parse_config(config)
@@ -293,6 +371,24 @@ def series_stream_endpoint(id_str, config=None):
                 "notWebReady": True
             }
         })
+
+    # Las fuentes extra van siempre después de las de CineStress
+    extra_sources = get_enabled_extra_sources(user_cfg)
+    if extra_sources:
+        meta = get_series_meta(tmdb_id) or {}
+        streams.extend(build_extra_streams(
+            tmdb_id=tmdb_id,
+            item_type="series",
+            request_id=series_id,
+            title=meta.get("titulo") or "",
+            year=str(meta.get("fecha") or "")[:4],
+            season=season,
+            episode=episode,
+            ad_key=credentials["ad_key"],
+            sources=extra_sources,
+            host_url=host_url,
+            config=config,
+        ))
 
     return jsonify({"streams": streams})
 
@@ -406,6 +502,26 @@ def playback_endpoint(token, config=None):
         resp = Response(f"Error interno en playback: {str(e)}", status=500, mimetype="text/plain")
         resp.headers["Access-Control-Allow-Origin"] = "*"
         return resp
+
+@app.route("/ext/<token>")
+@app.route("/<config>/ext/<token>")
+def ext_endpoint(token, config=None):
+    # Redirigimos a la fuente extra sin enseñar su enlace en el stream de Stremio
+    try:
+        raw = decrypt_playback_token(token)
+        if not raw:
+            return Response("Token de fuente extra inválido.", status=403, mimetype="text/plain")
+        data = json.loads(raw)
+        target = data.get("u") if isinstance(data, dict) else None
+        if not target or not es_url_permitida(target):
+            return Response("Fuente extra no permitida.", status=403, mimetype="text/plain")
+        resp = redirect(target, code=302)
+        resp.headers["Access-Control-Allow-Origin"] = "*"
+        resp.headers["Location"] = target
+        return resp
+    except Exception as exc:
+        print(f"[Extras] Error en /ext: {type(exc).__name__}")
+        return Response("Error al abrir la fuente extra.", status=500, mimetype="text/plain")
 
 @app.route("/debug/config")
 def debug_config():

@@ -300,6 +300,19 @@
       <div class="help-text">Cada usuario debe configurar su propia API Key privada. Obtenla en <a href="https://alldebrid.com/apikeys" target="_blank" style="color: #818cf8;">alldebrid.com/apikeys</a>.</div>
     </div>
 
+    <div class="form-group" id="group-extras">
+      <label>Fuentes extra</label>
+      <label style="display: flex; align-items: center; gap: 10px; font-weight: 400; margin: 10px 0; cursor: pointer;">
+        <input type="checkbox" id="extra_torrentio" checked onchange="onInputChange()" style="width: 18px; height: 18px;">
+        Torrentio
+      </label>
+      <label style="display: flex; align-items: center; gap: 10px; font-weight: 400; margin: 10px 0; cursor: pointer;">
+        <input type="checkbox" id="extra_peerflix" checked onchange="onInputChange()" style="width: 18px; height: 18px;">
+        Peerflix (webs en castellano)
+      </label>
+      <div class="help-text">Se añaden después de las fuentes de CineStress. Solo se muestran resultados en caché de AllDebrid, de 1080p o inferior, con un máximo de 6 por buscador.</div>
+    </div>
+
     <!-- Aviso especial para modo local -->
     <div id="local-banner" class="local-notice">
       <strong>📌 Instalación en Stremio:</strong>
@@ -345,6 +358,10 @@
       const config = { provider: "alldebrid" };
       const k = document.getElementById('key_ad').value.trim();
       if (k) config['ad_key'] = k;
+      config.extras = {
+        torrentio: document.getElementById('extra_torrentio').checked,
+        peerflix: document.getElementById('extra_peerflix').checked
+      };
       return config;
     }
 
@@ -391,6 +408,7 @@
       const config = getConfigObject();
       const adKey = config['ad_key'];
       const display = document.getElementById('manifest-url-display');
+      const cacheKey = `${adKey}|${config.extras.torrentio ? 1 : 0}${config.extras.peerflix ? 1 : 0}`;
 
       if (!adKey) {
         updateManifestDisplay("");
@@ -398,8 +416,8 @@
       }
 
       // Si ya tenemos el token cifrado en cache, lo aplicamos inmediatamente
-      if (encryptedTokenCache[adKey]) {
-        updateManifestDisplay(encryptedTokenCache[adKey]);
+      if (encryptedTokenCache[cacheKey]) {
+        updateManifestDisplay(encryptedTokenCache[cacheKey]);
         return;
       }
 
@@ -415,12 +433,12 @@
           const res = await fetch('/api/encrypt-config', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ ad_key: adKey })
+            body: JSON.stringify({ ad_key: adKey, extras: config.extras })
           });
           if (res.ok) {
             const data = await res.json();
             if (data.token) {
-              encryptedTokenCache[adKey] = data.token;
+              encryptedTokenCache[cacheKey] = data.token;
               const currentKey = document.getElementById('key_ad').value.trim();
               if (currentKey === adKey) {
                 updateManifestDisplay(data.token);
