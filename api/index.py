@@ -24,7 +24,7 @@ app = Flask(__name__, static_folder=os.path.join(parent_dir, "static"), static_u
 # Definimos el manifiesto base oficial de Stremio
 ADDON_MANIFEST = {
     "id": "org.cinestress.1fichier",
-    "version": "1.3.0",
+    "version": "1.3.1",
     "name": "CineStress (AllDebrid)",
     "description": "Fuentes extra de Torrentio y Peerflix en caché de AllDebrid, de 1080p o inferior.",
     "resources": [
