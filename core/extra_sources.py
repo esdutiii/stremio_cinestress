@@ -27,6 +27,9 @@ FUENTES = {
     "peerflix": ("Peerflix", PEERFLIX_BASE),
 }
 
+# Peerflix agrega webs internacionales: exigimos audio en castellano.
+FUENTES_CASTELLANO = {"Peerflix"}
+
 # Torrentio agrega muchas webs internacionales: lo limitamos a las dos de castellano.
 CONFIG_FUENTE = {
     "torrentio": "providers=mejortorrent,wolfmax4k|language=spanish",
@@ -55,6 +58,11 @@ _RESOLUCIONES = (
 )
 
 _SIZE_RX = re.compile(r"([\d.,]+)\s*(tb|gib|gb|mib|mb)\b", re.IGNORECASE)
+_CASTELLANO_RX = re.compile(
+    r"🇪🇸|castellano|espa[ñn]ol|spanish|es-en|es/en|(?<![a-z])\[?esp\]?(?![a-z])",
+    re.IGNORECASE,
+)
+_LATINO_RX = re.compile(r"latino|🇲🇽|🇦🇷|🇨🇱|🇨🇴", re.IGNORECASE)
 _SEEDERS_RX = (
     re.compile(r"👤\s*(\d+)"),
     re.compile(r"👥\s*(\d+)"),
@@ -120,6 +128,13 @@ def es_episodio(texto: str, season: int, episode: int) -> bool:
     return any(re.search(patron, texto or "") for patron in patrones)
 
 
+def es_castellano(texto: str) -> bool:
+    # Exigimos una marca clara de castellano; si solo dice "latino", lo descartamos.
+    if _LATINO_RX.search(texto or "") and not re.search(r"castellano|🇪🇸", texto or "", re.IGNORECASE):
+        return False
+    return bool(_CASTELLANO_RX.search(texto or ""))
+
+
 def es_error(name: str, title: str, url: str) -> bool:
     # Descartamos los avisos que los addons devuelven como si fueran una fuente.
     texto = f"{name or ''} {title or ''}".strip()
@@ -146,6 +161,8 @@ def parse_streams(payload: dict, source: str, season: int | None = None, episode
         if es_error(name, title, url) or not esta_cacheado(name, title):
             continue
         if not url.startswith("http"):
+            continue
+        if source in FUENTES_CASTELLANO and not es_castellano(f"{name} {title} {filename}"):
             continue
         # Torrentio elige el archivo dentro del pack y lo deja en behaviorHints.filename.
         if season is not None and episode is not None and not es_episodio(f"{name} {title} {filename}", season, episode):

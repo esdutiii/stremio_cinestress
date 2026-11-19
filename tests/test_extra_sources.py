@@ -7,6 +7,7 @@ from core.extra_sources import (
     MAX_POR_FUENTE,
     calidad_de,
     deduplicar,
+    es_castellano,
     get_extra_streams,
     hash_de_url,
     parse_streams,
@@ -158,3 +159,52 @@ def test_peerflix_no_lleva_filtro_de_proveedores():
     assert "providers=" not in url
     assert "language=" not in url
     assert "alldebrid=clave" in url
+
+
+def test_castellano_detecta_audio_español():
+    assert es_castellano("Dune [BDRemux][Castellano AC3 5.1]")
+    assert es_castellano("Oppenheimer (2023) [Bluray 1080p][Esp]")
+    assert es_castellano("Matrix (1999).avi\n🇪🇸\n👤 1")
+    assert not es_castellano("The.Shawshank.Redemption.1994.1080p.BluRay")
+    assert not es_castellano("Pelicula [1080p][Español Latino]")
+
+
+def test_peerflix_solo_devuelve_castellano():
+    payload = {
+        "streams": [
+            _stream(
+                "[AD+] Peerflix 1080p",
+                "Dune [BDRemux 1080p][Castellano AC3 5.1]",
+                21,
+                base="https://addon.peerflix.mov",
+            ),
+            _stream(
+                "[AD+] Peerflix 1080p",
+                "The.Shawshank.Redemption.1994.1080p.BluRay",
+                22,
+                base="https://addon.peerflix.mov",
+            ),
+            _stream(
+                "[AD+] Peerflix 1080p",
+                "Pelicula [1080p][Español Latino]",
+                23,
+                base="https://addon.peerflix.mov",
+            ),
+            _stream(
+                "[AD+] Peerflix 1080p",
+                "Pelicula (2020).avi\n🇪🇸",
+                24,
+                base="https://addon.peerflix.mov",
+            ),
+        ]
+    }
+
+    hits = parse_streams(payload, "Peerflix")
+
+    assert {hit["hash"] for hit in hits} == {_hash(21), _hash(24)}
+
+
+def test_torrentio_no_filtra_idioma_por_su_cuenta():
+    payload = {"streams": [_stream("[AD+] Torrentio 1080p", "English.Release.1080p", 25)]}
+
+    assert len(parse_streams(payload, "Torrentio")) == 1

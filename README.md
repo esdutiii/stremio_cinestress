@@ -159,6 +159,7 @@ Desde la web de configuración se pueden activar dos buscadores adicionales:
 Las fuentes extra siguen estas reglas:
 
 - Solo se muestran resultados **en caché** de AllDebrid (`[AD+]`).
+- En **Peerflix** se exige audio en castellano: se descartan los releases que solo vienen en inglés u otros idiomas.
 - Se descarta todo lo que supere **1080p**; se conservan 1080p, 720p, 576p, 480p y 360p.
 - Un **máximo de 6 por buscador** y 12 en total.
 - Se eliminan duplicados por `infoHash` y los avisos de error que devuelven los addons.
