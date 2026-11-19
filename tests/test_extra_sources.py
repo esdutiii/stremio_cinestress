@@ -11,6 +11,7 @@ from core.extra_sources import (
     hash_de_url,
     parse_streams,
     recortar_por_fuente,
+    url_de_fuente,
 )
 
 
@@ -140,3 +141,20 @@ def test_series_acepta_pack_con_archivo_elegido():
     hits = parse_streams({"streams": [pack]}, "Torrentio", season=1, episode=4)
 
     assert [hit["hash"] for hit in hits] == [_hash(11)]
+
+
+def test_torrentio_solo_consulta_webs_en_castellano():
+    url = url_de_fuente("torrentio", "movie", "tt0133093", "clave")
+
+    assert "providers=mejortorrent,wolfmax4k" in url
+    assert "language=spanish" in url
+    assert "alldebrid=clave" in url
+    assert url.endswith("/stream/movie/tt0133093.json")
+
+
+def test_peerflix_no_lleva_filtro_de_proveedores():
+    url = url_de_fuente("peerflix", "movie", "tt0133093", "clave")
+
+    assert "providers=" not in url
+    assert "language=" not in url
+    assert "alldebrid=clave" in url

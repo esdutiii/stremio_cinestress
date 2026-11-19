@@ -153,7 +153,7 @@ Para pruebas locales o si prefieres utilizar tu conexión doméstica con IP resi
 
 Desde la web de configuración se pueden activar dos buscadores adicionales:
 
-- **Torrentio**: el agregador clásico de Stremio.
+- **Torrentio**: el agregador clásico de Stremio, limitado a las webs en castellano **MejorTorrent** y **Wolfmax4k**.
 - **Peerflix**: webs en castellano (MejorTorrent, Wolfmax4k, Cinecalidad…).
 
 Las fuentes extra se añaden **después** de las de CineStress y siguen estas reglas:

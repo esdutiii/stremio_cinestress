@@ -27,6 +27,11 @@ FUENTES = {
     "peerflix": ("Peerflix", PEERFLIX_BASE),
 }
 
+# Torrentio agrega muchas webs internacionales: lo limitamos a las dos de castellano.
+CONFIG_FUENTE = {
+    "torrentio": "providers=mejortorrent,wolfmax4k|language=spanish",
+}
+
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/124.0 Safari/537.36"
@@ -191,17 +196,25 @@ def clasificar(hits: list[dict]) -> list[dict]:
     )
 
 
+def url_de_fuente(source: str, media: str, stream_id: str, ad_key: str) -> str:
+    # Montamos la URL del addon con su configuración y la clave del debrid.
+    base = FUENTES[source][1]
+    extra = CONFIG_FUENTE.get(source, "")
+    config = f"{extra}|alldebrid={quote(ad_key, safe='')}" if extra else f"alldebrid={quote(ad_key, safe='')}"
+    return f"{base}/{config}/stream/{media}/{stream_id}.json"
+
+
 def _pedir(
-    base: str,
+    source: str,
     media: str,
     stream_id: str,
     ad_key: str,
-    label: str,
     season: int | None = None,
     episode: int | None = None,
 ) -> list[dict]:
-    # Consulta de una fuente concreta, con la clave del debrid en la ruta.
-    url = f"{base}/alldebrid={quote(ad_key, safe='')}/stream/{media}/{stream_id}.json"
+    # Consulta de una fuente concreta, con su configuración y la clave del debrid en la ruta.
+    label = FUENTES[source][0]
+    url = url_de_fuente(source, media, stream_id, ad_key)
     try:
         res = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=REQUEST_TIMEOUT)
         if not res.ok:
@@ -342,11 +355,10 @@ def get_extra_streams(
         tareas = [
             pool.submit(
                 _pedir,
-                FUENTES[fuente][1],
+                fuente,
                 media,
                 stream_id,
                 ad_key,
-                FUENTES[fuente][0],
                 season,
                 episode,
             )
