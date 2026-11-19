@@ -16,6 +16,7 @@ MAX_CALIDAD = 1080
 DESCARTAR_SIN_CALIDAD = False
 CACHE_TTL = 600
 CACHE_TTL_VACIO = 60
+CACHE_VERSION = 2
 IMDB_CACHE_TTL = 86400
 REQUEST_TIMEOUT = 15
 
@@ -429,7 +430,7 @@ def get_extra_streams(
     # La caché va por clave: los enlaces resueltos llevan el token del debrid de cada usuario.
     huella_clave = hashlib.sha256(ad_key.encode("utf-8")).hexdigest()[:16]
     huella_pelis = hashlib.sha256(pelis_url.encode("utf-8")).hexdigest()[:8]
-    clave_cache = (media, stream_id, tuple(sorted(activas)), huella_clave, huella_pelis)
+    clave_cache = (CACHE_VERSION, media, stream_id, tuple(sorted(activas)), huella_clave, huella_pelis)
     ahora = time.time()
     with _LOCK:
         guardado = _CACHE.get(clave_cache)
