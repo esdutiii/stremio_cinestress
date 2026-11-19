@@ -1,6 +1,6 @@
 # CineStress Extras para Stremio (AllDebrid)
 
-Este complemento añade a **Stremio** fuentes extra de **Torrentio** y **Peerflix**, resueltas al instante con tu cuenta de **AllDebrid**. Sustituye a la antigua integración de la BBDD de CineStress/Palantir, que ya no está disponible.
+Este complemento añade a **Stremio** fuentes extra de **Torrentio**, **Peerflix** y **PeLis** (opcional), resueltas al instante con tu cuenta de **AllDebrid**. Sustituye a la antigua integración de la BBDD de CineStress/Palantir, que ya no está disponible.
 
 Las fichas, carátulas y sinopsis las aporta **Cinemeta**; este addon solo se encarga de encontrar y abrir las fuentes.
 
@@ -151,21 +151,28 @@ Para pruebas locales o si prefieres utilizar tu conexión doméstica con IP resi
 
 ## 🔎 Fuentes Extra (estilo Bambi)
 
-Desde la web de configuración se pueden activar dos buscadores adicionales:
+Desde la web de configuración se pueden activar tres buscadores adicionales:
 
 - **Torrentio**: el agregador clásico de Stremio, limitado a las webs en castellano **MejorTorrent** y **Wolfmax4k**.
 - **Peerflix**: webs en castellano (MejorTorrent, Wolfmax4k, Cinecalidad…).
+- **PeLis** (opcional): addon español con su propio catálogo y resolución debrid. Necesita que pegues la URL privada de tu manifiesto de PeLis; se guarda cifrada en tu enlace.
 
 Las fuentes extra siguen estas reglas:
 
-- Solo se muestran resultados **en caché** de AllDebrid (`[AD+]`).
-- En **Peerflix** se exige audio en castellano: se descartan los releases que solo vienen en inglés u otros idiomas.
+- Solo se muestran resultados **en caché** de AllDebrid.
+- En **Peerflix** y **PeLis** se exige audio en castellano: se descartan los releases que solo vienen en inglés u otros idiomas.
 - Se descarta todo lo que supere **1080p**; se conservan 1080p, 720p, 576p, 480p y 360p.
-- Un **máximo de 6 por buscador** y 12 en total.
-- Se eliminan duplicados por `infoHash` y los avisos de error que devuelven los addons.
+- Un **máximo de 6 por buscador** y 18 en total.
+- Se eliminan duplicados por `infoHash` (o por nombre de archivo en PeLis) y los avisos de error que devuelven los addons.
 - En series se comprueba que el archivo elegido sea el episodio pedido, para no abrir otro capítulo de un pack.
 
 La clave de AllDebrid viaja en la URL que el addon consulta en el servidor, nunca en los streams que recibe Stremio. Cada enlace se envuelve en un token cifrado y se resuelve en `/ext/<token>`.
+
+### PeLis
+
+PeLis no es un addon público: su manifiesto nace vacío y hay que configurarlo en [pelis-addon.com/configure](https://pelis-addon.com/configure) con tu cuenta. Al terminar, copia la URL privada que genera (`https://pelis-addon.com/<tu_uid>/manifest.json`) y pégala en el campo **PeLis** de nuestra web.
+
+Esa URL es una credencial: quien la tenga puede usar y borrar tu configuración de PeLis. Se guarda cifrada y solo se usa en el servidor.
 
 > La conversión `tmdb_id → imdb_id` se hace con Cinemeta. Si defines `TMDB_API_KEY`, se usa la API oficial de TMDB, que es más fiable.
 

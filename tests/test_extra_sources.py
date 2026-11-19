@@ -10,6 +10,8 @@ from core.extra_sources import (
     es_castellano,
     get_extra_streams,
     hash_de_url,
+    normalizar_pelis_url,
+    parse_pelis_streams,
     parse_streams,
     recortar_por_fuente,
     url_de_fuente,
@@ -208,3 +210,40 @@ def test_torrentio_no_filtra_idioma_por_su_cuenta():
     payload = {"streams": [_stream("[AD+] Torrentio 1080p", "English.Release.1080p", 25)]}
 
     assert len(parse_streams(payload, "Torrentio")) == 1
+
+
+def _pelis_stream(name: str, desc: str, filename: str, n: int) -> dict:
+    return {
+        "name": name,
+        "description": desc,
+        "url": f"https://pelis-addon.com/UID/play/token{n}",
+        "behaviorHints": {"filename": filename},
+    }
+
+
+def test_normalizar_pelis_url():
+    base = normalizar_pelis_url("https://pelis-addon.com/UID_DE_PRUEBA_1234567890/manifest.json")
+
+    assert base == "https://pelis-addon.com/UID_DE_PRUEBA_1234567890"
+    assert normalizar_pelis_url("https://evil.test/uid/manifest.json") == ""
+    assert normalizar_pelis_url("http://pelis-addon.com/uid/manifest.json") == ""
+
+
+def test_pelis_filtra_calidad_cache_idioma_y_duplicados():
+    payload = {
+        "streams": [
+            _pelis_stream("AD ⚡ 4K Dolby Vision", "🎬 Matrix\n🔊 Español\n💾 24.58 GB", "Matrix.2160p.mkv", 1),
+            _pelis_stream("AD ⏳ 1080p", "🎬 Matrix\n🔊 Español\n💾 4 GB", "Matrix.uncached.mkv", 2),
+            _pelis_stream("AD ⚡ 1080p", "🎬 Matrix\n🔊 Inglés\n💾 4 GB", "Matrix.english.mkv", 3),
+            _pelis_stream("AD ⚡ 1080p", "🎬 Matrix\n🔊 Español (puede ser latino)\n💾 4 GB", "Matrix.latino.mkv", 4),
+            _pelis_stream("AD ⚡ 1080p", "🎬 Matrix\n🔊 Español\n💾 4.01 GB", "Matrix.1080p.spanish.mkv", 5),
+            _pelis_stream("AD ⚡ 1080p", "🎬 Matrix\n🔊 Español\n💾 4.01 GB", "Matrix.1080p.spanish.mkv", 6),
+        ]
+    }
+
+    hits = parse_pelis_streams(payload)
+    unicos = deduplicar(hits)
+
+    assert len(unicos) == 1
+    assert unicos[0]["dedupe_key"] == "Matrix.1080p.spanish.mkv"
+    assert unicos[0]["quality"] == 1080

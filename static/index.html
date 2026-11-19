@@ -313,6 +313,16 @@
       <div class="help-text">Se consultan directamente en el servidor. Solo se muestran resultados en caché de AllDebrid, en castellano y de 1080p o inferior, con un máximo de 6 por buscador. Las fichas y la sinopsis las aporta Cinemeta.</div>
     </div>
 
+    <div class="form-group" id="group-pelis">
+      <label for="pelis_url">PeLis (opcional)</label>
+      <input type="text" id="pelis_url" placeholder="https://pelis-addon.com/.../manifest.json" oninput="onInputChange()">
+      <label style="display: flex; align-items: center; gap: 10px; font-weight: 400; margin: 10px 0; cursor: pointer;">
+        <input type="checkbox" id="extra_pelis" checked onchange="onInputChange()" style="width: 18px; height: 18px;">
+        Incluir PeLis
+      </label>
+      <div class="help-text">Pega la URL privada de tu manifiesto de PeLis, la que genera su web al configurarlo. Se guarda cifrada dentro de tu enlace y solo se usa en el servidor. Sin esa URL, PeLis no se consulta.</div>
+    </div>
+
     <!-- Aviso especial para modo local -->
     <div id="local-banner" class="local-notice">
       <strong>📌 Instalación en Stremio:</strong>
@@ -362,6 +372,11 @@
         torrentio: document.getElementById('extra_torrentio').checked,
         peerflix: document.getElementById('extra_peerflix').checked
       };
+      const pelisUrl = document.getElementById('pelis_url').value.trim();
+      if (pelisUrl) {
+        config.extras.pelis = document.getElementById('extra_pelis').checked;
+        config.pelis_url = pelisUrl;
+      }
       return config;
     }
 
@@ -408,7 +423,7 @@
       const config = getConfigObject();
       const adKey = config['ad_key'];
       const display = document.getElementById('manifest-url-display');
-      const cacheKey = `${adKey}|${config.extras.torrentio ? 1 : 0}${config.extras.peerflix ? 1 : 0}`;
+      const cacheKey = `${adKey}|${config.extras.torrentio ? 1 : 0}${config.extras.peerflix ? 1 : 0}${config.extras.pelis ? 1 : 0}|${config.pelis_url || ''}`;
 
       if (!adKey) {
         updateManifestDisplay("");
@@ -433,7 +448,7 @@
           const res = await fetch('/api/encrypt-config', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ ad_key: adKey, extras: config.extras })
+            body: JSON.stringify({ ad_key: adKey, extras: config.extras, pelis_url: config.pelis_url || '' })
           });
           if (res.ok) {
             const data = await res.json();
@@ -447,7 +462,8 @@
               display.placeholder = "⚠️ Error al proteger la clave. Inténtalo de nuevo.";
             }
           } else {
-            display.placeholder = "⚠️ El servidor no pudo cifrar la clave.";
+            const err = await res.json().catch(() => ({}));
+            display.placeholder = "⚠️ " + (err.error || "El servidor no pudo cifrar la clave.");
           }
         } catch (err) {
           display.placeholder = "⚠️ Sin conexión con el backend para cifrar la clave.";

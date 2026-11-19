@@ -11,7 +11,7 @@ import requests
 # Fuentes extra tipo Bambi: se consultan los addons de Stremio con la clave de
 # AllDebrid en la URL, así solo devuelven lo que ya está en caché del debrid.
 MAX_POR_FUENTE = 6
-MAX_TOTAL = 12
+MAX_TOTAL = 18
 MAX_CALIDAD = 1080
 DESCARTAR_SIN_CALIDAD = False
 CACHE_TTL = 600
@@ -20,11 +20,13 @@ REQUEST_TIMEOUT = 10
 
 TORRENTIO_BASE = "https://torrentio.strem.fun"
 PEERFLIX_BASE = "https://addon.peerflix.mov"
+PELIS_HOST = "pelis-addon.com"
 CINEMETA_BASE = "https://v3-cinemeta.strem.io"
 
 FUENTES = {
     "torrentio": ("Torrentio", TORRENTIO_BASE),
     "peerflix": ("Peerflix", PEERFLIX_BASE),
+    "pelis": ("PeLis", ""),
 }
 
 # Peerflix agrega webs internacionales: exigimos audio en castellano.
@@ -63,6 +65,8 @@ _CASTELLANO_RX = re.compile(
     re.IGNORECASE,
 )
 _LATINO_RX = re.compile(r"latino|🇲🇽|🇦🇷|🇨🇱|🇨🇴", re.IGNORECASE)
+_PELIS_URL_RX = re.compile(r"^https://pelis-addon\.com/([A-Za-z0-9_-]{8,64})(?:/manifest\.json)?/?$")
+_PELIS_IDIOMA_RX = re.compile(r"🔊\s*([^\n]+)")
 _SEEDERS_RX = (
     re.compile(r"👤\s*(\d+)"),
     re.compile(r"👥\s*(\d+)"),
@@ -135,6 +139,58 @@ def es_castellano(texto: str) -> bool:
     return bool(_CASTELLANO_RX.search(texto or ""))
 
 
+def normalizar_pelis_url(url: str) -> str:
+    # Aceptamos solo manifiestos de PeLis y nos quedamos con la base del usuario.
+    match = _PELIS_URL_RX.match((url or "").strip())
+    return f"https://{PELIS_HOST}/{match.group(1)}" if match else ""
+
+
+def es_idioma_castellano(texto: str) -> bool:
+    # En PeLis el primer idioma de la descripción manda; "puede ser latino" se descarta.
+    match = _PELIS_IDIOMA_RX.search(texto or "")
+    if not match:
+        return False
+    idioma = match.group(1).split(" - ")[0].strip().lower()
+    if "latino" in idioma:
+        return False
+    return idioma.startswith("español") or idioma.startswith("espanol") or idioma.startswith("castellano")
+
+
+def parse_pelis_streams(payload: dict, source: str = "PeLis") -> list[dict]:
+    # PeLis devuelve enlaces /play/ ya resueltos, con calidad, idioma y filename.
+    hits = []
+    for raw in (payload or {}).get("streams") or []:
+        url = (raw.get("url") or "").strip()
+        if not url.startswith(f"https://{PELIS_HOST}/"):
+            continue
+        name = raw.get("name") or ""
+        if "⚡" not in name:
+            continue
+        descripcion = raw.get("description") or ""
+        filename = (raw.get("behaviorHints") or {}).get("filename") or ""
+        if not es_idioma_castellano(descripcion):
+            continue
+        calidad = calidad_de(f"{name} {filename}")
+        if calidad > MAX_CALIDAD:
+            continue
+        if calidad == 0 and DESCARTAR_SIN_CALIDAD:
+            continue
+        hits.append(
+            {
+                "source": source,
+                "hash": "",
+                "dedupe_key": filename or f"{name}|{descripcion}",
+                "name": name.strip(),
+                "title": descripcion.strip(),
+                "url": url,
+                "quality": calidad,
+                "seeders": 0,
+                "size": tamano_en_bytes(descripcion),
+            }
+        )
+    return hits
+
+
 def es_error(name: str, title: str, url: str) -> bool:
     # Descartamos los avisos que los addons devuelven como si fueran una fuente.
     texto = f"{name or ''} {title or ''}".strip()
@@ -179,6 +235,7 @@ def parse_streams(payload: dict, source: str, season: int | None = None, episode
             {
                 "source": source,
                 "hash": info_hash,
+                "dedupe_key": info_hash,
                 "name": name.strip(),
                 "title": title.strip(),
                 "url": url,
@@ -198,7 +255,7 @@ def deduplicar(hits: list[dict]) -> list[dict]:
     # Un mismo torrent puede salir en varias fuentes: nos quedamos con la mejor copia.
     mejores: dict[str, dict] = {}
     for hit in hits:
-        clave = hit["hash"]
+        clave = hit.get("dedupe_key") or hit.get("hash") or ""
         anterior = mejores.get(clave)
         if anterior is None or _peso(hit) > _peso(anterior):
             mejores[clave] = hit
@@ -225,13 +282,17 @@ def _pedir(
     source: str,
     media: str,
     stream_id: str,
-    ad_key: str,
+    ad_key: str = "",
     season: int | None = None,
     episode: int | None = None,
+    pelis_url: str = "",
 ) -> list[dict]:
     # Consulta de una fuente concreta, con su configuración y la clave del debrid en la ruta.
     label = FUENTES[source][0]
-    url = url_de_fuente(source, media, stream_id, ad_key)
+    if source == "pelis":
+        url = f"{pelis_url}/stream/{media}/{stream_id}.json"
+    else:
+        url = url_de_fuente(source, media, stream_id, ad_key)
     try:
         res = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=REQUEST_TIMEOUT)
         if not res.ok:
@@ -241,6 +302,8 @@ def _pedir(
     except Exception as exc:
         print(f"[Extras] {label}: fallo de red ({type(exc).__name__})")
         return []
+    if source == "pelis":
+        return parse_pelis_streams(payload, label)
     return parse_streams(payload, label, season=season, episode=episode)
 
 
@@ -346,10 +409,14 @@ def get_extra_streams(
     episode: int | None = None,
     ad_key: str = "",
     sources: list[str] | None = None,
+    pelis_url: str = "",
 ) -> list[dict]:
     # Devuelve las fuentes extra ya filtradas, deduplicadas y recortadas por buscador.
-    activas = [s for s in (sources or []) if s in FUENTES]
-    if not ad_key or not activas:
+    activas = [
+        s for s in (sources or [])
+        if s in FUENTES and (s != "pelis" or pelis_url)
+    ]
+    if not activas or (any(s != "pelis" for s in activas) and not ad_key):
         return []
 
     imdb_id = imdb_id_for(tmdb_id, item_type, request_id, title, year)
@@ -360,7 +427,8 @@ def get_extra_streams(
     stream_id = f"{imdb_id}:{season}:{episode}" if media == "series" else imdb_id
     # La caché va por clave: los enlaces resueltos llevan el token del debrid de cada usuario.
     huella_clave = hashlib.sha256(ad_key.encode("utf-8")).hexdigest()[:16]
-    clave_cache = (media, stream_id, tuple(sorted(activas)), huella_clave)
+    huella_pelis = hashlib.sha256(pelis_url.encode("utf-8")).hexdigest()[:8]
+    clave_cache = (media, stream_id, tuple(sorted(activas)), huella_clave, huella_pelis)
     ahora = time.time()
     with _LOCK:
         guardado = _CACHE.get(clave_cache)
@@ -378,6 +446,7 @@ def get_extra_streams(
                 ad_key,
                 season,
                 episode,
+                pelis_url,
             )
             for fuente in activas
         ]
@@ -409,4 +478,5 @@ def es_url_permitida(url: str) -> bool:
     return partes.scheme == "https" and partes.hostname in {
         "torrentio.strem.fun",
         "addon.peerflix.mov",
+        PELIS_HOST,
     }

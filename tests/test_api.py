@@ -24,7 +24,7 @@ def test_manifest_solo_expone_streams():
     manifest = res.get_json()
     assert [recurso["name"] for recurso in manifest["resources"]] == ["stream"]
     assert manifest["idPrefixes"] == ["tt"]
-    assert manifest["version"] == "1.2.0"
+    assert manifest["version"] == "1.3.0"
     assert manifest["catalogs"] == []
 
 
@@ -93,9 +93,39 @@ def test_ext_solo_redirige_a_hosts_permitidos():
     assert res.status_code == 302
     assert res.headers["Location"].startswith("https://torrentio.strem.fun/")
 
+    pelis = encrypt_playback_token(json.dumps({"u": "https://pelis-addon.com/UID/play/token"}))
+    res_pelis = client.get(f"/ext/{pelis}")
+    assert res_pelis.status_code == 302
+    assert res_pelis.headers["Location"].startswith("https://pelis-addon.com/")
+
     malo = encrypt_playback_token(json.dumps({"u": "https://ejemplo-malicioso.test/video"}))
     assert client.get(f"/ext/{malo}").status_code == 403
     assert client.get("/ext/token_invalido").status_code == 403
+
+
+def test_token_guarda_la_url_privada_de_pelis():
+    client = app.test_client()
+    url = "https://pelis-addon.com/UID_DE_PRUEBA_1234567890/manifest.json"
+
+    res = client.post(
+        "/api/encrypt-config",
+        json={"ad_key": "clave_prueba", "extras": {"pelis": True}, "pelis_url": url},
+    )
+
+    assert res.status_code == 200
+    config = json.loads(decrypt_playback_token(res.get_json()["token"]))
+    assert config["pelis_url"] == "https://pelis-addon.com/UID_DE_PRUEBA_1234567890"
+    assert config["extras"]["pelis"] is True
+
+
+def test_url_de_pelis_invalida_se_rechaza():
+    res = app.test_client().post(
+        "/api/encrypt-config",
+        json={"ad_key": "clave_prueba", "extras": {"pelis": True}, "pelis_url": "https://evil.test/uid/manifest.json"},
+    )
+
+    assert res.status_code == 400
+    assert "PeLis" in res.get_json()["error"]
 
 
 def test_health():

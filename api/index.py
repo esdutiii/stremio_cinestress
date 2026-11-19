@@ -17,14 +17,14 @@ except ImportError:
     pass
 
 from core.crypto import encrypt_playback_token, decrypt_playback_token
-from core.extra_sources import get_extra_streams, es_url_permitida
+from core.extra_sources import get_extra_streams, es_url_permitida, normalizar_pelis_url
 
 app = Flask(__name__, static_folder=os.path.join(parent_dir, "static"), static_url_path="/static")
 
 # Definimos el manifiesto base oficial de Stremio
 ADDON_MANIFEST = {
     "id": "org.cinestress.1fichier",
-    "version": "1.2.0",
+    "version": "1.3.0",
     "name": "CineStress (AllDebrid)",
     "description": "Fuentes extra de Torrentio y Peerflix en caché de AllDebrid, de 1080p o inferior.",
     "resources": [
@@ -84,15 +84,22 @@ def encrypt_config_endpoint():
         if not ad_key:
             return jsonify({"token": ""})
         
-        cfg_payload = json.dumps({
+        pelis_url = normalizar_pelis_url(data.get("pelis_url", ""))
+        if data.get("pelis_url") and not pelis_url:
+            return jsonify({"error": "La URL de PeLis no es válida."}), 400
+
+        cfg_payload = {
             "provider": "alldebrid",
             "ad_key": ad_key,
             "extras": {
                 "torrentio": bool((data.get("extras") or {}).get("torrentio")),
                 "peerflix": bool((data.get("extras") or {}).get("peerflix")),
             },
-        })
-        encrypted_token = encrypt_playback_token(cfg_payload)
+        }
+        if pelis_url:
+            cfg_payload["pelis_url"] = pelis_url
+            cfg_payload["extras"]["pelis"] = bool((data.get("extras") or {}).get("pelis"))
+        encrypted_token = encrypt_playback_token(json.dumps(cfg_payload))
         return jsonify({"token": encrypted_token})
     except Exception as e:
         return jsonify({"error": str(e)}), 500
@@ -105,11 +112,14 @@ def get_effective_credentials(user_cfg: dict) -> tuple[str, dict]:
     return "alldebrid", credentials
 
 def get_enabled_extra_sources(user_cfg: dict) -> list[str]:
-    # Si el token es antiguo y no trae ajuste, activamos las dos fuentes por defecto.
+    # Si el token es antiguo y no trae ajuste, activamos Torrentio y Peerflix por defecto.
     extras = user_cfg.get("extras")
     if not isinstance(extras, dict):
         return ["torrentio", "peerflix"]
-    return [nombre for nombre in ("torrentio", "peerflix") if extras.get(nombre) is True]
+    fuentes = [nombre for nombre in ("torrentio", "peerflix") if extras.get(nombre) is True]
+    if extras.get("pelis") is True and user_cfg.get("pelis_url"):
+        fuentes.append("pelis")
+    return fuentes
 
 
 def build_extra_streams(
@@ -125,6 +135,7 @@ def build_extra_streams(
     sources: list[str],
     host_url: str,
     config: str | None,
+    pelis_url: str = "",
 ) -> list[dict]:
     # Consultamos los addons extra y envolvemos sus enlaces para no exponerlos en la URL.
     try:
@@ -138,6 +149,7 @@ def build_extra_streams(
             episode=episode,
             ad_key=ad_key,
             sources=sources,
+            pelis_url=pelis_url,
         )
     except Exception as exc:
         print(f"[Extras] No se pudieron obtener: {type(exc).__name__}")
@@ -210,9 +222,11 @@ def manifest_endpoint(config=None):
     if not has_key:
         manifest["description"] = "⚠️ Configuración requerida: Introduce tu API Key de AllDebrid en la web del complemento para activar las fuentes extra."
     elif get_enabled_extra_sources(user_cfg):
-        manifest["description"] = "Fuentes extra de Torrentio (MejorTorrent y Wolfmax4k) y Peerflix en caché de AllDebrid, de 1080p o inferior."
+        nombres = {"torrentio": "Torrentio", "peerflix": "Peerflix", "pelis": "PeLis"}
+        activas = [nombres[f] for f in get_enabled_extra_sources(user_cfg) if f in nombres]
+        manifest["description"] = f"Fuentes extra de {', '.join(activas)} en caché de AllDebrid, de 1080p o inferior."
     else:
-        manifest["description"] = "Fuentes extra en caché de AllDebrid. Activa Torrentio o Peerflix en la web del complemento."
+        manifest["description"] = "Fuentes extra en caché de AllDebrid. Activa Torrentio, Peerflix o PeLis en la web del complemento."
 
     manifest["name"] = "CineStress Extras (AllDebrid)"
     return jsonify(manifest)
@@ -248,6 +262,7 @@ def extra_streams_response(item_id: str, item_type: str, season: int | None, epi
         sources=sources,
         host_url=host_url,
         config=config,
+        pelis_url=user_cfg.get("pelis_url", ""),
     )
     return jsonify({"streams": streams})
 
