@@ -16,7 +16,7 @@ MAX_CALIDAD = 1080
 DESCARTAR_SIN_CALIDAD = False
 CACHE_TTL = 600
 CACHE_TTL_VACIO = 60
-CACHE_VERSION = 2
+CACHE_VERSION = 3
 IMDB_CACHE_TTL = 86400
 REQUEST_TIMEOUT = 15
 
@@ -35,8 +35,10 @@ FUENTES = {
 FUENTES_CASTELLANO = {"Peerflix"}
 
 # Torrentio agrega muchas webs internacionales: lo limitamos a las dos de castellano.
+# Peerflix se configura igual que en su web: castellano, sin 4K y solo cacheados.
 CONFIG_FUENTE = {
     "torrentio": "providers=mejortorrent,wolfmax4k|language=spanish",
+    "peerflix": "language=es-ES|qualityfilter=4k,remux4k,micro4k,threed|debridoptions=nodownloadlinks",
 }
 
 USER_AGENT = (
@@ -69,6 +71,7 @@ _CASTELLANO_RX = re.compile(
 _LATINO_RX = re.compile(r"latino|🇲🇽|🇦🇷|🇨🇱|🇨🇴", re.IGNORECASE)
 _PELIS_URL_RX = re.compile(r"^https://pelis-addon\.com/([A-Za-z0-9_-]{8,64})(?:/manifest\.json)?/?$")
 _PELIS_IDIOMA_RX = re.compile(r"🔊\s*([^\n]+)")
+_SERIE_RX = re.compile(r"(?i)(?<![a-z0-9])s\d{1,2}(?:e\d{1,3})?(?![a-z0-9])")
 _SEEDERS_RX = (
     re.compile(r"👤\s*(\d+)"),
     re.compile(r"👥\s*(\d+)"),
@@ -224,6 +227,9 @@ def parse_streams(payload: dict, source: str, season: int | None = None, episode
             continue
         # Torrentio elige el archivo dentro del pack y lo deja en behaviorHints.filename.
         if season is not None and episode is not None and not es_episodio(f"{name} {title} {filename}", season, episode):
+            continue
+        # Una película no debe recibir capítulos sueltos o packs de una serie con el mismo nombre.
+        if season is None and _SERIE_RX.search(f"{name} {title} {filename}"):
             continue
         calidad = calidad_de(f"{name} {title}")
         if calidad > MAX_CALIDAD:

@@ -159,7 +159,9 @@ def test_peerflix_no_lleva_filtro_de_proveedores():
     url = url_de_fuente("peerflix", "movie", "tt0133093", "clave")
 
     assert "providers=" not in url
-    assert "language=" not in url
+    assert "language=es-ES" in url
+    assert "qualityfilter=4k,remux4k,micro4k,threed" in url
+    assert "debridoptions=nodownloadlinks" in url
     assert "alldebrid=clave" in url
 
 
@@ -210,6 +212,29 @@ def test_torrentio_no_filtra_idioma_por_su_cuenta():
     payload = {"streams": [_stream("[AD+] Torrentio 1080p", "English.Release.1080p", 25)]}
 
     assert len(parse_streams(payload, "Torrentio")) == 1
+
+
+def test_pelicula_descarta_capitulos_de_serie():
+    payload = {
+        "streams": [
+            _stream(
+                "[AD+] Peerflix 720p",
+                "MobLand.S01.WEBDL.720p.Castellano",
+                26,
+                base="https://addon.peerflix.mov",
+            ),
+            _stream(
+                "[AD+] Peerflix 1080p",
+                "Mob Land (2023) [1080p][Castellano]",
+                27,
+                base="https://addon.peerflix.mov",
+            ),
+        ]
+    }
+
+    hits = parse_streams(payload, "Peerflix")
+
+    assert [hit["hash"] for hit in hits] == [_hash(27)]
 
 
 def _pelis_stream(name: str, desc: str, filename: str, n: int) -> dict:
