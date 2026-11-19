@@ -15,8 +15,9 @@ MAX_TOTAL = 18
 MAX_CALIDAD = 1080
 DESCARTAR_SIN_CALIDAD = False
 CACHE_TTL = 600
+CACHE_TTL_VACIO = 60
 IMDB_CACHE_TTL = 86400
-REQUEST_TIMEOUT = 10
+REQUEST_TIMEOUT = 15
 
 TORRENTIO_BASE = "https://torrentio.strem.fun"
 PEERFLIX_BASE = "https://addon.peerflix.mov"
@@ -74,7 +75,7 @@ _SEEDERS_RX = (
     re.compile(r"semillas?\s*[:=]?\s*(\d+)", re.IGNORECASE),
 )
 
-_CACHE: dict[tuple, tuple[float, list[dict]]] = {}
+_CACHE: dict[tuple, tuple[float, list[dict], float]] = {}
 _IMDB_CACHE: dict[tuple, tuple[float, str | None]] = {}
 _LOCK = threading.Lock()
 
@@ -432,7 +433,7 @@ def get_extra_streams(
     ahora = time.time()
     with _LOCK:
         guardado = _CACHE.get(clave_cache)
-        if guardado and ahora - guardado[0] < CACHE_TTL:
+        if guardado and ahora - guardado[0] < guardado[2]:
             return guardado[1]
 
     resultados: list[dict] = []
@@ -465,7 +466,8 @@ def get_extra_streams(
         + f" -> {len(salida)} mostradas"
     )
     with _LOCK:
-        _CACHE[clave_cache] = (ahora, salida)
+        # Una respuesta vacía puede ser un fallo puntual: la guardamos solo un minuto.
+        _CACHE[clave_cache] = (ahora, salida, CACHE_TTL if salida else CACHE_TTL_VACIO)
     return salida
 
 
