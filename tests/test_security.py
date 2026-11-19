@@ -96,22 +96,15 @@ def test_http_security_headers():
     assert res.headers.get("X-Frame-Options") == "DENY"
     assert res.headers.get("Referrer-Policy") == "strict-origin-when-cross-origin"
 
-def test_search_rate_limiter():
-    # Comprobamos que el rate limiting en /api/search bloquee tras 30 peticiones por minuto
-    from api.index import _search_rate_limits
-    _search_rate_limits.clear()
+def test_endpoints_de_bbdd_retirados():
+    # El addon ya no depende de la BBDD: los endpoints antiguos deben haber desaparecido
     client = app.test_client()
-    
-    # Las primeras 30 peticiones deben procesarse con normalidad
-    for _ in range(30):
-        res = client.get("/api/search?q=test")
-        assert res.status_code == 200
-        
-    # La petición 31 debe devolver 429 Too Many Requests
-    res_blocked = client.get("/api/search?q=test")
-    assert res_blocked.status_code == 429
-    assert "Demasiadas peticiones" in res_blocked.get_json()["error"]
-    _search_rate_limits.clear()
+
+    assert client.get("/api/search?q=test").status_code == 404
+    assert client.get("/api/media-options?tmdb=335977").status_code == 404
+    assert client.post("/api/download", data={"tmdb": 335977}).status_code == 404
+    assert client.get("/meta/movie/tmdb:335977.json").status_code == 404
+    assert client.get("/playback/token").status_code == 404
 
 def test_catalog_no_hardcoded_passwords():
     # Comprobamos que no exista una contraseña fija por defecto
@@ -126,22 +119,13 @@ def test_catalog_no_hardcoded_passwords():
         assert "links_enc" not in first
         assert "enlaces" not in first
 
-def test_media_options_and_download_endpoints_security():
-    # Comprobamos validación y seguridad en endpoints de descarga para iPad
+def test_endpoints_de_descarga_retirados():
+    # La descarga directa dependía de los enlaces de la BBDD: ya no existe
     client = app.test_client()
-    
-    # /api/media-options sin tmdb debe responder 400
-    res = client.get("/api/media-options")
-    assert res.status_code == 400
-    
-    # /api/download mediante GET debe ser rechazado (405) para impedir el paso de claves en query strings
-    res_get = client.get("/api/download?tmdb=335977&type=movie")
-    assert res_get.status_code == 405
-    
-    # /api/download mediante POST sin ad_key en el cuerpo debe responder 401
-    res_post_no_key = client.post("/api/download", data={"tmdb": 335977, "type": "movie"})
-    assert res_post_no_key.status_code == 401
-    assert "Se requiere tu API Key" in res_post_no_key.get_data(as_text=True)
+
+    assert client.get("/api/media-options?tmdb=335977").status_code == 404
+    assert client.get("/api/download?tmdb=335977&type=movie").status_code == 404
+    assert client.post("/api/download", data={"tmdb": 335977, "type": "movie"}).status_code == 404
 
 if __name__ == "__main__":
     print("Ejecutando pruebas de seguridad...")
@@ -157,11 +141,11 @@ if __name__ == "__main__":
     print("[OK] Endpoint debug: Acceso público bloqueado con 403.")
     test_http_security_headers()
     print("[OK] Cabeceras HTTP: Cabeceras de seguridad activas.")
-    test_search_rate_limiter()
-    print("[OK] Rate Limiter: Protección contra abusos en /api/search verificada.")
+    test_endpoints_de_bbdd_retirados()
+    print("[OK] BBDD: Endpoints antiguos retirados del addon.")
     test_catalog_no_hardcoded_passwords()
     print("[OK] Catálogo: Eliminación de contraseñas fijas y no exposición de enlaces verificada.")
-    test_media_options_and_download_endpoints_security()
-    print("[OK] Descargas iPad: Protección de endpoints /api/media-options y /api/download verificada.")
+    test_endpoints_de_descarga_retirados()
+    print("[OK] Descargas: Endpoints de descarga retirados junto con la BBDD.")
     print("Todas las pruebas de seguridad han sido superadas con éxito!")
 

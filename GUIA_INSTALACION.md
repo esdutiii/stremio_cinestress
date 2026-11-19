@@ -1,6 +1,8 @@
-# Guía de Instalación y Configuración: CineStress Addon para Stremio
+# Guía de Instalación y Configuración: CineStress Extras para Stremio
 
 Esta guía explica paso a paso cómo obtener tu clave de acceso (API Key) en **AllDebrid**, cómo configurar el complemento en la web y cómo instalarlo en cualquier versión de **Stremio** (PC, Android, Android TV o iPad/iPhone).
+
+El addon ya no usa la BBDD de CineStress/Palantir: solo añade fuentes extra de **Torrentio** (MejorTorrent y Wolfmax4k) y **Peerflix** en caché de AllDebrid.
 
 ---
 
@@ -65,18 +67,18 @@ La forma más cómoda es instalar el complemento primero en tu móvil o PC con l
 
 ## 5. Cómo reproducir contenido
 
-1. En Stremio, busca cualquier película o serie que quieras ver.
-2. En la columna lateral derecha donde se muestran los enlaces disponibles, verás los servidores de CineStress con sus calidades e idiomas:
-   * `[CineStress 1080p] Servidor 1`
-   * `Audio: Castellano`
-3. Haz clic en cualquier enlace de la lista y el reproductor comenzará la reproducción directa a máxima velocidad sin esperas ni cortes.
+1. En Stremio, busca cualquier película o serie que quieras ver. Las fichas las aporta Cinemeta.
+2. En la columna de enlaces verás las fuentes extra con su buscador y calidad:
+   * `Torrentio [1080p]`
+   * `Peerflix [1080p]`
+3. Haz clic en cualquier enlace y el reproductor abrirá el torrent cacheado en AllDebrid al instante.
 
 ---
 
 ## 6. Preguntas frecuentes y solución de problemas
 
-* **¿Por qué me dice que el enlace no se puede resolver?**
-  Comprueba que tu suscripción a AllDebrid no haya caducado y que hayas copiado la clave completa sin espacios al principio ni al final.
+* **¿Por qué no me aparece ninguna fuente?**
+  Comprueba que tu suscripción a AllDebrid no haya caducado y que hayas copiado la clave completa sin espacios. El addon solo muestra torrents que ya están en caché de AllDebrid, de 1080p o inferior.
 * **¿Puedo cambiar de cuenta o de clave más adelante?**
   Sí, simplemente vuelve a entrar en la web de configuración, introduce la nueva clave, copia el nuevo enlace e instálalo de nuevo en Stremio.
 * **¿Se pueden descargar las películas o series para verlas sin conexión?**

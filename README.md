@@ -1,6 +1,8 @@
-# CineStress Addon para Stremio (AllDebrid)
+# CineStress Extras para Stremio (AllDebrid)
 
-Este complemento permite reproducir en **Stremio** el inmenso catálogo de películas y series procedente de la base de datos de CineStress (anteriormente utilizada en Kodi), resolviendo y transmitiendo en streaming de alta velocidad mediante la API oficial de **AllDebrid**.
+Este complemento añade a **Stremio** fuentes extra de **Torrentio** y **Peerflix**, resueltas al instante con tu cuenta de **AllDebrid**. Sustituye a la antigua integración de la BBDD de CineStress/Palantir, que ya no está disponible.
+
+Las fichas, carátulas y sinopsis las aporta **Cinemeta**; este addon solo se encarga de encontrar y abrir las fuentes.
 
 ---
 
@@ -9,10 +11,11 @@ Este complemento permite reproducir en **Stremio** el inmenso catálogo de pelí
 Para instalar el complemento en cualquier dispositivo (PC, Android, Smart TV, iPad o iPhone):
 
 1. Entra en la web de configuración del addon:  
-   **`https://tu-servicio.onrender.com/`** *(o mediante tu despliegue en Vercel)*.
-2. Introduce tu clave API de **AllDebrid** (o cópiala directamente si el servidor ya la tiene configurada por defecto).
-3. Pulsa en **"Copiar URL del Manifiesto para Stremio"**.
-4. Abre la aplicación de **Stremio**, ve a **Complementos (🧩)**, pega el enlace en la barra de búsqueda y pulsa **Instalar**.
+   **`https://stremio-cinestress.vercel.app/`**
+2. Introduce tu clave API de **AllDebrid**.
+3. Elige las fuentes extra: **Torrentio** (MejorTorrent y Wolfmax4k) y/o **Peerflix**.
+4. Pulsa en **"Copiar URL del Manifiesto para Stremio"**.
+5. Abre la aplicación de **Stremio**, ve a **Complementos (🧩)**, pega el enlace en la barra de búsqueda y pulsa **Instalar**.
 
 > 📖 **¿Necesitas ayuda paso a paso?**  
 > Consulta la [Guía de Instalación Detallada (GUIA_INSTALACION.md)](GUIA_INSTALACION.md), donde se explica cómo obtener la API Key de AllDebrid (con 7 días gratis sin tarjeta) e instrucciones específicas para cada tipo de dispositivo.
@@ -39,8 +42,9 @@ stremio/
 ├── api/
 │   └── index.py            # Servidor Flask compatible con túneles HTTPS y Vercel
 ├── core/
-│   ├── crypto.py           # Descifrado AES-256 (OFB) de enlaces
-│   ├── database.py         # Acceso a datos (PostgreSQL en Neon o SQLite)
+│   ├── extra_sources.py    # Torrentio, Peerflix, filtros, caché y resolución debrid
+│   ├── crypto.py           # Descifrado AES y tokens de reproducción
+│   ├── database.py         # Acceso a datos para el catálogo web (no lo usa el addon)
 │   ├── resolvers.py        # Cliente de resolución para AllDebrid y 1fichier
 │   ├── id_mapper.py        # Mapeo de IMDb (tt...) a TMDB ID mediante Cinemeta
 │   └── downloader.py       # Descargador auxiliar de base de datos
@@ -71,14 +75,13 @@ Esta opción permite tener el servidor online 24/7 sin depender de un móvil ni 
    * **Start Command:** `python api/index.py` (o `gunicorn api.index:app`).
 2. **Configurar Variables de Entorno en Render:**
    En la pestaña *Environment Variables*, añade:
-   * `DATABASE_URL`: Cadena de conexión a tu base de datos Neon PostgreSQL.
    * `DEBRID_PROVIDER`: `alldebrid`.
    * `ALLDEBRID_API_KEY`: Tu clave API de AllDebrid.
 3. **Mantener activo 24/7 con cron-job.org:**
    Para evitar que el plan gratuito de Render se duerma a los 15 minutos:
    * Regístrate gratis en [cron-job.org](https://cron-job.org/).
    * Crea un nuevo cronjob con la URL de salud: `https://tu-servicio.onrender.com/health`.
-   * Programa la ejecución cada **5 o 10 minutos**. *(El endpoint `/health` responde al instante sin gastar recursos de la base de datos)*.
+   * Programa la ejecución cada **5 o 10 minutos**. *(El endpoint `/health` responde al instante sin gastar recursos)*.
 
 ---
 
@@ -86,7 +89,7 @@ Esta opción permite tener el servidor online 24/7 sin depender de un móvil ni 
 
 1. Conecta tu repositorio en [Koyeb.com](https://www.koyeb.com).
 2. Selecciona la región de **Frankfurt** o **París** (Plan Eco Nano gratuito).
-3. Configura las variables de entorno (`DATABASE_URL`, `DEBRID_PROVIDER`, `ALLDEBRID_API_KEY`).
+3. Configura las variables de entorno (`DEBRID_PROVIDER`, `ALLDEBRID_API_KEY`).
 4. Koyeb mantendrá el servicio corriendo de forma continua sin entrar en suspensión por inactividad.
 
 ---
@@ -95,7 +98,6 @@ Esta opción permite tener el servidor online 24/7 sin depender de un móvil ni 
 
 1. Conecta tu repositorio de GitHub en [Vercel](https://vercel.com).
 2. Configura las variables de entorno en el panel de Vercel (Settings → Environment Variables):
-   * `DATABASE_URL`: Cadena de conexión a tu base de datos PostgreSQL de Neon.
    * `DEBRID_PROVIDER`: `alldebrid`.
    * `ALLDEBRID_API_KEY`: Tu clave API de AllDebrid.
 3. Despliega el proyecto. Vercel te proporcionará un dominio seguro con HTTPS automático (`https://tu-proyecto.vercel.app`).
@@ -115,7 +117,6 @@ Para pruebas locales o si prefieres utilizar tu conexión doméstica con IP resi
    ```
 2. **Configurar variables de entorno** en tu archivo `.env`:
    ```env
-   DATABASE_URL=postgresql://usuario:pass@ep-cool.neon.tech/neondb?sslmode=require
    DEBRID_PROVIDER=alldebrid
    ALLDEBRID_API_KEY=tu_api_key
    PORT=7000
@@ -141,11 +142,10 @@ Para pruebas locales o si prefieres utilizar tu conexión doméstica con IP resi
 
 ## 🧠 Cómo Funciona Internamente
 
-1. **Consulta de Stremio**: Stremio solicita los streams de una película o serie enviando su identificador (ejemplo: `tt0111161` o `tmdb:278`).
-2. **Mapeo de IDs**: Si el identificador recibido es de IMDb (`tt...`), el addon consulta Cinemeta para obtener el `tmdb_id` equivalente.
-3. **Búsqueda en Base de Datos**: Consulta las tablas de películas o episodios en PostgreSQL para obtener los enlaces almacenados.
-4. **Descifrado AES**: Descifra los enlaces en memoria usando AES-256 en modo OFB.
-5. **Resolución Debrid y Streaming**: El addon genera endpoints de reproducción diferida. Al pulsar Play en Stremio, el servidor conecta con la API de AllDebrid (usando la clave personalizada del usuario si la configuró en la web, o la clave por defecto del servidor) y redirige instantáneamente con un código `HTTP 302` al flujo de vídeo en máxima calidad.
+1. **Consulta de Stremio**: Stremio pide los streams de una película o serie con su identificador de IMDb (`tt...`).
+2. **Consulta de fuentes**: el addon consulta en paralelo Torrentio y Peerflix con tu clave de AllDebrid en la URL. Así solo recibe los torrents que ya están en caché del debrid.
+3. **Filtrado**: se descarta todo lo que supere 1080p, los torrents no cacheados, los avisos de error y los duplicados; se conservan como máximo 6 por buscador.
+4. **Enlace protegido**: cada resultado se envuelve en un token cifrado. Al pulsar Play, el endpoint `/ext/<token>` redirige (HTTP 302) al addon correspondiente sin exponer tu clave en Stremio.
 
 ---
 
@@ -156,7 +156,7 @@ Desde la web de configuración se pueden activar dos buscadores adicionales:
 - **Torrentio**: el agregador clásico de Stremio, limitado a las webs en castellano **MejorTorrent** y **Wolfmax4k**.
 - **Peerflix**: webs en castellano (MejorTorrent, Wolfmax4k, Cinecalidad…).
 
-Las fuentes extra se añaden **después** de las de CineStress y siguen estas reglas:
+Las fuentes extra siguen estas reglas:
 
 - Solo se muestran resultados **en caché** de AllDebrid (`[AD+]`).
 - Se descarta todo lo que supere **1080p**; se conservan 1080p, 720p, 576p, 480p y 360p.
@@ -172,20 +172,11 @@ La clave de AllDebrid viaja en la URL que el addon consulta en el servidor, nunc
 
 ## 💾 Descarga de Contenidos (Ver sin conexión)
 
-Además de la reproducción directa en streaming, los contenidos resueltos por CineStress se pueden descargar al disco o dispositivo a la máxima velocidad de tu conexión:
+Las fuentes extra también se pueden descargar. Al abrir un título desde este addon, AllDebrid procesa el enlace y lo deja disponible en el historial de tu cuenta:
 
-### 1. Desde el reproductor de Stremio (PC / Escritorio)
-* Durante la reproducción, hacemos clic en el icono de los **tres puntos (`...`)** en la esquina inferior derecha.
-* **Descargar vídeo directamente:** Si aparece la opción **"Descargar este vídeo"**, pulsamos sobre ella para que el navegador inicie la descarga del archivo.
-* **Mediante gestor de descargas:** Pulsamos en **"Copiar enlace de streaming"** (*Copy stream link*). Pegamos dicho enlace en el navegador o en programas como **JDownloader** o **Internet Download Manager (IDM)** para descargarlo a máxima velocidad.
+- **AllDebrid:** [alldebrid.com/saved-links](https://alldebrid.com/saved-links).
 
-### 2. Desde el panel web de AllDebrid (El método más cómodo)
-Cada vez que abrimos un contenido en CineStress con nuestra cuenta Debrid configurada, el enlace desrestringido de alta velocidad queda guardado en el historial:
-* **AllDebrid:** Accedemos a [alldebrid.com/saved-links](https://alldebrid.com/saved-links) para descargar los enlaces procesados.
-
-### 3. En dispositivos móviles (Android)
-* En los ajustes de Stremio activamos la opción de **"Reproductor externo"**.
-* Al pulsar sobre el enlace, seleccionamos un gestor de descargas compatible (como **1DM** o **ADM**) para guardar la película o episodio directamente en el almacenamiento del dispositivo.
+Desde el reproductor de Stremio (PC) también puedes usar los tres puntos (`...`) para copiar el enlace de streaming o descargarlo con JDownloader o IDM.
 
 ---
 
