@@ -8,7 +8,8 @@ const state = {
   currentList: [],
   selectedItem: null,
   downloadPanelOpen: false,
-  extraOptions: []
+  extraOptions: [],
+  onlyWithExtraSources: false
 };
 
 // URL base del backend en Render o entorno local
@@ -29,6 +30,7 @@ let searchAbortController = null;
 const elements = {
   grid: document.getElementById('media-grid'),
   searchInput: document.getElementById('search-input'),
+  filterExtraSources: document.getElementById('filter-extra-sources'),
   tabButtons: document.querySelectorAll('.tab-btn'),
   modal: document.getElementById('item-modal'),
   modalClose: document.getElementById('modal-close'),
@@ -41,6 +43,8 @@ const elements = {
   statRetro: document.getElementById('stat-retro'),
   btnOpenStremio: document.getElementById('btn-open-stremio'),
   btnOfflineDownload: document.getElementById('btn-offline-download'),
+  btnCheckSources: document.getElementById('btn-check-sources'),
+  sourcesCheckResult: document.getElementById('sources-check-result'),
   btnTmdb: document.getElementById('btn-open-tmdb'),
   downloadPanel: document.getElementById('download-panel'),
   downloadKeyForm: document.getElementById('download-key-form'),
@@ -148,9 +152,17 @@ function renderGrid() {
     listToDisplay = filtrarLista(state.currentList, query);
   }
 
+  if (state.onlyWithExtraSources) {
+    listToDisplay = listToDisplay.filter(item => item.has_extra_sources === true);
+  }
+
   if (listToDisplay.length === 0) {
     if (state.isSearchingRemote) {
       elements.grid.innerHTML = '<div style="grid-column: 1/-1; text-align: center; padding: 60px; color: #94a3b8;"><div style="font-size: 1.5rem; margin-bottom: 12px;">⏳</div>Buscando en toda la base de datos...</div>';
+      return;
+    }
+    if (state.onlyWithExtraSources) {
+      elements.grid.innerHTML = '<div style="grid-column: 1/-1; text-align: center; padding: 60px; color: #94a3b8;">No hay títulos con fuentes extra comprobadas en esta sección.</div>';
       return;
     }
     elements.grid.innerHTML = '<div style="grid-column: 1/-1; text-align: center; padding: 60px; color: #94a3b8;">No se encontraron resultados para tu búsqueda.</div>';
@@ -167,6 +179,7 @@ function renderGrid() {
         <div class="poster-wrapper">
           <img class="poster-img" src="${posterUrl}" alt="${item.title}" loading="lazy" onerror="this.src='${FALLBACK_POSTER}'">
           ${ratingDisplay ? `<span class="rating-badge">${ratingDisplay}</span>` : ''}
+          ${item.has_extra_sources ? `<span class="extra-badge" title="Fuentes extra comprobadas">⚡ ${item.extra_sources_count || ''}</span>` : ''}
           <span class="type-badge">${typeLabel}</span>
         </div>
         <div class="card-info">
@@ -190,6 +203,20 @@ function openDetailsModal(tmdbId, itemType) {
   state.selectedItem = item;
   state.downloadPanelOpen = false;
   state.extraOptions = [];
+
+  if (elements.sourcesCheckResult) {
+    if (item.has_extra_sources) {
+      const fuentes = (item.extra_sources || []).join(', ');
+      const fecha = item.extra_sources_checked_at ? ` · ${item.extra_sources_checked_at}` : '';
+      elements.sourcesCheckResult.textContent =
+        `⚡ ${item.extra_sources_count || 0} fuentes extra comprobadas${fuentes ? ` (${fuentes})` : ''}${fecha}.`;
+    } else {
+      elements.sourcesCheckResult.textContent = "";
+    }
+  }
+  if (elements.btnCheckSources) {
+    elements.btnCheckSources.disabled = false;
+  }
 
   const backdropEl = document.getElementById('modal-backdrop-img');
   const posterEl = document.getElementById('modal-poster');
@@ -550,6 +577,110 @@ function startSeriesExtraManualDownload() {
   startSeriesExtraDownload(season, episode);
 }
 
+// Comprueba las fuentes extra del título abierto y actualiza el índice en memoria
+async function checkSources() {
+  const item = state.selectedItem;
+  if (!item) return;
+
+  const adKey = (localStorage.getItem('cinestress_ad_key') || '').trim();
+  if (!adKey) {
+    if (elements.sourcesCheckResult) {
+      elements.sourcesCheckResult.innerHTML =
+        'Configura tu API Key de AllDebrid para comprobar fuentes. <button type="button" class="sources-check-link" onclick="toggleDownloadPanel()">Abrir panel de descargas</button>';
+    }
+    return;
+  }
+
+  const esSerie = item.type === 'series';
+  const season = esSerie ? 1 : null;
+  const episode = esSerie ? 1 : null;
+
+  if (elements.btnCheckSources) elements.btnCheckSources.disabled = true;
+  if (elements.sourcesCheckResult) {
+    elements.sourcesCheckResult.textContent = esSerie
+      ? "Consultando fuentes para T1xE1..."
+      : "Consultando fuentes extra...";
+  }
+
+  try {
+    const res = await fetch(API_EXTRA_OPTIONS_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        tmdb: item.tmdb,
+        type: item.type || 'movie',
+        ad_key: adKey,
+        title: item.title,
+        year: item.year,
+        season: season,
+        episode: episode
+      })
+    });
+
+    if (!res.ok) {
+      if (elements.sourcesCheckResult) {
+        elements.sourcesCheckResult.textContent = `⚠️ ${mensajeError(res, 'las fuentes extra')}`;
+      }
+      return;
+    }
+
+    const data = await res.json();
+    const options = data.options || [];
+    const fuentes = [...new Set(options.map(o => o.source).filter(Boolean))];
+
+    actualizarDisponibilidadExtra(item, options, fuentes);
+
+    if (options.length > 0) {
+      if (elements.sourcesCheckResult) {
+        elements.sourcesCheckResult.textContent = esSerie
+          ? `⚡ ${options.length} fuente${options.length > 1 ? 's' : ''} para T1xE1${fuentes.length ? `: ${fuentes.join(', ')}` : ''}.`
+          : `⚡ ${options.length} fuente${options.length > 1 ? 's' : ''} extra${fuentes.length ? `: ${fuentes.join(', ')}` : ''}.`;
+      }
+    } else {
+      if (elements.sourcesCheckResult) {
+        elements.sourcesCheckResult.textContent = esSerie
+          ? "Sin fuentes extra cacheadas para T1xE1. Prueba otro capítulo en el panel de descargas."
+          : "Sin fuentes extra cacheadas para este título.";
+      }
+    }
+  } catch (err) {
+    if (elements.sourcesCheckResult) {
+      elements.sourcesCheckResult.textContent = "⚠️ No se pudo conectar con las fuentes extra.";
+    }
+    console.error(err);
+  } finally {
+    if (elements.btnCheckSources) elements.btnCheckSources.disabled = false;
+  }
+}
+
+// Actualiza el título en la caché local para que el filtro y el badge reflejen la comprobación
+function actualizarDisponibilidadExtra(item, options, fuentes) {
+  if (!item) return;
+  // En series no marcamos negativo por un solo capítulo: puede haber fuentes en otros
+  if (item.type === 'series' && options.length === 0) return;
+
+  const datos = {
+    has_extra_sources: options.length > 0,
+    extra_sources_count: options.length,
+    extra_sources: fuentes,
+    extra_sources_checked: true,
+    extra_sources_checked_at: new Date().toISOString().slice(0, 19).replace('T', ' ')
+  };
+
+  const clave = `${item.type || 'movie'}|${item.tmdb}`;
+  const actualizar = (lista) => {
+    (lista || []).forEach(elemento => {
+      if (`${elemento.type || 'movie'}|${elemento.tmdb}` === clave) {
+        Object.assign(elemento, datos);
+      }
+    });
+  };
+
+  actualizar(state.currentList);
+  Object.values(state.cache).forEach(actualizar);
+  renderGrid();
+}
+
 // Inicia la descarga directa mediante formulario POST seguro (sin credenciales en URL)
 function startDirectDownload(tmdb, type, index = 0, season = 1, episode = 1) {
   const adKey = (localStorage.getItem('cinestress_ad_key') || '').trim();
@@ -663,6 +794,15 @@ function onSearchInput(e) {
 }
 
 elements.searchInput.addEventListener('input', onSearchInput);
+
+if (elements.filterExtraSources) {
+  elements.filterExtraSources.checked = state.onlyWithExtraSources;
+  elements.filterExtraSources.addEventListener('change', (e) => {
+    state.onlyWithExtraSources = e.target.checked;
+    renderGrid();
+  });
+}
+
 elements.modalClose.addEventListener('click', closeModal);
 elements.modal.addEventListener('click', (e) => {
   if (e.target === elements.modal) closeModal();
@@ -670,6 +810,10 @@ elements.modal.addEventListener('click', (e) => {
 
 if (elements.btnOfflineDownload) {
   elements.btnOfflineDownload.addEventListener('click', toggleDownloadPanel);
+}
+
+if (elements.btnCheckSources) {
+  elements.btnCheckSources.addEventListener('click', checkSources);
 }
 
 if (elements.btnSaveDlKey) {

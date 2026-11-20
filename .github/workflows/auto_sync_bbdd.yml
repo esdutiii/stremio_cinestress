@@ -63,6 +63,22 @@ jobs:
             python scripts/merge_tmdb_catalog.py
           fi
 
+      - name: Comprobar fuentes extra de los títulos del catálogo
+        # Indexamos la disponibilidad en PeLis/Torrentio/Peerflix para el filtro de la web
+        continue-on-error: true
+        timeout-minutes: 30
+        env:
+          ALLDEBRID_API_KEY: ${{ secrets.ALLDEBRID_API_KEY }}
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+          PELIS_URL: ${{ secrets.PELIS_URL }}
+          EXTRA_SOURCES_MAX_PER_SECTION: "30"
+        run: |
+          if [ -z "$ALLDEBRID_API_KEY" ]; then
+            echo "::warning ::El secreto ALLDEBRID_API_KEY no está configurado. Saltando la comprobación de fuentes extra."
+          else
+            python scripts/check_extra_sources.py || echo "::warning ::No se pudo completar la comprobación de fuentes extra."
+          fi
+
       - name: Publicar cambios del catálogo en el repositorio
         run: |
           git config user.name "github-actions[bot]"

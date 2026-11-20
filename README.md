@@ -28,6 +28,8 @@ El proyecto cuenta con un catálogo web público y estático alojado en GitHub P
 - 🔥 **Novedades, Películas, Series y Anime** con carátulas oficiales en alta resolución (TMDB).
 - 🔍 **Buscador en tiempo real** por título, género o año.
 - ⚡ **Acceso directo a Stremio** con un solo clic en cada ficha.
+- 🔎 **Comprobar fuentes** por ficha: consulta PeLis/Torrentio/Peerflix y muestra cuántas hay disponibles.
+- ⚡ **Filtro “Solo con fuentes extra”** con un índice que se actualiza automáticamente.
 - 📥 **Descargas en dos secciones**: enlaces de la BBDD de CineStress y fuentes extra de Torrentio/Peerflix en caché de AllDebrid.
 - 🔄 **Sincronización desatendida**: GitHub Actions actualiza automáticamente los datos desde Neon PostgreSQL y TMDB cada 12 horas sin exponer credenciales.
 
@@ -44,6 +46,24 @@ El catálogo mantiene la base de Neon y añade encima las novedades de TMDB:
 Para activarlo, crea una API Key gratuita en [themoviedb.org/settings/api](https://www.themoviedb.org/settings/api) y añádela como secreto `TMDB_API_KEY` en **GitHub → Settings → Secrets and variables → Actions**.
 
 El script usa `language=es-ES` para títulos y sinopsis, combina tendencias, estrenos y series en emisión de las últimas semanas, y conserva los contadores de Neon en `stats.json`. Si no hay `TMDB_API_KEY`, el catálogo se queda como está.
+
+### Índice de fuentes extra
+
+`scripts/check_extra_sources.py` consulta PeLis/Torrentio/Peerflix para los primeros títulos de cada sección y guarda en el JSON:
+
+- `has_extra_sources`
+- `extra_sources_count`
+- `extra_sources`
+- `extra_sources_checked_at`
+
+La web usa esos campos para el filtro **“Solo con fuentes extra”** y para el badge `⚡` de las carátulas. En series se comprueba **T1xE1**; para otros capítulos hay que usar el botón **Comprobar fuentes** o el panel de descargas.
+
+Para activarlo, añade en GitHub Secrets:
+
+- `ALLDEBRID_API_KEY` (obligatoria para la comprobación).
+- `PELIS_URL` (opcional, si usas PeLis).
+
+El workflow comprueba como máximo 30 títulos por sección para no saturar las fuentes. El índice es orientativo: la disponibilidad cambia y el botón **Comprobar fuentes** hace una consulta fresca en el momento.
 
 ---
 
@@ -66,6 +86,7 @@ stremio/
 │   ├── download_db.py      # Script de descarga y sincronización
 │   ├── generate_catalog.py # Genera las secciones desde Neon
 │   ├── merge_tmdb_catalog.py # Añade novedades y estrenos desde TMDB
+│   ├── check_extra_sources.py # Indexa la disponibilidad en PeLis/Torrentio/Peerflix
 │   └── migrate_to_postgres.py # Migrador de SQLite a PostgreSQL (Neon / Supabase)
 ├── tests/
 │   └── test_core.py        # Pruebas unitarias del motor

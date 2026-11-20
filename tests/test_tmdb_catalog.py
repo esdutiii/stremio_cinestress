@@ -43,7 +43,13 @@ def test_normalizar_item_de_tmdb():
 
 
 def test_merge_lista_pone_lo_nuevo_arriba_y_no_duplica():
-    existentes = [{"tmdb": 1, "type": "series", "title": "Serie antigua"}]
+    existentes = [{
+        "tmdb": 1,
+        "type": "series",
+        "title": "Serie antigua",
+        "has_extra_sources": True,
+        "extra_sources_count": 3,
+    }]
     nuevos = [
         {"tmdb": 2, "type": "series", "title": "Serie nueva"},
         {"tmdb": 1, "type": "series", "title": "Duplicada"},
@@ -53,6 +59,8 @@ def test_merge_lista_pone_lo_nuevo_arriba_y_no_duplica():
 
     assert [item["tmdb"] for item in combinados] == [2, 1]
     assert len(combinados) == 2
+    assert combinados[1]["has_extra_sources"] is True
+    assert combinados[1]["extra_sources_count"] == 3
 
 
 def test_main_mezcla_tmdb_con_el_catalogo_existente(tmp_path, monkeypatch):
@@ -126,20 +134,69 @@ def test_main_mezcla_tmdb_con_el_catalogo_existente(tmp_path, monkeypatch):
     assert stats["tmdb_novedades"] == 2
 
 
-def test_guardar_lista_conserva_las_novedades_de_tmdb(tmp_path, monkeypatch):
+def test_check_extra_sources_marca_disponibilidad(tmp_path, monkeypatch):
+    import scripts.check_extra_sources as check
+
+    monkeypatch.setattr(check, "DOCS_DATA_DIR", str(tmp_path))
+    monkeypatch.setattr(check, "PAUSA", 0)
+    monkeypatch.setenv("ALLDEBRID_API_KEY", "clave_prueba")
+
+    (tmp_path / "series.json").write_text(
+        json.dumps([
+            {"tmdb": 200, "type": "series", "title": "Con fuentes", "year": "2026"},
+            {"tmdb": 300, "type": "series", "title": "Sin fuentes", "year": "2026"},
+        ]),
+        encoding="utf-8",
+    )
+    (tmp_path / "stats.json").write_text(json.dumps({"series": 2}), encoding="utf-8")
+
+    def fake_get_extra_streams(**kwargs):
+        if kwargs["tmdb_id"] == 200:
+            return [{"source": "Peerflix", "url": "https://example.test"}]
+        return []
+
+    monkeypatch.setattr(check, "get_extra_streams", fake_get_extra_streams)
+
+    assert check.main() == 0
+
+    data = json.loads((tmp_path / "series.json").read_text(encoding="utf-8"))
+    stats = json.loads((tmp_path / "stats.json").read_text(encoding="utf-8"))
+
+    assert data[0]["has_extra_sources"] is True
+    assert data[0]["extra_sources_count"] == 1
+    assert data[0]["extra_sources"] == ["Peerflix"]
+    assert data[1]["has_extra_sources"] is False
+    assert data[1]["extra_sources_count"] == 0
+    assert stats["extra_sources_checked"] == 2
+    assert stats["extra_sources_available"] == 1
+
+
+def test_guardar_lista_conserva_tmdb_y_fuentes_extra(tmp_path, monkeypatch):
     import scripts.generate_catalog as generate_catalog
 
     monkeypatch.setattr(generate_catalog, "DOCS_DATA_DIR", str(tmp_path))
     (tmp_path / "series.json").write_text(
-        json.dumps([{"tmdb": 1, "type": "series", "title": "Antigua de TMDB"}]),
+        json.dumps([{
+            "tmdb": 1,
+            "type": "series",
+            "title": "Antigua de TMDB",
+            "has_extra_sources": True,
+            "extra_sources_count": 4,
+        }]),
         encoding="utf-8",
     )
 
     generate_catalog.guardar_lista(
         "series",
-        [{"tmdb": 2, "type": "series", "title": "Nueva de Neon"}],
+        [
+            {"tmdb": 1, "type": "series", "title": "Nueva de Neon"},
+            {"tmdb": 2, "type": "series", "title": "Otra de Neon"},
+        ],
         limite=10,
     )
 
     data = json.loads((tmp_path / "series.json").read_text(encoding="utf-8"))
-    assert [item["title"] for item in data] == ["Nueva de Neon", "Antigua de TMDB"]
+    assert [item["tmdb"] for item in data] == [1, 2]
+    assert data[0]["title"] == "Nueva de Neon"
+    assert data[0]["has_extra_sources"] is True
+    assert data[0]["extra_sources_count"] == 4

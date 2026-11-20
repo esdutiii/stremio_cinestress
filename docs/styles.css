@@ -245,6 +245,42 @@ main {
   box-shadow: 0 0 0 3px var(--accent-glow);
 }
 
+.sources-filter {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--bg-card);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-md);
+  padding: 9px 14px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+}
+
+.sources-filter input {
+  accent-color: #10b981;
+  width: 15px;
+  height: 15px;
+  cursor: pointer;
+}
+
+.sources-filter:hover {
+  color: var(--text-main);
+  border-color: #10b981;
+}
+
+.sources-filter:has(input:checked) {
+  color: var(--text-main);
+  border-color: #10b981;
+  background: rgba(16, 185, 129, 0.12);
+}
+
+
+
 .search-icon {
   position: absolute;
   left: 12px;
@@ -330,6 +366,20 @@ main {
   font-weight: 700;
   color: #fff;
   text-transform: uppercase;
+}
+
+.extra-badge {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  background: rgba(16, 185, 129, 0.9);
+  backdrop-filter: blur(8px);
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.15);
 }
 
 .card-info {
@@ -536,6 +586,54 @@ main {
   border-color: #34d399;
   transform: translateY(-1px);
   box-shadow: 0 4px 14px rgba(16, 185, 129, 0.25);
+}
+
+.btn-check-sources {
+  background: rgba(251, 191, 36, 0.12);
+  color: #fbbf24;
+  border: 1px solid rgba(251, 191, 36, 0.35);
+  padding: 10px 18px;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-check-sources:hover:not(:disabled) {
+  background: rgba(251, 191, 36, 0.22);
+  border-color: #fbbf24;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 14px rgba(251, 191, 36, 0.2);
+}
+
+.btn-check-sources:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.sources-check-result {
+  margin-top: 10px;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: #94a3b8;
+}
+
+.sources-check-result strong {
+  color: #34d399;
+}
+
+.sources-check-link {
+  background: none;
+  border: none;
+  color: #a5b4fc;
+  font-size: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+  padding: 0;
 }
 
 .dl-opt-btn {

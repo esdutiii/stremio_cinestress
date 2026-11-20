@@ -53,6 +53,15 @@ DOCS_DATA_DIR = os.path.join(parent_dir, "docs", "data")
 MAX_SECCION = 200
 MAX_NOVEDADES = 150
 
+# Datos que calcula scripts/check_extra_sources.py y debemos conservar al regenerar
+CAMPOS_EXTRA = (
+    "has_extra_sources",
+    "extra_sources_count",
+    "extra_sources",
+    "extra_sources_checked",
+    "extra_sources_checked_at",
+)
+
 def format_poster(path):
     # Aseguramos que la URL del poster apunte a la CDN pública de TMDB
     if not path:
@@ -121,6 +130,12 @@ def guardar_lista(nombre, items, limite=MAX_SECCION):
         except Exception:
             existentes = []
 
+    existentes_por_clave = {
+        f"{item.get('type') or 'movie'}|{item.get('tmdb')}": item
+        for item in existentes
+        if item.get("tmdb")
+    }
+
     vistos = set()
     salida = []
     for item in list(items) + list(existentes):
@@ -131,6 +146,14 @@ def guardar_lista(nombre, items, limite=MAX_SECCION):
         clave = f"{tipo}|{tmdb}"
         if clave in vistos:
             continue
+
+        # Conservamos la última comprobación de fuentes extra del título
+        anterior = existentes_por_clave.get(clave)
+        if anterior:
+            for campo in CAMPOS_EXTRA:
+                if campo in anterior:
+                    item[campo] = anterior[campo]
+
         vistos.add(clave)
         salida.append(item)
         if len(salida) >= limite:
@@ -224,8 +247,18 @@ def generate_catalog():
         "last_update": last_update
     }
 
-    with open(os.path.join(DOCS_DATA_DIR, "stats.json"), "w", encoding="utf-8") as f:
-        json.dump(stats, f, ensure_ascii=False, indent=2)
+    # Conservamos los campos que añaden TMDB y la comprobación de fuentes extra
+    stats_path = os.path.join(DOCS_DATA_DIR, "stats.json")
+    stats_previos = {}
+    if os.path.isfile(stats_path):
+        try:
+            with open(stats_path, "r", encoding="utf-8") as f:
+                stats_previos = json.load(f)
+        except Exception:
+            stats_previos = {}
+    stats_previos.update(stats)
+    with open(stats_path, "w", encoding="utf-8") as f:
+        json.dump(stats_previos, f, ensure_ascii=False, indent=2)
     print("Estadísticas guardadas con éxito.")
 
     # 1. Novedades globales combinadas

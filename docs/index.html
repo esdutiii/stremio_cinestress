@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=9">
+  <link rel="stylesheet" href="styles.css?v=11">
 </head>
 <body>
 
@@ -101,6 +101,12 @@
         <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
         <input type="text" id="search-input" class="search-input" placeholder="Buscar por título, género o año...">
       </div>
+
+      <label class="sources-filter" title="Mostrar solo títulos con fuentes extra comprobadas. Los no comprobados no se muestran. En series se comprueba T1xE1.">
+        <input type="checkbox" id="filter-extra-sources">
+        <span>Solo con fuentes extra</span>
+      </label>
+
     </section>
 
     <!-- Cuadrícula de tarjetas -->
@@ -138,10 +144,17 @@
               </svg>
               Descargar en iPad / Offline
             </button>
+            <button type="button" id="btn-check-sources" class="btn-check-sources">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+              Comprobar fuentes
+            </button>
             <a href="#" id="btn-open-tmdb" target="_blank" rel="noopener noreferrer" class="btn-tmdb">
               Ficha en TMDB ↗
             </a>
           </div>
+          <div id="sources-check-result" class="sources-check-result"></div>
 
           <!-- Panel de descarga directa para iPad / Offline -->
           <div id="download-panel" class="download-panel" style="display: none; margin-top: 16px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(16, 185, 129, 0.3); border-radius: 12px; padding: 18px;">
@@ -192,6 +205,6 @@
     <p>CineStress Catalog · Sincronizado automáticamente desde Neon PostgreSQL y TMDB · Made with ❤️ in Katowice</p>
   </footer>
 
-  <script src="app.js?v=12"></script>
+  <script src="app.js?v=15"></script>
 </body>
 </html>

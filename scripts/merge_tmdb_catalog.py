@@ -17,6 +17,15 @@ MAX_SECCION = int(os.environ.get("CATALOG_MAX_ITEMS", "200"))
 MAX_NOVEDADES = int(os.environ.get("CATALOG_NOVEDADES_MAX", "150"))
 AHORA = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S")
 
+# Datos que calcula scripts/check_extra_sources.py y debemos conservar al mezclar
+CAMPOS_EXTRA = (
+    "has_extra_sources",
+    "extra_sources_count",
+    "extra_sources",
+    "extra_sources_checked",
+    "extra_sources_checked_at",
+)
+
 # Cada sección tiene su etiqueta visible en la web
 CATEGORIAS = {
     "peliculas": "Película",
@@ -191,6 +200,12 @@ def cargar_json(nombre):
 
 def merge_lista(existentes, nuevos, limite):
     # Añadimos lo nuevo arriba y conservamos lo anterior sin duplicados
+    existentes_por_clave = {
+        f"{item.get('type') or 'movie'}|{item.get('tmdb')}": item
+        for item in existentes
+        if item.get("tmdb")
+    }
+
     vistos = set()
     salida = []
     for item in list(nuevos) + list(existentes):
@@ -201,6 +216,14 @@ def merge_lista(existentes, nuevos, limite):
         clave = f"{tipo}|{tmdb}"
         if clave in vistos:
             continue
+
+        # Conservamos la última comprobación de fuentes extra del título
+        anterior = existentes_por_clave.get(clave)
+        if anterior:
+            for campo in CAMPOS_EXTRA:
+                if campo in anterior:
+                    item[campo] = anterior[campo]
+
         vistos.add(clave)
         salida.append(item)
         if len(salida) >= limite:
