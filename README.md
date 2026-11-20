@@ -29,10 +29,21 @@ El proyecto cuenta con un catálogo web público y estático alojado en GitHub P
 - 🔍 **Buscador en tiempo real** por título, género o año.
 - ⚡ **Acceso directo a Stremio** con un solo clic en cada ficha.
 - 📥 **Descargas en dos secciones**: enlaces de la BBDD de CineStress y fuentes extra de Torrentio/Peerflix en caché de AllDebrid.
-- 🔄 **Sincronización desatendida**: GitHub Actions actualiza automáticamente los datos desde Neon PostgreSQL cada 12 horas sin exponer credenciales.
+- 🔄 **Sincronización desatendida**: GitHub Actions actualiza automáticamente los datos desde Neon PostgreSQL y TMDB cada 12 horas sin exponer credenciales.
 
 > **Para activar la web en GitHub:**  
 > Ve a **Settings** → **Pages** → en *Branch* selecciona `main` y la carpeta `/docs` → pulsa **Save**. Tu catálogo estará activo en `https://esdutiii.github.io/stremio_cinestress/`.
+
+### Actualización sin las actualizaciones de Palantir
+
+El catálogo mantiene la base de Neon y añade encima las novedades de TMDB:
+
+1. `scripts/generate_catalog.py` regenera las secciones desde Neon (si `DATABASE_URL` está configurada).
+2. `scripts/merge_tmdb_catalog.py` consulta TMDB, actualiza **Novedades** y añade los títulos nuevos a su pestaña (Películas, Series, Anime, Dibujos, Documentales, Música o Retro). No duplica los que ya existen.
+
+Para activarlo, crea una API Key gratuita en [themoviedb.org/settings/api](https://www.themoviedb.org/settings/api) y añádela como secreto `TMDB_API_KEY` en **GitHub → Settings → Secrets and variables → Actions**.
+
+El script usa `language=es-ES` para títulos y sinopsis, combina tendencias, estrenos y series en emisión de las últimas semanas, y conserva los contadores de Neon en `stats.json`. Si no hay `TMDB_API_KEY`, el catálogo se queda como está.
 
 ---
 
@@ -53,6 +64,8 @@ stremio/
 │   └── index.html          # Interfaz web de configuración personalizada
 ├── scripts/
 │   ├── download_db.py      # Script de descarga y sincronización
+│   ├── generate_catalog.py # Genera las secciones desde Neon
+│   ├── merge_tmdb_catalog.py # Añade novedades y estrenos desde TMDB
 │   └── migrate_to_postgres.py # Migrador de SQLite a PostgreSQL (Neon / Supabase)
 ├── tests/
 │   └── test_core.py        # Pruebas unitarias del motor

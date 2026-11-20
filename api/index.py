@@ -2,6 +2,7 @@ import os
 import sys
 import json
 import base64
+import re
 import time
 from collections import defaultdict
 from flask import Flask, jsonify, request, redirect, Response, send_from_directory
@@ -340,6 +341,30 @@ def rango_calidad(calidad: str) -> int:
     return 4
 
 
+def mensaje_error_alldebrid(result: dict) -> str:
+    # Traducimos los bloqueos de IP de AllDebrid a una explicación útil para el usuario.
+    codigo = (result.get("code") or "").upper()
+    mensaje = result.get("error") or "Error al resolver con AllDebrid"
+
+    if codigo == "NO_SERVER" or "server not allowed" in mensaje.lower():
+        ip = re.search(r"\(([\d.]+)\)", mensaje)
+        ip_txt = f" ({ip.group(1)})" if ip else ""
+        return (
+            f"AllDebrid ha bloqueado la IP del servidor{ip_txt}. "
+            "No es un fallo del enlace de 1fichier: AllDebrid no permite llamadas desde servidores o VPN. "
+            "Añade esa IP en https://alldebrid.com/vpn/ con tu cuenta y reinténtalo, "
+            "o usa la sección 'Fuentes extra'."
+        )
+
+    if codigo == "AUTH_BLOCKED":
+        return (
+            "AllDebrid ha bloqueado esta API Key por IP o geolocalización. "
+            "Revisa las IPs permitidas en tu cuenta de AllDebrid o usa la sección 'Fuentes extra'."
+        )
+
+    return mensaje
+
+
 # Control de frecuencia en memoria para las búsquedas del catálogo
 _search_rate_limits = defaultdict(list)
 
@@ -457,7 +482,7 @@ def direct_download_endpoint():
                 result = resolve_stream_url(url, "alldebrid", {"ad_key": ad_key})
                 if result.get("success") and result.get("stream_url"):
                     return redirect(result["stream_url"], code=303)
-                ultimo_error = result.get("error", "Error al resolver con AllDebrid")
+                ultimo_error = mensaje_error_alldebrid(result)
 
             return Response(f"No se pudo descargar el capítulo (último error: {ultimo_error}).", status=502, mimetype="text/plain")
 
@@ -480,7 +505,7 @@ def direct_download_endpoint():
         if result.get("success") and result.get("stream_url"):
             return redirect(result["stream_url"], code=303)
 
-        return Response(f"Error al generar la descarga en AllDebrid: {result.get('error', 'desconocido')}", status=502, mimetype="text/plain")
+        return Response(f"Error al generar la descarga en AllDebrid: {mensaje_error_alldebrid(result)}", status=502, mimetype="text/plain")
     except Exception as exc:
         print(f"[Download BBDD] Error: {type(exc).__name__}")
         return Response("No se pudo generar la descarga desde la BBDD.", status=500, mimetype="text/plain")

@@ -592,6 +592,13 @@ main {
   gap: 8px;
 }
 
+.dl-section-note {
+  margin-top: 8px;
+  font-size: 0.75rem;
+  line-height: 1.4;
+  color: #64748b;
+}
+
 /* Contenedor principal de enlaces */
 .links-container {
   margin-top: 18px;

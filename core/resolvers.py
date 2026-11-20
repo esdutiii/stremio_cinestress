@@ -71,8 +71,13 @@ def resolve_alldebrid(url: str, api_key: str) -> dict:
                             continue
 
         err = data.get("error")
-        err_msg = err.get("message") if isinstance(err, dict) else str(err)
-        return {"error": err_msg or "Error al resolver con AllDebrid"}
+        if isinstance(err, dict):
+            codigo = err.get("code") or ""
+            err_msg = err.get("message") or codigo
+        else:
+            codigo = ""
+            err_msg = str(err)
+        return {"error": err_msg or "Error al resolver con AllDebrid", "code": codigo}
     except Exception as e:
         return {"error": f"Excepción en AllDebrid: {str(e)}"}
 

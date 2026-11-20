@@ -96,6 +96,19 @@ def test_descarga_valida_el_tmdb(monkeypatch):
     assert res.status_code == 400
 
 
+def test_error_no_server_de_alldebrid_se_explica():
+    from api.index import mensaje_error_alldebrid
+
+    msg = mensaje_error_alldebrid({
+        "code": "NO_SERVER",
+        "error": "Server not allowed (57.128.236.224). If you use a vpn, please allow it here",
+    })
+
+    assert "57.128.236.224" in msg
+    assert "1fichier" in msg
+    assert "Fuentes extra" in msg
+
+
 def test_extra_options_sin_clave_devuelve_401():
     res = app.test_client().post("/api/extra-options", json={"tmdb": 603, "type": "movie"})
 

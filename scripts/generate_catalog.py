@@ -49,6 +49,10 @@ def clean_db_url(url):
 DATABASE_URL = clean_db_url(os.environ.get("DATABASE_URL_DIRECT") or os.environ.get("DATABASE_URL"))
 DOCS_DATA_DIR = os.path.join(parent_dir, "docs", "data")
 
+# Límites de las listas: conservamos el catálogo de Neon y las novedades de TMDB
+MAX_SECCION = 200
+MAX_NOVEDADES = 150
+
 def format_poster(path):
     # Aseguramos que la URL del poster apunte a la CDN pública de TMDB
     if not path:
@@ -104,6 +108,37 @@ def normalize_category(cat, item_type="movie"):
     if "general" in c:
         return "Serie"
     return cat
+
+def guardar_lista(nombre, items, limite=MAX_SECCION):
+    # Escribimos la sección conservando las novedades de TMDB que ya estuvieran guardadas
+    path = os.path.join(DOCS_DATA_DIR, f"{nombre}.json")
+    existentes = []
+    if os.path.isfile(path):
+        try:
+            with open(path, "r", encoding="utf-8") as f:
+                data = json.load(f)
+            existentes = data if isinstance(data, list) else []
+        except Exception:
+            existentes = []
+
+    vistos = set()
+    salida = []
+    for item in list(items) + list(existentes):
+        tmdb = item.get("tmdb")
+        tipo = item.get("type") or "movie"
+        if not tmdb:
+            continue
+        clave = f"{tipo}|{tmdb}"
+        if clave in vistos:
+            continue
+        vistos.add(clave)
+        salida.append(item)
+        if len(salida) >= limite:
+            break
+
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(salida, f, ensure_ascii=False, indent=2)
+
 
 def process_rows(rows, default_type="movie"):
     # Procesamos los registros de la base de datos a un formato JSON limpio y ligero
@@ -206,8 +241,7 @@ def generate_catalog():
         ORDER BY updated DESC LIMIT 100
     """)
     novedades = process_rows(cur.fetchall())
-    with open(os.path.join(DOCS_DATA_DIR, "novedades.json"), "w", encoding="utf-8") as f:
-        json.dump(novedades, f, ensure_ascii=False, indent=2)
+    guardar_lista("novedades", novedades, MAX_NOVEDADES)
 
     # 2. Películas
     print("2. Generando películas (metadatos limpios)...")
@@ -218,8 +252,7 @@ def generate_catalog():
         ORDER BY updated DESC LIMIT 100
     """)
     pelis = process_rows(cur.fetchall(), "movie")
-    with open(os.path.join(DOCS_DATA_DIR, "peliculas.json"), "w", encoding="utf-8") as f:
-        json.dump(pelis, f, ensure_ascii=False, indent=2)
+    guardar_lista("peliculas", pelis)
 
     # 3. Series
     print("3. Generando series (metadatos limpios)...")
@@ -230,8 +263,7 @@ def generate_catalog():
         ORDER BY updated DESC LIMIT 100
     """)
     series = process_rows(cur.fetchall(), "series")
-    with open(os.path.join(DOCS_DATA_DIR, "series.json"), "w", encoding="utf-8") as f:
-        json.dump(series, f, ensure_ascii=False, indent=2)
+    guardar_lista("series", series)
 
     # 4. Anime (Películas + Series)
     print("4. Generando anime (metadatos limpios)...")
@@ -246,8 +278,7 @@ def generate_catalog():
         ORDER BY updated DESC LIMIT 100
     """)
     anime = process_rows(cur.fetchall())
-    with open(os.path.join(DOCS_DATA_DIR, "anime.json"), "w", encoding="utf-8") as f:
-        json.dump(anime, f, ensure_ascii=False, indent=2)
+    guardar_lista("anime", anime)
 
     # 5. Dibujos / Animación (Películas + Series)
     print("5. Generando dibujos animados (metadatos limpios)...")
@@ -262,8 +293,7 @@ def generate_catalog():
         ORDER BY updated DESC LIMIT 100
     """)
     dibujos = process_rows(cur.fetchall())
-    with open(os.path.join(DOCS_DATA_DIR, "dibujos.json"), "w", encoding="utf-8") as f:
-        json.dump(dibujos, f, ensure_ascii=False, indent=2)
+    guardar_lista("dibujos", dibujos)
 
     # 6. Documentales (Películas + Series)
     print("6. Generando documentales (metadatos limpios)...")
@@ -278,8 +308,7 @@ def generate_catalog():
         ORDER BY updated DESC LIMIT 100
     """)
     docu = process_rows(cur.fetchall())
-    with open(os.path.join(DOCS_DATA_DIR, "documentales.json"), "w", encoding="utf-8") as f:
-        json.dump(docu, f, ensure_ascii=False, indent=2)
+    guardar_lista("documentales", docu)
 
     # 7. Música (Conciertos / Películas musicales)
     print("7. Generando música (metadatos limpios)...")
@@ -290,8 +319,7 @@ def generate_catalog():
         ORDER BY updated DESC LIMIT 100
     """)
     musica = process_rows(cur.fetchall(), "movie")
-    with open(os.path.join(DOCS_DATA_DIR, "musica.json"), "w", encoding="utf-8") as f:
-        json.dump(musica, f, ensure_ascii=False, indent=2)
+    guardar_lista("musica", musica)
 
     # 8. Retro, Reality y Telenovelas
     print("8. Generando retro y telenovelas (metadatos limpios)...")
@@ -302,8 +330,7 @@ def generate_catalog():
         ORDER BY updated DESC LIMIT 100
     """)
     retro = process_rows(cur.fetchall(), "series")
-    with open(os.path.join(DOCS_DATA_DIR, "retro.json"), "w", encoding="utf-8") as f:
-        json.dump(retro, f, ensure_ascii=False, indent=2)
+    guardar_lista("retro", retro)
 
     conn.close()
     print("¡Catálogo público generado exitosamente (metadatos limpios, 0 enlaces expuestos) en docs/data/!")

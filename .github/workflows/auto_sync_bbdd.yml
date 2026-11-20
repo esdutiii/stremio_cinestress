@@ -28,6 +28,8 @@ jobs:
           pip install requests pycryptodome psycopg2-binary cryptography
 
       - name: Sincronizar actualizaciones de Kodi con la Base de Datos
+        # Si Palantir deja de publicar actualizaciones, este paso no debe bloquear el catálogo
+        continue-on-error: true
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -35,17 +37,30 @@ jobs:
           if [ -z "$DATABASE_URL" ]; then
             echo "::warning ::El secreto DATABASE_URL no está configurado en GitHub Secrets. Saltando sincronización de Kodi."
           else
-            python scripts/sync_updates.py
+            python scripts/sync_updates.py || echo "::warning ::No se pudieron aplicar las actualizaciones de Kodi. Continuamos con el catálogo actual."
           fi
 
       - name: Generar catálogo estático JSON
+        # Aunque Neon falle, TMDB puede seguir añadiendo novedades al catálogo existente
+        continue-on-error: true
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
         run: |
           if [ -z "$DATABASE_URL" ]; then
             echo "::warning ::El secreto DATABASE_URL no está configurado en GitHub Secrets. Manteniendo los JSONs existentes."
           else
-            python scripts/generate_catalog.py
+            python scripts/generate_catalog.py || echo "::warning ::No se pudo regenerar el catálogo desde Neon. Mantenemos los JSONs existentes."
+          fi
+
+      - name: Añadir novedades y estrenos de TMDB
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+        run: |
+          if [ -z "$TMDB_API_KEY" ]; then
+            echo "::warning ::El secreto TMDB_API_KEY no está configurado. Saltando la actualización con TMDB."
+          else
+            python scripts/merge_tmdb_catalog.py
           fi
 
       - name: Publicar cambios del catálogo en el repositorio

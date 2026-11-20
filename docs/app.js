@@ -110,18 +110,42 @@ async function loadTabData(tabName) {
   }
 }
 
+// Filtra una lista por título, género o año
+function filtrarLista(lista, query) {
+  const q = (query || '').toLowerCase().trim();
+  if (!q) return lista;
+
+  return (lista || []).filter(item => {
+    const matchTitle = (item.title || '').toLowerCase().includes(q);
+    const matchGenre = (item.genres || []).some(g => g.toLowerCase().includes(q));
+    const matchYear = (item.year || '').includes(q);
+    return matchTitle || matchGenre || matchYear;
+  });
+}
+
+// Une resultados locales (Neon + TMDB) y remotos sin duplicar por tmdb + tipo
+function mergeResultados(locales, remotos) {
+  const vistos = new Set();
+  const salida = [];
+
+  [...(locales || []), ...(remotos || [])].forEach(item => {
+    if (!item || !item.tmdb) return;
+    const clave = `${item.type || 'movie'}|${item.tmdb}`;
+    if (vistos.has(clave)) return;
+    vistos.add(clave);
+    salida.push(item);
+  });
+
+  return salida;
+}
+
 // Filtra y renderiza la cuadrícula de tarjetas
 function renderGrid() {
   const query = state.searchQuery.toLowerCase().trim();
   let listToDisplay = state.currentList;
 
-  if (!state.isRemoteResults && query) {
-    listToDisplay = state.currentList.filter(item => {
-      const matchTitle = (item.title || '').toLowerCase().includes(query);
-      const matchGenre = (item.genres || []).some(g => g.toLowerCase().includes(query));
-      const matchYear = (item.year || '').includes(query);
-      return matchTitle || matchGenre || matchYear;
-    });
+  if (!state.isRemoteResults) {
+    listToDisplay = filtrarLista(state.currentList, query);
   }
 
   if (listToDisplay.length === 0) {
@@ -610,23 +634,27 @@ function onSearchInput(e) {
         if (!res.ok) {
           // Si la búsqueda remota no está disponible, seguimos filtrando los datos locales.
           state.isSearchingRemote = false;
+          state.currentList = state.cache[state.currentTab] || [];
           renderGrid();
           return;
         }
         const results = await res.json();
         if (state.searchQuery === query && Array.isArray(results)) {
+          const locales = filtrarLista(state.cache[state.currentTab] || [], query);
           state.isRemoteResults = true;
           state.isSearchingRemote = false;
-          state.currentList = results;
+          state.currentList = mergeResultados(locales, results);
           renderGrid();
         } else if (state.searchQuery === query) {
           state.isSearchingRemote = false;
+          state.currentList = state.cache[state.currentTab] || [];
           renderGrid();
         }
       } catch (err) {
         if (err.name !== 'AbortError') {
           console.warn("Búsqueda remota no disponible o cancelada:", err);
           state.isSearchingRemote = false;
+          state.currentList = state.cache[state.currentTab] || [];
           renderGrid();
         }
       }
