@@ -28,6 +28,7 @@ El proyecto cuenta con un catálogo web público y estático alojado en GitHub P
 - 🔥 **Novedades, Películas, Series y Anime** con carátulas oficiales en alta resolución (TMDB).
 - 🔍 **Buscador en tiempo real** por título, género o año.
 - ⚡ **Acceso directo a Stremio** con un solo clic en cada ficha.
+- 📥 **Descargas en dos secciones**: enlaces de la BBDD de CineStress y fuentes extra de Torrentio/Peerflix en caché de AllDebrid.
 - 🔄 **Sincronización desatendida**: GitHub Actions actualiza automáticamente los datos desde Neon PostgreSQL cada 12 horas sin exponer credenciales.
 
 > **Para activar la web en GitHub:**  
@@ -180,7 +181,14 @@ Esa URL es una credencial: quien la tenga puede usar y borrar tu configuración 
 
 ## 💾 Descarga de Contenidos (Ver sin conexión)
 
-Las fuentes extra también se pueden descargar. Al abrir un título desde este addon, AllDebrid procesa el enlace y lo deja disponible en el historial de tu cuenta:
+El panel **Descargar en iPad / Offline** de la web del catálogo tiene dos secciones:
+
+- **📚 Enlaces BBDD**: enlaces 1fichier de la base de datos de CineStress, resueltos con AllDebrid. Necesita `DATABASE_URL` configurada en el servidor del addon.
+- **⚡ Fuentes extra (Torrentio / Peerflix)**: torrents en caché de AllDebrid, de 1080p o inferior. Solo aparecen los títulos que esas fuentes tienen disponibles.
+
+En ambos casos se guarda tu API Key de AllDebrid en el navegador y se envía en el cuerpo de la petición, nunca en la URL.
+
+Las fuentes extra también se pueden descargar desde Stremio. Al abrir un título, AllDebrid procesa el enlace y lo deja disponible en el historial de tu cuenta:
 
 - **AllDebrid:** [alldebrid.com/saved-links](https://alldebrid.com/saved-links).
 

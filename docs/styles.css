@@ -561,6 +561,37 @@ main {
   transform: translateY(-1px);
 }
 
+.dl-section {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.dl-section:first-of-type {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: none;
+}
+
+.dl-section-title {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #a5b4fc;
+  margin-bottom: 4px;
+}
+
+.dl-section-status {
+  font-size: 0.8rem;
+  color: #94a3b8;
+  margin-bottom: 8px;
+}
+
+.dl-options-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
 /* Contenedor principal de enlaces */
 .links-container {
   margin-top: 18px;

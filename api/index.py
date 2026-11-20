@@ -2,6 +2,8 @@ import os
 import sys
 import json
 import base64
+import time
+from collections import defaultdict
 from flask import Flask, jsonify, request, redirect, Response, send_from_directory
 
 # Añadimos la raíz del proyecto al sys.path para importaciones relativas
@@ -16,7 +18,10 @@ try:
 except ImportError:
     pass
 
-from core.crypto import encrypt_playback_token, decrypt_playback_token
+from core.catalog_search import search_catalog
+from core.crypto import decrypt_link, encrypt_playback_token, decrypt_playback_token
+from core.database import get_movie_links, get_series_links, get_series_structure
+from core.resolvers import resolve_stream_url
 from core.extra_sources import get_extra_streams, es_url_permitida, normalizar_pelis_url
 
 app = Flask(__name__, static_folder=os.path.join(parent_dir, "static"), static_url_path="/static")
@@ -312,6 +317,232 @@ def ext_endpoint(token, config=None):
     except Exception as exc:
         print(f"[Extras] Error en /ext: {type(exc).__name__}")
         return Response("Error al abrir la fuente extra.", status=500, mimetype="text/plain")
+
+def bbdd_configurada() -> bool:
+    # Los enlaces de la BBDD solo están disponibles si el servidor tiene conexión a Neon.
+    return bool(os.environ.get("DATABASE_URL", "").strip())
+
+
+def respuesta_sin_bbdd():
+    # Devolvemos un error claro en vez de intentar descargar la BBDD local de Kodi.
+    return jsonify({"error": "La BBDD de CineStress no está configurada en el servidor."}), 503
+
+
+def rango_calidad(calidad: str) -> int:
+    # Priorizamos 1080p y descartamos estrictamente 4K/UHD/DV.
+    c = (calidad or "").lower().strip()
+    if "1080" in c:
+        return 1 if "3d" not in c else 2
+    if any(k in c for k in ("4k", "2160", "uhd", "dv")):
+        return 999
+    if "720" in c or "hd" in c:
+        return 3
+    return 4
+
+
+# Control de frecuencia en memoria para las búsquedas del catálogo
+_search_rate_limits = defaultdict(list)
+
+
+def is_search_rate_limited(client_ip: str, max_reqs: int = 30, window_secs: int = 60) -> bool:
+    # Evitamos que un cliente sature la BBDD con búsquedas repetidas.
+    now = time.time()
+    valid_times = [t for t in _search_rate_limits[client_ip] if now - t < window_secs]
+    if len(valid_times) >= max_reqs:
+        return True
+    valid_times.append(now)
+    _search_rate_limits[client_ip] = valid_times
+    return False
+
+
+@app.route("/api/search")
+def catalog_search_endpoint():
+    # Búsqueda en toda la BBDD para el buscador de la web del catálogo.
+    if not bbdd_configurada():
+        return respuesta_sin_bbdd()
+
+    client_ip = request.headers.get("X-Forwarded-For", request.remote_addr or "127.0.0.1").split(",")[0].strip()
+    if is_search_rate_limited(client_ip):
+        return jsonify({"error": "Demasiadas peticiones. Espera un momento antes de volver a buscar."}), 429
+
+    query = request.args.get("q", "").strip()
+    item_type = request.args.get("type", "all").strip()
+    try:
+        limit = min(int(request.args.get("limit", 30)), 60)
+    except ValueError:
+        limit = 30
+
+    if len(query) < 2:
+        return jsonify([])
+
+    try:
+        return jsonify(search_catalog(query=query, item_type=item_type, limit=limit, include_links=False))
+    except Exception as exc:
+        print(f"[Catalog Search] Error: {type(exc).__name__}")
+        return jsonify({"error": "No se pudo consultar la BBDD del catálogo."}), 500
+
+
+@app.route("/api/media-options")
+def media_options_endpoint():
+    # Opciones de la BBDD: calidades para películas y temporadas/capítulos para series.
+    if not bbdd_configurada():
+        return respuesta_sin_bbdd()
+
+    try:
+        tmdb_id = int(request.args.get("tmdb", ""))
+    except (ValueError, TypeError):
+        return jsonify({"error": "ID de TMDB no válido"}), 400
+
+    item_type = request.args.get("type", "movie").strip()
+    try:
+        if item_type == "series":
+            return jsonify({"type": "series", "structure": get_series_structure(tmdb_id)})
+
+        options = [
+            {
+                "index": idx,
+                "calidad": link.get("calidad") or "1080p",
+                "audio": link.get("audio") or "Castellano",
+                "info": link.get("info") or "",
+            }
+            for idx, link in enumerate(get_movie_links(tmdb_id))
+        ]
+        return jsonify({"type": "movie", "options": options})
+    except Exception as exc:
+        print(f"[Media Options] Error: {type(exc).__name__}")
+        return jsonify({"error": "No se pudieron consultar los enlaces de la BBDD."}), 500
+
+
+@app.route("/api/download", methods=["POST"])
+def direct_download_endpoint():
+    # Descarga directa de los enlaces 1fichier de la BBDD, resueltos con AllDebrid.
+    if not bbdd_configurada():
+        return respuesta_sin_bbdd()
+
+    payload = request.get_json(silent=True) or request.form or {}
+    if not isinstance(payload, dict):
+        payload = {}
+    ad_key = (payload.get("ad_key") or "").strip()
+    if not ad_key:
+        auth_header = request.headers.get("Authorization", "")
+        ad_key = auth_header[7:].strip() if auth_header.lower().startswith("bearer ") else auth_header.strip()
+    if not ad_key:
+        return Response("Se requiere tu API Key de AllDebrid.", status=401, mimetype="text/plain")
+
+    try:
+        tmdb_id = int(payload.get("tmdb"))
+    except (ValueError, TypeError):
+        return Response("ID de TMDB no válido.", status=400, mimetype="text/plain")
+
+    item_type = str(payload.get("type", "movie")).strip()
+    try:
+        if item_type == "series":
+            season = int(payload.get("season", 1))
+            episode = int(payload.get("episode", 1))
+            links = get_series_links(tmdb_id, season, episode)
+            if not links:
+                return Response(f"No hay enlaces para T{season}xE{episode}.", status=404, mimetype="text/plain")
+
+            candidatos = [link for link in links if rango_calidad(link.get("calidad", "")) < 999]
+            candidatos.sort(key=lambda link: rango_calidad(link.get("calidad", "")))
+            if not candidatos:
+                return Response(f"No hay enlaces compatibles para T{season}xE{episode}.", status=404, mimetype="text/plain")
+
+            ultimo_error = None
+            for link in candidatos:
+                url = decrypt_link(link.get("link") or "")
+                if not url or "1fichier" not in url:
+                    ultimo_error = "El enlace no pertenece a 1fichier."
+                    continue
+                result = resolve_stream_url(url, "alldebrid", {"ad_key": ad_key})
+                if result.get("success") and result.get("stream_url"):
+                    return redirect(result["stream_url"], code=303)
+                ultimo_error = result.get("error", "Error al resolver con AllDebrid")
+
+            return Response(f"No se pudo descargar el capítulo (último error: {ultimo_error}).", status=502, mimetype="text/plain")
+
+        links = get_movie_links(tmdb_id)
+        if not links:
+            return Response("No hay enlaces para esta película.", status=404, mimetype="text/plain")
+
+        try:
+            index = int(payload.get("index", 0))
+        except (ValueError, TypeError):
+            index = 0
+        if not 0 <= index < len(links):
+            index = 0
+
+        url = decrypt_link(links[index].get("link") or "")
+        if not url or "1fichier" not in url:
+            return Response("No se pudo descifrar el enlace original.", status=502, mimetype="text/plain")
+
+        result = resolve_stream_url(url, "alldebrid", {"ad_key": ad_key})
+        if result.get("success") and result.get("stream_url"):
+            return redirect(result["stream_url"], code=303)
+
+        return Response(f"Error al generar la descarga en AllDebrid: {result.get('error', 'desconocido')}", status=502, mimetype="text/plain")
+    except Exception as exc:
+        print(f"[Download BBDD] Error: {type(exc).__name__}")
+        return Response("No se pudo generar la descarga desde la BBDD.", status=500, mimetype="text/plain")
+
+
+@app.route("/api/extra-options", methods=["POST"])
+def extra_options_endpoint():
+    # Opciones de las fuentes extra: Torrentio y Peerflix en caché de AllDebrid.
+    payload = request.get_json(silent=True) or {}
+    if not isinstance(payload, dict):
+        payload = {}
+    ad_key = (payload.get("ad_key") or "").strip()
+    if not ad_key:
+        return jsonify({"error": "Se requiere tu API Key de AllDebrid."}), 401
+
+    try:
+        tmdb_id = int(payload.get("tmdb"))
+    except (ValueError, TypeError):
+        return jsonify({"error": "ID de TMDB no válido"}), 400
+
+    item_type = str(payload.get("type", "movie")).strip()
+    if item_type not in ("movie", "series"):
+        return jsonify({"error": "Tipo de contenido no válido"}), 400
+
+    season = episode = None
+    if item_type == "series":
+        try:
+            season = int(payload.get("season", 1))
+            episode = int(payload.get("episode", 1))
+        except (ValueError, TypeError):
+            return jsonify({"error": "Temporada o episodio no válido"}), 400
+
+    try:
+        hits = get_extra_streams(
+            tmdb_id=tmdb_id,
+            item_type=item_type,
+            request_id=None,
+            title=(payload.get("title") or "").strip(),
+            year=str(payload.get("year") or "")[:4],
+            season=season,
+            episode=episode,
+            ad_key=ad_key,
+            sources=["torrentio", "peerflix"],
+        )
+    except Exception as exc:
+        print(f"[Extra Options] Error: {type(exc).__name__}")
+        return jsonify({"error": "No se pudieron consultar las fuentes extra."}), 502
+
+    options = []
+    for idx, hit in enumerate(hits):
+        token = encrypt_playback_token(json.dumps({"u": hit["url"]}))
+        options.append({
+            "index": idx,
+            "source": hit.get("source") or "",
+            "quality": hit.get("quality") or 0,
+            "title": hit.get("title") or "",
+            "size": hit.get("size") or 0,
+            "seeders": hit.get("seeders") or 0,
+            "token": token,
+        })
+    return jsonify({"type": item_type, "options": options})
+
 
 @app.route("/debug/config")
 def debug_config():

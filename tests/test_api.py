@@ -28,14 +28,120 @@ def test_manifest_solo_expone_streams():
     assert manifest["catalogs"] == []
 
 
-def test_ya_no_quedan_recursos_de_la_bbdd():
+def test_el_addon_no_expone_metadatos_ni_playback():
     client = app.test_client()
 
+    # El catálogo y los metadatos los sigue aportando Cinemeta.
     assert client.get("/meta/movie/tmdb:335977.json").status_code == 404
-    assert client.get("/api/search?q=matrix").status_code == 404
-    assert client.get("/api/media-options?tmdb=603").status_code == 404
-    assert client.post("/api/download", data={}).status_code == 404
     assert client.get("/playback/token_ficticio").status_code == 404
+
+
+def test_media_options_sin_bbdd_devuelve_503(monkeypatch):
+    monkeypatch.delenv("DATABASE_URL", raising=False)
+
+    res = app.test_client().get("/api/media-options?tmdb=603&type=movie")
+
+    assert res.status_code == 503
+    assert "BBDD" in res.get_json()["error"]
+
+
+def test_media_options_valida_el_tmdb(monkeypatch):
+    monkeypatch.setenv("DATABASE_URL", "postgresql://usuario:clave@localhost/pruebas")
+
+    res = app.test_client().get("/api/media-options?tmdb=no-es-un-numero")
+
+    assert res.status_code == 400
+
+
+def test_media_options_lista_calidades_de_la_bbdd(monkeypatch):
+    monkeypatch.setenv("DATABASE_URL", "postgresql://usuario:clave@localhost/pruebas")
+    monkeypatch.setattr(
+        "api.index.get_movie_links",
+        lambda tmdb: [{"link": "cifrado", "calidad": "1080p", "audio": "Castellano", "info": "2.1 GB"}],
+    )
+
+    data = app.test_client().get("/api/media-options?tmdb=603&type=movie").get_json()
+
+    assert data["type"] == "movie"
+    assert data["options"][0]["calidad"] == "1080p"
+    assert data["options"][0]["audio"] == "Castellano"
+
+
+def test_media_options_lista_temporadas_de_la_bbdd(monkeypatch):
+    monkeypatch.setenv("DATABASE_URL", "postgresql://usuario:clave@localhost/pruebas")
+    monkeypatch.setattr("api.index.get_series_structure", lambda tmdb: {1: [1, 2], 2: [1]})
+
+    data = app.test_client().get("/api/media-options?tmdb=1399&type=series").get_json()
+
+    assert data["type"] == "series"
+    assert data["structure"] == {"1": [1, 2], "2": [1]}
+
+
+def test_descarga_sin_clave_devuelve_401(monkeypatch):
+    monkeypatch.setenv("DATABASE_URL", "postgresql://usuario:clave@localhost/pruebas")
+
+    res = app.test_client().post("/api/download", data={"tmdb": 603, "type": "movie"})
+
+    assert res.status_code == 401
+
+
+def test_descarga_valida_el_tmdb(monkeypatch):
+    monkeypatch.setenv("DATABASE_URL", "postgresql://usuario:clave@localhost/pruebas")
+
+    res = app.test_client().post(
+        "/api/download",
+        data={"tmdb": "no-es-un-numero", "type": "movie", "ad_key": "clave_prueba"},
+    )
+
+    assert res.status_code == 400
+
+
+def test_extra_options_sin_clave_devuelve_401():
+    res = app.test_client().post("/api/extra-options", json={"tmdb": 603, "type": "movie"})
+
+    assert res.status_code == 401
+
+
+def test_extra_options_valida_el_tmdb():
+    res = app.test_client().post(
+        "/api/extra-options",
+        json={"tmdb": "no-es-un-numero", "type": "movie", "ad_key": "clave_prueba"},
+    )
+
+    assert res.status_code == 400
+
+
+def test_extra_options_devuelve_tokens_sin_exponer_la_url(monkeypatch):
+    url = "https://torrentio.strem.fun/resolve/alldebrid/token"
+    monkeypatch.setattr(
+        "api.index.get_extra_streams",
+        lambda **kwargs: [
+            {
+                "source": "Torrentio",
+                "quality": 1080,
+                "title": "Matrix 1080p",
+                "size": 2 * 1024 ** 3,
+                "seeders": 20,
+                "url": url,
+            }
+        ],
+    )
+
+    data = app.test_client().post(
+        "/api/extra-options",
+        json={"tmdb": 603, "type": "movie", "ad_key": "clave_prueba", "title": "Matrix", "year": "1999"},
+    ).get_json()
+
+    assert data["type"] == "movie"
+    assert len(data["options"]) == 1
+    assert data["options"][0]["quality"] == 1080
+    assert data["options"][0]["token"]
+    assert url not in json.dumps(data)
+
+    # El token se resuelve en /ext sin enseñar la URL de la fuente.
+    res = app.test_client().get(f"/ext/{data['options'][0]['token']}")
+    assert res.status_code == 302
+    assert res.headers["Location"] == url
 
 
 def test_pagina_de_configuracion():

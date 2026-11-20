@@ -96,13 +96,14 @@ def test_http_security_headers():
     assert res.headers.get("X-Frame-Options") == "DENY"
     assert res.headers.get("Referrer-Policy") == "strict-origin-when-cross-origin"
 
-def test_endpoints_de_bbdd_retirados():
-    # El addon ya no depende de la BBDD: los endpoints antiguos deben haber desaparecido
+def test_endpoints_de_bbdd_protegidos(monkeypatch):
+    # Sin DATABASE_URL no se intenta descargar la BBDD local: se responde 503.
+    monkeypatch.delenv("DATABASE_URL", raising=False)
     client = app.test_client()
 
-    assert client.get("/api/search?q=test").status_code == 404
-    assert client.get("/api/media-options?tmdb=335977").status_code == 404
-    assert client.post("/api/download", data={"tmdb": 335977}).status_code == 404
+    assert client.get("/api/search?q=test").status_code == 503
+    assert client.get("/api/media-options?tmdb=335977").status_code == 503
+    assert client.post("/api/download", data={"tmdb": 335977}).status_code == 503
     assert client.get("/meta/movie/tmdb:335977.json").status_code == 404
     assert client.get("/playback/token").status_code == 404
 
@@ -119,13 +120,17 @@ def test_catalog_no_hardcoded_passwords():
         assert "links_enc" not in first
         assert "enlaces" not in first
 
-def test_endpoints_de_descarga_retirados():
-    # La descarga directa dependía de los enlaces de la BBDD: ya no existe
+def test_endpoints_de_descarga_validan_credenciales(monkeypatch):
+    # Con BBDD configurada, la descarga exige clave y datos válidos.
+    monkeypatch.setenv("DATABASE_URL", "postgresql://usuario:clave@localhost/pruebas")
     client = app.test_client()
 
-    assert client.get("/api/media-options?tmdb=335977").status_code == 404
-    assert client.get("/api/download?tmdb=335977&type=movie").status_code == 404
-    assert client.post("/api/download", data={"tmdb": 335977, "type": "movie"}).status_code == 404
+    assert client.post("/api/download", data={"tmdb": 335977, "type": "movie"}).status_code == 401
+    assert client.post(
+        "/api/download",
+        data={"tmdb": "malo", "type": "movie", "ad_key": "clave_prueba"},
+    ).status_code == 400
+    assert client.post("/api/extra-options", json={"tmdb": 335977, "type": "movie"}).status_code == 401
 
 if __name__ == "__main__":
     print("Ejecutando pruebas de seguridad...")
@@ -141,11 +146,7 @@ if __name__ == "__main__":
     print("[OK] Endpoint debug: Acceso público bloqueado con 403.")
     test_http_security_headers()
     print("[OK] Cabeceras HTTP: Cabeceras de seguridad activas.")
-    test_endpoints_de_bbdd_retirados()
-    print("[OK] BBDD: Endpoints antiguos retirados del addon.")
     test_catalog_no_hardcoded_passwords()
     print("[OK] Catálogo: Eliminación de contraseñas fijas y no exposición de enlaces verificada.")
-    test_endpoints_de_descarga_retirados()
-    print("[OK] Descargas: Endpoints de descarga retirados junto con la BBDD.")
     print("Todas las pruebas de seguridad han sido superadas con éxito!")
 

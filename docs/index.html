@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=7">
+  <link rel="stylesheet" href="styles.css?v=8">
 </head>
 <body>
 
@@ -166,7 +166,20 @@
             <!-- Contenido de descarga cuando la clave está lista -->
             <div id="download-content" style="display: none;">
               <div id="download-status" style="font-size: 0.85rem; color: #94a3b8; margin-bottom: 10px;">Cargando opciones...</div>
-              <div id="download-options-list" style="display: flex; flex-direction: column; gap: 8px;"></div>
+
+              <!-- Sección 1: enlaces directos de la BBDD de CineStress -->
+              <div class="dl-section">
+                <div class="dl-section-title">📚 Enlaces BBDD</div>
+                <div id="bbdd-status" class="dl-section-status">Consultando la base de datos...</div>
+                <div id="bbdd-options" class="dl-options-list"></div>
+              </div>
+
+              <!-- Sección 2: fuentes extra en caché de AllDebrid -->
+              <div class="dl-section">
+                <div class="dl-section-title">⚡ Fuentes extra (Torrentio / Peerflix)</div>
+                <div id="extra-status" class="dl-section-status">Consultando fuentes en caché...</div>
+                <div id="extra-options" class="dl-options-list"></div>
+              </div>
             </div>
           </div>
         </div>
@@ -178,6 +191,6 @@
     <p>CineStress Catalog · Sincronizado automáticamente desde Neon PostgreSQL · Made with ❤️ in Katowice</p>
   </footer>
 
-  <script src="app.js?v=9"></script>
+  <script src="app.js?v=10"></script>
 </body>
 </html>

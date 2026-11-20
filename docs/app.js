@@ -7,7 +7,8 @@ const state = {
   cache: {},
   currentList: [],
   selectedItem: null,
-  downloadPanelOpen: false
+  downloadPanelOpen: false,
+  extraOptions: []
 };
 
 // URL base del backend en Render o entorno local
@@ -18,6 +19,8 @@ const BACKEND_BASE = (window.location.hostname === 'localhost' || window.locatio
 const API_SEARCH_URL = `${BACKEND_BASE}/api/search`;
 const API_OPTIONS_URL = `${BACKEND_BASE}/api/media-options`;
 const API_DOWNLOAD_URL = `${BACKEND_BASE}/api/download`;
+const API_EXTRA_OPTIONS_URL = `${BACKEND_BASE}/api/extra-options`;
+const API_EXT_URL = `${BACKEND_BASE}/ext`;
 
 let searchDebounceTimer = null;
 let searchAbortController = null;
@@ -46,7 +49,10 @@ const elements = {
   btnSaveDlKey: document.getElementById('btn-save-dl-key'),
   btnChangeAdKey: document.getElementById('btn-change-ad-key'),
   downloadStatus: document.getElementById('download-status'),
-  downloadOptionsList: document.getElementById('download-options-list')
+  bbddStatus: document.getElementById('bbdd-status'),
+  bbddOptions: document.getElementById('bbdd-options'),
+  extraStatus: document.getElementById('extra-status'),
+  extraOptions: document.getElementById('extra-options')
 };
 
 // Imagen por defecto si un poster falla o no existe
@@ -159,6 +165,7 @@ function openDetailsModal(tmdbId, itemType) {
 
   state.selectedItem = item;
   state.downloadPanelOpen = false;
+  state.extraOptions = [];
 
   const backdropEl = document.getElementById('modal-backdrop-img');
   const posterEl = document.getElementById('modal-poster');
@@ -265,65 +272,258 @@ function changeDownloadKey() {
   }
 }
 
-// Carga las opciones de descarga disponibles para el contenido seleccionado
+// Formatea la resolución de una fuente extra
+function etiquetaCalidad(quality) {
+  return quality ? `${quality}p` : 'HD';
+}
+
+// Formatea el tamaño del archivo en GB o MB
+function etiquetaTamano(bytes) {
+  if (!bytes) return '';
+  const gb = bytes / (1024 ** 3);
+  if (gb >= 1) return ` · ${gb.toFixed(1)} GB`;
+  return ` · ${Math.round(bytes / (1024 ** 2))} MB`;
+}
+
+// Reinicia las dos secciones del panel de descargas
+function resetDownloadSections() {
+  if (elements.bbddStatus) elements.bbddStatus.textContent = "Consultando la base de datos...";
+  if (elements.bbddOptions) elements.bbddOptions.innerHTML = "";
+  if (elements.extraStatus) elements.extraStatus.textContent = "Consultando fuentes en caché...";
+  if (elements.extraOptions) elements.extraOptions.innerHTML = "";
+  state.extraOptions = [];
+}
+
+// Traduce un error HTTP del backend en un mensaje entendible
+function mensajeError(res, seccion) {
+  if (res.status === 503) return "La BBDD no está configurada en el servidor.";
+  if (res.status === 401) return "Falta la API Key de AllDebrid.";
+  if (res.status === 429) return "Demasiadas peticiones. Espera un momento.";
+  return `No se pudo consultar ${seccion} (HTTP ${res.status}).`;
+}
+
+// Carga las dos secciones de descarga del título seleccionado
 async function loadDownloadOptions(item) {
-  if (!item || !elements.downloadOptionsList) return;
+  if (!item) return;
 
-  elements.downloadStatus.textContent = "Consultando calidades y opciones de descarga con el servidor...";
-  elements.downloadOptionsList.innerHTML = "";
+  const adKey = (localStorage.getItem('cinestress_ad_key') || '').trim();
+  if (!adKey) return;
 
+  resetDownloadSections();
+  elements.downloadStatus.textContent = "Consultando la BBDD y las fuentes extra...";
+
+  if (item.type === 'series') {
+    await loadSeriesDownloadOptions(item);
+  } else {
+    elements.downloadStatus.textContent = "Elige una sección para descargar:";
+    await Promise.all([
+      cargarBbddPelicula(item),
+      cargarExtraPelicula(item, adKey)
+    ]);
+  }
+}
+
+// Sección BBDD para películas
+async function cargarBbddPelicula(item) {
   try {
-    const itemType = item.type || 'movie';
-    const res = await fetch(`${API_OPTIONS_URL}?tmdb=${item.tmdb}&type=${itemType}`);
-    if (!res.ok) throw new Error(`HTTP error ${res.status}`);
-    const data = await res.json();
-
-    if (itemType === 'movie') {
-      const options = data.options || [];
-      if (options.length === 0) {
-        elements.downloadStatus.textContent = "ℹ️ No hay enlaces disponibles en la base de datos para esta película.";
-        return;
-      }
-      elements.downloadStatus.textContent = `Selecciona la calidad deseada (${options.length} disponible${options.length > 1 ? 's' : ''}):`;
-      elements.downloadOptionsList.innerHTML = options.map(opt => {
-        const audio = opt.audio ? ` [${opt.audio}]` : '';
-        const info = opt.info ? ` - ${opt.info}` : '';
-        return `
-          <button type="button" class="dl-opt-btn" onclick="startDirectDownload(${item.tmdb}, 'movie', ${opt.index})">
-            <span>🎬 Calidad ${opt.calidad}${audio}${info}</span>
-            <span style="color: #34d399; font-weight: 600;">Descargar archivo 📥</span>
-          </button>
-        `;
-      }).join('');
-    } else {
-      const structure = data.structure || {};
-      const seasons = Object.keys(structure).sort((a, b) => Number(a) - Number(b));
-      if (seasons.length === 0) {
-        elements.downloadStatus.textContent = "ℹ️ No hay capítulos disponibles para esta serie.";
-        return;
-      }
-      elements.downloadStatus.textContent = "Selecciona temporada y capítulo para descargar (prioridad 1080p, sin 4K y con rotación de espejos):";
-      
-      let html = '';
-      seasons.forEach(s => {
-        const episodes = structure[s] || [];
-        html += `<div style="margin-top: 8px; font-weight: 600; color: #a5b4fc; font-size: 0.85rem;">Temporada ${s}:</div>`;
-        html += `<div style="display: flex; gap: 6px; flex-wrap: wrap; margin-top: 4px;">`;
-        episodes.forEach(e => {
-          html += `
-            <button type="button" class="dl-opt-btn" style="padding: 6px 10px; font-size: 0.8rem;" onclick="startDirectDownload(${item.tmdb}, 'series', 0, ${s}, ${e})" title="Descarga directa">
-              T${s}xE${e.toString().padStart(2, '0')} 📥
-            </button>
-          `;
-        });
-        html += `</div>`;
-      });
-      elements.downloadOptionsList.innerHTML = html;
+    const res = await fetch(`${API_OPTIONS_URL}?tmdb=${item.tmdb}&type=movie`);
+    if (!res.ok) {
+      elements.bbddStatus.textContent = `⚠️ ${mensajeError(res, 'la BBDD')}`;
+      return;
     }
+    const data = await res.json();
+    const options = data.options || [];
+    if (options.length === 0) {
+      elements.bbddStatus.textContent = "No hay enlaces en la BBDD para esta película.";
+      return;
+    }
+    elements.bbddStatus.textContent = `${options.length} enlace${options.length > 1 ? 's' : ''} disponible${options.length > 1 ? 's' : ''}:`;
+    elements.bbddOptions.innerHTML = options.map(opt => {
+      const audio = opt.audio ? ` [${opt.audio}]` : '';
+      const info = opt.info ? ` - ${opt.info}` : '';
+      return `
+        <button type="button" class="dl-opt-btn" onclick="startDirectDownload(${item.tmdb}, 'movie', ${opt.index})">
+          <span>🎬 Calidad ${opt.calidad}${audio}${info}</span>
+          <span style="color: #34d399; font-weight: 600;">Descargar archivo 📥</span>
+        </button>
+      `;
+    }).join('');
   } catch (err) {
-    elements.downloadStatus.textContent = "⚠️ Error al conectar con el servidor de descargas. Comprueba tu conexión.";
+    elements.bbddStatus.textContent = "⚠️ No se pudo conectar con la BBDD.";
     console.error(err);
   }
+}
+
+// Sección de fuentes extra para películas
+async function cargarExtraPelicula(item, adKey) {
+  try {
+    const res = await fetch(API_EXTRA_OPTIONS_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        tmdb: item.tmdb,
+        type: 'movie',
+        ad_key: adKey,
+        title: item.title,
+        year: item.year
+      })
+    });
+    if (!res.ok) {
+      elements.extraStatus.textContent = `⚠️ ${mensajeError(res, 'las fuentes extra')}`;
+      return;
+    }
+    const data = await res.json();
+    state.extraOptions = data.options || [];
+    if (state.extraOptions.length === 0) {
+      elements.extraStatus.textContent = "No hay fuentes extra cacheadas para este título.";
+      return;
+    }
+    elements.extraStatus.textContent = `${state.extraOptions.length} fuente${state.extraOptions.length > 1 ? 's' : ''} en caché:`;
+    elements.extraOptions.innerHTML = state.extraOptions.map((opt, idx) => `
+      <button type="button" class="dl-opt-btn" onclick="startExtraDownload(${idx})">
+        <span>⚡ ${opt.source} · ${etiquetaCalidad(opt.quality)}${etiquetaTamano(opt.size)}</span>
+        <span style="color: #34d399; font-weight: 600;">Descargar archivo 📥</span>
+      </button>
+    `).join('');
+  } catch (err) {
+    elements.extraStatus.textContent = "⚠️ No se pudo conectar con las fuentes extra.";
+    console.error(err);
+  }
+}
+
+// Series: estructura de la BBDD y botones de episodios para ambas secciones
+async function loadSeriesDownloadOptions(item) {
+  try {
+    const res = await fetch(`${API_OPTIONS_URL}?tmdb=${item.tmdb}&type=series`);
+    if (!res.ok) {
+      elements.bbddStatus.textContent = `⚠️ ${mensajeError(res, 'la BBDD')}`;
+      mostrarSelectorExtraManual();
+      return;
+    }
+
+    const data = await res.json();
+    const structure = data.structure || {};
+    const seasons = Object.keys(structure).sort((a, b) => Number(a) - Number(b));
+
+    if (seasons.length === 0) {
+      elements.bbddStatus.textContent = "No hay capítulos en la BBDD para esta serie.";
+      mostrarSelectorExtraManual();
+      return;
+    }
+
+    elements.downloadStatus.textContent = "Selecciona temporada y capítulo en la sección que prefieras:";
+    elements.bbddStatus.textContent = "Prioridad 1080p, sin 4K y con rotación de espejos.";
+    elements.extraStatus.textContent = "Solo se muestran capítulos cacheados en AllDebrid.";
+
+    let bbddHtml = '';
+    let extraHtml = '';
+    seasons.forEach(s => {
+      const episodes = structure[s] || [];
+      bbddHtml += `<div style="margin-top: 8px; font-weight: 600; color: #a5b4fc; font-size: 0.85rem;">Temporada ${s}:</div>`;
+      bbddHtml += `<div style="display: flex; gap: 6px; flex-wrap: wrap; margin-top: 4px;">`;
+      extraHtml += `<div style="margin-top: 8px; font-weight: 600; color: #a5b4fc; font-size: 0.85rem;">Temporada ${s}:</div>`;
+      extraHtml += `<div style="display: flex; gap: 6px; flex-wrap: wrap; margin-top: 4px;">`;
+      episodes.forEach(e => {
+        const label = `T${s}xE${e.toString().padStart(2, '0')}`;
+        bbddHtml += `
+          <button type="button" class="dl-opt-btn" style="padding: 6px 10px; font-size: 0.8rem;" onclick="startDirectDownload(${item.tmdb}, 'series', 0, ${s}, ${e})" title="Descarga desde la BBDD">
+            ${label} 📥
+          </button>
+        `;
+        extraHtml += `
+          <button type="button" class="dl-opt-btn" style="padding: 6px 10px; font-size: 0.8rem;" onclick="startSeriesExtraDownload(${s}, ${e})" title="Descarga desde fuentes extra">
+            ${label} 📥
+          </button>
+        `;
+      });
+      bbddHtml += `</div>`;
+      extraHtml += `</div>`;
+    });
+    elements.bbddOptions.innerHTML = bbddHtml;
+    elements.extraOptions.innerHTML = extraHtml;
+  } catch (err) {
+    elements.bbddStatus.textContent = "⚠️ No se pudo conectar con la BBDD.";
+    mostrarSelectorExtraManual();
+    console.error(err);
+  }
+}
+
+// Si la BBDD no da la estructura, permitimos buscar un capítulo concreto en las fuentes extra
+function mostrarSelectorExtraManual() {
+  elements.downloadStatus.textContent = "Elige una sección para descargar:";
+  elements.extraStatus.textContent = "Indica temporada y episodio para buscar en las fuentes extra:";
+  elements.extraOptions.innerHTML = `
+    <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
+      <label style="font-size: 0.8rem; color: #cbd5e1;">Temporada
+        <input type="number" min="1" value="1" id="extra-season" style="width: 70px; margin-left: 4px; background: rgba(30, 41, 59, 0.8); border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 6px; padding: 5px 8px; color: #fff;">
+      </label>
+      <label style="font-size: 0.8rem; color: #cbd5e1;">Episodio
+        <input type="number" min="1" value="1" id="extra-episode" style="width: 70px; margin-left: 4px; background: rgba(30, 41, 59, 0.8); border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 6px; padding: 5px 8px; color: #fff;">
+      </label>
+      <button type="button" class="dl-opt-btn" style="padding: 6px 12px; font-size: 0.8rem;" onclick="startSeriesExtraManualDownload()">
+        Buscar y descargar 📥
+      </button>
+    </div>
+  `;
+}
+
+// Descarga una opción de las fuentes extra ya cargada (películas)
+function startExtraDownload(index) {
+  const opt = state.extraOptions[index];
+  if (!opt || !opt.token) {
+    alert("No se encontró la fuente seleccionada. Vuelve a abrir el panel de descargas.");
+    return;
+  }
+  window.location.href = `${API_EXT_URL}/${opt.token}`;
+}
+
+// Busca el mejor enlace extra de un episodio y lo abre para descargar
+async function startSeriesExtraDownload(season, episode) {
+  const item = state.selectedItem;
+  const adKey = (localStorage.getItem('cinestress_ad_key') || '').trim();
+  if (!item || !adKey) {
+    alert("Por favor, introduce tu API Key de AllDebrid primero.");
+    return;
+  }
+
+  elements.extraStatus.textContent = `Buscando T${season}xE${episode} en las fuentes extra...`;
+  try {
+    const res = await fetch(API_EXTRA_OPTIONS_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        tmdb: item.tmdb,
+        type: 'series',
+        ad_key: adKey,
+        title: item.title,
+        year: item.year,
+        season: season,
+        episode: episode
+      })
+    });
+    if (!res.ok) {
+      elements.extraStatus.textContent = `⚠️ ${mensajeError(res, 'las fuentes extra')}`;
+      return;
+    }
+    const data = await res.json();
+    const options = data.options || [];
+    if (options.length === 0) {
+      elements.extraStatus.textContent = `No hay fuentes extra cacheadas para T${season}xE${episode}.`;
+      return;
+    }
+    elements.extraStatus.textContent = `${options.length} fuente${options.length > 1 ? 's' : ''} para T${season}xE${episode}. Abriendo la mejor...`;
+    window.location.href = `${API_EXT_URL}/${options[0].token}`;
+  } catch (err) {
+    elements.extraStatus.textContent = "⚠️ No se pudo conectar con las fuentes extra.";
+    console.error(err);
+  }
+}
+
+// Variante manual cuando la BBDD no aporta la lista de capítulos
+function startSeriesExtraManualDownload() {
+  const season = Number(document.getElementById('extra-season')?.value || 1);
+  const episode = Number(document.getElementById('extra-episode')?.value || 1);
+  startSeriesExtraDownload(season, episode);
 }
 
 // Inicia la descarga directa mediante formulario POST seguro (sin credenciales en URL)
@@ -407,14 +607,21 @@ function onSearchInput(e) {
       try {
         const url = `${API_SEARCH_URL}?q=${encodeURIComponent(query)}&limit=40`;
         const res = await fetch(url, { signal: searchAbortController.signal });
-        if (res.ok) {
-          const results = await res.json();
-          if (state.searchQuery === query && results && Array.isArray(results)) {
-            state.isRemoteResults = true;
-            state.isSearchingRemote = false;
-            state.currentList = results;
-            renderGrid();
-          }
+        if (!res.ok) {
+          // Si la búsqueda remota no está disponible, seguimos filtrando los datos locales.
+          state.isSearchingRemote = false;
+          renderGrid();
+          return;
+        }
+        const results = await res.json();
+        if (state.searchQuery === query && Array.isArray(results)) {
+          state.isRemoteResults = true;
+          state.isSearchingRemote = false;
+          state.currentList = results;
+          renderGrid();
+        } else if (state.searchQuery === query) {
+          state.isSearchingRemote = false;
+          renderGrid();
         }
       } catch (err) {
         if (err.name !== 'AbortError') {
