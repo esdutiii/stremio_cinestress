@@ -13,7 +13,7 @@
     ],
     "year": "2026",
     "rating": "7.8",
-    "updated": "2026-11-20 15:16:13",
+    "updated": "2026-11-20 23:54:47",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -34,35 +34,11 @@
     ],
     "year": "2026",
     "rating": "0.0",
-    "updated": "2026-11-20 15:16:13",
+    "updated": "2026-11-20 23:54:47",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
     "extra_sources": [],
-    "extra_sources_checked": true,
-    "extra_sources_checked_at": "2026-11-20 12:53:41"
-  },
-  {
-    "tmdb": 1559980,
-    "title": "Góspel de Navidad",
-    "plot": "Un joven pastor, que intenta estar a la altura del legado de su padre, traslada a su esposa e hijos de Georgia a Nueva York para salvar una iglesia moribunda con un poco de ayuda de sus ángeles guardianes.",
-    "poster": "https://image.tmdb.org/t/p/w500/kzTJg0zhWJRDHJPYEpSqxkFigTv.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/p1Ag7etCR5yUvElhwZmWsMo5IFu.jpg",
-    "category": "Música",
-    "genres": [
-      "Música",
-      "Familia",
-      "Drama"
-    ],
-    "year": "2026",
-    "rating": "6.9",
-    "updated": "2026-11-20 15:16:13",
-    "type": "movie",
-    "has_extra_sources": true,
-    "extra_sources_count": 4,
-    "extra_sources": [
-      "Peerflix"
-    ],
     "extra_sources_checked": true,
     "extra_sources_checked_at": "2026-11-20 12:53:41"
   },
@@ -77,8 +53,8 @@
       "Música"
     ],
     "year": "2026",
-    "rating": "9.0",
-    "updated": "2026-11-20 15:16:13",
+    "rating": "8.5",
+    "updated": "2026-11-20 23:54:47",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -100,7 +76,7 @@
     ],
     "year": "2026",
     "rating": "6.7",
-    "updated": "2026-11-20 15:16:13",
+    "updated": "2026-11-20 23:54:47",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -121,7 +97,7 @@
     ],
     "year": "2026",
     "rating": "0.0",
-    "updated": "2026-11-20 15:16:13",
+    "updated": "2026-11-20 23:54:47",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -1758,5 +1734,29 @@
     "rating": "7.0",
     "updated": "2026-10-11 15:11:09",
     "type": "movie"
+  },
+  {
+    "tmdb": 1559980,
+    "title": "Góspel de Navidad",
+    "plot": "Un joven pastor, que intenta estar a la altura del legado de su padre, traslada a su esposa e hijos de Georgia a Nueva York para salvar una iglesia moribunda con un poco de ayuda de sus ángeles guardianes.",
+    "poster": "https://image.tmdb.org/t/p/w500/kzTJg0zhWJRDHJPYEpSqxkFigTv.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/p1Ag7etCR5yUvElhwZmWsMo5IFu.jpg",
+    "category": "Música",
+    "genres": [
+      "Música",
+      "Familia",
+      "Drama"
+    ],
+    "year": "2026",
+    "rating": "6.9",
+    "updated": "2026-11-20 15:16:13",
+    "type": "movie",
+    "has_extra_sources": true,
+    "extra_sources_count": 4,
+    "extra_sources": [
+      "Peerflix"
+    ],
+    "extra_sources_checked": true,
+    "extra_sources_checked_at": "2026-11-20 12:53:41"
   }
 ]

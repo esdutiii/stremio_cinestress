@@ -11,7 +11,7 @@
     ],
     "year": "2026",
     "rating": "8.8",
-    "updated": "2026-11-20 15:16:13",
+    "updated": "2026-11-20 23:54:47",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -34,7 +34,7 @@
     ],
     "year": "2001",
     "rating": "6.8",
-    "updated": "2026-11-20 15:16:13",
+    "updated": "2026-11-20 23:54:47",
     "type": "series",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -55,7 +55,7 @@
     ],
     "year": "2026",
     "rating": "10.0",
-    "updated": "2026-11-20 15:16:13",
+    "updated": "2026-11-20 23:54:47",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -76,7 +76,7 @@
     ],
     "year": "2026",
     "rating": "7.3",
-    "updated": "2026-11-20 15:16:13",
+    "updated": "2026-11-20 23:54:47",
     "type": "series",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -96,49 +96,14 @@
       "Crimen"
     ],
     "year": "2026",
-    "rating": "8.7",
-    "updated": "2026-11-20 15:16:13",
+    "rating": "8.4",
+    "updated": "2026-11-20 23:54:47",
     "type": "series",
     "has_extra_sources": false,
     "extra_sources_count": 0,
     "extra_sources": [],
     "extra_sources_checked": true,
     "extra_sources_checked_at": "2026-11-20 12:53:41"
-  },
-  {
-    "tmdb": 340053,
-    "title": "Get Huge: Looksmaxxing to Death",
-    "plot": "Sin sinopsis disponible.",
-    "poster": "https://image.tmdb.org/t/p/w500/9qODvXSjoQmRKU9Xp24Oiucv9aZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ddJt3lGs2vMzvXY4Nb7xbvTfJ3Q.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2026",
-    "rating": "8.0",
-    "updated": "2026-11-20 15:16:13",
-    "type": "series",
-    "has_extra_sources": false,
-    "extra_sources_count": 0,
-    "extra_sources": [],
-    "extra_sources_checked": true,
-    "extra_sources_checked_at": "2026-11-20 12:53:41"
-  },
-  {
-    "tmdb": 1791730,
-    "title": "Predicadore$ mediáticos",
-    "plot": "Personas de su entorno cuentan cómo tres poderosos televangelistas de los años 80 vendieron la salvación por televisión hasta que la codicia, el sexo y el ego los hundieron.",
-    "poster": "https://image.tmdb.org/t/p/w500/ilFRKYUhsYyW0mpSifpFZmpR9yo.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/gVdy7sXbUQKWNV6QXG7vTB1344G.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2026",
-    "rating": "0.0",
-    "updated": "2026-11-20 15:16:13",
-    "type": "movie"
   },
   {
     "tmdb": 1688795,
@@ -153,7 +118,7 @@
     ],
     "year": "2026",
     "rating": "0.0",
-    "updated": "2026-11-20 15:16:13",
+    "updated": "2026-11-20 23:54:47",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -174,7 +139,7 @@
     ],
     "year": "2026",
     "rating": "9.0",
-    "updated": "2026-11-20 15:16:13",
+    "updated": "2026-11-20 23:54:47",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -1811,5 +1776,40 @@
     "rating": "8.3",
     "updated": "2026-10-28 15:32:39",
     "type": "series"
+  },
+  {
+    "tmdb": 340053,
+    "title": "Get Huge: Looksmaxxing to Death",
+    "plot": "Sin sinopsis disponible.",
+    "poster": "https://image.tmdb.org/t/p/w500/9qODvXSjoQmRKU9Xp24Oiucv9aZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ddJt3lGs2vMzvXY4Nb7xbvTfJ3Q.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2026",
+    "rating": "8.0",
+    "updated": "2026-11-20 15:16:13",
+    "type": "series",
+    "has_extra_sources": false,
+    "extra_sources_count": 0,
+    "extra_sources": [],
+    "extra_sources_checked": true,
+    "extra_sources_checked_at": "2026-11-20 12:53:41"
+  },
+  {
+    "tmdb": 1791730,
+    "title": "Predicadore$ mediáticos",
+    "plot": "Personas de su entorno cuentan cómo tres poderosos televangelistas de los años 80 vendieron la salvación por televisión hasta que la codicia, el sexo y el ego los hundieron.",
+    "poster": "https://image.tmdb.org/t/p/w500/ilFRKYUhsYyW0mpSifpFZmpR9yo.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/gVdy7sXbUQKWNV6QXG7vTB1344G.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2026",
+    "rating": "0.0",
+    "updated": "2026-11-20 15:16:13",
+    "type": "movie"
   }
 ]
