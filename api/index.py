@@ -27,6 +27,21 @@ from core.extra_sources import get_extra_streams, es_url_permitida, normalizar_p
 
 app = Flask(__name__, static_folder=os.path.join(parent_dir, "static"), static_url_path="/static")
 
+# Orígenes autorizados para llamar a la API desde el navegador.
+# El catálogo estático vive en cinestress.vercel.app y la configuración en stremio-cinestress.vercel.app.
+_DEFAULT_ALLOWED_ORIGINS = (
+    "https://cinestress.vercel.app,"
+    "https://stremio-cinestress.vercel.app,"
+    "https://stremio-cinestress.onrender.com,"
+    "http://localhost:7000,"
+    "http://127.0.0.1:7000"
+)
+ALLOWED_ORIGINS = {
+    origin.strip().rstrip("/")
+    for origin in os.environ.get("ALLOWED_ORIGINS", _DEFAULT_ALLOWED_ORIGINS).split(",")
+    if origin.strip()
+}
+
 # Definimos el manifiesto base oficial de Stremio
 ADDON_MANIFEST = {
     "id": "org.cinestress.1fichier",
@@ -84,6 +99,8 @@ def parse_config(config_str: str | None) -> dict:
 @app.route("/api/encrypt-config", methods=["POST"])
 def encrypt_config_endpoint():
     # Cifra la configuración del usuario para que su API key no viaje en texto plano en la URL
+    if is_rate_limited("encrypt-config", _client_ip(), max_reqs=30, window_secs=60):
+        return jsonify({"error": "Demasiadas peticiones. Espera un momento."}), 429
     try:
         data = request.get_json(silent=True) or {}
         ad_key = data.get("ad_key", "").strip()
@@ -183,13 +200,20 @@ def get_request_base_url() -> str:
     return f"{proto}://{host}".rstrip("/")
 
 def add_security_headers(response: Response) -> Response:
-    # Añadimos cabeceras CORS y de seguridad HTTP (Hardening)
-    response.headers["Access-Control-Allow-Origin"] = "*"
-    response.headers["Access-Control-Allow-Methods"] = "GET, POST, OPTIONS"
-    response.headers["Access-Control-Allow-Headers"] = "*"
+    # Restringimos CORS a los orígenes conocidos: catálogo, configuración y desarrollo local.
+    origin = (request.headers.get("Origin") or "").rstrip("/")
+    if origin and origin in ALLOWED_ORIGINS:
+        response.headers["Access-Control-Allow-Origin"] = origin
+        response.headers.add("Vary", "Origin")
+        response.headers["Access-Control-Allow-Methods"] = "GET, POST, OPTIONS"
+        response.headers["Access-Control-Allow-Headers"] = "Content-Type, Authorization"
+        response.headers["Access-Control-Max-Age"] = "600"
+
+    # Cabeceras de seguridad comunes a todas las respuestas.
     response.headers["X-Content-Type-Options"] = "nosniff"
     response.headers["X-Frame-Options"] = "DENY"
     response.headers["Referrer-Policy"] = "strict-origin-when-cross-origin"
+    response.headers["Permissions-Policy"] = "camera=(), microphone=(), geolocation=()"
     return response
 
 @app.after_request
@@ -303,6 +327,8 @@ def series_stream_endpoint(id_str, config=None):
 @app.route("/<config>/ext/<token>")
 def ext_endpoint(token, config=None):
     # Redirigimos a la fuente extra sin enseñar su enlace en el stream de Stremio
+    if is_rate_limited("ext", _client_ip(), max_reqs=120, window_secs=60):
+        return Response("Demasiadas peticiones. Espera un momento.", status=429, mimetype="text/plain")
     try:
         raw = decrypt_playback_token(token)
         if not raw:
@@ -312,7 +338,6 @@ def ext_endpoint(token, config=None):
         if not target or not es_url_permitida(target):
             return Response("Fuente extra no permitida.", status=403, mimetype="text/plain")
         resp = redirect(target, code=302)
-        resp.headers["Access-Control-Allow-Origin"] = "*"
         resp.headers["Location"] = target
         return resp
     except Exception as exc:
@@ -365,19 +390,31 @@ def mensaje_error_alldebrid(result: dict) -> str:
     return mensaje
 
 
-# Control de frecuencia en memoria para las búsquedas del catálogo
-_search_rate_limits = defaultdict(list)
+# Control de frecuencia en memoria por IP y tipo de endpoint.
+_rate_limits = defaultdict(list)
 
 
-def is_search_rate_limited(client_ip: str, max_reqs: int = 30, window_secs: int = 60) -> bool:
-    # Evitamos que un cliente sature la BBDD con búsquedas repetidas.
+def _client_ip() -> str:
+    # Usamos la primera IP de X-Forwarded-For cuando estamos detrás de un proxy.
+    forwarded = request.headers.get("X-Forwarded-For", "")
+    return forwarded.split(",")[0].strip() or request.remote_addr or "127.0.0.1"
+
+
+def is_rate_limited(bucket: str, client_ip: str, max_reqs: int = 30, window_secs: int = 60) -> bool:
+    # Evitamos que un cliente sature la BBDD o abuse de un endpoint concreto.
     now = time.time()
-    valid_times = [t for t in _search_rate_limits[client_ip] if now - t < window_secs]
+    key = (bucket, client_ip)
+    valid_times = [t for t in _rate_limits[key] if now - t < window_secs]
     if len(valid_times) >= max_reqs:
         return True
     valid_times.append(now)
-    _search_rate_limits[client_ip] = valid_times
+    _rate_limits[key] = valid_times
     return False
+
+
+def is_search_rate_limited(client_ip: str, max_reqs: int = 30, window_secs: int = 60) -> bool:
+    # Mantenemos el nombre para las búsquedas que ya lo usaban.
+    return is_rate_limited("search", client_ip, max_reqs, window_secs)
 
 
 @app.route("/api/search")
@@ -386,7 +423,7 @@ def catalog_search_endpoint():
     if not bbdd_configurada():
         return respuesta_sin_bbdd()
 
-    client_ip = request.headers.get("X-Forwarded-For", request.remote_addr or "127.0.0.1").split(",")[0].strip()
+    client_ip = _client_ip()
     if is_search_rate_limited(client_ip):
         return jsonify({"error": "Demasiadas peticiones. Espera un momento antes de volver a buscar."}), 429
 
@@ -410,6 +447,8 @@ def catalog_search_endpoint():
 @app.route("/api/media-options")
 def media_options_endpoint():
     # Opciones de la BBDD: calidades para películas y temporadas/capítulos para series.
+    if is_rate_limited("media-options", _client_ip(), max_reqs=120, window_secs=60):
+        return jsonify({"error": "Demasiadas peticiones. Espera un momento."}), 429
     if not bbdd_configurada():
         return respuesta_sin_bbdd()
 
@@ -441,6 +480,8 @@ def media_options_endpoint():
 @app.route("/api/download", methods=["POST"])
 def direct_download_endpoint():
     # Descarga directa de los enlaces 1fichier de la BBDD, resueltos con AllDebrid.
+    if is_rate_limited("download", _client_ip(), max_reqs=20, window_secs=60):
+        return Response("Demasiadas peticiones. Espera un momento.", status=429, mimetype="text/plain")
     if not bbdd_configurada():
         return respuesta_sin_bbdd()
 
@@ -514,6 +555,8 @@ def direct_download_endpoint():
 @app.route("/api/extra-options", methods=["POST"])
 def extra_options_endpoint():
     # Opciones de las fuentes extra: Torrentio y Peerflix en caché de AllDebrid.
+    if is_rate_limited("extra-options", _client_ip(), max_reqs=30, window_secs=60):
+        return jsonify({"error": "Demasiadas peticiones. Espera un momento."}), 429
     payload = request.get_json(silent=True) or {}
     if not isinstance(payload, dict):
         payload = {}

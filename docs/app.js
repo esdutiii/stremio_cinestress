@@ -62,6 +62,25 @@ const elements = {
 // Imagen por defecto si un poster falla o no existe
 const FALLBACK_POSTER = 'data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%22300%22%20height%3D%22450%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Crect%20width%3D%22300%22%20height%3D%22450%22%20fill%3D%22%23141a29%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20fill%3D%22%2394a3b8%22%20font-size%3D%2220%22%20text-anchor%3D%22middle%22%20dy%3D%22.3em%22%3ESin%20Car%C3%A1tula%3C%2Ftext%3E%3C%2Fsvg%3E';
 
+// Escapamos cualquier dato que venga de la BBDD o de la API antes de insertarlo como HTML.
+function escapeHtml(value) {
+  return String(value ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+// Solo aceptamos pósters de TMDB o el fallback local para evitar URLs arbitrarias.
+function safeImageUrl(value) {
+  const url = String(value || '').trim();
+  if (url.startsWith('https://image.tmdb.org/') || url.startsWith('data:image/')) {
+    return url;
+  }
+  return FALLBACK_POSTER;
+}
+
 // Carga las estadísticas iniciales desde stats.json
 async function loadStats() {
   try {
@@ -110,7 +129,7 @@ async function loadTabData(tabName) {
     state.currentList = items;
     renderGrid();
   } catch (err) {
-    elements.grid.innerHTML = `<div style="grid-column: 1/-1; text-align: center; padding: 60px; color: #ef4444;">Error al cargar datos de ${tabName}.</div>`;
+    elements.grid.innerHTML = `<div style="grid-column: 1/-1; text-align: center; padding: 60px; color: #ef4444;">Error al cargar datos de ${escapeHtml(tabName)}.</div>`;
   }
 }
 
@@ -170,23 +189,27 @@ function renderGrid() {
   }
 
   elements.grid.innerHTML = listToDisplay.map(item => {
-    const posterUrl = item.poster || FALLBACK_POSTER;
-    const ratingDisplay = item.rating && item.rating !== '0' ? `★ ${item.rating}` : '';
+    const posterUrl = safeImageUrl(item.poster);
+    const ratingDisplay = item.rating && item.rating !== '0' ? `★ ${escapeHtml(item.rating)}` : '';
     const typeLabel = item.type === 'series' ? 'Serie' : 'Película';
+    const tmdbId = Number(item.tmdb) || 0;
+    const itemType = item.type === 'series' ? 'series' : 'movie';
+    const extraCount = Number(item.extra_sources_count) || 0;
+    const title = escapeHtml(item.title);
 
     return `
-      <article class="media-card" onclick="openDetailsModal(${item.tmdb}, '${item.type}')">
+      <article class="media-card" data-tmdb="${tmdbId}" data-type="${itemType}" role="button" tabindex="0">
         <div class="poster-wrapper">
-          <img class="poster-img" src="${posterUrl}" alt="${item.title}" loading="lazy" onerror="this.src='${FALLBACK_POSTER}'">
+          <img class="poster-img" src="${escapeHtml(posterUrl)}" alt="${title}" loading="lazy">
           ${ratingDisplay ? `<span class="rating-badge">${ratingDisplay}</span>` : ''}
-          ${item.has_extra_sources ? `<span class="extra-badge" title="Fuentes extra comprobadas">⚡ ${item.extra_sources_count || ''}</span>` : ''}
+          ${item.has_extra_sources ? `<span class="extra-badge" title="Fuentes extra comprobadas">⚡ ${extraCount}</span>` : ''}
           <span class="type-badge">${typeLabel}</span>
         </div>
         <div class="card-info">
-          <h2 class="card-title" title="${item.title}">${item.title}</h2>
+          <h2 class="card-title" title="${title}">${title}</h2>
           <div class="card-meta">
-            <span>${item.year || 'N/D'}</span>
-            <span>${item.category || ''}</span>
+            <span>${escapeHtml(item.year || 'N/D')}</span>
+            <span>${escapeHtml(item.category || '')}</span>
           </div>
         </div>
       </article>
@@ -196,10 +219,12 @@ function renderGrid() {
 
 // Abre el modal de detalle del elemento seleccionado
 function openDetailsModal(tmdbId, itemType) {
-  const item = state.currentList.find(i => i.tmdb === tmdbId && (!itemType || i.type === itemType))
-            || state.currentList.find(i => i.tmdb === tmdbId);
+  const targetTmdb = Number(tmdbId) || 0;
+  const item = state.currentList.find(i => Number(i.tmdb) === targetTmdb && (!itemType || i.type === itemType))
+            || state.currentList.find(i => Number(i.tmdb) === targetTmdb);
   if (!item) return;
 
+  const itemTmdb = Number(item.tmdb) || 0;
   state.selectedItem = item;
   state.downloadPanelOpen = false;
   state.extraOptions = [];
@@ -224,9 +249,9 @@ function openDetailsModal(tmdbId, itemType) {
   const chipsEl = document.getElementById('modal-chips');
   const plotEl = document.getElementById('modal-plot');
 
-  if (backdropEl) backdropEl.src = item.backdrop || item.poster || '';
+  if (backdropEl) backdropEl.src = safeImageUrl(item.backdrop || item.poster);
   if (posterEl) {
-    posterEl.src = item.poster || FALLBACK_POSTER;
+    posterEl.src = safeImageUrl(item.poster);
     posterEl.onerror = () => { posterEl.src = FALLBACK_POSTER; };
   }
   if (titleEl) titleEl.textContent = item.title;
@@ -234,10 +259,10 @@ function openDetailsModal(tmdbId, itemType) {
 
   // Generamos etiquetas de información
   const chips = [];
-  if (item.year) chips.push(`<span class="chip">📅 ${item.year}</span>`);
-  if (item.rating && item.rating !== '0') chips.push(`<span class="chip" style="color:#fbbf24;">★ ${item.rating}</span>`);
-  if (item.category) chips.push(`<span class="chip">🏷️ ${item.category}</span>`);
-  (item.genres || []).forEach(g => chips.push(`<span class="chip">${g}</span>`));
+  if (item.year) chips.push(`<span class="chip">📅 ${escapeHtml(item.year)}</span>`);
+  if (item.rating && item.rating !== '0') chips.push(`<span class="chip" style="color:#fbbf24;">★ ${escapeHtml(item.rating)}</span>`);
+  if (item.category) chips.push(`<span class="chip">🏷️ ${escapeHtml(item.category)}</span>`);
+  (item.genres || []).forEach(g => chips.push(`<span class="chip">${escapeHtml(g)}</span>`));
   if (chipsEl) chipsEl.innerHTML = chips.join('');
 
   // Enlace a TMDB
@@ -247,19 +272,19 @@ function openDetailsModal(tmdbId, itemType) {
                   item.category === 'Reality';
 
   if (elements.btnTmdb) {
-    if (isRetro) {
+    if (isRetro || !itemTmdb) {
       elements.btnTmdb.style.display = 'none';
     } else {
       elements.btnTmdb.style.display = 'inline-flex';
       const tmdbType = item.type === 'series' ? 'tv' : 'movie';
-      elements.btnTmdb.href = `https://www.themoviedb.org/${tmdbType}/${item.tmdb}`;
+      elements.btnTmdb.href = `https://www.themoviedb.org/${tmdbType}/${itemTmdb}`;
     }
   }
 
   // Enlace directo a Stremio
   if (elements.btnOpenStremio) {
     const sType = item.type === 'series' ? 'series' : 'movie';
-    elements.btnOpenStremio.href = `stremio:///detail/${sType}/tmdb:${item.tmdb}`;
+    elements.btnOpenStremio.href = `stremio:///detail/${sType}/tmdb:${itemTmdb}`;
   }
 
   // Ocultamos el panel de descarga al abrir nuevo modal
@@ -389,12 +414,14 @@ async function cargarBbddPelicula(item) {
       return;
     }
     elements.bbddStatus.textContent = `${options.length} enlace${options.length > 1 ? 's' : ''} disponible${options.length > 1 ? 's' : ''}:`;
-    elements.bbddOptions.innerHTML = options.map(opt => {
-      const audio = opt.audio ? ` [${opt.audio}]` : '';
-      const info = opt.info ? ` - ${opt.info}` : '';
+    const tmdbId = Number(item.tmdb) || 0;
+    elements.bbddOptions.innerHTML = options.map((opt, idx) => {
+      const audio = opt.audio ? ` [${escapeHtml(opt.audio)}]` : '';
+      const info = opt.info ? ` - ${escapeHtml(opt.info)}` : '';
+      const optionIndex = Number(opt.index);
       return `
-        <button type="button" class="dl-opt-btn" onclick="startDirectDownload(${item.tmdb}, 'movie', ${opt.index})">
-          <span>🎬 Calidad ${opt.calidad}${audio}${info}</span>
+        <button type="button" class="dl-opt-btn" data-action="direct" data-tmdb="${tmdbId}" data-type="movie" data-index="${Number.isFinite(optionIndex) ? optionIndex : idx}">
+          <span>🎬 Calidad ${escapeHtml(opt.calidad)}${audio}${info}</span>
           <span style="color: #34d399; font-weight: 600;">Descargar archivo 📥</span>
         </button>
       `;
@@ -431,8 +458,8 @@ async function cargarExtraPelicula(item, adKey) {
     }
     elements.extraStatus.textContent = `${state.extraOptions.length} fuente${state.extraOptions.length > 1 ? 's' : ''} en caché:`;
     elements.extraOptions.innerHTML = state.extraOptions.map((opt, idx) => `
-      <button type="button" class="dl-opt-btn" onclick="startExtraDownload(${idx})">
-        <span>⚡ ${opt.source} · ${etiquetaCalidad(opt.quality)}${etiquetaTamano(opt.size)}</span>
+      <button type="button" class="dl-opt-btn" data-action="extra" data-index="${idx}">
+        <span>⚡ ${escapeHtml(opt.source)} · ${escapeHtml(etiquetaCalidad(opt.quality))}${escapeHtml(etiquetaTamano(opt.size))}</span>
         <span style="color: #34d399; font-weight: 600;">Descargar archivo 📥</span>
       </button>
     `).join('');
@@ -468,21 +495,26 @@ async function loadSeriesDownloadOptions(item) {
 
     let bbddHtml = '';
     let extraHtml = '';
+    const tmdbId = Number(item.tmdb) || 0;
     seasons.forEach(s => {
+      const season = Number(s);
+      if (!Number.isFinite(season)) return;
       const episodes = structure[s] || [];
-      bbddHtml += `<div style="margin-top: 8px; font-weight: 600; color: #a5b4fc; font-size: 0.85rem;">Temporada ${s}:</div>`;
+      bbddHtml += `<div style="margin-top: 8px; font-weight: 600; color: #a5b4fc; font-size: 0.85rem;">Temporada ${season}:</div>`;
       bbddHtml += `<div style="display: flex; gap: 6px; flex-wrap: wrap; margin-top: 4px;">`;
-      extraHtml += `<div style="margin-top: 8px; font-weight: 600; color: #a5b4fc; font-size: 0.85rem;">Temporada ${s}:</div>`;
+      extraHtml += `<div style="margin-top: 8px; font-weight: 600; color: #a5b4fc; font-size: 0.85rem;">Temporada ${season}:</div>`;
       extraHtml += `<div style="display: flex; gap: 6px; flex-wrap: wrap; margin-top: 4px;">`;
       episodes.forEach(e => {
-        const label = `T${s}xE${e.toString().padStart(2, '0')}`;
+        const episode = Number(e);
+        if (!Number.isFinite(episode)) return;
+        const label = `T${season}xE${episode.toString().padStart(2, '0')}`;
         bbddHtml += `
-          <button type="button" class="dl-opt-btn" style="padding: 6px 10px; font-size: 0.8rem;" onclick="startDirectDownload(${item.tmdb}, 'series', 0, ${s}, ${e})" title="Descarga desde la BBDD">
+          <button type="button" class="dl-opt-btn" style="padding: 6px 10px; font-size: 0.8rem;" data-action="direct" data-tmdb="${tmdbId}" data-type="series" data-index="0" data-season="${season}" data-episode="${episode}" title="Descarga desde la BBDD">
             ${label} 📥
           </button>
         `;
         extraHtml += `
-          <button type="button" class="dl-opt-btn" style="padding: 6px 10px; font-size: 0.8rem;" onclick="startSeriesExtraDownload(${s}, ${e})" title="Descarga desde fuentes extra">
+          <button type="button" class="dl-opt-btn" style="padding: 6px 10px; font-size: 0.8rem;" data-action="series-extra" data-season="${season}" data-episode="${episode}" title="Descarga desde fuentes extra">
             ${label} 📥
           </button>
         `;
@@ -511,7 +543,7 @@ function mostrarSelectorExtraManual() {
       <label style="font-size: 0.8rem; color: #cbd5e1;">Episodio
         <input type="number" min="1" value="1" id="extra-episode" style="width: 70px; margin-left: 4px; background: rgba(30, 41, 59, 0.8); border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 6px; padding: 5px 8px; color: #fff;">
       </label>
-      <button type="button" class="dl-opt-btn" style="padding: 6px 12px; font-size: 0.8rem;" onclick="startSeriesExtraManualDownload()">
+      <button type="button" class="dl-opt-btn" style="padding: 6px 12px; font-size: 0.8rem;" data-action="series-extra-manual">
         Buscar y descargar 📥
       </button>
     </div>
@@ -586,7 +618,7 @@ async function checkSources() {
   if (!adKey) {
     if (elements.sourcesCheckResult) {
       elements.sourcesCheckResult.innerHTML =
-        'Configura tu API Key de AllDebrid para comprobar fuentes. <button type="button" class="sources-check-link" onclick="toggleDownloadPanel()">Abrir panel de descargas</button>';
+        'Configura tu API Key de AllDebrid para comprobar fuentes. <button type="button" class="sources-check-link" data-action="toggle-download-panel">Abrir panel de descargas</button>';
     }
     return;
   }
@@ -689,6 +721,17 @@ function startDirectDownload(tmdb, type, index = 0, season = 1, episode = 1) {
     return;
   }
 
+  const tmdbId = Number(tmdb);
+  if (!Number.isFinite(tmdbId) || tmdbId <= 0) {
+    alert("No se pudo identificar el título.");
+    return;
+  }
+
+  // Normalizamos los valores que vienen de los atributos data-* antes de enviarlos.
+  const downloadIndex = Number(index);
+  const downloadSeason = Number(season);
+  const downloadEpisode = Number(episode);
+
   // Creamos un formulario POST invisible para enviar la clave en el body (nunca en la URL ni en el historial)
   const form = document.createElement('form');
   form.method = 'POST';
@@ -696,12 +739,12 @@ function startDirectDownload(tmdb, type, index = 0, season = 1, episode = 1) {
   form.style.display = 'none';
 
   const fields = {
-    tmdb: tmdb,
-    type: type,
+    tmdb: tmdbId,
+    type: type === 'series' ? 'series' : 'movie',
     ad_key: adKey,
-    index: index,
-    season: season,
-    episode: episode
+    index: Number.isFinite(downloadIndex) ? downloadIndex : 0,
+    season: Number.isFinite(downloadSeason) ? downloadSeason : 1,
+    episode: Number.isFinite(downloadEpisode) ? downloadEpisode : 1
   };
 
   for (const [key, val] of Object.entries(fields)) {
@@ -716,6 +759,57 @@ function startDirectDownload(tmdb, type, index = 0, season = 1, episode = 1) {
   form.submit();
   setTimeout(() => form.remove(), 2000);
 }
+
+// Abrimos el modal desde la tarjeta sin usar onclick inline (compatible con CSP).
+elements.grid.addEventListener('click', (event) => {
+  const card = event.target.closest('.media-card');
+  if (!card) return;
+  const tmdb = Number(card.dataset.tmdb);
+  if (tmdb) openDetailsModal(tmdb, card.dataset.type);
+});
+
+elements.grid.addEventListener('keydown', (event) => {
+  if (event.key !== 'Enter' && event.key !== ' ') return;
+  const card = event.target.closest('.media-card');
+  if (!card) return;
+  event.preventDefault();
+  const tmdb = Number(card.dataset.tmdb);
+  if (tmdb) openDetailsModal(tmdb, card.dataset.type);
+});
+
+// Sustituimos los pósters rotos por el fallback sin usar onerror inline.
+elements.grid.addEventListener('error', (event) => {
+  const img = event.target;
+  if (!(img instanceof HTMLImageElement) || !img.classList.contains('poster-img')) return;
+  if (img.dataset.fallbackApplied === '1') return;
+  img.dataset.fallbackApplied = '1';
+  img.src = FALLBACK_POSTER;
+}, true);
+
+// Delegamos las acciones de los botones generados dinámicamente.
+document.addEventListener('click', (event) => {
+  const button = event.target.closest('[data-action]');
+  if (!button) return;
+
+  const action = button.dataset.action;
+  if (action === 'direct') {
+    startDirectDownload(
+      Number(button.dataset.tmdb) || 0,
+      button.dataset.type === 'series' ? 'series' : 'movie',
+      Number(button.dataset.index) || 0,
+      Number(button.dataset.season) || 1,
+      Number(button.dataset.episode) || 1
+    );
+  } else if (action === 'extra') {
+    startExtraDownload(Number(button.dataset.index) || 0);
+  } else if (action === 'series-extra') {
+    startSeriesExtraDownload(Number(button.dataset.season) || 1, Number(button.dataset.episode) || 1);
+  } else if (action === 'series-extra-manual') {
+    startSeriesExtraManualDownload();
+  } else if (action === 'toggle-download-panel') {
+    toggleDownloadPanel();
+  }
+});
 
 // Event Listeners para pestañas
 elements.tabButtons.forEach(btn => {

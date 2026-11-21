@@ -136,6 +136,7 @@ Esta opción permite tener el servidor online 24/7 sin depender de un móvil ni 
    * `DEBRID_PROVIDER`: `alldebrid`.
    * `ALLDEBRID_API_KEY`: Tu clave API de AllDebrid.
 3. Despliega el proyecto. Vercel te proporcionará un dominio seguro con HTTPS automático (`https://tu-proyecto.vercel.app`).
+4. Si el catálogo se sirve desde otro dominio, configura `ALLOWED_ORIGINS` con los orígenes permitidos separados por comas. Por defecto ya se permiten `https://cinestress.vercel.app` y `https://stremio-cinestress.vercel.app`.
 
 ---
 
