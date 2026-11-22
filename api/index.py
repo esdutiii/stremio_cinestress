@@ -3,8 +3,11 @@ import sys
 import json
 import base64
 import re
+import secrets
 import time
+import uuid
 from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from flask import Flask, jsonify, request, redirect, Response, send_from_directory
 
 # Añadimos la raíz del proyecto al sys.path para importaciones relativas
@@ -19,9 +22,15 @@ try:
 except ImportError:
     pass
 
+from core.bbdd_streams import (
+    es_enlace_1fichier,
+    get_bbdd_streams,
+    rango_calidad,
+)
 from core.catalog_search import search_catalog
 from core.crypto import decrypt_link, encrypt_playback_token, decrypt_playback_token
-from core.database import get_movie_links, get_series_links, get_series_structure
+from core.database import get_connection, get_movie_links, get_series_links, get_series_structure
+from core.id_mapper import get_tmdb_id
 from core.resolvers import resolve_stream_url
 from core.extra_sources import get_extra_streams, es_url_permitida, normalizar_pelis_url
 
@@ -45,9 +54,9 @@ ALLOWED_ORIGINS = {
 # Definimos el manifiesto base oficial de Stremio
 ADDON_MANIFEST = {
     "id": "org.cinestress.1fichier",
-    "version": "1.3.1",
-    "name": "CineStress (AllDebrid)",
-    "description": "Fuentes extra de Torrentio y Peerflix en caché de AllDebrid, de 1080p o inferior.",
+    "version": "1.5.0",
+    "name": "CineStress (BBDD + Extras)",
+    "description": "Enlaces de la BBDD de CineStress y fuentes extra de Torrentio y Peerflix en caché de AllDebrid, de 1080p o inferior.",
     "resources": [
         {
             "name": "stream",
@@ -115,6 +124,7 @@ def encrypt_config_endpoint():
             "provider": "alldebrid",
             "ad_key": ad_key,
             "extras": {
+                "bbdd": (data.get("extras") or {}).get("bbdd", True) is not False,
                 "torrentio": bool((data.get("extras") or {}).get("torrentio")),
                 "peerflix": bool((data.get("extras") or {}).get("peerflix")),
             },
@@ -143,6 +153,66 @@ def get_enabled_extra_sources(user_cfg: dict) -> list[str]:
     if extras.get("pelis") is True and user_cfg.get("pelis_url"):
         fuentes.append("pelis")
     return fuentes
+
+
+def bbdd_habilitada(user_cfg: dict) -> bool:
+    # La BBDD queda activa por defecto, también para los enlaces ya generados.
+    extras = user_cfg.get("extras")
+    if not isinstance(extras, dict):
+        return True
+    return extras.get("bbdd", True) is not False
+
+
+def build_bbdd_streams(
+    *,
+    item_id: str,
+    item_type: str,
+    season: int | None,
+    episode: int | None,
+    ad_key: str,
+    host_url: str,
+    config: str | None,
+) -> list[dict]:
+    # Envolvemos cada enlace de la BBDD para no exponer el 1fichier original.
+    if not item_id or not ad_key or not bbdd_configurada():
+        return []
+
+    tmdb_id = get_tmdb_id(item_id, item_type) or 0
+    if not tmdb_id:
+        return []
+
+    try:
+        hits = get_bbdd_streams(
+            tmdb_id=tmdb_id,
+            item_type=item_type,
+            season=season,
+            episode=episode,
+        )
+    except Exception as exc:
+        print(f"[BBDD] No se pudieron obtener enlaces: {type(exc).__name__}")
+        return []
+
+    base = f"{host_url}/{config}" if config else host_url
+    streams = []
+    for hit in hits:
+        token = encrypt_playback_token(json.dumps({"u": hit["url"], "t": "bbdd"}))
+        calidad = hit.get("calidad") or "1080p"
+        verificado = hit.get("estado") == "ok"
+        detalles = " · ".join(
+            valor for valor in (hit.get("audio"), hit.get("info")) if valor
+        )
+        streams.append({
+            "name": f"📚 BBDD [{calidad}]{' ✓' if verificado else ''}",
+            "title": (
+                f"📚 Enlace BBDD{(' · ' + detalles) if detalles else ''}"
+                f"{' · verificado' if verificado else ''}"
+            ),
+            "url": f"{base}/dl/{token}",
+            "behaviorHints": {
+                "notWebReady": True
+            }
+        })
+    return streams
 
 
 def build_extra_streams(
@@ -250,19 +320,30 @@ def manifest_endpoint(config=None):
         "configurationRequired": not has_key
     }
     if not has_key:
-        manifest["description"] = "⚠️ Configuración requerida: Introduce tu API Key de AllDebrid en la web del complemento para activar las fuentes extra."
-    elif get_enabled_extra_sources(user_cfg):
+        manifest["description"] = "⚠️ Configuración requerida: Introduce tu API Key de AllDebrid en la web del complemento para activar la BBDD y las fuentes extra."
+    else:
+        partes = []
+        if bbdd_habilitada(user_cfg) and bbdd_configurada():
+            partes.append("enlaces BBDD")
+
         nombres = {"torrentio": "Torrentio", "peerflix": "Peerflix", "pelis": "PeLis"}
         activas = [nombres[f] for f in get_enabled_extra_sources(user_cfg) if f in nombres]
-        manifest["description"] = f"Fuentes extra de {', '.join(activas)} en caché de AllDebrid, de 1080p o inferior."
-    else:
-        manifest["description"] = "Fuentes extra en caché de AllDebrid. Activa Torrentio, Peerflix o PeLis en la web del complemento."
+        if activas:
+            partes.append(f"fuentes extra de {', '.join(activas)}")
 
-    manifest["name"] = "CineStress Extras (AllDebrid)"
+        if partes:
+            manifest["description"] = (
+                f"Incluye {' y '.join(partes)} resueltos con AllDebrid, de 1080p o inferior."
+            )
+        else:
+            manifest["description"] = (
+                "Activa los enlaces BBDD o las fuentes extra en la web del complemento."
+            )
+
     return jsonify(manifest)
 
-def extra_streams_response(item_id: str, item_type: str, season: int | None, episode: int | None, config: str | None):
-    # Solo servimos fuentes extra: los metadatos y el catálogo los aporta Cinemeta.
+def streams_response(item_id: str, item_type: str, season: int | None, episode: int | None, config: str | None):
+    # Servimos los enlaces de la BBDD y las fuentes extra; los metadatos los aporta Cinemeta.
     host_url = get_request_base_url()
     user_cfg = parse_config(config)
     _, credentials = get_effective_credentials(user_cfg)
@@ -276,24 +357,49 @@ def extra_streams_response(item_id: str, item_type: str, season: int | None, epi
             }]
         })
 
-    sources = get_enabled_extra_sources(user_cfg)
-    if not sources:
-        return jsonify({"streams": []})
+    # La BBDD y las fuentes extra se consultan en paralelo para no sumar latencias.
+    tareas = {}
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        if bbdd_habilitada(user_cfg) and bbdd_configurada():
+            tareas["bbdd"] = pool.submit(
+                build_bbdd_streams,
+                item_id=item_id,
+                item_type=item_type,
+                season=season,
+                episode=episode,
+                ad_key=credentials["ad_key"],
+                host_url=host_url,
+                config=config,
+            )
 
-    streams = build_extra_streams(
-        tmdb_id=0,
-        item_type=item_type,
-        request_id=item_id,
-        title="",
-        year="",
-        season=season,
-        episode=episode,
-        ad_key=credentials["ad_key"],
-        sources=sources,
-        host_url=host_url,
-        config=config,
-        pelis_url=user_cfg.get("pelis_url", ""),
-    )
+        sources = get_enabled_extra_sources(user_cfg)
+        if sources:
+            tareas["extras"] = pool.submit(
+                build_extra_streams,
+                tmdb_id=0,
+                item_type=item_type,
+                request_id=item_id,
+                title="",
+                year="",
+                season=season,
+                episode=episode,
+                ad_key=credentials["ad_key"],
+                sources=sources,
+                host_url=host_url,
+                config=config,
+                pelis_url=user_cfg.get("pelis_url", ""),
+            )
+
+        streams = []
+        for nombre in ("bbdd", "extras"):
+            tarea = tareas.get(nombre)
+            if not tarea:
+                continue
+            try:
+                streams.extend(tarea.result())
+            except Exception as exc:
+                print(f"[Streams] Fallo al construir {nombre}: {type(exc).__name__}")
+
     return jsonify({"streams": streams})
 
 @app.route("/stream/movie/<path:id_str>")
@@ -302,7 +408,7 @@ def movie_stream_endpoint(id_str, config=None):
     from urllib.parse import unquote
     # Atendemos la petición de streams para una película
     clean_id = unquote(id_str).replace(".json", "")
-    return extra_streams_response(clean_id, "movie", None, None, config)
+    return streams_response(clean_id, "movie", None, None, config)
 
 @app.route("/stream/series/<path:id_str>")
 @app.route("/<config>/stream/series/<path:id_str>")
@@ -321,7 +427,7 @@ def series_stream_endpoint(id_str, config=None):
     except ValueError:
         return jsonify({"streams": []})
 
-    return extra_streams_response(series_id, "series", season, episode, config)
+    return streams_response(series_id, "series", season, episode, config)
 
 @app.route("/ext/<token>")
 @app.route("/<config>/ext/<token>")
@@ -344,6 +450,47 @@ def ext_endpoint(token, config=None):
         print(f"[Extras] Error en /ext: {type(exc).__name__}")
         return Response("Error al abrir la fuente extra.", status=500, mimetype="text/plain")
 
+@app.route("/dl/<token>")
+@app.route("/<config>/dl/<token>")
+def bbdd_playback_endpoint(token, config=None):
+    # Resolvemos el enlace 1fichier de la BBDD con AllDebrid al pulsar Play.
+    if is_rate_limited("dl", _client_ip(), max_reqs=60, window_secs=60):
+        return Response("Demasiadas peticiones. Espera un momento.", status=429, mimetype="text/plain")
+    try:
+        raw = decrypt_playback_token(token)
+        if not raw:
+            return Response("Token de BBDD inválido.", status=403, mimetype="text/plain")
+
+        data = json.loads(raw)
+        target = data.get("u") if isinstance(data, dict) else None
+        if not target or not es_enlace_1fichier(target):
+            return Response("Enlace de BBDD no permitido.", status=403, mimetype="text/plain")
+
+        user_cfg = parse_config(config)
+        _, credentials = get_effective_credentials(user_cfg)
+        ad_key = credentials.get("ad_key")
+        if not ad_key:
+            return Response(
+                "Falta tu API Key de AllDebrid. Vuelve a configurar el addon.",
+                status=401,
+                mimetype="text/plain",
+            )
+
+        result = resolve_stream_url(target, "alldebrid", {"ad_key": ad_key})
+        if result.get("success") and result.get("stream_url"):
+            resp = redirect(result["stream_url"], code=302)
+            resp.headers["Location"] = result["stream_url"]
+            return resp
+
+        return Response(
+            f"No se pudo abrir el enlace de la BBDD: {mensaje_error_alldebrid(result)}",
+            status=502,
+            mimetype="text/plain",
+        )
+    except Exception as exc:
+        print(f"[BBDD] Error en /dl: {type(exc).__name__}")
+        return Response("No se pudo abrir el enlace de la BBDD.", status=500, mimetype="text/plain")
+
 def bbdd_configurada() -> bool:
     # Los enlaces de la BBDD solo están disponibles si el servidor tiene conexión a Neon.
     return bool(os.environ.get("DATABASE_URL", "").strip())
@@ -354,16 +501,20 @@ def respuesta_sin_bbdd():
     return jsonify({"error": "La BBDD de CineStress no está configurada en el servidor."}), 503
 
 
-def rango_calidad(calidad: str) -> int:
-    # Priorizamos 1080p y descartamos estrictamente 4K/UHD/DV.
-    c = (calidad or "").lower().strip()
-    if "1080" in c:
-        return 1 if "3d" not in c else 2
-    if any(k in c for k in ("4k", "2160", "uhd", "dv")):
-        return 999
-    if "720" in c or "hd" in c:
-        return 3
-    return 4
+def keepalive_database_url() -> str:
+    # Si existe KEEPALIVE_DATABASE_URL usamos esa; si no, la misma BBDD del catálogo
+    return (
+        os.environ.get("KEEPALIVE_DATABASE_URL", "").strip()
+        or os.environ.get("DATABASE_URL", "").strip()
+    )
+
+
+def bbdd_keepalive_configurada() -> bool:
+    return bool(keepalive_database_url())
+
+
+def get_keepalive_connection():
+    return get_connection(keepalive_database_url())
 
 
 def mensaje_error_alldebrid(result: dict) -> str:
@@ -610,6 +761,309 @@ def extra_options_endpoint():
             "token": token,
         })
     return jsonify({"type": item_type, "options": options})
+
+
+def _token_keepalive():
+    # Aceptamos el token por body, cabecera Bearer o query
+    payload = request.get_json(silent=True) or {}
+    if not isinstance(payload, dict):
+        payload = {}
+
+    token = str(payload.get("token") or "").strip()
+    auth = request.headers.get("Authorization", "")
+    if not token and auth.lower().startswith("bearer "):
+        token = auth[7:].strip()
+    if not token:
+        token = str(request.args.get("token") or "").strip()
+    return token, payload
+
+
+def _validar_token_keepalive(conn, token):
+    cur = conn.cursor()
+    cur.execute(
+        "SELECT nombre, shard, tipo FROM keepalive_tokens WHERE token=%s AND activo=true",
+        (token,),
+    )
+    return cur.fetchone()
+
+
+def _stats_keepalive(conn, shard=None):
+    cur = conn.cursor()
+    if shard:
+        cur.execute(
+            "SELECT estado, COUNT(*) AS total FROM keepalive_queue WHERE shard=%s GROUP BY estado",
+            (shard,),
+        )
+    else:
+        cur.execute(
+            "SELECT estado, COUNT(*) AS total FROM keepalive_queue GROUP BY estado"
+        )
+    estados = {row["estado"]: int(row["total"]) for row in cur.fetchall()}
+    return {"shard": shard, "total": sum(estados.values()), "estados": estados}
+
+
+@app.route("/api/keepalive/lease", methods=["POST", "OPTIONS"])
+def keepalive_lease_endpoint():
+    # Presta un lote de enlaces a un worker durante 10 minutos
+    if request.method == "OPTIONS":
+        return ("", 204)
+    if not bbdd_keepalive_configurada():
+        return jsonify({"error": "Falta KEEPALIVE_DATABASE_URL o DATABASE_URL."}), 503
+
+    token, payload = _token_keepalive()
+    if not token:
+        return jsonify({"error": "Falta el token de keepalive."}), 401
+
+    try:
+        count = int(payload.get("count", 12))
+    except (ValueError, TypeError):
+        count = 12
+    count = max(1, min(count, 50))
+    worker = str(payload.get("worker") or "web")[:80]
+
+    conn = get_keepalive_connection()
+    try:
+        token_row = _validar_token_keepalive(conn, token)
+        if not token_row:
+            return jsonify({"error": "Token inválido o inactivo."}), 401
+
+        # El token manda: si está limitado a un shard/tipo, no se puede cambiar desde el payload
+        shard = token_row.get("shard") or payload.get("shard")
+        tipo = token_row.get("tipo") or payload.get("tipo")
+        if tipo not in (None, "movie", "series"):
+            return jsonify({"error": "Tipo no válido."}), 400
+
+        lease_id = str(uuid.uuid4())
+        cur = conn.cursor()
+
+        # Devolvemos a la cola los leases caducados
+        cur.execute("""
+            UPDATE keepalive_queue
+            SET estado = 'pendiente',
+                next_check = now(),
+                claimed_by = NULL,
+                claimed_at = NULL,
+                lease_id = NULL,
+                lease_expires = NULL,
+                updated_at = now()
+            WHERE estado = 'procesando'
+              AND lease_expires < now()
+        """)
+
+        cur.execute("""
+            UPDATE keepalive_queue
+            SET estado = 'procesando',
+                claimed_by = %s,
+                claimed_at = now(),
+                lease_id = %s,
+                lease_expires = now() + (%s * interval '30 seconds') + interval '5 minutes',
+                intentos = intentos + 1,
+                updated_at = now()
+            WHERE url IN (
+                SELECT url
+                FROM keepalive_queue
+                WHERE estado IN ('pendiente', 'ok')
+                  AND (next_check IS NULL OR next_check <= now())
+                  AND (%s IS NULL OR shard = %s)
+                  AND (%s IS NULL OR tipo = %s)
+                ORDER BY next_check NULLS FIRST, url
+                FOR UPDATE SKIP LOCKED
+                LIMIT %s
+            )
+            RETURNING url, tipo, tmdb, temporada, episodio, titulo
+        """, (worker, lease_id, count, shard, shard, tipo, tipo, count))
+
+        items = [dict(row) for row in cur.fetchall()]
+        cur.execute("UPDATE keepalive_tokens SET last_seen=now() WHERE token=%s", (token,))
+        conn.commit()
+        return jsonify({
+            "lease_id": lease_id if items else None,
+            "worker": worker,
+            "items": items,
+        })
+    except Exception as exc:
+        print(f"[Keepalive Lease] {type(exc).__name__}")
+        try:
+            conn.rollback()
+        except Exception:
+            pass
+        return jsonify({"error": "No se pudo leer la cola. ¿Ejecutaste la migración online?"}), 503
+    finally:
+        conn.close()
+
+
+@app.route("/api/keepalive/report", methods=["POST", "OPTIONS"])
+def keepalive_report_endpoint():
+    # Guarda el resultado de un lote prestado
+    if request.method == "OPTIONS":
+        return ("", 204)
+    if not bbdd_keepalive_configurada():
+        return jsonify({"error": "Falta KEEPALIVE_DATABASE_URL o DATABASE_URL."}), 503
+
+    token, payload = _token_keepalive()
+    if not token:
+        return jsonify({"error": "Falta el token de keepalive."}), 401
+
+    lease_id = str(payload.get("lease_id") or "").strip()
+    worker = str(payload.get("worker") or "").strip()[:80]
+    results = payload.get("results")
+    if not lease_id or not worker or not isinstance(results, list):
+        return jsonify({"error": "Faltan lease_id, worker o results."}), 400
+    if len(results) > 100:
+        results = results[:100]
+
+    conn = get_keepalive_connection()
+    try:
+        token_row = _validar_token_keepalive(conn, token)
+        if not token_row:
+            return jsonify({"error": "Token inválido o inactivo."}), 401
+
+        cur = conn.cursor()
+        actualizados = 0
+
+        for item in results:
+            if not isinstance(item, dict):
+                continue
+            url = str(item.get("url") or "").strip()
+            estado = str(item.get("status") or "pause").lower()
+            detalle = str(item.get("detail") or "")[:500]
+            if not url:
+                continue
+
+            if estado == "ok":
+                cur.execute("""
+                    UPDATE keepalive_queue
+                    SET estado='ok',
+                        last_checked=now(),
+                        next_check=now() + interval '7 days',
+                        detalle=%s,
+                        claimed_by=NULL,
+                        claimed_at=NULL,
+                        lease_id=NULL,
+                        lease_expires=NULL,
+                        updated_at=now()
+                    WHERE url=%s AND lease_id=%s AND claimed_by=%s
+                """, (detalle or "unlock OK", url, lease_id, worker))
+            elif estado == "dead":
+                cur.execute("""
+                    UPDATE keepalive_queue
+                    SET estado='muerto',
+                        last_checked=now(),
+                        next_check=NULL,
+                        detalle=%s,
+                        claimed_by=NULL,
+                        claimed_at=NULL,
+                        lease_id=NULL,
+                        lease_expires=NULL,
+                        updated_at=now()
+                    WHERE url=%s AND lease_id=%s AND claimed_by=%s
+                """, (detalle or "muerto", url, lease_id, worker))
+            elif estado == "quota":
+                cur.execute("""
+                    UPDATE keepalive_queue
+                    SET estado='pendiente',
+                        next_check=now() + interval '24 hours',
+                        detalle=%s,
+                        claimed_by=NULL,
+                        claimed_at=NULL,
+                        lease_id=NULL,
+                        lease_expires=NULL,
+                        updated_at=now()
+                    WHERE url=%s AND lease_id=%s AND claimed_by=%s
+                """, (detalle or "cuota", url, lease_id, worker))
+            else:
+                cur.execute("""
+                    UPDATE keepalive_queue
+                    SET estado='pendiente',
+                        next_check=now() + interval '1 hour',
+                        detalle=%s,
+                        claimed_by=NULL,
+                        claimed_at=NULL,
+                        lease_id=NULL,
+                        lease_expires=NULL,
+                        updated_at=now()
+                    WHERE url=%s AND lease_id=%s AND claimed_by=%s
+                """, (detalle or estado, url, lease_id, worker))
+
+            actualizados += cur.rowcount
+
+        conn.commit()
+        return jsonify({
+            "ok": True,
+            "actualizados": actualizados,
+            "stats": _stats_keepalive(conn, token_row.get("shard")),
+        })
+    except Exception as exc:
+        print(f"[Keepalive Report] {type(exc).__name__}")
+        try:
+            conn.rollback()
+        except Exception:
+            pass
+        return jsonify({"error": "No se pudo guardar el reporte."}), 503
+    finally:
+        conn.close()
+
+
+@app.route("/api/keepalive/stats", methods=["GET", "OPTIONS"])
+def keepalive_stats_endpoint():
+    if request.method == "OPTIONS":
+        return ("", 204)
+    if not bbdd_keepalive_configurada():
+        return jsonify({"error": "Falta KEEPALIVE_DATABASE_URL o DATABASE_URL."}), 503
+
+    token, _ = _token_keepalive()
+    if not token:
+        return jsonify({"error": "Falta el token de keepalive."}), 401
+
+    conn = get_keepalive_connection()
+    try:
+        token_row = _validar_token_keepalive(conn, token)
+        if not token_row:
+            return jsonify({"error": "Token inválido o inactivo."}), 401
+        shard = token_row.get("shard") or request.args.get("shard")
+        return jsonify(_stats_keepalive(conn, shard))
+    finally:
+        conn.close()
+
+
+@app.route("/api/keepalive/token", methods=["POST", "OPTIONS"])
+def keepalive_token_endpoint():
+    # Solo el administrador puede crear tokens
+    if request.method == "OPTIONS":
+        return ("", 204)
+    if not bbdd_keepalive_configurada():
+        return jsonify({"error": "Falta KEEPALIVE_DATABASE_URL o DATABASE_URL."}), 503
+
+    admin_secret = os.environ.get("ADMIN_SECRET", "")
+    auth = request.headers.get("Authorization", "")
+    if not admin_secret or auth != f"Bearer {admin_secret}":
+        return jsonify({"error": "No autorizado."}), 403
+
+    payload = request.get_json(silent=True) or {}
+    if not isinstance(payload, dict):
+        payload = {}
+
+    nombre = str(payload.get("nombre") or "worker")[:80]
+    shard = payload.get("shard")
+    tipo = payload.get("tipo")
+    if tipo not in (None, "movie", "series"):
+        return jsonify({"error": "Tipo no válido."}), 400
+
+    token = secrets.token_urlsafe(32)
+    conn = get_keepalive_connection()
+    try:
+        cur = conn.cursor()
+        cur.execute(
+            "INSERT INTO keepalive_tokens (token, nombre, shard, tipo) VALUES (%s, %s, %s, %s)",
+            (token, nombre, shard, tipo),
+        )
+        conn.commit()
+        return jsonify({"token": token, "nombre": nombre, "shard": shard, "tipo": tipo})
+    except Exception as exc:
+        print(f"[Keepalive Token] {type(exc).__name__}")
+        return jsonify({"error": "No se pudo crear el token. ¿Ejecutaste la migración online?"}), 503
+    finally:
+        conn.close()
 
 
 @app.route("/debug/config")

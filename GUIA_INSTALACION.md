@@ -1,8 +1,8 @@
-# Guía de Instalación y Configuración: CineStress Extras para Stremio
+# Guía de Instalación y Configuración: CineStress (BBDD + Extras) para Stremio
 
 Esta guía explica paso a paso cómo obtener tu clave de acceso (API Key) en **AllDebrid**, cómo configurar el complemento en la web y cómo instalarlo en cualquier versión de **Stremio** (PC, Android, Android TV o iPad/iPhone).
 
-El addon ya no usa la BBDD de CineStress/Palantir: solo añade fuentes extra de **Torrentio** (MejorTorrent y Wolfmax4k) y **Peerflix** en caché de AllDebrid.
+El addon incluye los enlaces de la **BBDD de CineStress** y fuentes extra de **Torrentio** (MejorTorrent y Wolfmax4k) y **Peerflix** en caché de AllDebrid. La BBDD se puede activar o desactivar desde la web de configuración.
 
 ---
 

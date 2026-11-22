@@ -274,23 +274,23 @@
 
   <div class="container">
     <div class="header">
-      <span class="badge">Fuentes extra para Stremio</span>
-      <h1>CineStress Extras</h1>
-      <p class="subtitle">Torrentio y Peerflix con tu cuenta de AllDebrid: solo fuentes en caché, listas para reproducir al instante.</p>
+      <span class="badge">BBDD + fuentes extra para Stremio</span>
+      <h1>CineStress (BBDD + Extras)</h1>
+      <p class="subtitle">Enlaces de la BBDD de CineStress y fuentes de Torrentio y Peerflix con tu cuenta de AllDebrid, listos para reproducir al instante.</p>
     </div>
 
     <div class="stats">
       <div>
+        <div class="stat-number">BBDD</div>
+        <div class="stat-label">Enlaces 1fichier</div>
+      </div>
+      <div>
         <div class="stat-number">2</div>
-        <div class="stat-label">Buscadores</div>
+        <div class="stat-label">Buscadores extra</div>
       </div>
       <div>
         <div class="stat-number">1080p</div>
         <div class="stat-label">Calidad máxima</div>
-      </div>
-      <div>
-        <div class="stat-number">6</div>
-        <div class="stat-label">Fuentes por buscador</div>
       </div>
     </div>
 
@@ -298,6 +298,15 @@
       <label for="key_ad">AllDebrid API Key</label>
       <input type="password" id="key_ad" placeholder="Introduce tu API Key de AllDebrid" oninput="onInputChange()">
       <div class="help-text">Cada usuario debe configurar su propia API Key privada. Obtenla en <a href="https://alldebrid.com/apikeys" target="_blank" style="color: #818cf8;">alldebrid.com/apikeys</a>.</div>
+    </div>
+
+    <div class="form-group" id="group-bbdd">
+      <label>BBDD de CineStress</label>
+      <label style="display: flex; align-items: center; gap: 10px; font-weight: 400; margin: 10px 0; cursor: pointer;">
+        <input type="checkbox" id="extra_bbdd" checked onchange="onInputChange()" style="width: 18px; height: 18px;">
+        Enlaces de la BBDD (1fichier)
+      </label>
+      <div class="help-text">Añade los enlaces de la base de datos de CineStress, resueltos con AllDebrid al reproducir. Se descarta 4K y se prioriza 1080p. Si la cola compartida de keepalive ya ha verificado un enlace, aparece con ✓.</div>
     </div>
 
     <div class="form-group" id="group-extras">
@@ -369,6 +378,7 @@
       const k = document.getElementById('key_ad').value.trim();
       if (k) config['ad_key'] = k;
       config.extras = {
+        bbdd: document.getElementById('extra_bbdd').checked,
         torrentio: document.getElementById('extra_torrentio').checked,
         peerflix: document.getElementById('extra_peerflix').checked
       };
@@ -423,7 +433,7 @@
       const config = getConfigObject();
       const adKey = config['ad_key'];
       const display = document.getElementById('manifest-url-display');
-      const cacheKey = `${adKey}|${config.extras.torrentio ? 1 : 0}${config.extras.peerflix ? 1 : 0}${config.extras.pelis ? 1 : 0}|${config.pelis_url || ''}`;
+      const cacheKey = `${adKey}|${config.extras.bbdd ? 1 : 0}${config.extras.torrentio ? 1 : 0}${config.extras.peerflix ? 1 : 0}${config.extras.pelis ? 1 : 0}|${config.pelis_url || ''}`;
 
       if (!adKey) {
         updateManifestDisplay("");

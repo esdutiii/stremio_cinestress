@@ -24,7 +24,7 @@ def test_manifest_solo_expone_streams():
     manifest = res.get_json()
     assert [recurso["name"] for recurso in manifest["resources"]] == ["stream"]
     assert manifest["idPrefixes"] == ["tt"]
-    assert manifest["version"] == "1.3.1"
+    assert manifest["version"] == "1.5.0"
     assert manifest["catalogs"] == []
 
 
@@ -177,18 +177,90 @@ def test_token_guarda_las_fuentes_elegidas():
     assert res.status_code == 200
     token = res.get_json()["token"]
     config = json.loads(decrypt_playback_token(token))
-    assert config["extras"] == {"torrentio": True, "peerflix": False}
+    assert config["extras"] == {"bbdd": True, "torrentio": True, "peerflix": False}
 
 
 def test_stream_sin_fuentes_activas_no_consulta_nada():
     client = app.test_client()
-    token = _config_token(extras={"torrentio": False, "peerflix": False})
+    token = _config_token(extras={"torrentio": False, "peerflix": False, "bbdd": False})
 
     pelicula = client.get(f"/{token}/stream/movie/tt0133093.json").get_json()
     serie = client.get(f"/{token}/stream/series/tt0903747:1:1.json").get_json()
 
     assert pelicula["streams"] == []
     assert serie["streams"] == []
+
+
+def test_stream_incluye_bbdd_y_fuentes_extra(monkeypatch):
+    monkeypatch.setenv("DATABASE_URL", "postgresql://usuario:clave@localhost/pruebas")
+    monkeypatch.setattr("api.index.get_tmdb_id", lambda identifier, item_type="movie": 603)
+    monkeypatch.setattr(
+        "api.index.get_bbdd_streams",
+        lambda **kwargs: [
+            {
+                "url": "https://1fichier.com/?bbdd",
+                "calidad": "1080p",
+                "audio": "Castellano",
+                "info": "2 GB",
+                "estado": "ok",
+            }
+        ],
+    )
+    monkeypatch.setattr(
+        "api.index.get_extra_streams",
+        lambda **kwargs: [
+            {
+                "source": "Torrentio",
+                "quality": 1080,
+                "title": "Matrix 1080p",
+                "size": 0,
+                "seeders": 10,
+                "url": "https://torrentio.strem.fun/resolve/alldebrid/token",
+            }
+        ],
+    )
+
+    token = _config_token(extras={"bbdd": True, "torrentio": True, "peerflix": False})
+    data = app.test_client().get(f"/{token}/stream/movie/tt0133093.json").get_json()
+
+    assert len(data["streams"]) == 2
+    assert data["streams"][0]["name"].startswith("📚 BBDD")
+    assert "/dl/" in data["streams"][0]["url"]
+    assert "1fichier.com" not in json.dumps(data)
+
+
+def test_dl_resuelve_un_enlace_de_la_bbdd(monkeypatch):
+    monkeypatch.setattr(
+        "api.index.resolve_stream_url",
+        lambda url, provider, credentials: {
+            "success": True,
+            "stream_url": "https://n3zy9n.debrid.it/dl/abc",
+        },
+    )
+    token = encrypt_playback_token(json.dumps({"u": "https://1fichier.com/?abc", "t": "bbdd"}))
+
+    res = app.test_client().get(f"/{_config_token()}/dl/{token}")
+
+    assert res.status_code == 302
+    assert res.headers["Location"].startswith("https://n3zy9n.debrid.it/")
+
+
+def test_dl_rechaza_enlaces_que_no_son_1fichier():
+    token = encrypt_playback_token(json.dumps({"u": "https://evil.test/archivo", "t": "bbdd"}))
+
+    res = app.test_client().get(f"/dl/{token}")
+
+    assert res.status_code == 403
+
+
+def test_token_guarda_el_interruptor_de_bbdd():
+    res = app.test_client().post(
+        "/api/encrypt-config",
+        json={"ad_key": "clave_prueba", "extras": {"bbdd": False}},
+    )
+
+    config = json.loads(decrypt_playback_token(res.get_json()["token"]))
+    assert config["extras"]["bbdd"] is False
 
 
 def test_sin_clave_pide_configuracion(monkeypatch):
@@ -245,6 +317,30 @@ def test_url_de_pelis_invalida_se_rechaza():
 
     assert res.status_code == 400
     assert "PeLis" in res.get_json()["error"]
+
+
+def test_keepalive_lease_sin_token():
+    res = app.test_client().post("/api/keepalive/lease", json={"count": 5})
+
+    assert res.status_code == 401
+
+
+def test_keepalive_report_sin_token():
+    res = app.test_client().post("/api/keepalive/report", json={"lease_id": "x", "worker": "w"})
+
+    assert res.status_code == 401
+
+
+def test_keepalive_stats_sin_token():
+    res = app.test_client().get("/api/keepalive/stats")
+
+    assert res.status_code == 401
+
+
+def test_keepalive_token_requiere_admin():
+    res = app.test_client().post("/api/keepalive/token", json={"nombre": "prueba"})
+
+    assert res.status_code == 403
 
 
 def test_health():

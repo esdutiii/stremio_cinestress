@@ -1,6 +1,8 @@
-# CineStress Extras para Stremio (AllDebrid)
+# CineStress (BBDD + Extras) para Stremio (AllDebrid)
 
-Este complemento añade a **Stremio** fuentes extra de **Torrentio**, **Peerflix** y **PeLis** (opcional), resueltas al instante con tu cuenta de **AllDebrid**. Sustituye a la antigua integración de la BBDD de CineStress/Palantir, que ya no está disponible.
+Este complemento añade a **Stremio** los enlaces de la **BBDD de CineStress** y fuentes extra de **Torrentio**, **Peerflix** y **PeLis** (opcional), resueltas al instante con tu cuenta de **AllDebrid**.
+
+Desde la versión **1.5.0** vuelve la sección de BBDD. Si el servidor tiene configurada la cola compartida de keepalive, los enlaces ya verificados aparecen con `✓` y los marcados como muertos se ocultan.
 
 Las fichas, carátulas y sinopsis las aporta **Cinemeta**; este addon solo se encarga de encontrar y abrir las fuentes.
 
@@ -76,7 +78,8 @@ stremio/
 ├── core/
 │   ├── extra_sources.py    # Torrentio, Peerflix, filtros, caché y resolución debrid
 │   ├── crypto.py           # Descifrado AES y tokens de reproducción
-│   ├── database.py         # Acceso a datos para el catálogo web (no lo usa el addon)
+│   ├── database.py         # Acceso a datos para el catálogo y los enlaces BBDD
+│   ├── bbdd_streams.py     # Enlaces 1fichier de la BBDD, filtros y estado de keepalive
 │   ├── resolvers.py        # Cliente de resolución para AllDebrid y 1fichier
 │   ├── id_mapper.py        # Mapeo de IMDb (tt...) a TMDB ID mediante Cinemeta
 │   └── downloader.py       # Descargador auxiliar de base de datos
@@ -179,11 +182,24 @@ Para pruebas locales o si prefieres utilizar tu conexión doméstica con IP resi
 ## 🧠 Cómo Funciona Internamente
 
 1. **Consulta de Stremio**: Stremio pide los streams de una película o serie con su identificador de IMDb (`tt...`).
-2. **Consulta de fuentes**: el addon consulta en paralelo Torrentio y Peerflix con tu clave de AllDebrid en la URL. Así solo recibe los torrents que ya están en caché del debrid.
-3. **Filtrado**: se descarta todo lo que supere 1080p, los torrents no cacheados, los avisos de error y los duplicados; se conservan como máximo 6 por buscador.
-4. **Enlace protegido**: cada resultado se envuelve en un token cifrado. Al pulsar Play, el endpoint `/ext/<token>` redirige (HTTP 302) al addon correspondiente sin exponer tu clave en Stremio.
+2. **Enlaces BBDD**: el addon convierte el IMDb a TMDB, descifra los enlaces de Neon y devuelve los mejores (máximo 6). Si existe la cola de keepalive, usa su estado para priorizar y descartar muertos.
+3. **Consulta de fuentes extra**: en paralelo se consultan Torrentio y Peerflix con tu clave de AllDebrid en la URL. Así solo recibe los torrents que ya están en caché del debrid.
+4. **Filtrado**: se descarta todo lo que supere 1080p, los torrents no cacheados, los avisos de error y los duplicados; se conservan como máximo 6 por buscador.
+5. **Enlace protegido**: cada resultado se envuelve en un token cifrado. Al pulsar Play, `/dl/<token>` resuelve la BBDD con AllDebrid y `/ext/<token>` redirige a la fuente extra, sin exponer tu clave en Stremio.
 
 ---
+
+## 📚 Enlaces de la BBDD
+
+La pestaña de configuración permite activar o desactivar los enlaces de la BBDD. Cuando está activa, el addon consulta las tablas `enlaces_pelis` y `enlaces_series` de Neon y devuelve hasta 6 enlaces por película o episodio:
+
+- Se descifran los enlaces 1fichier y se descarta cualquier host que no sea oficial.
+- Se elimina 4K/UHD/DV y se prioriza 1080p, después 720p y HD.
+- Se prefieren los enlaces con audio en español/castellano.
+- Si `KEEPALIVE_DATABASE_URL` está configurada, se consulta `keepalive_queue`: los enlaces `ok` salen con `✓`, los `muerto` se ocultan y los pendientes quedan detrás.
+- Al pulsar Play, `/dl/<token>` resuelve el enlace con AllDebrid y redirige al archivo. La API key no viaja en la URL de Stremio.
+
+La BBDD necesita `DATABASE_URL` en el servidor. La cola de keepalive es opcional; sin ella, los enlaces se muestran sin marca de verificación.
 
 ## 🔎 Fuentes Extra (estilo Bambi)
 
