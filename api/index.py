@@ -1097,7 +1097,12 @@ def debug_config():
 
 @app.route("/health")
 def health_endpoint():
-    return jsonify({"status": "ok", "service": "CineStress Stremio Addon"})
+    return jsonify({
+        "status": "ok",
+        "service": "CineStress Stremio Addon",
+        "bbdd": bbdd_configurada(),
+        "keepalive_db": bool((os.environ.get("KEEPALIVE_DATABASE_URL", "") or "").strip()),
+    })
 
 if __name__ == "__main__":
     # Ejecución local de prueba

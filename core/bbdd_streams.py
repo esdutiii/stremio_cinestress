@@ -1,4 +1,5 @@
 import os
+import time
 from typing import Any
 from urllib.parse import urlparse
 
@@ -19,8 +20,9 @@ _ESTADO_RANK = {
     None: 3,
 }
 
-# Evitamos repetir consultas a la cola si la tabla no existe o la BBDD no responde.
-_keepalive_no_disponible = False
+# Si la cola falla, esperamos un minuto antes de volver a intentarlo.
+_KEEPALIVE_RETRY_SECS = 60
+_keepalive_reintento = 0.0
 
 
 def es_enlace_1fichier(url: str) -> bool:
@@ -56,8 +58,12 @@ def _estado_score(estado: str | None) -> int:
 
 def _estados_keepalive(urls: list[str]) -> dict[str, str]:
     # Consultamos la cola compartida para saber qué enlaces ha verificado AllDebrid.
-    global _keepalive_no_disponible
-    if _keepalive_no_disponible or not urls:
+    global _keepalive_reintento
+    if not urls:
+        return {}
+
+    ahora = time.time()
+    if ahora < _keepalive_reintento:
         return {}
 
     database_url = (
@@ -79,8 +85,8 @@ def _estados_keepalive(urls: list[str]) -> dict[str, str]:
         )
         return {row["url"]: row["estado"] for row in cur.fetchall()}
     except Exception:
-        # La cola es opcional: si falla, servimos los enlaces sin marcar.
-        _keepalive_no_disponible = True
+        # La cola es opcional: si falla, servimos los enlaces sin marcar y reintentamos luego.
+        _keepalive_reintento = ahora + _KEEPALIVE_RETRY_SECS
         return {}
     finally:
         if conn is not None:

@@ -347,4 +347,7 @@ def test_health():
     res = app.test_client().get("/health")
 
     assert res.status_code == 200
-    assert res.get_json()["status"] == "ok"
+    data = res.get_json()
+    assert data["status"] == "ok"
+    assert "bbdd" in data
+    assert "keepalive_db" in data
