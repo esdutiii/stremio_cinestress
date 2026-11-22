@@ -84,8 +84,9 @@ def _estados_keepalive(urls: list[str]) -> dict[str, str]:
             tuple(urls),
         )
         return {row["url"]: row["estado"] for row in cur.fetchall()}
-    except Exception:
+    except Exception as exc:
         # La cola es opcional: si falla, servimos los enlaces sin marcar y reintentamos luego.
+        print(f"[BBDD] Keepalive no disponible: {type(exc).__name__}")
         _keepalive_reintento = ahora + _KEEPALIVE_RETRY_SECS
         return {}
     finally:

@@ -1104,6 +1104,49 @@ def health_endpoint():
         "keepalive_db": bool((os.environ.get("KEEPALIVE_DATABASE_URL", "") or "").strip()),
     })
 
+
+def _mask_db_error(text: str) -> str:
+    # Ocultamos cualquier credencial que aparezca en el error de conexión.
+    return re.sub(r"://[^@\s]+@", "://***@", str(text))[:300]
+
+
+@app.route("/health/keepalive")
+def health_keepalive_endpoint():
+    # Diagnóstico sin secretos: confirma que Render puede leer la cola.
+    url = (os.environ.get("KEEPALIVE_DATABASE_URL", "") or "").strip()
+    if not url:
+        return jsonify({"configured": False, "reachable": False})
+
+    conn = None
+    try:
+        conn = get_connection(url)
+        cur = conn.cursor()
+        cur.execute("SELECT estado, COUNT(*) AS total FROM keepalive_queue GROUP BY estado")
+        estados = {row["estado"]: int(row["total"]) for row in cur.fetchall()}
+        cur.execute(
+            "SELECT estado, COUNT(*) AS total FROM keepalive_queue WHERE tmdb=1019434 GROUP BY estado"
+        )
+        merkel = {row["estado"]: int(row["total"]) for row in cur.fetchall()}
+        return jsonify({
+            "configured": True,
+            "reachable": True,
+            "estados": estados,
+            "merkel": merkel,
+        })
+    except Exception as exc:
+        return jsonify({
+            "configured": True,
+            "reachable": False,
+            "error": type(exc).__name__,
+            "detail": _mask_db_error(exc),
+        })
+    finally:
+        if conn is not None:
+            try:
+                conn.close()
+            except Exception:
+                pass
+
 if __name__ == "__main__":
     # Ejecución local de prueba
     port = int(os.environ.get("PORT", 7000))
