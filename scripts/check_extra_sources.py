@@ -12,6 +12,7 @@ if parent_dir not in sys.path:
     sys.path.insert(0, parent_dir)
 
 from core.extra_sources import get_extra_streams, normalizar_pelis_url
+from core.rate_limit import esta_bloqueado_fuente, huella_de
 
 DOCS_DATA_DIR = os.path.join(parent_dir, "docs", "data")
 SECCIONES = [
@@ -27,6 +28,10 @@ SECCIONES = [
 MAX_POR_SECCION = int(os.environ.get("EXTRA_SOURCES_MAX_PER_SECTION", "30"))
 MAX_WORKERS = int(os.environ.get("EXTRA_SOURCES_WORKERS", "3"))
 PAUSA = float(os.environ.get("EXTRA_SOURCES_SLEEP", "0.2"))
+# PeLis bloquea la configuración si se piden más de 60 títulos en 10 minutos.
+# Vamos a 11 s por título (unas 5,5 peticiones/minuto) y con un tope por ejecución.
+INTERVALO_PELIS = float(os.environ.get("EXTRA_SOURCES_PELIS_INTERVAL", "11"))
+MAX_TOTAL_PELIS = int(os.environ.get("EXTRA_SOURCES_PELIS_MAX", "120"))
 AHORA = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S")
 
 
@@ -88,6 +93,40 @@ def comprobar(item, ad_key, sources, pelis_url):
         return None
 
 
+def repartir_objetivos(max_total=None):
+    # Repartimos en round-robin por sección para que todas aporten títulos.
+    colas = [
+        [item for item in cargar_json(seccion)[:MAX_POR_SECCION] if item.get("tmdb")]
+        for seccion in SECCIONES
+    ]
+    objetivos = {}
+    while any(colas):
+        for cola in colas:
+            while cola:
+                item = cola.pop(0)
+                clave = clave_de(item)
+                if clave in objetivos:
+                    continue
+                objetivos[clave] = item
+                break
+            if max_total and len(objetivos) >= max_total:
+                return objetivos
+    return objetivos
+
+
+def guardar_resultado(resultados, clave, hits):
+    # Guardamos el estado de un título; None significa que la consulta falló.
+    if hits is None:
+        return
+    resultados[clave] = {
+        "has_extra_sources": bool(hits),
+        "extra_sources_count": len(hits),
+        "extra_sources": sorted({h.get("source") for h in hits if h.get("source")}),
+        "extra_sources_checked": True,
+        "extra_sources_checked_at": AHORA,
+    }
+
+
 def main():
     cargar_env()
 
@@ -105,49 +144,59 @@ def main():
     elif os.environ.get("PELIS_URL") or os.environ.get("PELIS_MANIFEST_URL"):
         print("[Check] La URL de PeLis no es válida; se omite esa fuente.")
 
-    # Recopilamos los títulos a comprobar (los primeros de cada sección)
-    objetivos = {}
-    for seccion in SECCIONES:
-        for item in cargar_json(seccion)[:MAX_POR_SECCION]:
-            if item.get("tmdb"):
-                objetivos.setdefault(clave_de(item), item)
+    if pelis_url and esta_bloqueado_fuente(huella_de(pelis_url)) is not None:
+        print("[Check] La configuración de PeLis está bloqueada; se mantiene el índice anterior.")
+        return 0
+
+    objetivo_max = MAX_TOTAL_PELIS if pelis_url else None
+    objetivos = repartir_objetivos(objetivo_max)
 
     if not objetivos:
         print("No hay títulos que comprobar.")
         return 0
 
-    print(
-        f"Comprobando {len(objetivos)} títulos en {', '.join(sources)} "
-        f"(máximo {MAX_POR_SECCION} por sección)..."
-    )
-
     resultados = {}
     completados = 0
 
-    with ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
-        futuros = {
-            pool.submit(comprobar, item, ad_key, sources, pelis_url): clave
-            for clave, item in objetivos.items()
-        }
-        for futuro in as_completed(futuros):
-            clave = futuros[futuro]
-            hits = futuro.result()
-            completados += 1
+    if pelis_url:
+        # Con PeLis vamos despacio y en serie: su cupo es de 60 títulos cada 10 minutos.
+        ritmo = 60 / INTERVALO_PELIS if INTERVALO_PELIS > 0 else 0
+        print(
+            f"Comprobando {len(objetivos)} títulos en {', '.join(sources)} "
+            f"a {ritmo:.1f}/min (tope {MAX_TOTAL_PELIS} por ejecución)..."
+        )
+        for completados, (clave, item) in enumerate(objetivos.items(), 1):
+            inicio = time.monotonic()
+            guardar_resultado(resultados, clave, comprobar(item, ad_key, sources, pelis_url))
 
-            if hits is not None:
-                resultados[clave] = {
-                    "has_extra_sources": bool(hits),
-                    "extra_sources_count": len(hits),
-                    "extra_sources": sorted({h.get("source") for h in hits if h.get("source")}),
-                    "extra_sources_checked": True,
-                    "extra_sources_checked_at": AHORA,
-                }
+            if completados % 10 == 0 or completados == len(objetivos):
+                print(f"  {completados}/{len(objetivos)} títulos comprobados")
 
-            if completados % 10 == 0 or completados == len(futuros):
-                print(f"  {completados}/{len(futuros)} títulos comprobados")
+            if esta_bloqueado_fuente(huella_de(pelis_url)) is not None:
+                print("[Check] PeLis ha bloqueado la configuración; se corta aquí para no empeorarlo.")
+                break
 
-            if PAUSA:
-                time.sleep(PAUSA)
+            espera = INTERVALO_PELIS - (time.monotonic() - inicio)
+            if espera > 0:
+                time.sleep(espera)
+    else:
+        print(f"Comprobando {len(objetivos)} títulos en {', '.join(sources)}...")
+        with ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
+            futuros = {
+                pool.submit(comprobar, item, ad_key, sources, pelis_url): clave
+                for clave, item in objetivos.items()
+            }
+            for futuro in as_completed(futuros):
+                clave = futuros[futuro]
+                hits = futuro.result()
+                completados += 1
+                guardar_resultado(resultados, clave, hits)
+
+                if completados % 10 == 0 or completados == len(futuros):
+                    print(f"  {completados}/{len(futuros)} títulos comprobados")
+
+                if PAUSA:
+                    time.sleep(PAUSA)
 
     # Aplicamos el resultado a todas las secciones, incluidas las copias duplicadas
     for seccion in SECCIONES:

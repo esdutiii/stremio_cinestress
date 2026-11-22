@@ -10,6 +10,7 @@ from core.database import (
     get_movie_links,
     get_series_links,
 )
+from core.extra_sources import normalizar_calidades
 
 # Límite de enlaces de la BBDD que devolvemos por película o episodio.
 MAX_BBDD_STREAMS = 6
@@ -47,7 +48,7 @@ def es_enlace_1fichier(url: str) -> bool:
 
 
 def rango_calidad(calidad: str) -> int:
-    # Priorizamos 1080p y descartamos estrictamente 4K/UHD/DV.
+    # Priorizamos 1080p; el 4K se filtra aparte con el selector de calidades.
     c = (calidad or "").lower().strip()
     if "1080" in c:
         return 1 if "3d" not in c else 2
@@ -56,6 +57,20 @@ def rango_calidad(calidad: str) -> int:
     if "720" in c or "hd" in c:
         return 3
     return 4
+
+
+def cubo_calidad(calidad: str) -> int:
+    # Traducimos la etiqueta de la BBDD al tramo del selector (4K/1080p/720p/SD).
+    c = (calidad or "").lower().strip()
+    if "1080" in c:
+        return 1080
+    if any(k in c for k in ("4k", "2160", "uhd", "dv")):
+        return 2160
+    if "720" in c or "hd" in c:
+        return 720
+    if not c:
+        return 1080
+    return 480
 
 
 def _audio_score(audio: str) -> int:
@@ -220,17 +235,29 @@ def get_bbdd_streams(
     season: int | None = None,
     episode: int | None = None,
     limit: int = MAX_BBDD_STREAMS,
+    calidades=None,
 ) -> list[dict[str, Any]]:
-    # Versión para Stremio: sin 4K, sin muertos y con los 1080p por delante.
+    # Versión para Stremio: sin muertos y ordenada según las calidades elegidas.
+    permitidas = None if calidades is None else normalizar_calidades(calidades)
+    incluir_4k = permitidas is not None and 2160 in permitidas
+
     candidatos = _candidatos_bbdd(
         tmdb_id=tmdb_id,
         item_type=item_type,
         season=season,
         episode=episode,
-        incluir_4k=False,
+        incluir_4k=incluir_4k,
     )
 
+    if permitidas is not None:
+        candidatos = [c for c in candidatos if cubo_calidad(c["calidad"]) in permitidas]
+
     salida = [c for c in candidatos if c.get("estado") != "muerto"]
+    if incluir_4k:
+        # Con 4K permitido pasa al primer puesto; sin él _candidatos_bbdd ya lo descartó.
+        for candidato in salida:
+            if candidato["rank"] >= 999:
+                candidato["rank"] = 0
     salida.sort(
         key=lambda c: (
             c["rank"],

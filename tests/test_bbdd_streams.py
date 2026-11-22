@@ -54,6 +54,62 @@ def test_sin_database_url_no_consulta_la_bbdd(monkeypatch):
     assert bbdd_streams.get_bbdd_streams(tmdb_id=603, item_type="movie") == []
 
 
+def test_bbdd_4k_solo_si_se_pide(monkeypatch):
+    monkeypatch.setenv("DATABASE_URL", "postgresql://usuario:clave@localhost/pruebas")
+    monkeypatch.setattr(
+        bbdd_streams,
+        "get_movie_links",
+        lambda tmdb: [
+            {"link": "cuatro_k", "calidad": "4K", "audio": "Castellano", "info": ""},
+            {"link": "full_hd", "calidad": "1080p", "audio": "Castellano", "info": ""},
+            {"link": "setecientos", "calidad": "720p", "audio": "Castellano", "info": ""},
+        ],
+    )
+    urls = {
+        "cuatro_k": "https://1fichier.com/?4k",
+        "full_hd": "https://1fichier.com/?1080",
+        "setecientos": "https://1fichier.com/?720",
+    }
+    monkeypatch.setattr(bbdd_streams, "decrypt_link", lambda link: urls[link])
+    monkeypatch.setattr(bbdd_streams, "_estados_keepalive", lambda urls: {})
+
+    sin_4k = bbdd_streams.get_bbdd_streams(
+        tmdb_id=603, item_type="movie", calidades=[1080, 720]
+    )
+    con_4k = bbdd_streams.get_bbdd_streams(
+        tmdb_id=603, item_type="movie", calidades=[2160, 1080]
+    )
+
+    assert "https://1fichier.com/?4k" not in [item["url"] for item in sin_4k]
+    assert con_4k[0]["url"] == "https://1fichier.com/?4k"
+
+
+def test_bbdd_respeta_el_filtro_de_calidades(monkeypatch):
+    monkeypatch.setenv("DATABASE_URL", "postgresql://usuario:clave@localhost/pruebas")
+    monkeypatch.setattr(
+        bbdd_streams,
+        "get_movie_links",
+        lambda tmdb: [
+            {"link": "full_hd", "calidad": "1080p", "audio": "Castellano", "info": ""},
+            {"link": "setecientos", "calidad": "720p", "audio": "Castellano", "info": ""},
+            {"link": "sd", "calidad": "480p", "audio": "Castellano", "info": ""},
+        ],
+    )
+    urls = {
+        "full_hd": "https://1fichier.com/?1080",
+        "setecientos": "https://1fichier.com/?720",
+        "sd": "https://1fichier.com/?480",
+    }
+    monkeypatch.setattr(bbdd_streams, "decrypt_link", lambda link: urls[link])
+    monkeypatch.setattr(bbdd_streams, "_estados_keepalive", lambda urls: {})
+
+    solo_hd = bbdd_streams.get_bbdd_streams(
+        tmdb_id=603, item_type="movie", calidades=[1080]
+    )
+
+    assert [item["url"] for item in solo_hd] == ["https://1fichier.com/?1080"]
+
+
 def test_bbdd_links_oculta_muertos_y_pone_los_verificados_primero(monkeypatch):
     monkeypatch.setenv("DATABASE_URL", "postgresql://usuario:clave@localhost/pruebas")
     monkeypatch.setattr(

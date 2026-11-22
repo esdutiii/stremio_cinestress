@@ -8,17 +8,25 @@ from urllib.parse import quote, urlparse
 
 import requests
 
+from core.rate_limit import bloquear_fuente, esta_bloqueado_fuente, hasta_de_aviso, huella_de
+
 # Fuentes extra tipo Bambi: se consultan los addons de Stremio con la clave de
 # AllDebrid en la URL, así solo devuelven lo que ya está en caché del debrid.
 MAX_POR_FUENTE = 6
 MAX_TOTAL = 18
-MAX_CALIDAD = 1080
+# Con 4K activo dejamos más margen: hay menos enlaces cacheados por título.
+MAX_POR_FUENTE_4K = 10
+MAX_TOTAL_4K = 30
 DESCARTAR_SIN_CALIDAD = False
 CACHE_TTL = 600
 CACHE_TTL_VACIO = 60
-CACHE_VERSION = 4
+CACHE_VERSION = 5
 IMDB_CACHE_TTL = 86400
 REQUEST_TIMEOUT = 15
+
+# Calidades que entiende el selector: 4K, 1080p, 720p y SD (576p o menos).
+CALIDADES_VALIDAS = (2160, 1080, 720, 480)
+CALIDADES_POR_DEFECTO = frozenset({1080, 720, 480})
 
 TORRENTIO_BASE = "https://torrentio.strem.fun"
 PEERFLIX_BASE = "https://addon.peerflix.mov"
@@ -34,11 +42,14 @@ FUENTES = {
 # Peerflix agrega webs internacionales: exigimos audio en castellano.
 FUENTES_CASTELLANO = {"Peerflix"}
 
+# Torrentio ya se limita a webs en castellano: solo quitamos lo marcado como latino.
+FUENTES_SIN_LATINO = {"Torrentio"}
+
 # Torrentio agrega muchas webs internacionales: lo limitamos a las dos de castellano.
-# Peerflix se configura igual que en su web: castellano, sin 4K y solo cacheados.
+# Peerflix se configura igual que en su web: castellano, sin 3D y solo cacheados.
 CONFIG_FUENTE = {
     "torrentio": "providers=mejortorrent,wolfmax4k|language=spanish",
-    "peerflix": "language=es-ES|qualityfilter=4k,remux4k,micro4k,threed|debridoptions=nodownloadlinks",
+    "peerflix": "language=es-ES|qualityfilter=threed|debridoptions=nodownloadlinks",
 }
 
 USER_AGENT = (
@@ -90,6 +101,42 @@ def calidad_de(texto: str) -> int:
         if patron.search(texto or ""):
             return valor
     return 0
+
+
+def normalizar_calidades(calidades=None) -> frozenset[int]:
+    # Convertimos lo que llega de la configuración en un conjunto de calidades válidas.
+    if calidades is None:
+        return CALIDADES_POR_DEFECTO
+    if isinstance(calidades, (str, int)):
+        calidades = [calidades]
+    valores = set()
+    for valor in calidades:
+        try:
+            numero = int(str(valor).strip())
+        except (TypeError, ValueError):
+            continue
+        if numero in CALIDADES_VALIDAS:
+            valores.add(numero)
+    return frozenset(valores) or CALIDADES_POR_DEFECTO
+
+
+def cubo_de_calidad(calidad: int) -> int:
+    # Agrupamos 576p, 480p y 360p como SD y dejamos el resto en su tramo.
+    if calidad >= 2000:
+        return 2160
+    if calidad >= 1000:
+        return 1080
+    if calidad >= 700:
+        return 720
+    return 480
+
+
+def calidad_permitida(calidad: int, calidades=None) -> bool:
+    # Las fuentes sin resolución declarada solo pasan si el usuario admite 1080p.
+    permitidas = normalizar_calidades(calidades)
+    if not calidad:
+        return 1080 in permitidas
+    return cubo_de_calidad(calidad) in permitidas
 
 
 def tamano_en_bytes(texto: str) -> int:
@@ -154,6 +201,14 @@ def es_castellano(texto: str) -> bool:
     return bool(_CASTELLANO_RX.search(texto or ""))
 
 
+def es_latino(texto: str) -> bool:
+    # Fuentes que ya son de webs castellanas: solo descartamos lo marcado como latino.
+    texto = texto or ""
+    if not _LATINO_RX.search(texto):
+        return False
+    return not re.search(r"castellano|🇪🇸", texto, re.IGNORECASE)
+
+
 def normalizar_pelis_url(url: str) -> str:
     # Aceptamos solo manifiestos de PeLis y nos quedamos con la base del usuario.
     match = _PELIS_URL_RX.match((url or "").strip())
@@ -171,7 +226,7 @@ def es_idioma_castellano(texto: str) -> bool:
     return idioma.startswith("español") or idioma.startswith("espanol") or idioma.startswith("castellano")
 
 
-def parse_pelis_streams(payload: dict, source: str = "PeLis") -> list[dict]:
+def parse_pelis_streams(payload: dict, source: str = "PeLis", calidades=None) -> list[dict]:
     # PeLis devuelve enlaces /play/ ya resueltos, con calidad, idioma y filename.
     hits = []
     for raw in (payload or {}).get("streams") or []:
@@ -186,7 +241,7 @@ def parse_pelis_streams(payload: dict, source: str = "PeLis") -> list[dict]:
         if not es_idioma_castellano(descripcion):
             continue
         calidad = calidad_de(f"{name} {filename}")
-        if calidad > MAX_CALIDAD:
+        if not calidad_permitida(calidad, calidades):
             continue
         if calidad == 0 and DESCARTAR_SIN_CALIDAD:
             continue
@@ -214,6 +269,16 @@ def es_error(name: str, title: str, url: str) -> bool:
     return bool(_ERROR_RX.search(texto))
 
 
+def aviso_de_bloqueo(payload: dict) -> tuple[str, int]:
+    # PeLis devuelve un pseudo-stream "Error" cuando bloquea la configuración.
+    for raw in (payload or {}).get("streams") or []:
+        texto = f"{raw.get('name') or ''} {raw.get('description') or ''}".strip()
+        hasta = hasta_de_aviso(texto)
+        if hasta:
+            return texto, hasta
+    return "", 0
+
+
 def esta_cacheado(name: str, title: str) -> bool:
     # Con la clave del debrid en la URL, Torrentio y Peerflix marcan lo cacheado
     # con [AD+] o ⚡; todo lo demás ([AD download]) habría que descargarlo antes.
@@ -221,7 +286,13 @@ def esta_cacheado(name: str, title: str) -> bool:
     return "[ad+]" in texto.lower() or "⚡" in texto
 
 
-def parse_streams(payload: dict, source: str, season: int | None = None, episode: int | None = None) -> list[dict]:
+def parse_streams(
+    payload: dict,
+    source: str,
+    season: int | None = None,
+    episode: int | None = None,
+    calidades=None,
+) -> list[dict]:
     # Convertimos la respuesta de un addon en fuentes ya filtradas y ordenables.
     hits = []
     for raw in (payload or {}).get("streams") or []:
@@ -233,18 +304,21 @@ def parse_streams(payload: dict, source: str, season: int | None = None, episode
             continue
         if not url.startswith("http"):
             continue
-        if source in FUENTES_CASTELLANO and not es_castellano(f"{name} {title} {filename}"):
+        texto_idioma = f"{name} {title} {filename}"
+        if source in FUENTES_CASTELLANO and not es_castellano(texto_idioma):
+            continue
+        if source in FUENTES_SIN_LATINO and es_latino(texto_idioma):
             continue
         # Torrentio elige el archivo dentro del pack y lo deja en behaviorHints.filename.
-        if season is not None and episode is not None and not es_episodio(f"{name} {title} {filename}", season, episode):
+        if season is not None and episode is not None and not es_episodio(texto_idioma, season, episode):
             continue
         # Una película no debe recibir capítulos sueltos o packs de una serie con el mismo nombre.
-        if season is None and _SERIE_RX.search(f"{name} {title} {filename}"):
+        if season is None and _SERIE_RX.search(texto_idioma):
             continue
         # La calidad se lee del nombre y de la primera línea; el tracker puede llamarse "Wolfmax4k".
         primera_linea = title.split("\n", 1)[0]
         calidad = calidad_de(f"{name} {primera_linea} {filename}")
-        if calidad > MAX_CALIDAD:
+        if not calidad_permitida(calidad, calidades):
             continue
         if calidad == 0 and DESCARTAR_SIN_CALIDAD:
             continue
@@ -306,10 +380,18 @@ def _pedir(
     season: int | None = None,
     episode: int | None = None,
     pelis_url: str = "",
+    calidades=None,
 ) -> list[dict]:
     # Consulta de una fuente concreta, con su configuración y la clave del debrid en la ruta.
     label = FUENTES[source][0]
+    huella = ""
     if source == "pelis":
+        huella = huella_de(pelis_url)
+        bloqueo = esta_bloqueado_fuente(huella)
+        if bloqueo:
+            hora = time.strftime("%d/%m %H:%M", time.localtime(bloqueo["hasta"]))
+            print(f"[Extras] {label}: configuración bloqueada hasta {hora}")
+            return []
         url = f"{pelis_url}/stream/{media}/{stream_id}.json"
     else:
         url = url_de_fuente(source, media, stream_id, ad_key)
@@ -323,8 +405,14 @@ def _pedir(
         print(f"[Extras] {label}: fallo de red ({type(exc).__name__})")
         return []
     if source == "pelis":
-        return parse_pelis_streams(payload, label)
-    return parse_streams(payload, label, season=season, episode=episode)
+        aviso, hasta = aviso_de_bloqueo(payload)
+        if hasta:
+            bloquear_fuente(huella, hasta, "aviso de PeLis")
+            hora = time.strftime("%d/%m %H:%M", time.localtime(hasta))
+            print(f"[Extras] {label}: bloqueada hasta {hora}")
+            return []
+        return parse_pelis_streams(payload, label, calidades)
+    return parse_streams(payload, label, season=season, episode=episode, calidades=calidades)
 
 
 def _imdb_desde_tmdb(tmdb_id: int, item_type: str) -> str | None:
@@ -405,8 +493,13 @@ def imdb_id_for(tmdb_id: int, item_type: str, request_id: str | None, title: str
     return imdb_id
 
 
-def recortar_por_fuente(hits: list[dict], activas: list[str]) -> list[dict]:
-    # Agrupamos por buscador y dejamos como mucho MAX_POR_FUENTE de cada uno.
+def recortar_por_fuente(
+    hits: list[dict],
+    activas: list[str],
+    max_por_fuente: int = MAX_POR_FUENTE,
+    max_total: int = MAX_TOTAL,
+) -> list[dict]:
+    # Agrupamos por buscador y dejamos como mucho el máximo configurado de cada uno.
     por_fuente: dict[str, list[dict]] = {}
     for hit in hits:
         por_fuente.setdefault(hit["source"], []).append(hit)
@@ -414,8 +507,8 @@ def recortar_por_fuente(hits: list[dict], activas: list[str]) -> list[dict]:
     salida: list[dict] = []
     for fuente in activas:
         etiqueta = FUENTES[fuente][0]
-        salida.extend(clasificar(por_fuente.get(etiqueta, []))[:MAX_POR_FUENTE])
-    return salida[:MAX_TOTAL]
+        salida.extend(clasificar(por_fuente.get(etiqueta, []))[:max_por_fuente])
+    return salida[:max_total]
 
 
 def get_extra_streams(
@@ -430,8 +523,10 @@ def get_extra_streams(
     ad_key: str = "",
     sources: list[str] | None = None,
     pelis_url: str = "",
+    calidades=None,
 ) -> list[dict]:
     # Devuelve las fuentes extra ya filtradas, deduplicadas y recortadas por buscador.
+    permitidas = normalizar_calidades(calidades)
     activas = [
         s for s in (sources or [])
         if s in FUENTES and (s != "pelis" or pelis_url)
@@ -448,7 +543,15 @@ def get_extra_streams(
     # La caché va por clave: los enlaces resueltos llevan el token del debrid de cada usuario.
     huella_clave = hashlib.sha256(ad_key.encode("utf-8")).hexdigest()[:16]
     huella_pelis = hashlib.sha256(pelis_url.encode("utf-8")).hexdigest()[:8]
-    clave_cache = (CACHE_VERSION, media, stream_id, tuple(sorted(activas)), huella_clave, huella_pelis)
+    clave_cache = (
+        CACHE_VERSION,
+        media,
+        stream_id,
+        tuple(sorted(activas)),
+        huella_clave,
+        huella_pelis,
+        tuple(sorted(permitidas)),
+    )
     ahora = time.time()
     with _LOCK:
         guardado = _CACHE.get(clave_cache)
@@ -467,6 +570,7 @@ def get_extra_streams(
                 season,
                 episode,
                 pelis_url,
+                permitidas,
             )
             for fuente in activas
         ]
@@ -477,7 +581,14 @@ def get_extra_streams(
                 print(f"[Extras] Fallo al recoger una fuente: {type(exc).__name__}")
 
     unicos = deduplicar(resultados)
-    salida = recortar_por_fuente(unicos, activas)
+    # Con 4K activo mostramos más opciones: hay menos enlaces cacheados por título.
+    con_4k = 2160 in permitidas
+    salida = recortar_por_fuente(
+        unicos,
+        activas,
+        MAX_POR_FUENTE_4K if con_4k else MAX_POR_FUENTE,
+        MAX_TOTAL_4K if con_4k else MAX_TOTAL,
+    )
     conteo = {FUENTES[f][0]: sum(1 for h in unicos if h["source"] == FUENTES[f][0]) for f in activas}
     print(
         "[Extras] "

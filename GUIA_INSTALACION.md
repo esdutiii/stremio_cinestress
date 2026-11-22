@@ -78,7 +78,7 @@ La forma más cómoda es instalar el complemento primero en tu móvil o PC con l
 ## 6. Preguntas frecuentes y solución de problemas
 
 * **¿Por qué no me aparece ninguna fuente?**
-  Comprueba que tu suscripción a AllDebrid no haya caducado y que hayas copiado la clave completa sin espacios. El addon solo muestra torrents que ya están en caché de AllDebrid, de 1080p o inferior.
+  Comprueba que tu suscripción a AllDebrid no haya caducado y que hayas copiado la clave completa sin espacios. El addon solo muestra torrents que ya están en caché de AllDebrid, en castellano y en las calidades que hayas marcado en la configuración.
 * **¿Puedo cambiar de cuenta o de clave más adelante?**
   Sí, simplemente vuelve a entrar en la web de configuración, introduce la nueva clave, copia el nuevo enlace e instálalo de nuevo en Stremio.
 * **¿Se pueden descargar las películas o series para verlas sin conexión?**

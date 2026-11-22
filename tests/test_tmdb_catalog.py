@@ -171,6 +171,70 @@ def test_check_extra_sources_marca_disponibilidad(tmp_path, monkeypatch):
     assert stats["extra_sources_available"] == 1
 
 
+def test_repartir_objetivos_rota_por_secciones(monkeypatch):
+    import scripts.check_extra_sources as check
+
+    datos = {
+        "novedades": [{"tmdb": 1}, {"tmdb": 2}, {"tmdb": 3}],
+        "series": [{"tmdb": 4}, {"tmdb": 5}],
+    }
+    monkeypatch.setattr(check, "SECCIONES", ["novedades", "series"])
+    monkeypatch.setattr(check, "MAX_POR_SECCION", 2)
+    monkeypatch.setattr(check, "cargar_json", lambda nombre: datos.get(nombre, []))
+
+    objetivos = check.repartir_objetivos(max_total=3)
+
+    assert list(objetivos) == ["movie|1", "movie|4", "movie|2"]
+    assert len(check.repartir_objetivos()) == 4
+
+
+def test_check_extra_sources_no_llama_a_pelis_si_esta_bloqueada(tmp_path, monkeypatch):
+    import scripts.check_extra_sources as check
+
+    monkeypatch.setattr(check, "DOCS_DATA_DIR", str(tmp_path))
+    monkeypatch.setenv("ALLDEBRID_API_KEY", "clave_prueba")
+    monkeypatch.setenv("PELIS_URL", "https://pelis-addon.com/UID_DE_PRUEBA_1234567890/manifest.json")
+    monkeypatch.setattr(check, "esta_bloqueado_fuente", lambda huella: {"hasta": 9999999999})
+    monkeypatch.setattr(
+        check,
+        "get_extra_streams",
+        lambda **kwargs: (_ for _ in ()).throw(AssertionError("no debería consultar")),
+    )
+
+    assert check.main() == 0
+
+
+def test_check_extra_sources_va_despacio_y_respeta_el_tope(tmp_path, monkeypatch):
+    import scripts.check_extra_sources as check
+
+    monkeypatch.setattr(check, "DOCS_DATA_DIR", str(tmp_path))
+    monkeypatch.setattr(check, "SECCIONES", ["series"])
+    monkeypatch.setattr(check, "INTERVALO_PELIS", 0)
+    monkeypatch.setattr(check, "MAX_TOTAL_PELIS", 2)
+    monkeypatch.setattr(check, "esta_bloqueado_fuente", lambda huella: None)
+    monkeypatch.setenv("ALLDEBRID_API_KEY", "clave_prueba")
+    monkeypatch.setenv("PELIS_URL", "https://pelis-addon.com/UID_DE_PRUEBA_1234567890/manifest.json")
+
+    (tmp_path / "series.json").write_text(
+        json.dumps([
+            {"tmdb": 1, "type": "series", "title": "Uno"},
+            {"tmdb": 2, "type": "series", "title": "Dos"},
+            {"tmdb": 3, "type": "series", "title": "Tres"},
+        ]),
+        encoding="utf-8",
+    )
+
+    llamadas = []
+    monkeypatch.setattr(
+        check,
+        "get_extra_streams",
+        lambda **kwargs: llamadas.append(kwargs["tmdb_id"]) or [],
+    )
+
+    assert check.main() == 0
+    assert llamadas == [1, 2]
+
+
 def test_guardar_lista_conserva_tmdb_y_fuentes_extra(tmp_path, monkeypatch):
     import scripts.generate_catalog as generate_catalog
 

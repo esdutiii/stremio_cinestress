@@ -5,11 +5,15 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from core.extra_sources import (
     MAX_POR_FUENTE,
+    aviso_de_bloqueo,
     calidad_de,
+    calidad_permitida,
     deduplicar,
     es_castellano,
+    es_latino,
     get_extra_streams,
     hash_de_url,
+    normalizar_calidades,
     normalizar_pelis_url,
     parse_pelis_streams,
     parse_streams,
@@ -170,7 +174,8 @@ def test_peerflix_no_lleva_filtro_de_proveedores():
 
     assert "providers=" not in url
     assert "language=es-ES" in url
-    assert "qualityfilter=4k,remux4k,micro4k,threed" in url
+    assert "qualityfilter=threed" in url
+    assert "4k" not in url
     assert "debridoptions=nodownloadlinks" in url
     assert "alldebrid=clave" in url
 
@@ -298,3 +303,124 @@ def test_pelis_filtra_calidad_cache_idioma_y_duplicados():
     assert len(unicos) == 1
     assert unicos[0]["dedupe_key"] == "Matrix.1080p.spanish.mkv"
     assert unicos[0]["quality"] == 1080
+
+
+def test_normalizar_calidades_descarta_valores_desconocidos():
+    assert normalizar_calidades(["2160", 1080, 999, None]) == frozenset({2160, 1080})
+    assert normalizar_calidades([]) == frozenset({1080, 720, 480})
+    assert normalizar_calidades(None) == frozenset({1080, 720, 480})
+
+
+def test_calidad_permitida_agrupa_la_resolucion_baja_en_sd():
+    assert calidad_permitida(2160, {2160, 1080})
+    assert not calidad_permitida(2160, {1080, 720, 480})
+    assert calidad_permitida(576, {480})
+    assert calidad_permitida(360, {480})
+    assert not calidad_permitida(576, {2160, 720})
+
+
+def test_4k_solo_entra_si_se_pide():
+    payload = {
+        "streams": [
+            _stream("[AD+] Torrentio\n4k", "Matrix 2160p HDR\n👤 450 💾 18.45 GB", 31),
+            _stream("[AD+] Torrentio\n1080p", "Matrix 1080p\n👤 12 💾 4.00 GB", 32),
+        ]
+    }
+
+    por_defecto = parse_streams(payload, "Torrentio")
+    con_4k = parse_streams(payload, "Torrentio", calidades={2160, 1080})
+
+    assert [hit["quality"] for hit in por_defecto] == [1080]
+    assert [hit["quality"] for hit in con_4k] == [2160, 1080]
+
+
+def test_calidad_sin_resolucion_solo_pasa_con_1080():
+    payload = {"streams": [_stream("[AD+] Torrentio\nHD", "Matrix sin datos\n👤 5", 33)]}
+
+    assert len(parse_streams(payload, "Torrentio", calidades={1080, 720})) == 1
+    assert parse_streams(payload, "Torrentio", calidades={2160, 720}) == []
+
+
+def test_torrentio_descarta_lo_marcado_como_latino():
+    payload = {
+        "streams": [
+            _stream("[AD+] Torrentio\n1080p", "Pelicula [1080p][Español Latino]", 34),
+            _stream("[AD+] Torrentio\n1080p", "Pelicula [1080p][Castellano]", 35),
+            _stream("[AD+] Torrentio\n1080p", "Pelicula 1080p sin marca de idioma", 36),
+        ]
+    }
+
+    hits = parse_streams(payload, "Torrentio")
+
+    assert [hit["hash"] for hit in hits] == [_hash(35), _hash(36)]
+    assert es_latino("Pelicula [Español Latino]")
+    assert not es_latino("Pelicula [Castellano]")
+
+
+def test_con_4k_se_muestran_mas_opciones(monkeypatch):
+    from core import extra_sources
+
+    def fake_pedir(*args, **kwargs):
+        return [_hit(n, 1080, n) for n in range(1, 9)]
+
+    monkeypatch.setattr(extra_sources, "_pedir", fake_pedir)
+    extra_sources._CACHE.clear()
+
+    normal = extra_sources.get_extra_streams(
+        tmdb_id=603, item_type="movie", request_id="tt0133093", ad_key="clave",
+        sources=["torrentio"], calidades={1080},
+    )
+    cuatro = extra_sources.get_extra_streams(
+        tmdb_id=603, item_type="movie", request_id="tt0133093", ad_key="clave",
+        sources=["torrentio"], calidades={2160, 1080},
+    )
+
+    assert len(normal) == MAX_POR_FUENTE
+    assert len(cuatro) == 8
+
+
+def test_cache_separa_las_calidades(monkeypatch):
+    from core import extra_sources
+
+    llamadas = []
+
+    def fake_pedir(*args, **kwargs):
+        llamadas.append(tuple(sorted(args[7])))
+        return []
+
+    monkeypatch.setattr(extra_sources, "_pedir", fake_pedir)
+    extra_sources._CACHE.clear()
+
+    extra_sources.get_extra_streams(
+        tmdb_id=603, item_type="movie", request_id="tt0133093", ad_key="clave",
+        sources=["torrentio"], calidades={1080},
+    )
+    extra_sources.get_extra_streams(
+        tmdb_id=603, item_type="movie", request_id="tt0133093", ad_key="clave",
+        sources=["torrentio"], calidades={2160, 1080},
+    )
+
+    assert llamadas == [(1080,), (1080, 2160)]
+
+
+def test_detecta_el_aviso_de_bloqueo_de_pelis():
+    payload = {
+        "streams": [
+            {
+                "name": "Error",
+                "description": (
+                    "Demasiadas peticiones: más de 60 títulos o episodios en 10 minutos. "
+                    "El addon queda bloqueado para esta configuración 24 horas, "
+                    "hasta el 23/11 a las 23:26."
+                ),
+                "url": "https://pelis-addon.com/media/bloqueo-addon.mp4",
+            }
+        ]
+    }
+
+    texto, hasta = aviso_de_bloqueo(payload)
+
+    assert "Demasiadas peticiones" in texto
+    assert hasta > 0
+    assert aviso_de_bloqueo({"streams": []}) == ("", 0)
+    assert aviso_de_bloqueo({"streams": [{"name": "AD ⚡ 1080p", "description": "🎬 Matrix"}]}) == ("", 0)
