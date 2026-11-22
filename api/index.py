@@ -8,6 +8,7 @@ import time
 import uuid
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
+from copy import deepcopy
 from flask import Flask, jsonify, request, redirect, Response, send_from_directory
 
 # Añadimos la raíz del proyecto al sys.path para importaciones relativas
@@ -33,7 +34,14 @@ from core.crypto import encrypt_playback_token, decrypt_playback_token
 from core.database import get_connection, get_series_structure
 from core.id_mapper import get_tmdb_id
 from core.resolvers import resolve_stream_url
-from core.extra_sources import get_extra_streams, es_url_permitida, normalizar_pelis_url
+from core.rate_limit import clave_de_cliente, permitir
+from core.extra_sources import (
+    get_extra_streams,
+    es_url_permitida,
+    normalizar_calidades,
+    normalizar_pelis_url,
+)
+from core.wolftorrent import CATALOGOS as CATALOGOS_WOLFTORRENT, obtener_fila
 
 app = Flask(__name__, static_folder=os.path.join(parent_dir, "static"), static_url_path="/static")
 
@@ -59,18 +67,60 @@ ALLOWED_ORIGINS = {
 # Definimos el manifiesto base oficial de Stremio
 ADDON_MANIFEST = {
     "id": "org.cinestress.1fichier",
-    "version": "1.5.0",
+    "version": "1.7.0",
     "name": "CineStress (BBDD + Extras)",
-    "description": "Enlaces de la BBDD de CineStress y fuentes extra de Torrentio y Peerflix en caché de AllDebrid, de 1080p o inferior.",
+    "description": "Enlaces de la BBDD de CineStress y fuentes extra en caché de AllDebrid, solo en castellano y en las calidades que elijas.",
     "resources": [
         {
             "name": "stream",
             "types": ["movie", "series"],
             "idPrefixes": ["tt"]
+        },
+        {
+            "name": "catalog",
+            "types": ["movie", "series"],
+            "idPrefixes": ["tt"]
         }
     ],
     "types": ["movie", "series"],
-    "catalogs": [],
+    "catalogs": [
+        {
+            "type": "movie",
+            "id": "wolftorrent-estrenos-peliculas",
+            "name": "WolfTorrent - Estrenos (Películas)",
+            "extra": [{"name": "search", "isRequired": False}]
+        },
+        {
+            "type": "series",
+            "id": "wolftorrent-estrenos-series",
+            "name": "WolfTorrent - Estrenos (Series)",
+            "extra": [{"name": "search", "isRequired": False}]
+        },
+        {
+            "type": "movie",
+            "id": "wolftorrent-peliculas",
+            "name": "WolfTorrent - Películas",
+            "extra": [{"name": "search", "isRequired": False}]
+        },
+        {
+            "type": "series",
+            "id": "wolftorrent-series",
+            "name": "WolfTorrent - Series",
+            "extra": [{"name": "search", "isRequired": False}]
+        },
+        {
+            "type": "series",
+            "id": "wolftorrent-documentales",
+            "name": "WolfTorrent - Documentales",
+            "extra": [{"name": "search", "isRequired": False}]
+        },
+        {
+            "type": "series",
+            "id": "wolftorrent-animaciones",
+            "name": "WolfTorrent - Animaciones",
+            "extra": [{"name": "search", "isRequired": False}]
+        }
+    ],
     "idPrefixes": ["tt"],
     "behaviorHints": {
         "configurable": True,
@@ -128,6 +178,7 @@ def encrypt_config_endpoint():
         cfg_payload = {
             "provider": "alldebrid",
             "ad_key": ad_key,
+            "calidades": sorted(normalizar_calidades(data.get("calidades"))),
             "extras": {
                 "bbdd": (data.get("extras") or {}).get("bbdd", True) is not False,
                 "torrentio": bool((data.get("extras") or {}).get("torrentio")),
@@ -148,6 +199,11 @@ def get_effective_credentials(user_cfg: dict) -> tuple[str, dict]:
         "ad_key": user_cfg.get("ad_key") or os.environ.get("ALLDEBRID_API_KEY", ""),
     }
     return "alldebrid", credentials
+
+def get_calidades(user_cfg: dict) -> frozenset[int]:
+    # Los enlaces antiguos no traen selector: mantenemos 1080p, 720p y SD, sin 4K.
+    return normalizar_calidades(user_cfg.get("calidades"))
+
 
 def get_enabled_extra_sources(user_cfg: dict) -> list[str]:
     # Si el token es antiguo y no trae ajuste, activamos Torrentio y Peerflix por defecto.
@@ -177,6 +233,7 @@ def build_bbdd_streams(
     ad_key: str,
     host_url: str,
     config: str | None,
+    calidades=None,
 ) -> list[dict]:
     # Envolvemos cada enlace de la BBDD para no exponer el 1fichier original.
     if not item_id or not ad_key or not bbdd_configurada():
@@ -192,6 +249,7 @@ def build_bbdd_streams(
             item_type=item_type,
             season=season,
             episode=episode,
+            calidades=calidades,
         )
     except Exception as exc:
         print(f"[BBDD] No se pudieron obtener enlaces: {type(exc).__name__}")
@@ -234,6 +292,7 @@ def build_extra_streams(
     host_url: str,
     config: str | None,
     pelis_url: str = "",
+    calidades=None,
 ) -> list[dict]:
     # Consultamos los addons extra y envolvemos sus enlaces para no exponerlos en la URL.
     try:
@@ -248,6 +307,7 @@ def build_extra_streams(
             ad_key=ad_key,
             sources=sources,
             pelis_url=pelis_url,
+            calidades=calidades,
         )
     except Exception as exc:
         print(f"[Extras] No se pudieron obtener: {type(exc).__name__}")
@@ -314,7 +374,7 @@ def favicon():
 @app.route("/<config>/manifest.json")
 def manifest_endpoint(config=None):
     # Devolvemos el manifiesto del addon para que Stremio lo reconozca
-    manifest = ADDON_MANIFEST.copy()
+    manifest = deepcopy(ADDON_MANIFEST)
     user_cfg = parse_config(config)
     _, credentials = get_effective_credentials(user_cfg)
     
@@ -336,13 +396,19 @@ def manifest_endpoint(config=None):
         if activas:
             partes.append(f"fuentes extra de {', '.join(activas)}")
 
+        etiquetas = ((2160, "4K"), (1080, "1080p"), (720, "720p"), (480, "SD"))
+        calidades = get_calidades(user_cfg)
+        texto_calidades = "/".join(nombre for valor, nombre in etiquetas if valor in calidades)
+
         if partes:
             manifest["description"] = (
-                f"Incluye {' y '.join(partes)} resueltos con AllDebrid, de 1080p o inferior."
+                f"Incluye {' y '.join(partes)} resueltos con AllDebrid en {texto_calidades}, "
+                "solo en castellano. Añade filas con lo nuevo de wolftorrent.com."
             )
         else:
             manifest["description"] = (
-                "Activa los enlaces BBDD o las fuentes extra en la web del complemento."
+                "Añade filas con lo nuevo de wolftorrent.com. Activa los enlaces BBDD "
+                "o las fuentes extra en la web del complemento."
             )
 
     return jsonify(manifest)
@@ -362,7 +428,25 @@ def streams_response(item_id: str, item_type: str, season: int | None, episode: 
             }]
         })
 
+    # Límite de entrada: contamos títulos distintos por cuenta, así los reintentos no gastan cupo.
+    clave_cliente = clave_de_cliente(credentials["ad_key"], _client_ip())
+    item = f"{item_type}:{item_id}" + (f":{season}:{episode}" if item_type == "series" else "")
+    cupo = permitir(clave_cliente, item)
+    if not cupo["ok"]:
+        hora = time.strftime("%d/%m a las %H:%M", time.localtime(cupo["hasta"]))
+        return jsonify({
+            "streams": [{
+                "name": "CineStress [Límite]",
+                "title": (
+                    f"⚠️ Has pedido demasiados títulos seguidos ({cupo['motivo']}).\n"
+                    f"Vuelve a probar el {hora}."
+                ),
+                "externalUrl": host_url,
+            }]
+        })
+
     # La BBDD y las fuentes extra se consultan en paralelo para no sumar latencias.
+    calidades = get_calidades(user_cfg)
     tareas = {}
     with ThreadPoolExecutor(max_workers=2) as pool:
         if bbdd_habilitada(user_cfg) and bbdd_configurada():
@@ -375,6 +459,7 @@ def streams_response(item_id: str, item_type: str, season: int | None, episode: 
                 ad_key=credentials["ad_key"],
                 host_url=host_url,
                 config=config,
+                calidades=calidades,
             )
 
         sources = get_enabled_extra_sources(user_cfg)
@@ -393,6 +478,7 @@ def streams_response(item_id: str, item_type: str, season: int | None, episode: 
                 host_url=host_url,
                 config=config,
                 pelis_url=user_cfg.get("pelis_url", ""),
+                calidades=calidades,
             )
 
         streams = []
@@ -406,6 +492,45 @@ def streams_response(item_id: str, item_type: str, season: int | None, episode: 
                 print(f"[Streams] Fallo al construir {nombre}: {type(exc).__name__}")
 
     return jsonify({"streams": streams})
+
+@app.route("/catalog/<content_type>/<path:catalog_id>.json")
+@app.route("/<config>/catalog/<content_type>/<path:catalog_id>.json")
+def catalog_endpoint(content_type: str, catalog_id: str, config=None):
+    # Servimos las filas del catálogo: estrenos y secciones de wolftorrent.
+    if is_rate_limited("catalog", _client_ip(), max_reqs=60, window_secs=60):
+        return jsonify({"metas": []})
+
+    # Stremio compone la ruta así: /catalog/<tipo>/<id>.json y añade los
+    # extras detrás, separados por "/" o por "&": skip=24, search=matrix.
+    partes = []
+    for trozo in catalog_id.split("&"):
+        partes.extend(trozo.split("/"))
+
+    identificador = partes[0].strip()
+    definicion = CATALOGOS_WOLFTORRENT.get(identificador)
+    if not definicion or definicion["tipo"] != content_type:
+        return jsonify({"metas": []})
+
+    skip = 0
+    busqueda = ""
+    for extra in partes[1:]:
+        clave, _, valor = extra.partition("=")
+        if clave == "skip":
+            try:
+                skip = max(0, int(valor))
+            except ValueError:
+                skip = 0
+        elif clave == "search":
+            busqueda = valor.strip()
+
+    try:
+        metas = obtener_fila(identificador, skip=skip, busqueda=busqueda)
+    except Exception as exc:
+        print(f"[WolfTorrent] No se pudo montar la fila {identificador}: {type(exc).__name__}")
+        return jsonify({"metas": []})
+
+    return jsonify({"metas": metas})
+
 
 @app.route("/stream/movie/<path:id_str>")
 @app.route("/<config>/stream/movie/<path:id_str>")
@@ -792,6 +917,7 @@ def extra_options_endpoint():
             episode=episode,
             ad_key=ad_key,
             sources=["torrentio", "peerflix"],
+            calidades=payload.get("calidades"),
         )
     except Exception as exc:
         print(f"[Extra Options] Error: {type(exc).__name__}")

@@ -1,8 +1,10 @@
 # CineStress (BBDD + Extras) para Stremio (AllDebrid)
 
-Este complemento añade a **Stremio** los enlaces de la **BBDD de CineStress** y fuentes extra de **Torrentio**, **Peerflix** y **PeLis** (opcional), resueltas al instante con tu cuenta de **AllDebrid**.
+Este complemento añade a **Stremio** los enlaces de la **BBDD de CineStress** y fuentes extra de **Torrentio** y **Peerflix** (y **PeLis** opcional), resueltas al instante con tu cuenta de **AllDebrid**. Todo el contenido va **solo en castellano** y puedes elegir las **calidades** (4K, 1080p, 720p y SD) desde la web de configuración.
 
 Desde la versión **1.5.0** vuelve la sección de BBDD. Si el servidor tiene configurada la cola compartida de keepalive, los enlaces ya verificados aparecen con `✓` y los marcados como muertos se ocultan.
+
+Además, desde la **1.7.0** el addon publica unas **filas de catálogo** con lo que se va añadiendo en **wolftorrent.com**: estrenos, películas, series, documentales y animaciones. Cada título se resuelve contra el catálogo real de Stremio, así que al pulsarlo se abre la ficha con carátula y sinopsis, y se pueden pedir los enlaces del addon.
 
 Las fichas, carátulas y sinopsis las aporta **Cinemeta**; este addon solo se encarga de encontrar y abrir las fuentes.
 
@@ -65,7 +67,7 @@ Para activarlo, añade en GitHub Secrets:
 - `ALLDEBRID_API_KEY` (obligatoria para la comprobación).
 - `PELIS_URL` (opcional, si usas PeLis).
 
-El workflow comprueba como máximo 30 títulos por sección para no saturar las fuentes. El índice es orientativo: la disponibilidad cambia y el botón **Comprobar fuentes** hace una consulta fresca en el momento.
+El workflow reparte los títulos en **round-robin** por sección (hasta 30 por sección) para que ninguna se quede sin comprobar. Si hay `PELIS_URL`, el script baja a **~5,5 peticiones por minuto** (11 s entre títulos) y se corta a los **120 títulos** por ejecución: PeLis bloquea la configuración durante 24 h si se pasan de 60 en 10 minutos. Si detecta un bloqueo, para sin sobrescribir el índice anterior. Se ajusta con `EXTRA_SOURCES_PELIS_INTERVAL` y `EXTRA_SOURCES_PELIS_MAX`. El índice es orientativo: la disponibilidad cambia y el botón **Comprobar fuentes** hace una consulta fresca en el momento.
 
 ---
 
@@ -80,8 +82,10 @@ stremio/
 │   ├── crypto.py           # Descifrado AES y tokens de reproducción
 │   ├── database.py         # Acceso a datos para el catálogo y los enlaces BBDD
 │   ├── bbdd_streams.py     # Enlaces 1fichier de la BBDD, filtros y estado de keepalive
+│   ├── rate_limit.py       # Límite de entrada y bloqueos por configuración
 │   ├── resolvers.py        # Cliente de resolución para AllDebrid y 1fichier
 │   ├── id_mapper.py        # Mapeo de IMDb (tt...) a TMDB ID mediante Cinemeta
+│   ├── wolftorrent.py      # Scraper de wolftorrent.com y filas del catálogo
 │   └── downloader.py       # Descargador auxiliar de base de datos
 ├── static/
 │   └── index.html          # Interfaz web de configuración personalizada
@@ -90,6 +94,7 @@ stremio/
 │   ├── generate_catalog.py # Genera las secciones desde Neon
 │   ├── merge_tmdb_catalog.py # Añade novedades y estrenos desde TMDB
 │   ├── check_extra_sources.py # Indexa la disponibilidad en PeLis/Torrentio/Peerflix
+│   ├── probe_pelis_limites.py # Comprueba si PeLis bloquea por uid o por IP
 │   └── migrate_to_postgres.py # Migrador de SQLite a PostgreSQL (Neon / Supabase)
 ├── tests/
 │   └── test_core.py        # Pruebas unitarias del motor
@@ -184,8 +189,38 @@ Para pruebas locales o si prefieres utilizar tu conexión doméstica con IP resi
 1. **Consulta de Stremio**: Stremio pide los streams de una película o serie con su identificador de IMDb (`tt...`).
 2. **Enlaces BBDD**: el addon convierte el IMDb a TMDB, descifra los enlaces de Neon y devuelve los mejores (máximo 6). Si existe la cola de keepalive, usa su estado para priorizar y descartar muertos.
 3. **Consulta de fuentes extra**: en paralelo se consultan Torrentio y Peerflix con tu clave de AllDebrid en la URL. Así solo recibe los torrents que ya están en caché del debrid.
-4. **Filtrado**: se descarta todo lo que supere 1080p, los torrents no cacheados, los avisos de error y los duplicados; se conservan como máximo 6 por buscador.
+4. **Filtrado**: se descarta lo que no esté en las calidades marcadas (4K, 1080p, 720p y SD), los torrents no cacheados, los avisos de error, lo marcado como latino y los duplicados; se conservan como máximo 6 por buscador (10 si activas 4K).
 5. **Enlace protegido**: cada resultado se envuelve en un token cifrado. Al pulsar Play, `/dl/<token>` resuelve la BBDD con AllDebrid y `/ext/<token>` redirige a la fuente extra, sin exponer tu clave en Stremio.
+
+---
+
+## 🎬 Filas de wolftorrent.com
+
+El addon añade a Stremio unas filas con el contenido que se va SUBIENDO a **wolftorrent.com**, para no tener que entrar en la web y buscar a mano:
+
+| Fila | Qué muestra |
+| --- | --- |
+| WolfTorrent - Estrenos (Películas) | Lo último añadido al catálogo de películas |
+| WolfTorrent - Estrenos (Series) | Lo último añadido a series, animaciones y telenovelas |
+| WolfTorrent - Películas | Las últimas películas de la sección de películas |
+| WolfTorrent - Series | Las últimas series de la sección de series |
+| WolfTorrent - Documentales | Los últimos documentales |
+| WolfTorrent - Animaciones | Las últimas animaciones |
+
+Cada fila trae los títulos con su carátula y su sinopsis. Al pulsar uno se abre la **ficha real de Stremio** y se piden los enlaces del addon (BBDD + Torrentio + Peerflix), igual que con cualquier otra película.
+
+**Cómo funciona por dentro:**
+
+- Se rastrean las secciones públicas de la web (`/ultimos`, `/peliculas`, `/series`...) y se leen las tarjetas de cada contenido: título, resumen, año, formatos y fecha de subida.
+- Cada título se busca en **TMDB** (en castellano) y se puntúa comparando el título, el resumen y el año. El resumen es lo que desempata los títulos homónimos: "Génesis" es una serie de El Bulli, no la de 1995.
+- Del resultado se saca el identificador `tt...` de IMDb, que es el que entiende Stremio y el que espera el addon para devolver los enlaces.
+- Si no hay clave de **TMDB** configurada, se usa **Cinemeta** como respaldo, con un listón más alto de parecido para no equivocar títulos.
+
+**Recomendado:** define `TMDB_API_KEY` en el servidor (Render/Vercel). Con ella el emparejamiento es mucho más preciso; sin ella, la fila sale más corta porque descartamos los títulos dudosos.
+
+Las páginas se guardan en memoria 30 minutos (2 horas las secciones fijas) y cada emparejamiento se guarda 24 horas, así que abrir Stremio varias veces seguidas no vuelve a rastrear la web.
+
+Las filas admiten búsqueda: en el buscador de Stremio, escribe el título y aparecerán los resultados que encuentre en la propia web.
 
 ---
 
@@ -194,7 +229,7 @@ Para pruebas locales o si prefieres utilizar tu conexión doméstica con IP resi
 La pestaña de configuración permite activar o desactivar los enlaces de la BBDD. Cuando está activa, el addon consulta las tablas `enlaces_pelis` y `enlaces_series` de Neon y devuelve hasta 6 enlaces por película o episodio:
 
 - Se descifran los enlaces 1fichier y se descarta cualquier host que no sea oficial.
-- Se elimina 4K/UHD/DV y se prioriza 1080p, después 720p y HD.
+- Se respetan las calidades marcadas; por defecto se descarta el 4K y se prioriza 1080p, después 720p y SD.
 - Se prefieren los enlaces con audio en español/castellano.
 - Si `KEEPALIVE_DATABASE_URL` está configurada, se consulta `keepalive_queue`: los enlaces `ok` salen con `✓`, los `muerto` se ocultan y los pendientes quedan detrás.
 - Al pulsar Play, `/dl/<token>` resuelve el enlace con AllDebrid y redirige al archivo. La API key no viaja en la URL de Stremio.
@@ -202,6 +237,35 @@ La pestaña de configuración permite activar o desactivar los enlaces de la BBD
 La BBDD necesita `DATABASE_URL` en el servidor. La cola de keepalive es opcional; sin ella, los enlaces se muestran sin marca de verificación.
 
 La web del catálogo usa el mismo estado: en películas pone `✓` a los enlaces recacheados y oculta los `muerto`; en series marca los episodios con algún enlace verificado y oculta los que están completamente muertos.
+
+## 🎚️ Calidades
+
+La web de configuración incluye un selector con cuatro casillas:
+
+- **4K (2160p)**: desmarcado por defecto. Pesa mucho más y hay menos enlaces cacheados, así que el primer play puede tardar.
+- **1080p**, **720p** y **SD (576p o menos)**: marcadas por defecto.
+
+Las calidades se guardan cifradas dentro de tu enlace, igual que la API Key, y se aplican tanto a la BBDD como a las fuentes extra. Un enlace generado antes de esta versión sigue funcionando: se le aplica 1080p, 720p y SD. Las fuentes sin resolución declarada se aceptan solo si tienes marcado 1080p.
+
+## 🛡️ Límites de uso
+
+El addon protege el servidor con un límite de entrada por cuenta:
+
+- Cuenta **títulos o episodios distintos** por cada **10 minutos**: 60 por defecto. Repetir el mismo título (reintentos de Stremio, cambiar de reproductor) no gasta cupo.
+- El cupo va con la **huella de tu API Key**, no con la IP ni con el dispositivo, así que un hogar con varias TVs no se estorba.
+- Castigos graduados si se reincide en 24 h: **30 min**, **2 h** y **24 h**.
+- Se guarda en `rate_eventos` y `rate_bloqueos` de `DATABASE_URL`; sin base de datos, en memoria del proceso (suficiente para local).
+- Al agotarse, Stremio muestra "CineStress [Límite]" con la hora de vuelta y un enlace a la web. No tumba la BBDD ni las demás fuentes.
+
+Variables: `RATE_LIMIT_ITEMS`, `RATE_LIMIT_WINDOW`, `RATE_LIMIT_ENABLED`.
+
+### Bloqueos de PeLis
+
+Si tu configuración de PeLis se bloquea, el addon lee la fecha del propio aviso y **desactiva solo esa fuente** hasta que caduque, sin castigar al usuario ni al resto de buscadores. Para saber si PeLis limita por configuración o por IP:
+
+```bash
+python scripts/probe_pelis_limites.py --uid1 <uid> --uid2 <otro_uid>
+```
 
 ## 🔎 Fuentes Extra (estilo Bambi)
 
@@ -214,9 +278,9 @@ Desde la web de configuración se pueden activar tres buscadores adicionales:
 Las fuentes extra siguen estas reglas:
 
 - Solo se muestran resultados **en caché** de AllDebrid.
-- En **Peerflix** y **PeLis** se exige audio en castellano: se descartan los releases que solo vienen en inglés u otros idiomas.
-- Se descarta todo lo que supere **1080p**; se conservan 1080p, 720p, 576p, 480p y 360p.
-- Un **máximo de 6 por buscador** y 18 en total.
+- En **Peerflix** se exige audio en castellano: se descartan los releases que solo vienen en inglés u otros idiomas. En **Torrentio** solo se descarta lo marcado como latino, porque sus proveedores ya son webs castellanas.
+- Se respetan las **calidades marcadas** en la configuración: por defecto 1080p, 720p y SD; el 4K es opcional. Se descarta lo que no encaje.
+- Un **máximo de 6 por buscador** y 18 en total (10 y 30 si activas 4K).
 - Se eliminan duplicados por `infoHash` (o por nombre de archivo en PeLis) y los avisos de error que devuelven los addons.
 - En series se comprueba que el archivo elegido sea el episodio pedido, para no abrir otro capítulo de un pack.
 
@@ -237,7 +301,7 @@ Esa URL es una credencial: quien la tenga puede usar y borrar tu configuración 
 El panel **Descargar en iPad / Offline** de la web del catálogo tiene dos secciones:
 
 - **📚 Enlaces BBDD**: enlaces 1fichier de la base de datos de CineStress, resueltos con AllDebrid. Necesita `DATABASE_URL` configurada en el servidor del addon.
-- **⚡ Fuentes extra (Torrentio / Peerflix)**: torrents en caché de AllDebrid, de 1080p o inferior. Solo aparecen los títulos que esas fuentes tienen disponibles.
+- **⚡ Fuentes extra (Torrentio / Peerflix)**: torrents en caché de AllDebrid, en castellano y en las calidades marcadas (por defecto sin 4K). Solo aparecen los títulos que esas fuentes tienen disponibles.
 
 En ambos casos se guarda tu API Key de AllDebrid en el navegador y se envía en el cuerpo de la petición, nunca en la URL.
 

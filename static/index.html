@@ -157,6 +157,40 @@
       line-height: 1.4;
     }
 
+    .quality-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      margin: 10px 0 4px;
+    }
+
+    .quality-option {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0;
+      padding: 9px 12px;
+      font-weight: 400;
+      font-size: 0.86rem;
+      color: #cbd5e1;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 9px;
+      cursor: pointer;
+    }
+
+    .quality-option input {
+      width: 16px;
+      height: 16px;
+      padding: 0;
+      margin: 0;
+      flex: none;
+      background: transparent;
+      border: none;
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+
     .local-notice {
       background: rgba(99, 102, 241, 0.1);
       border: 1px solid rgba(99, 102, 241, 0.35);
@@ -289,9 +323,14 @@
         <div class="stat-label">Buscadores extra</div>
       </div>
       <div>
-        <div class="stat-number">1080p</div>
-        <div class="stat-label">Calidad máxima</div>
+        <div class="stat-number">ES</div>
+        <div class="stat-label">Solo castellano</div>
       </div>
+    </div>
+
+    <div class="local-notice" style="border-color: rgba(16,185,129,.35); background: rgba(16,185,129,.1);">
+      <strong>🎬 Filas de wolftorrent.com</strong>
+      El addon añade a Stremio unas filas con lo que se va subiendo a wolftorrent.com: estrenos, películas, series, documentales y animaciones. Cada título se abre como una película o serie normal de Stremio, con carátula, sinopsis y los enlaces de tu addon.
     </div>
 
     <div class="form-group" id="group-alldebrid">
@@ -306,7 +345,7 @@
         <input type="checkbox" id="extra_bbdd" checked onchange="onInputChange()" style="width: 18px; height: 18px;">
         Enlaces de la BBDD (1fichier)
       </label>
-      <div class="help-text">Añade los enlaces de la base de datos de CineStress, resueltos con AllDebrid al reproducir. Se descarta 4K y se prioriza 1080p. Si la cola compartida de keepalive ya ha verificado un enlace, aparece con ✓.</div>
+      <div class="help-text">Añade los enlaces de la base de datos de CineStress, resueltos con AllDebrid al reproducir. Se descarta el 4K salvo que marques esa calidad y se prioriza 1080p. Si la cola compartida de keepalive ya ha verificado un enlace, aparece con ✓.</div>
     </div>
 
     <div class="form-group" id="group-extras">
@@ -319,7 +358,18 @@
         <input type="checkbox" id="extra_peerflix" checked onchange="onInputChange()" style="width: 18px; height: 18px;">
         Peerflix (webs en castellano)
       </label>
-      <div class="help-text">Se consultan directamente en el servidor. Solo se muestran resultados en caché de AllDebrid, en castellano y de 1080p o inferior, con un máximo de 6 por buscador. Las fichas y la sinopsis las aporta Cinemeta.</div>
+      <div class="help-text">Se consultan directamente en el servidor. Solo se muestran resultados en caché de AllDebrid y en castellano, con un máximo de 6 por buscador (10 si activas 4K). Las fichas y la sinopsis las aporta Cinemeta.</div>
+    </div>
+
+    <div class="form-group" id="group-calidades">
+      <label>Calidades</label>
+      <div class="quality-grid">
+        <label class="quality-option"><input type="checkbox" id="cal_4k" onchange="onInputChange()"> 4K (2160p)</label>
+        <label class="quality-option"><input type="checkbox" id="cal_1080" checked onchange="onInputChange()"> 1080p</label>
+        <label class="quality-option"><input type="checkbox" id="cal_720" checked onchange="onInputChange()"> 720p</label>
+        <label class="quality-option"><input type="checkbox" id="cal_sd" checked onchange="onInputChange()"> SD (576p o menos)</label>
+      </div>
+      <div class="help-text">Se muestran solo las calidades marcadas. El 4K se descarta por defecto: pesa mucho más y hay menos enlaces cacheados, así que el primer play puede tardar. Si desmarcas todo, se aplica 1080p.</div>
     </div>
 
     <div class="form-group" id="group-pelis">
@@ -373,10 +423,21 @@
     let encryptedTokenCache = {};
     let debounceTimer = null;
 
+    function getCalidadesSeleccionadas() {
+      const calidades = [];
+      if (document.getElementById('cal_4k').checked) calidades.push(2160);
+      if (document.getElementById('cal_1080').checked) calidades.push(1080);
+      if (document.getElementById('cal_720').checked) calidades.push(720);
+      if (document.getElementById('cal_sd').checked) calidades.push(480);
+      // Si no marcan nada, mantenemos 1080p para no dejar el addon sin resultados.
+      return calidades.length ? calidades : [1080];
+    }
+
     function getConfigObject() {
       const config = { provider: "alldebrid" };
       const k = document.getElementById('key_ad').value.trim();
       if (k) config['ad_key'] = k;
+      config.calidades = getCalidadesSeleccionadas();
       config.extras = {
         bbdd: document.getElementById('extra_bbdd').checked,
         torrentio: document.getElementById('extra_torrentio').checked,
@@ -433,7 +494,7 @@
       const config = getConfigObject();
       const adKey = config['ad_key'];
       const display = document.getElementById('manifest-url-display');
-      const cacheKey = `${adKey}|${config.extras.bbdd ? 1 : 0}${config.extras.torrentio ? 1 : 0}${config.extras.peerflix ? 1 : 0}${config.extras.pelis ? 1 : 0}|${config.pelis_url || ''}`;
+      const cacheKey = `${adKey}|${config.extras.bbdd ? 1 : 0}${config.extras.torrentio ? 1 : 0}${config.extras.peerflix ? 1 : 0}${config.extras.pelis ? 1 : 0}|${config.calidades.join(',')}|${config.pelis_url || ''}`;
 
       if (!adKey) {
         updateManifestDisplay("");
@@ -458,7 +519,7 @@
           const res = await fetch('/api/encrypt-config', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ ad_key: adKey, extras: config.extras, pelis_url: config.pelis_url || '' })
+            body: JSON.stringify({ ad_key: adKey, extras: config.extras, calidades: config.calidades, pelis_url: config.pelis_url || '' })
           });
           if (res.ok) {
             const data = await res.json();

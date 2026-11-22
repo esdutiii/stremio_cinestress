@@ -9,23 +9,36 @@ from api.index import app
 from core.crypto import encrypt_playback_token, decrypt_playback_token
 
 
-def _config_token(extras=None) -> str:
+def _config_token(extras=None, calidades=None) -> str:
     config = {"provider": "alldebrid", "ad_key": "clave_prueba"}
     if extras is not None:
         config["extras"] = extras
+    if calidades is not None:
+        config["calidades"] = calidades
     return encrypt_playback_token(json.dumps(config))
 
 
-def test_manifest_solo_expone_streams():
+def test_manifest_expone_streams_y_las_filas_de_wolftorrent():
     client = app.test_client()
     res = client.get("/manifest.json")
 
     assert res.status_code == 200
     manifest = res.get_json()
-    assert [recurso["name"] for recurso in manifest["resources"]] == ["stream"]
+    assert [recurso["name"] for recurso in manifest["resources"]] == ["stream", "catalog"]
     assert manifest["idPrefixes"] == ["tt"]
-    assert manifest["version"] == "1.5.0"
-    assert manifest["catalogs"] == []
+    assert manifest["version"] == "1.7.0"
+
+    # Las filas del catálogo de wolftorrent, con su tipo y su identificador.
+    catalogs = manifest["catalogs"]
+    assert catalogs, "el manifiesto debe anunciar las filas de wolftorrent"
+    for catalogo in catalogs:
+        assert catalogo["type"] in ("movie", "series")
+        assert catalogo["id"].startswith("wolftorrent-")
+        assert catalogo["name"]
+
+    assert any(c["id"] == "wolftorrent-estrenos-peliculas" for c in catalogs)
+    assert any(c["id"] == "wolftorrent-estrenos-series" for c in catalogs)
+    assert any(c["id"] == "wolftorrent-peliculas" for c in catalogs)
 
 
 def test_el_addon_no_expone_metadatos_ni_playback():
@@ -262,6 +275,42 @@ def test_token_guarda_las_fuentes_elegidas():
     assert config["extras"] == {"bbdd": True, "torrentio": True, "peerflix": False}
 
 
+def test_token_guarda_las_calidades_elegidas():
+    client = app.test_client()
+    res = client.post(
+        "/api/encrypt-config",
+        json={
+            "ad_key": "clave_prueba",
+            "calidades": [2160, 1080, 999],
+            "extras": {"torrentio": True},
+        },
+    )
+
+    assert res.status_code == 200
+    config = json.loads(decrypt_playback_token(res.get_json()["token"]))
+    assert config["calidades"] == [1080, 2160]
+
+
+def test_token_sin_calidades_cae_en_el_valor_por_defecto():
+    client = app.test_client()
+    res = client.post("/api/encrypt-config", json={"ad_key": "clave_prueba"})
+
+    config = json.loads(decrypt_playback_token(res.get_json()["token"]))
+    assert config["calidades"] == [480, 720, 1080]
+
+
+def test_manifest_anuncia_las_calidades_elegidas():
+    token = _config_token(
+        extras={"torrentio": True, "peerflix": False, "bbdd": False},
+        calidades=[2160, 1080],
+    )
+
+    manifest = app.test_client().get(f"/{token}/manifest.json").get_json()
+
+    assert "4K/1080p" in manifest["description"]
+    assert "castellano" in manifest["description"]
+
+
 def test_stream_sin_fuentes_activas_no_consulta_nada():
     client = app.test_client()
     token = _config_token(extras={"torrentio": False, "peerflix": False, "bbdd": False})
@@ -271,6 +320,46 @@ def test_stream_sin_fuentes_activas_no_consulta_nada():
 
     assert pelicula["streams"] == []
     assert serie["streams"] == []
+
+
+def test_stream_bloquea_al_superar_el_limite(monkeypatch):
+    from core import rate_limit
+
+    monkeypatch.delenv("DATABASE_URL", raising=False)
+    monkeypatch.setenv("RATE_LIMIT_ITEMS", "1")
+    monkeypatch.setattr("api.index.get_extra_streams", lambda **kwargs: [])
+    rate_limit.reiniciar_para_pruebas()
+
+    token = _config_token(extras={"torrentio": True, "peerflix": False, "bbdd": False})
+    client = app.test_client()
+
+    primera = client.get(f"/{token}/stream/movie/tt0133093.json").get_json()
+    segunda = client.get(f"/{token}/stream/movie/tt0133094.json").get_json()
+
+    assert primera["streams"] == []
+    assert segunda["streams"][0]["name"] == "CineStress [Límite]"
+    assert "demasiados títulos" in segunda["streams"][0]["title"]
+
+    rate_limit.reiniciar_para_pruebas()
+
+
+def test_los_reintentos_del_mismo_titulo_no_gastan_cupo(monkeypatch):
+    from core import rate_limit
+
+    monkeypatch.delenv("DATABASE_URL", raising=False)
+    monkeypatch.setenv("RATE_LIMIT_ITEMS", "1")
+    monkeypatch.setattr("api.index.get_extra_streams", lambda **kwargs: [])
+    rate_limit.reiniciar_para_pruebas()
+
+    token = _config_token(extras={"torrentio": True, "peerflix": False, "bbdd": False})
+    client = app.test_client()
+
+    client.get(f"/{token}/stream/movie/tt0133093.json")
+    repetida = client.get(f"/{token}/stream/movie/tt0133093.json").get_json()
+
+    assert repetida["streams"] == []
+
+    rate_limit.reiniciar_para_pruebas()
 
 
 def test_stream_incluye_bbdd_y_fuentes_extra(monkeypatch):
@@ -433,3 +522,92 @@ def test_health():
     assert data["status"] == "ok"
     assert "bbdd" in data
     assert "keepalive_db" in data
+
+
+def _falsas_metas(cantidad=2):
+    return [
+        {
+            "id": f"tt1000000{i}",
+            "type": "movie",
+            "name": f"Pelicula {i}",
+            "poster": "https://image.tmdb.org/t/p/w500/x.jpg",
+            "description": "Sinopsis",
+            "releaseInfo": "2026",
+        }
+        for i in range(cantidad)
+    ]
+
+
+def test_catalogo_devuelve_las_filas_de_wolftorrent(monkeypatch):
+    monkeypatch.setattr("api.index.obtener_fila", lambda catalogo_id, skip=0, busqueda="": _falsas_metas())
+
+    res = app.test_client().get("/catalog/movie/wolftorrent-peliculas.json")
+
+    assert res.status_code == 200
+    metas = res.get_json()["metas"]
+    assert len(metas) == 2
+    assert metas[0]["id"] == "tt10000000"
+    assert metas[0]["type"] == "movie"
+
+
+def test_catalogo_sirve_la_ruta_con_config(monkeypatch):
+    monkeypatch.setattr("api.index.obtener_fila", lambda catalogo_id, skip=0, busqueda="": _falsas_metas(1))
+
+    res = app.test_client().get("/config_privado/catalog/series/wolftorrent-series.json")
+
+    assert res.status_code == 200
+    assert len(res.get_json()["metas"]) == 1
+
+
+def test_catalogo_rechaza_el_tipo_equivocado(monkeypatch):
+    monkeypatch.setattr("api.index.obtener_fila", lambda catalogo_id, skip=0, busqueda="": _falsas_metas())
+
+    res = app.test_client().get("/catalog/series/wolftorrent-peliculas.json")
+
+    assert res.status_code == 200
+    assert res.get_json()["metas"] == []
+
+
+def test_catalogo_ignora_los_extras_desconocidos(monkeypatch):
+    recibidos = {}
+
+    def fake(catalogo_id, skip=0, busqueda=""):
+        recibidos["skip"] = skip
+        recibidos["busqueda"] = busqueda
+        return _falsas_metas()
+
+    monkeypatch.setattr("api.index.obtener_fila", fake)
+
+    app.test_client().get("/catalog/movie/wolftorrent-peliculas&skip=24&search=matrix.json")
+
+    assert recibidos["skip"] == 24
+    assert recibidos["busqueda"] == "matrix"
+
+
+def test_catalogo_acepta_los_extras_con_barra(monkeypatch):
+    # Stremio pide las filas con los extras detrás de la barra: /id/skip=24.json
+    recibidos = {}
+
+    def fake(catalogo_id, skip=0, busqueda=""):
+        recibidos["skip"] = skip
+        recibidos["busqueda"] = busqueda
+        return _falsas_metas()
+
+    monkeypatch.setattr("api.index.obtener_fila", fake)
+
+    app.test_client().get("/catalog/movie/wolftorrent-peliculas/search=matrix/skip=24.json")
+
+    assert recibidos["skip"] == 24
+    assert recibidos["busqueda"] == "matrix"
+
+
+def test_catalogo_devuelve_vacio_si_falla_el_scraper(monkeypatch):
+    def falla(catalogo_id, skip=0, busqueda=""):
+        raise RuntimeError("sin red")
+
+    monkeypatch.setattr("api.index.obtener_fila", falla)
+
+    res = app.test_client().get("/catalog/movie/wolftorrent-peliculas.json")
+
+    assert res.status_code == 200
+    assert res.get_json()["metas"] == []
