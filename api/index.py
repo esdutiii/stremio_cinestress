@@ -24,12 +24,13 @@ except ImportError:
 
 from core.bbdd_streams import (
     es_enlace_1fichier,
+    get_bbdd_links,
     get_bbdd_streams,
-    rango_calidad,
+    get_series_availability,
 )
 from core.catalog_search import search_catalog
-from core.crypto import decrypt_link, encrypt_playback_token, decrypt_playback_token
-from core.database import get_connection, get_movie_links, get_series_links, get_series_structure
+from core.crypto import encrypt_playback_token, decrypt_playback_token
+from core.database import get_connection, get_series_structure
 from core.id_mapper import get_tmdb_id
 from core.resolvers import resolve_stream_url
 from core.extra_sources import get_extra_streams, es_url_permitida, normalizar_pelis_url
@@ -615,17 +616,28 @@ def media_options_endpoint():
     item_type = request.args.get("type", "movie").strip()
     try:
         if item_type == "series":
-            return jsonify({"type": "series", "structure": get_series_structure(tmdb_id)})
+            try:
+                availability = get_series_availability(tmdb_id)
+            except Exception:
+                availability = {}
+            return jsonify({
+                "type": "series",
+                "structure": get_series_structure(tmdb_id),
+                "availability": availability,
+            })
 
-        options = [
-            {
-                "index": idx,
-                "calidad": link.get("calidad") or "1080p",
-                "audio": link.get("audio") or "Castellano",
-                "info": link.get("info") or "",
-            }
-            for idx, link in enumerate(get_movie_links(tmdb_id))
-        ]
+        options = []
+        for opt in get_bbdd_links(tmdb_id=tmdb_id, item_type="movie"):
+            token = encrypt_playback_token(json.dumps({"u": opt["url"], "t": "bbdd"}))
+            options.append({
+                "index": opt.get("index", 0),
+                "calidad": opt.get("calidad") or "1080p",
+                "audio": opt.get("audio") or "Castellano",
+                "info": opt.get("info") or "",
+                "estado": opt.get("estado") or "",
+                "verificado": opt.get("estado") == "ok",
+                "token": token,
+            })
         return jsonify({"type": "movie", "options": options})
     except Exception as exc:
         print(f"[Media Options] Error: {type(exc).__name__}")
@@ -650,6 +662,28 @@ def direct_download_endpoint():
     if not ad_key:
         return Response("Se requiere tu API Key de AllDebrid.", status=401, mimetype="text/plain")
 
+    # El catálogo nuevo manda un token con el enlace exacto que ha elegido.
+    token = str(payload.get("token") or "").strip()
+    if token:
+        try:
+            raw = decrypt_playback_token(token)
+            data = json.loads(raw) if raw else None
+            target = data.get("u") if isinstance(data, dict) else None
+            if not target or not es_enlace_1fichier(target):
+                return Response("Enlace de BBDD no válido.", status=400, mimetype="text/plain")
+
+            result = resolve_stream_url(target, "alldebrid", {"ad_key": ad_key})
+            if result.get("success") and result.get("stream_url"):
+                return redirect(result["stream_url"], code=303)
+            return Response(
+                f"Error al generar la descarga en AllDebrid: {mensaje_error_alldebrid(result)}",
+                status=502,
+                mimetype="text/plain",
+            )
+        except Exception as exc:
+            print(f"[Download BBDD] Error en token: {type(exc).__name__}")
+            return Response("No se pudo descifrar el enlace de la BBDD.", status=500, mimetype="text/plain")
+
     try:
         tmdb_id = int(payload.get("tmdb"))
     except (ValueError, TypeError):
@@ -660,48 +694,59 @@ def direct_download_endpoint():
         if item_type == "series":
             season = int(payload.get("season", 1))
             episode = int(payload.get("episode", 1))
-            links = get_series_links(tmdb_id, season, episode)
-            if not links:
-                return Response(f"No hay enlaces para T{season}xE{episode}.", status=404, mimetype="text/plain")
-
-            candidatos = [link for link in links if rango_calidad(link.get("calidad", "")) < 999]
-            candidatos.sort(key=lambda link: rango_calidad(link.get("calidad", "")))
+            candidatos = get_bbdd_links(
+                tmdb_id=tmdb_id,
+                item_type="series",
+                season=season,
+                episode=episode,
+            )
+            candidatos = [link for link in candidatos if link.get("rank", 999) < 999]
             if not candidatos:
-                return Response(f"No hay enlaces compatibles para T{season}xE{episode}.", status=404, mimetype="text/plain")
+                return Response(
+                    f"No hay enlaces disponibles para T{season}xE{episode}.",
+                    status=404,
+                    mimetype="text/plain",
+                )
 
             ultimo_error = None
             for link in candidatos:
-                url = decrypt_link(link.get("link") or "")
-                if not url or "1fichier" not in url:
-                    ultimo_error = "El enlace no pertenece a 1fichier."
-                    continue
-                result = resolve_stream_url(url, "alldebrid", {"ad_key": ad_key})
+                result = resolve_stream_url(link["url"], "alldebrid", {"ad_key": ad_key})
                 if result.get("success") and result.get("stream_url"):
                     return redirect(result["stream_url"], code=303)
                 ultimo_error = mensaje_error_alldebrid(result)
 
-            return Response(f"No se pudo descargar el capítulo (último error: {ultimo_error}).", status=502, mimetype="text/plain")
+            return Response(
+                f"No se pudo descargar el capítulo (último error: {ultimo_error}).",
+                status=502,
+                mimetype="text/plain",
+            )
 
-        links = get_movie_links(tmdb_id)
-        if not links:
+        candidatos = get_bbdd_links(tmdb_id=tmdb_id, item_type="movie")
+        if not candidatos:
             return Response("No hay enlaces para esta película.", status=404, mimetype="text/plain")
 
         try:
             index = int(payload.get("index", 0))
         except (ValueError, TypeError):
             index = 0
-        if not 0 <= index < len(links):
-            index = 0
 
-        url = decrypt_link(links[index].get("link") or "")
-        if not url or "1fichier" not in url:
-            return Response("No se pudo descifrar el enlace original.", status=502, mimetype="text/plain")
+        # El índice es el original de la BBDD; si ese enlace ya no está, probamos desde el primero.
+        inicio = next(
+            (pos for pos, link in enumerate(candidatos) if link.get("index") == index),
+            0,
+        )
+        ultimo_error = None
+        for link in candidatos[inicio:]:
+            result = resolve_stream_url(link["url"], "alldebrid", {"ad_key": ad_key})
+            if result.get("success") and result.get("stream_url"):
+                return redirect(result["stream_url"], code=303)
+            ultimo_error = mensaje_error_alldebrid(result)
 
-        result = resolve_stream_url(url, "alldebrid", {"ad_key": ad_key})
-        if result.get("success") and result.get("stream_url"):
-            return redirect(result["stream_url"], code=303)
-
-        return Response(f"Error al generar la descarga en AllDebrid: {mensaje_error_alldebrid(result)}", status=502, mimetype="text/plain")
+        return Response(
+            f"Error al generar la descarga en AllDebrid: {ultimo_error}",
+            status=502,
+            mimetype="text/plain",
+        )
     except Exception as exc:
         print(f"[Download BBDD] Error: {type(exc).__name__}")
         return Response("No se pudo generar la descarga desde la BBDD.", status=500, mimetype="text/plain")

@@ -413,15 +413,23 @@ async function cargarBbddPelicula(item) {
       elements.bbddStatus.textContent = "No hay enlaces en la BBDD para esta película.";
       return;
     }
-    elements.bbddStatus.textContent = `${options.length} enlace${options.length > 1 ? 's' : ''} disponible${options.length > 1 ? 's' : ''}:`;
+    const verificados = options.filter(opt => opt.verificado).length;
+    const resumen = verificados > 0
+      ? `${verificados} de ${options.length} recacheados`
+      : `${options.length} enlace${options.length > 1 ? 's' : ''} sin recachear`;
+    elements.bbddStatus.textContent = `${resumen}. Los enlaces muertos se ocultan.`;
     const tmdbId = Number(item.tmdb) || 0;
     elements.bbddOptions.innerHTML = options.map((opt, idx) => {
       const audio = opt.audio ? ` [${escapeHtml(opt.audio)}]` : '';
       const info = opt.info ? ` - ${escapeHtml(opt.info)}` : '';
       const optionIndex = Number(opt.index);
+      const marca = opt.verificado ? '✓ ' : '';
+      const estado = opt.verificado
+        ? ' · recacheado'
+        : (opt.estado === 'pendiente' || opt.estado === 'procesando' ? ' · pendiente' : '');
       return `
-        <button type="button" class="dl-opt-btn" data-action="direct" data-tmdb="${tmdbId}" data-type="movie" data-index="${Number.isFinite(optionIndex) ? optionIndex : idx}">
-          <span>🎬 Calidad ${escapeHtml(opt.calidad)}${audio}${info}</span>
+        <button type="button" class="dl-opt-btn" data-action="direct" data-token="${escapeHtml(opt.token || '')}" data-tmdb="${tmdbId}" data-type="movie" data-index="${Number.isFinite(optionIndex) ? optionIndex : idx}">
+          <span>${marca}🎬 Calidad ${escapeHtml(opt.calidad)}${audio}${info}${estado}</span>
           <span style="color: #34d399; font-weight: 600;">Descargar archivo 📥</span>
         </button>
       `;
@@ -481,6 +489,7 @@ async function loadSeriesDownloadOptions(item) {
 
     const data = await res.json();
     const structure = data.structure || {};
+    const availability = data.availability || {};
     const seasons = Object.keys(structure).sort((a, b) => Number(a) - Number(b));
 
     if (seasons.length === 0) {
@@ -490,7 +499,7 @@ async function loadSeriesDownloadOptions(item) {
     }
 
     elements.downloadStatus.textContent = "Selecciona temporada y capítulo en la sección que prefieras:";
-    elements.bbddStatus.textContent = "Prioridad 1080p, sin 4K y con rotación de espejos.";
+    elements.bbddStatus.textContent = "Prioridad 1080p, sin 4K. ✓ = recacheado; los episodios sin enlaces vivos se ocultan.";
     elements.extraStatus.textContent = "Solo se muestran capítulos cacheados en AllDebrid.";
 
     let bbddHtml = '';
@@ -500,27 +509,47 @@ async function loadSeriesDownloadOptions(item) {
       const season = Number(s);
       if (!Number.isFinite(season)) return;
       const episodes = structure[s] || [];
-      bbddHtml += `<div style="margin-top: 8px; font-weight: 600; color: #a5b4fc; font-size: 0.85rem;">Temporada ${season}:</div>`;
-      bbddHtml += `<div style="display: flex; gap: 6px; flex-wrap: wrap; margin-top: 4px;">`;
-      extraHtml += `<div style="margin-top: 8px; font-weight: 600; color: #a5b4fc; font-size: 0.85rem;">Temporada ${season}:</div>`;
-      extraHtml += `<div style="display: flex; gap: 6px; flex-wrap: wrap; margin-top: 4px;">`;
+      let seasonBbddHtml = '';
+      let seasonExtraHtml = '';
+
       episodes.forEach(e => {
         const episode = Number(e);
         if (!Number.isFinite(episode)) return;
         const label = `T${season}xE${episode.toString().padStart(2, '0')}`;
-        bbddHtml += `
-          <button type="button" class="dl-opt-btn" style="padding: 6px 10px; font-size: 0.8rem;" data-action="direct" data-tmdb="${tmdbId}" data-type="series" data-index="0" data-season="${season}" data-episode="${episode}" title="Descarga desde la BBDD">
-            ${label} 📥
-          </button>
-        `;
-        extraHtml += `
+        const estado = (availability[String(season)] || {})[String(episode)] || null;
+        const ok = estado ? Number(estado.ok) || 0 : 0;
+        const pendientes = estado
+          ? (Number(estado.pendiente) || 0) + (Number(estado.procesando) || 0)
+          : 0;
+        const muertos = estado ? Number(estado.muerto) || 0 : 0;
+        const desconocidos = estado ? Number(estado.desconocido) || 0 : 0;
+        const todosMuertos = estado && muertos > 0 && ok === 0 && pendientes === 0 && desconocidos === 0;
+
+        if (!todosMuertos) {
+          const marca = ok > 0 ? '✓ ' : '';
+          const detalle = ok > 0
+            ? `${ok} enlace${ok > 1 ? 's' : ''} recacheado${ok > 1 ? 's' : ''}`
+            : (pendientes > 0 ? 'pendiente de recachear' : 'sin comprobar');
+          seasonBbddHtml += `
+            <button type="button" class="dl-opt-btn" style="padding: 6px 10px; font-size: 0.8rem;" data-action="direct" data-tmdb="${tmdbId}" data-type="series" data-index="0" data-season="${season}" data-episode="${episode}" title="${escapeHtml(detalle)}">
+              ${marca}${label} 📥
+            </button>
+          `;
+        }
+
+        seasonExtraHtml += `
           <button type="button" class="dl-opt-btn" style="padding: 6px 10px; font-size: 0.8rem;" data-action="series-extra" data-season="${season}" data-episode="${episode}" title="Descarga desde fuentes extra">
             ${label} 📥
           </button>
         `;
       });
-      bbddHtml += `</div>`;
-      extraHtml += `</div>`;
+
+      if (seasonBbddHtml) {
+        bbddHtml += `<div style="margin-top: 8px; font-weight: 600; color: #a5b4fc; font-size: 0.85rem;">Temporada ${season}:</div>`;
+        bbddHtml += `<div style="display: flex; gap: 6px; flex-wrap: wrap; margin-top: 4px;">${seasonBbddHtml}</div>`;
+      }
+      extraHtml += `<div style="margin-top: 8px; font-weight: 600; color: #a5b4fc; font-size: 0.85rem;">Temporada ${season}:</div>`;
+      extraHtml += `<div style="display: flex; gap: 6px; flex-wrap: wrap; margin-top: 4px;">${seasonExtraHtml}</div>`;
     });
     elements.bbddOptions.innerHTML = bbddHtml;
     elements.extraOptions.innerHTML = extraHtml;
@@ -714,7 +743,7 @@ function actualizarDisponibilidadExtra(item, options, fuentes) {
 }
 
 // Inicia la descarga directa mediante formulario POST seguro (sin credenciales en URL)
-function startDirectDownload(tmdb, type, index = 0, season = 1, episode = 1) {
+function startDirectDownload(tmdb, type, index = 0, season = 1, episode = 1, token = '') {
   const adKey = (localStorage.getItem('cinestress_ad_key') || '').trim();
   if (!adKey) {
     alert("Por favor, introduce tu API Key de AllDebrid primero.");
@@ -746,6 +775,9 @@ function startDirectDownload(tmdb, type, index = 0, season = 1, episode = 1) {
     season: Number.isFinite(downloadSeason) ? downloadSeason : 1,
     episode: Number.isFinite(downloadEpisode) ? downloadEpisode : 1
   };
+  if (token) {
+    fields.token = token;
+  }
 
   for (const [key, val] of Object.entries(fields)) {
     const input = document.createElement('input');
@@ -798,7 +830,8 @@ document.addEventListener('click', (event) => {
       button.dataset.type === 'series' ? 'series' : 'movie',
       Number(button.dataset.index) || 0,
       Number(button.dataset.season) || 1,
-      Number(button.dataset.episode) || 1
+      Number(button.dataset.episode) || 1,
+      button.dataset.token || ''
     );
   } else if (action === 'extra') {
     startExtraDownload(Number(button.dataset.index) || 0);

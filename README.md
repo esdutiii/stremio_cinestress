@@ -201,6 +201,8 @@ La pestaña de configuración permite activar o desactivar los enlaces de la BBD
 
 La BBDD necesita `DATABASE_URL` en el servidor. La cola de keepalive es opcional; sin ella, los enlaces se muestran sin marca de verificación.
 
+La web del catálogo usa el mismo estado: en películas pone `✓` a los enlaces recacheados y oculta los `muerto`; en series marca los episodios con algún enlace verificado y oculta los que están completamente muertos.
+
 ## 🔎 Fuentes Extra (estilo Bambi)
 
 Desde la web de configuración se pueden activar tres buscadores adicionales:

@@ -56,8 +56,17 @@ def test_media_options_valida_el_tmdb(monkeypatch):
 def test_media_options_lista_calidades_de_la_bbdd(monkeypatch):
     monkeypatch.setenv("DATABASE_URL", "postgresql://usuario:clave@localhost/pruebas")
     monkeypatch.setattr(
-        "api.index.get_movie_links",
-        lambda tmdb: [{"link": "cifrado", "calidad": "1080p", "audio": "Castellano", "info": "2.1 GB"}],
+        "api.index.get_bbdd_links",
+        lambda **kwargs: [
+            {
+                "url": "https://1fichier.com/?abc",
+                "calidad": "1080p",
+                "audio": "Castellano",
+                "info": "2.1 GB",
+                "estado": "ok",
+                "index": 2,
+            }
+        ],
     )
 
     data = app.test_client().get("/api/media-options?tmdb=603&type=movie").get_json()
@@ -65,16 +74,25 @@ def test_media_options_lista_calidades_de_la_bbdd(monkeypatch):
     assert data["type"] == "movie"
     assert data["options"][0]["calidad"] == "1080p"
     assert data["options"][0]["audio"] == "Castellano"
+    assert data["options"][0]["verificado"] is True
+    assert data["options"][0]["index"] == 2
+    assert data["options"][0]["token"]
+    assert "1fichier.com" not in json.dumps(data)
 
 
 def test_media_options_lista_temporadas_de_la_bbdd(monkeypatch):
     monkeypatch.setenv("DATABASE_URL", "postgresql://usuario:clave@localhost/pruebas")
     monkeypatch.setattr("api.index.get_series_structure", lambda tmdb: {1: [1, 2], 2: [1]})
+    monkeypatch.setattr(
+        "api.index.get_series_availability",
+        lambda tmdb: {"1": {"1": {"ok": 1, "muerto": 0, "pendiente": 0, "desconocido": 0, "total": 1}}},
+    )
 
     data = app.test_client().get("/api/media-options?tmdb=1399&type=series").get_json()
 
     assert data["type"] == "series"
     assert data["structure"] == {"1": [1, 2], "2": [1]}
+    assert data["availability"]["1"]["1"]["ok"] == 1
 
 
 def test_descarga_sin_clave_devuelve_401(monkeypatch):
@@ -94,6 +112,70 @@ def test_descarga_valida_el_tmdb(monkeypatch):
     )
 
     assert res.status_code == 400
+
+
+def test_descarga_con_token_resuelve_el_enlace(monkeypatch):
+    monkeypatch.setenv("DATABASE_URL", "postgresql://usuario:clave@localhost/pruebas")
+    monkeypatch.setattr(
+        "api.index.resolve_stream_url",
+        lambda url, provider, credentials: {
+            "success": True,
+            "stream_url": "https://n3zy9n.debrid.it/dl/abc",
+        },
+    )
+    token = encrypt_playback_token(json.dumps({"u": "https://1fichier.com/?abc", "t": "bbdd"}))
+
+    res = app.test_client().post(
+        "/api/download",
+        data={"ad_key": "clave_prueba", "token": token},
+    )
+
+    assert res.status_code == 303
+    assert res.headers["Location"].startswith("https://n3zy9n.debrid.it/")
+
+
+def test_descarga_con_token_rechaza_hosts_no_permitidos(monkeypatch):
+    monkeypatch.setenv("DATABASE_URL", "postgresql://usuario:clave@localhost/pruebas")
+    token = encrypt_playback_token(json.dumps({"u": "https://evil.test/archivo", "t": "bbdd"}))
+
+    res = app.test_client().post(
+        "/api/download",
+        data={"ad_key": "clave_prueba", "token": token},
+    )
+
+    assert res.status_code == 400
+
+
+def test_descarga_de_serie_prioriza_los_enlaces_verificados(monkeypatch):
+    monkeypatch.setenv("DATABASE_URL", "postgresql://usuario:clave@localhost/pruebas")
+    monkeypatch.setattr(
+        "api.index.get_bbdd_links",
+        lambda **kwargs: [
+            {"url": "https://1fichier.com/?ok", "rank": 1, "estado": "ok", "index": 0},
+            {"url": "https://1fichier.com/?720", "rank": 3, "estado": None, "index": 1},
+        ],
+    )
+    llamadas = []
+
+    def fake_resolve(url, provider, credentials):
+        llamadas.append(url)
+        return {"success": True, "stream_url": "https://n3zy9n.debrid.it/dl/serie"}
+
+    monkeypatch.setattr("api.index.resolve_stream_url", fake_resolve)
+
+    res = app.test_client().post(
+        "/api/download",
+        data={
+            "tmdb": 1399,
+            "type": "series",
+            "season": 1,
+            "episode": 1,
+            "ad_key": "clave_prueba",
+        },
+    )
+
+    assert res.status_code == 303
+    assert llamadas == ["https://1fichier.com/?ok"]
 
 
 def test_error_no_server_de_alldebrid_se_explica():

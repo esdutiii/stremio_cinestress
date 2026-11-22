@@ -4,7 +4,12 @@ from typing import Any
 from urllib.parse import urlparse
 
 from core.crypto import decrypt_link
-from core.database import get_connection, get_movie_links, get_series_links
+from core.database import (
+    get_all_series_links,
+    get_connection,
+    get_movie_links,
+    get_series_links,
+)
 
 # Límite de enlaces de la BBDD que devolvemos por película o episodio.
 MAX_BBDD_STREAMS = 6
@@ -23,6 +28,13 @@ _ESTADO_RANK = {
 # Si la cola falla, esperamos un minuto antes de volver a intentarlo.
 _KEEPALIVE_RETRY_SECS = 60
 _keepalive_reintento = 0.0
+
+# Tamaño de lote para no enviar miles de parámetros en una sola consulta.
+_CHUNK_URLS = 400
+
+# La disponibilidad de una serie se cachea unos minutos para no repetir el cálculo.
+_AVAILABILITY_TTL = 300
+_AVAILABILITY_CACHE: dict[int, tuple[float, dict]] = {}
 
 
 def es_enlace_1fichier(url: str) -> bool:
@@ -78,12 +90,19 @@ def _estados_keepalive(urls: list[str]) -> dict[str, str]:
         conn = get_connection(database_url)
         cur = conn.cursor()
         marca = "%s" if database_url.startswith(("postgres://", "postgresql://")) else "?"
-        placeholders = ",".join([marca] * len(urls))
-        cur.execute(
-            f"SELECT url, estado FROM keepalive_queue WHERE url IN ({placeholders})",
-            tuple(urls),
-        )
-        return {row["url"]: row["estado"] for row in cur.fetchall()}
+        estados: dict[str, str] = {}
+
+        # Consultamos por lotes para que una serie larga no supere el límite de parámetros.
+        for inicio in range(0, len(urls), _CHUNK_URLS):
+            lote = urls[inicio:inicio + _CHUNK_URLS]
+            placeholders = ",".join([marca] * len(lote))
+            cur.execute(
+                f"SELECT url, estado FROM keepalive_queue WHERE url IN ({placeholders})",
+                tuple(lote),
+            )
+            for row in cur.fetchall():
+                estados[row["url"]] = row["estado"]
+        return estados
     except Exception as exc:
         # La cola es opcional: si falla, servimos los enlaces sin marcar y reintentamos luego.
         print(f"[BBDD] Keepalive no disponible: {type(exc).__name__}")
@@ -102,15 +121,15 @@ def _bbdd_disponible() -> bool:
     return bool((os.environ.get("DATABASE_URL", "") or "").strip())
 
 
-def get_bbdd_streams(
+def _candidatos_bbdd(
     *,
     tmdb_id: int,
     item_type: str,
     season: int | None = None,
     episode: int | None = None,
-    limit: int = MAX_BBDD_STREAMS,
+    incluir_4k: bool = True,
 ) -> list[dict[str, Any]]:
-    # Devuelve los enlaces de la BBDD ya descifrados, filtrados y ordenados.
+    # Descifra los enlaces y les añade el estado de la cola de keepalive.
     if not tmdb_id or not _bbdd_disponible():
         return []
 
@@ -135,7 +154,7 @@ def get_bbdd_streams(
 
         calidad = (link.get("calidad") or "1080p").strip()
         rank = rango_calidad(calidad)
-        if rank >= 999:
+        if not incluir_4k and rank >= 999:
             continue
 
         vistos.add(url)
@@ -151,14 +170,67 @@ def get_bbdd_streams(
         )
 
     estados = _estados_keepalive([c["url"] for c in candidatos])
+    for candidato in candidatos:
+        candidato["estado"] = estados.get(candidato["url"])
+    return candidatos
+
+
+def get_bbdd_links(
+    *,
+    tmdb_id: int,
+    item_type: str,
+    season: int | None = None,
+    episode: int | None = None,
+    incluir_muertos: bool = False,
+    solo_verificados: bool = False,
+) -> list[dict[str, Any]]:
+    # Opciones completas para el catálogo: verificadas primero y sin enlaces muertos.
+    candidatos = _candidatos_bbdd(
+        tmdb_id=tmdb_id,
+        item_type=item_type,
+        season=season,
+        episode=episode,
+        incluir_4k=True,
+    )
+
     salida: list[dict[str, Any]] = []
     for candidato in candidatos:
-        estado = estados.get(candidato["url"])
-        if estado == "muerto":
+        estado = candidato.get("estado")
+        if estado == "muerto" and not incluir_muertos:
             continue
-        candidato["estado"] = estado
+        if solo_verificados and estado != "ok":
+            continue
         salida.append(candidato)
 
+    salida.sort(
+        key=lambda c: (
+            _estado_score(c.get("estado")),
+            c["rank"],
+            _audio_score(c.get("audio", "")),
+            c["index"],
+        )
+    )
+    return salida
+
+
+def get_bbdd_streams(
+    *,
+    tmdb_id: int,
+    item_type: str,
+    season: int | None = None,
+    episode: int | None = None,
+    limit: int = MAX_BBDD_STREAMS,
+) -> list[dict[str, Any]]:
+    # Versión para Stremio: sin 4K, sin muertos y con los 1080p por delante.
+    candidatos = _candidatos_bbdd(
+        tmdb_id=tmdb_id,
+        item_type=item_type,
+        season=season,
+        episode=episode,
+        incluir_4k=False,
+    )
+
+    salida = [c for c in candidatos if c.get("estado") != "muerto"]
     salida.sort(
         key=lambda c: (
             c["rank"],
@@ -168,3 +240,54 @@ def get_bbdd_streams(
         )
     )
     return salida[: max(1, int(limit))]
+
+
+def get_series_availability(tmdb_id: int) -> dict[str, dict[str, dict[str, int]]]:
+    # Resume por episodio cuántos enlaces están ok, pendientes, muertos o sin comprobar.
+    if not tmdb_id or not _bbdd_disponible():
+        return {}
+
+    ahora = time.time()
+    guardado = _AVAILABILITY_CACHE.get(int(tmdb_id))
+    if guardado and ahora - guardado[0] < _AVAILABILITY_TTL:
+        return guardado[1]
+
+    links = get_all_series_links(int(tmdb_id))
+    episodios: dict[tuple[int, int], set[str]] = {}
+
+    for link in links or []:
+        try:
+            url = decrypt_link(link.get("link") or "").strip()
+        except Exception:
+            continue
+        if not es_enlace_1fichier(url):
+            continue
+        clave = (int(link.get("temporada") or 1), int(link.get("episodio") or 1))
+        episodios.setdefault(clave, set()).add(url)
+
+    estados = _estados_keepalive(sorted({u for urls in episodios.values() for u in urls}))
+
+    salida: dict[str, dict[str, dict[str, int]]] = {}
+    for (season, episode), urls in episodios.items():
+        conteo = {
+            "ok": 0,
+            "procesando": 0,
+            "pendiente": 0,
+            "muerto": 0,
+            "desconocido": 0,
+            "total": len(urls),
+        }
+        for url in urls:
+            estado = estados.get(url)
+            if estado in conteo:
+                conteo[estado] += 1
+            else:
+                conteo["desconocido"] += 1
+
+        salida.setdefault(str(season), {})[str(episode)] = conteo
+
+    # Mantenemos la caché acotada para que un uso intensivo no crezca sin límite.
+    if len(_AVAILABILITY_CACHE) >= 200:
+        _AVAILABILITY_CACHE.clear()
+    _AVAILABILITY_CACHE[int(tmdb_id)] = (ahora, salida)
+    return salida

@@ -115,6 +115,36 @@ def get_series_links(tmdb_id: int, season: int, episode: int) -> list[dict[str, 
     finally:
         conn.close()
 
+def get_all_series_links(tmdb_id: int) -> list[dict[str, Any]]:
+    # Obtenemos todos los enlaces de una serie para calcular qué episodios están vivos.
+    conn = get_connection()
+    cursor = conn.cursor()
+    database_url = os.environ.get("DATABASE_URL")
+
+    placeholder = "%s" if database_url and POSTGRES_AVAILABLE else "?"
+    query = (
+        f"SELECT link, temporada, episodio, calidad, audio, info FROM enlaces_series "
+        f"WHERE tmdb = {placeholder} ORDER BY temporada ASC, episodio ASC"
+    )
+
+    try:
+        cursor.execute(query, (tmdb_id,))
+        rows = cursor.fetchall()
+        return [
+            {
+                "link": r["link"],
+                "temporada": r["temporada"],
+                "episodio": r["episodio"],
+                "calidad": r["calidad"] or "1080p",
+                "audio": r["audio"] or "",
+                "info": r["info"] or "",
+            }
+            for r in rows
+        ]
+    finally:
+        conn.close()
+
+
 def get_movie_title(tmdb_id: int) -> str:
     # Obtenemos el título de la película para enriquecer el nombre del stream
     conn = get_connection()
