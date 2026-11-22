@@ -216,6 +216,8 @@ Cada fila trae los títulos con su carátula y su sinopsis. Al pulsar uno se abr
 - Del resultado se saca el identificador `tt...` de IMDb, que es el que entiende Stremio y el que espera el addon para devolver los enlaces.
 - Si no hay clave de **TMDB** configurada, se usa **Cinemeta** como respaldo, con un listón más alto de parecido para no equivocar títulos.
 
+**Si el servidor está bloqueado:** algunas IP de datacenter (como las de Vercel o Render) las bloquea Cloudflare. Cuando la descarga directa falla, el scraper lee la misma página a través de un proxy que devuelve el HTML original, así que las filas siguen funcionando sin cambiar nada.
+
 **Recomendado:** define `TMDB_API_KEY` en el servidor (Render/Vercel). Con ella el emparejamiento es mucho más preciso; sin ella, la fila sale más corta porque descartamos los títulos dudosos.
 
 Las páginas se guardan en memoria 30 minutos (2 horas las secciones fijas) y cada emparejamiento se guarda 24 horas, así que abrir Stremio varias veces seguidas no vuelve a rastrear la web.

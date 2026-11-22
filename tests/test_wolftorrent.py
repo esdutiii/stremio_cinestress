@@ -179,3 +179,72 @@ def test_los_catalogos_declaran_tipo_y_ruta():
 
 def test_fila_ignora_catalogos_desconocidos():
     assert obtener_fila("no-existe") == []
+
+
+def test_si_la_web_bloquea_la_ip_usamos_el_proxy(monkeypatch):
+    # Cloudflare puede bloquear la IP del servidor: en ese caso leemos la
+    # misma pagina a traves del proxy y el parser sigue igual.
+    from core import wolftorrent
+
+    HTML = "<article class=\"wolf-card\">" \
+           "<a class=\"wolf-card-poster\" href=\"/pelicula/sm2nrb\">" \
+           "<img data-original=\"/caratulas/x.webp\">" \
+           "<h3 class=\"wolf-card-title\"><a class=\"wolf-card-main\" href=\"/pelicula/sm2nrb\">" \
+           "Perfectos mentirosos</a></h3>" \
+           "<p class=\"wolf-card-meta\"><span>2026</span></p>" \
+           "<p class=\"wolf-card-summary\">Bienvenidos a Tagus.</p>" \
+           "<time data-wolf-age-date datetime=\"2026-11-22T15:47:36Z\">22/11/2026</time>" \
+           "</article>"
+
+    monkeypatch.setattr(
+        wolftorrent,
+        "_descargar_directo",
+        lambda ruta: (_ for _ in ()).throw(RuntimeError("403 Forbidden")),
+    )
+    usadas = []
+
+    def proxy(ruta):
+        usadas.append(ruta)
+        return HTML
+
+    monkeypatch.setattr(wolftorrent, "_descargar_via_proxy", proxy)
+    monkeypatch.setattr(wolftorrent, "limpiar_cache", lambda: None)
+    monkeypatch.setattr(
+        wolftorrent,
+        "_resolucion",
+        lambda titulo, resumen, anio, tipo, anio_pista="": {
+            "imdb_id": "tt18351090",
+            "nombre": "Perfectos mentirosos",
+            "anio": "2026",
+            "poster": "/abc.jpg",
+        },
+    )
+
+    metas = wolftorrent.obtener_fila("wolftorrent-peliculas")
+
+    assert len(metas) == 1
+    assert metas[0]["id"] == "tt18351090"
+    assert usadas, "deberiamos haber consultado el proxy"
+
+
+def test_si_tambien_falla_el_proxy_avisa(monkeypatch):
+    from core import wolftorrent
+
+    monkeypatch.setattr(
+        wolftorrent,
+        "_descargar_directo",
+        lambda ruta: (_ for _ in ()).throw(RuntimeError("403 Forbidden")),
+    )
+    monkeypatch.setattr(
+        wolftorrent,
+        "_descargar_via_proxy",
+        lambda ruta: "<html>sin tarjetas</html>",
+    )
+    monkeypatch.setattr(wolftorrent, "limpiar_cache", lambda: None)
+
+    try:
+        wolftorrent._descargar("/peliculas")
+    except RuntimeError as exc:
+        assert "tarjetas" in str(exc)
+    else:
+        raise AssertionError("deberia lanzar un error si no hay tarjetas")

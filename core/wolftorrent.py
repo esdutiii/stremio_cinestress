@@ -30,6 +30,9 @@ if os.path.isfile(_env_file):
                 os.environ.setdefault(_k.strip(), _v.strip().strip('"').strip("'"))
 
 WOLFTORRENT_BASE = "https://wolftorrent.com"
+# Proxy de lectura por si Cloudflare bloquea la IP del servidor: devuelve el
+# HTML original de la pagina, asi que el parser sigue siendo el mismo.
+PROXY_BASE = "https://r.jina.ai/https://wolftorrent.com"
 TMDB_BASE = "https://api.themoviedb.org/3"
 CINEMETA_BASE = "https://v3-cinemeta.strem.io"
 
@@ -45,6 +48,7 @@ TTL_BUSQUEDA = 900
 TTL_RESOLUCION = 86400
 TTL_FALLO = 600
 TIMEOUT = 15
+TIMEOUT_PROXY = 30
 MAX_TITULOS = 40
 TRABAJADORES = 6
 
@@ -179,7 +183,7 @@ def _tarjetas(html: str) -> list[dict]:
     return tarjetas
 
 
-def _descargar(ruta: str) -> str:
+def _descargar_directo(ruta: str) -> str:
     # bajamos una sección de la web con un navegador de verdad para que nos la sirvan
     respuesta = requests.get(
         f"{WOLFTORRENT_BASE}{ruta}",
@@ -188,6 +192,34 @@ def _descargar(ruta: str) -> str:
     )
     respuesta.raise_for_status()
     return respuesta.text
+
+
+def _descargar_via_proxy(ruta: str) -> str:
+    # Respaldo: si la IP del servidor esta bloqueada por Cloudflare, leemos la
+    # misma pagina a traves de un proxy que nos devuelve el HTML original.
+    respuesta = requests.get(
+        f"{PROXY_BASE}{ruta}",
+        headers={"x-return-format": "html", "User-Agent": USER_AGENT},
+        timeout=TIMEOUT_PROXY,
+    )
+    respuesta.raise_for_status()
+    return respuesta.text
+
+
+def _descargar(ruta: str) -> str:
+    # intentamos la web directa y, si falla, tiramos del proxy
+    try:
+        html = _descargar_directo(ruta)
+        if "wolf-card" in html:
+            return html
+        print(f"[WolfTorrent] La web no devolvio tarjetas, probamos el proxy")
+    except Exception as exc:
+        print(f"[WolfTorrent] Fallo la descarga directa ({type(exc).__name__}), probamos el proxy")
+
+    html = _descargar_via_proxy(ruta)
+    if "wolf-card" not in html:
+        raise RuntimeError("no se han podido leer las tarjetas de la web")
+    return html
 
 
 def _lista(ruta: str, slugs: set[str], ttl: int = TTL_LISTA) -> list[dict]:
