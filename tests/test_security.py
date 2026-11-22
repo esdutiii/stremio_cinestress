@@ -96,6 +96,16 @@ def test_http_security_headers():
     assert res.headers.get("X-Frame-Options") == "DENY"
     assert res.headers.get("Referrer-Policy") == "strict-origin-when-cross-origin"
 
+
+def test_cors_permite_los_clientes_de_stremio():
+    # Stremio Web y el cliente Electron necesitan CORS para leer el manifiesto.
+    client = app.test_client()
+
+    for origin in ("https://web.stremio.com", "https://app.strem.io"):
+        res = client.get("/manifest.json", headers={"Origin": origin})
+        assert res.status_code == 200
+        assert res.headers.get("Access-Control-Allow-Origin") == origin
+
 def test_endpoints_de_bbdd_protegidos(monkeypatch):
     # Sin DATABASE_URL no se intenta descargar la BBDD local: se responde 503.
     monkeypatch.delenv("DATABASE_URL", raising=False)

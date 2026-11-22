@@ -42,6 +42,10 @@ _DEFAULT_ALLOWED_ORIGINS = (
     "https://cinestress.vercel.app,"
     "https://stremio-cinestress.vercel.app,"
     "https://stremio-cinestress.onrender.com,"
+    "https://web.stremio.com,"
+    "https://app.strem.io,"
+    "https://stremio.com,"
+    "https://www.stremio.com,"
     "http://localhost:7000,"
     "http://127.0.0.1:7000"
 )
