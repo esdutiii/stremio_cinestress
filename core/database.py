@@ -49,9 +49,9 @@ def get_db_path() -> str:
     download_and_extract_moria(local_data_path)
     return local_data_path
 
-def get_connection():
-    # Conectamos a PostgreSQL si se ha definido DATABASE_URL
-    database_url = os.environ.get("DATABASE_URL")
+def get_connection(database_url: str | None = None):
+    # Conectamos a PostgreSQL si se ha definido DATABASE_URL (o la URL indicada)
+    database_url = database_url or os.environ.get("DATABASE_URL")
     if database_url and POSTGRES_AVAILABLE:
         cleaned_url = database_url.strip().strip('"').strip("'")
         cleaned_url = cleaned_url.replace("&channel_binding=require", "").replace("channel_binding=require&", "").replace("channel_binding=require", "").strip()
