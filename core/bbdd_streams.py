@@ -30,6 +30,10 @@ _ESTADO_RANK = {
 _KEEPALIVE_RETRY_SECS = 60
 _keepalive_reintento = 0.0
 
+# Los mirrors nuevos viven en mirror_items (BBDD de keepalive), no en el catálogo.
+_MIRROR_RETRY_SECS = 60
+_mirror_reintento = 0.0
+
 # Tamaño de lote para no enviar miles de parámetros en una sola consulta.
 _CHUNK_URLS = 400
 
@@ -131,6 +135,103 @@ def _estados_keepalive(urls: list[str]) -> dict[str, str]:
                 pass
 
 
+def _mirror_db() -> str:
+    return (os.environ.get("KEEPALIVE_DATABASE_URL") or "").strip()
+
+
+def _mirror_links(*, tmdb_id: int, item_type: str, season: int | None = None,
+                  episode: int | None = None) -> list[dict[str, Any]]:
+    # Los mirrors resubidos se guardan en mirror_items, dentro de la BBDD de keepalive.
+    global _mirror_reintento
+    if not tmdb_id:
+        return []
+    database_url = _mirror_db()
+    if not database_url:
+        return []
+
+    ahora = time.time()
+    if ahora < _mirror_reintento:
+        return []
+
+    conn = None
+    try:
+        conn = get_connection(database_url)
+        cur = conn.cursor()
+        if item_type == "series":
+            if season is None or episode is None:
+                return []
+            cur.execute(
+                "SELECT new_url FROM mirror_items "
+                "WHERE estado = 'ok' AND tipo = 'series' AND tmdb = %s "
+                "AND temporada = %s AND episodio = %s",
+                (int(tmdb_id), int(season), int(episode)),
+            )
+        else:
+            cur.execute(
+                "SELECT new_url FROM mirror_items "
+                "WHERE estado = 'ok' AND tipo = 'movie' AND tmdb = %s",
+                (int(tmdb_id),),
+            )
+        salida: list[dict[str, Any]] = []
+        for fila in cur.fetchall():
+            url = (fila["new_url"] or "").strip()
+            if not es_enlace_1fichier(url):
+                continue
+            salida.append(
+                {
+                    "url": url,
+                    "calidad": "1080p",
+                    "audio": "",
+                    "info": "Palante",
+                    "rank": 1,
+                    "index": -1,
+                    "estado": "ok",
+                    "mirror": True,
+                }
+            )
+        return salida
+    except Exception as exc:
+        print(f"[BBDD] Mirrors no disponibles: {type(exc).__name__}")
+        _mirror_reintento = ahora + _MIRROR_RETRY_SECS
+        return []
+    finally:
+        if conn is not None:
+            try:
+                conn.close()
+            except Exception:
+                pass
+
+
+def _mirror_episodes(tmdb_id: int) -> list[tuple[int, int, str]]:
+    # Para el resumen de disponibilidad de series: episodios que existen solo como mirror.
+    database_url = _mirror_db()
+    if not tmdb_id or not database_url:
+        return []
+    conn = None
+    try:
+        conn = get_connection(database_url)
+        cur = conn.cursor()
+        cur.execute(
+            "SELECT temporada, episodio, new_url FROM mirror_items "
+            "WHERE estado = 'ok' AND tipo = 'series' AND tmdb = %s",
+            (int(tmdb_id),),
+        )
+        salida = []
+        for fila in cur.fetchall():
+            url = (fila["new_url"] or "").strip()
+            if es_enlace_1fichier(url):
+                salida.append((int(fila["temporada"] or 1), int(fila["episodio"] or 1), url))
+        return salida
+    except Exception:
+        return []
+    finally:
+        if conn is not None:
+            try:
+                conn.close()
+            except Exception:
+                pass
+
+
 def _bbdd_disponible() -> bool:
     # Sin conexión al catálogo no intentamos descargar la BBDD local de Kodi.
     return bool((os.environ.get("DATABASE_URL", "") or "").strip())
@@ -145,15 +246,19 @@ def _candidatos_bbdd(
     incluir_4k: bool = True,
 ) -> list[dict[str, Any]]:
     # Descifra los enlaces y les añade el estado de la cola de keepalive.
-    if not tmdb_id or not _bbdd_disponible():
+    if not tmdb_id:
         return []
 
-    if item_type == "series":
-        if season is None or episode is None:
-            return []
-        links = get_series_links(int(tmdb_id), int(season), int(episode))
-    else:
-        links = get_movie_links(int(tmdb_id))
+    links: list[dict[str, Any]] = []
+    if _bbdd_disponible():
+        if item_type == "series":
+            if season is None or episode is None:
+                return []
+            links = get_series_links(int(tmdb_id), int(season), int(episode))
+        else:
+            links = get_movie_links(int(tmdb_id))
+    elif item_type == "series" and (season is None or episode is None):
+        return []
 
     candidatos: list[dict[str, Any]] = []
     vistos: set[str] = set()
@@ -186,7 +291,22 @@ def _candidatos_bbdd(
 
     estados = _estados_keepalive([c["url"] for c in candidatos])
     for candidato in candidatos:
+        # Los mirrors ya vienen verificados de mirror_items; no los pisamos con la cola.
+        if candidato.get("mirror"):
+            continue
         candidato["estado"] = estados.get(candidato["url"])
+
+    for mirror in _mirror_links(
+        tmdb_id=tmdb_id,
+        item_type=item_type,
+        season=season,
+        episode=episode,
+    ):
+        if mirror["url"] in vistos:
+            continue
+        vistos.add(mirror["url"])
+        candidatos.append(mirror)
+
     return candidatos
 
 
@@ -219,6 +339,7 @@ def get_bbdd_links(
 
     salida.sort(
         key=lambda c: (
+            0 if c.get("mirror") else 1,
             _estado_score(c.get("estado")),
             c["rank"],
             _audio_score(c.get("audio", "")),
@@ -260,6 +381,7 @@ def get_bbdd_streams(
                 candidato["rank"] = 0
     salida.sort(
         key=lambda c: (
+            0 if c.get("mirror") else 1,
             c["rank"],
             _estado_score(c.get("estado")),
             _audio_score(c.get("audio", "")),
@@ -271,7 +393,7 @@ def get_bbdd_streams(
 
 def get_series_availability(tmdb_id: int) -> dict[str, dict[str, dict[str, int]]]:
     # Resume por episodio cuántos enlaces están ok, pendientes, muertos o sin comprobar.
-    if not tmdb_id or not _bbdd_disponible():
+    if not tmdb_id:
         return {}
 
     ahora = time.time()
@@ -279,7 +401,7 @@ def get_series_availability(tmdb_id: int) -> dict[str, dict[str, dict[str, int]]
     if guardado and ahora - guardado[0] < _AVAILABILITY_TTL:
         return guardado[1]
 
-    links = get_all_series_links(int(tmdb_id))
+    links = get_all_series_links(int(tmdb_id)) if _bbdd_disponible() else []
     episodios: dict[tuple[int, int], set[str]] = {}
 
     for link in links or []:
@@ -291,6 +413,11 @@ def get_series_availability(tmdb_id: int) -> dict[str, dict[str, dict[str, int]]
             continue
         clave = (int(link.get("temporada") or 1), int(link.get("episodio") or 1))
         episodios.setdefault(clave, set()).add(url)
+
+    mirrors: set[str] = set()
+    for season, episode, url in _mirror_episodes(int(tmdb_id)):
+        episodios.setdefault((season, episode), set()).add(url)
+        mirrors.add(url)
 
     estados = _estados_keepalive(sorted({u for urls in episodios.values() for u in urls}))
 
@@ -305,6 +432,9 @@ def get_series_availability(tmdb_id: int) -> dict[str, dict[str, dict[str, int]]
             "total": len(urls),
         }
         for url in urls:
+            if url in mirrors:
+                conteo["ok"] += 1
+                continue
             estado = estados.get(url)
             if estado in conteo:
                 conteo[estado] += 1

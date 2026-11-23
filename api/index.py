@@ -631,8 +631,11 @@ def bbdd_playback_endpoint(token, config=None):
         return Response("No se pudo abrir el enlace de la BBDD.", status=500, mimetype="text/plain")
 
 def bbdd_configurada() -> bool:
-    # Los enlaces de la BBDD solo están disponibles si el servidor tiene conexión a Neon.
-    return bool(os.environ.get("DATABASE_URL", "").strip())
+    # Los mirrors viven en keepalive; el catálogo original es opcional.
+    return bool(
+        (os.environ.get("DATABASE_URL", "") or "").strip()
+        or (os.environ.get("KEEPALIVE_DATABASE_URL", "") or "").strip()
+    )
 
 
 def respuesta_sin_bbdd():
