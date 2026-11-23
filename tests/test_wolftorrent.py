@@ -233,7 +233,8 @@ def test_si_la_web_bloquea_la_ip_usamos_el_proxy(monkeypatch):
         return HTML
 
     monkeypatch.setattr(wolftorrent, "_descargar_via_proxy", proxy)
-    monkeypatch.setattr(wolftorrent, "limpiar_cache", lambda: None)
+    # vaciamos la cache de verdad para que la fila se vuelva a pedir
+    wolftorrent.limpiar_cache()
     monkeypatch.setattr(
         wolftorrent,
         "_resolucion",
@@ -265,7 +266,7 @@ def test_si_tambien_falla_el_proxy_avisa(monkeypatch):
         "_descargar_via_proxy",
         lambda ruta: "<html>sin tarjetas</html>",
     )
-    monkeypatch.setattr(wolftorrent, "limpiar_cache", lambda: None)
+    wolftorrent.limpiar_cache()
 
     try:
         wolftorrent._descargar("/peliculas")

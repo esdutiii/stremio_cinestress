@@ -67,9 +67,11 @@ ALLOWED_ORIGINS = {
 # Definimos el manifiesto base oficial de Stremio
 ADDON_MANIFEST = {
     "id": "org.cinestress.1fichier",
-    "version": "1.7.0",
+    "version": "1.8.0",
     "name": "CineStress (BBDD + Extras)",
     "description": "Enlaces de la BBDD de CineStress y fuentes extra en caché de AllDebrid, solo en castellano y en las calidades que elijas.",
+    "logo": "https://stremio-cinestress.vercel.app/static/icon-512.png",
+    "background": "https://stremio-cinestress.vercel.app/static/icon-512.png",
     "resources": [
         {
             "name": "stream",
@@ -78,8 +80,7 @@ ADDON_MANIFEST = {
         },
         {
             "name": "catalog",
-            "types": ["movie", "series"],
-            "idPrefixes": ["tt"]
+            "types": ["movie", "series"]
         }
     ],
     "types": ["movie", "series"],
@@ -353,6 +354,14 @@ def add_security_headers(response: Response) -> Response:
 
 @app.after_request
 def after_request(response: Response):
+    # El manifiesto y las filas no se cachean: Stremio guarda la copia que
+    # downloads del addon y, si no cambia, sigue mostrando las filas viejas.
+    if request.path.endswith("/manifest.json"):
+        response.headers["Cache-Control"] = "no-store, no-cache, must-revalidate, max-age=0"
+        response.headers["Pragma"] = "no-cache"
+        response.headers["Expires"] = "0"
+    elif "/catalog/" in request.path:
+        response.headers["Cache-Control"] = "public, max-age=60, s-maxage=60"
     return add_security_headers(response)
 
 @app.route("/")

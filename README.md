@@ -214,9 +214,11 @@ Cada fila trae los títulos con su carátula y su sinopsis. Al pulsar uno se abr
 - Se rastrean las secciones públicas de la web (`/ultimos`, `/peliculas`, `/series`...) y se leen las tarjetas de cada contenido: título, resumen, año, formatos y fecha de subida.
 - Cada título se busca en **TMDB** (en castellano) y se puntúa comparando el título, el resumen y el año. El resumen es lo que desempata los títulos homónimos: "Génesis" es una serie de El Bulli, no la de 1995.
 - Del resultado se saca el identificador `tt...` de IMDb, que es el que entiende Stremio y el que espera el addon para devolver los enlaces.
-- Si no hay clave de **TMDB** configurada, se usa **Cinemeta** como respaldo, con un listón más alto de parecido para no equivocar títulos.
+- Si no hay clave de **TMDB** configurada, se usa **Cinemeta** como respaldo. Ahí los títulos vienen traducidos ("Los altruistas" = "The Altruists"), así que se comparan ignorando artículos y plurales, y se acepta el resultado cuando la búsqueda es específica (Cinemeta devuelve un único resultado). Si la búsqueda es ambigua, se descarta antes de equivocar el título.
 
 **Si el servidor está bloqueado:** algunas IP de datacenter (como las de Vercel o Render) las bloquea Cloudflare. Cuando la descarga directa falla, el scraper lee la misma página a través de un proxy que devuelve el HTML original, así que las filas siguen funcionando sin cambiar nada.
+
+**Si no ves las filas en Stremio:** el addon se instalación con una URL privada (la que lleva tu token). Si ya lo tenías instalado antes de que existieran las filas, Stremio conserva el manifiesto antiguo en caché y sigue mostrando la versión sin filas. **Quita el addon** (papelera en Ajustes → Complementos) y **vuelve a instalarlo** con la misma URL: así descargará el manifiesto nuevo.
 
 **Recomendado:** define `TMDB_API_KEY` en el servidor (Render/Vercel). Con ella el emparejamiento es mucho más preciso; sin ella, la fila sale más corta porque descartamos los títulos dudosos.
 

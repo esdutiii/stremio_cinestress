@@ -18,6 +18,22 @@ def _config_token(extras=None, calidades=None) -> str:
     return encrypt_playback_token(json.dumps(config))
 
 
+def test_el_manifiesto_no_se_cachea():
+    # Stremio guarda el manifiesto que descarga del addon: si no cambia, sigue
+    # mostrando las filas de antes. Por eso le decimos que no lo guarde.
+    res = app.test_client().get("/manifest.json")
+
+    cache = res.headers.get("Cache-Control", "")
+    assert "no-store" in cache
+    assert "no-cache" in cache
+
+
+def test_las_filas_se_pueden_cachear_un_rato():
+    res = app.test_client().get("/catalog/movie/wolftorrent-peliculas.json")
+
+    assert "max-age=60" in res.headers.get("Cache-Control", "")
+
+
 def test_manifest_expone_streams_y_las_filas_de_wolftorrent():
     client = app.test_client()
     res = client.get("/manifest.json")
@@ -26,7 +42,7 @@ def test_manifest_expone_streams_y_las_filas_de_wolftorrent():
     manifest = res.get_json()
     assert [recurso["name"] for recurso in manifest["resources"]] == ["stream", "catalog"]
     assert manifest["idPrefixes"] == ["tt"]
-    assert manifest["version"] == "1.7.0"
+    assert manifest["version"] == "1.8.0"
 
     # Las filas del catálogo de wolftorrent, con su tipo y su identificador.
     catalogs = manifest["catalogs"]
