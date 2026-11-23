@@ -107,7 +107,7 @@ PESO_ANIO = 0.15
 UMBRAL_TITULO = 0.50
 UMBRAL_PUNTUACION = 0.35
 # Sin TMDB no hay resumen con el que desempatar, así que exigimos más parecido.
-UMBRAL_CINEMETA = 0.85
+UMBRAL_CINEMETA = 0.70
 
 _cache_listas: dict[str, tuple[float, int, list[dict]]] = {}
 _cache_busquedas: dict[str, tuple[float, list[dict]]] = {}
@@ -130,6 +130,43 @@ def _similitud(uno: str, otro: str) -> float:
     # jaccard sobre las palabras: dos sinopsis en castellano se parecen mucho
     palabras_uno = _tokens(uno)
     palabras_otro = _tokens(otro)
+    if not palabras_uno or not palabras_otro:
+        return 0.0
+    comunes = len(palabras_uno & palabras_otro)
+    return comunes / len(palabras_uno | palabras_otro)
+
+
+# Articulos y palabras vacias que cambian entre castellano e ingles.
+_ARTICULOS = frozenset({
+    "el", "la", "los", "las", "un", "una", "unos", "unas",
+    "the", "a", "an", "of", "and", "or",
+})
+
+
+def _raiz(palabra: str) -> str:
+    # quitamos la plural y las terminaciones para que "altruistas" y
+    # "altruists" sean la misma palabra
+    if len(palabra) > 4 and palabra.endswith("es"):
+        palabra = palabra[:-2]
+    elif len(palabra) > 3 and palabra.endswith("s"):
+        palabra = palabra[:-1]
+    if len(palabra) > 4 and palabra.endswith("a"):
+        palabra = palabra[:-1]
+    return palabra
+
+
+def _tokens_sin_articulos(texto: str) -> set[str]:
+    return {
+        _raiz(t)
+        for t in _tokens(texto)
+        if t not in _ARTICULOS
+    }
+
+
+def _similitud_sin_articulos(uno: str, otro: str) -> float:
+    # compara ignorando los articulos: "los altruistas" ~ "the altruists"
+    palabras_uno = _tokens_sin_articulos(uno)
+    palabras_otro = _tokens_sin_articulos(otro)
     if not palabras_uno or not palabras_otro:
         return 0.0
     comunes = len(palabras_uno & palabras_otro)
@@ -344,6 +381,12 @@ def _puntuar(
     )
 
 
+def _similitud_de_titulo(consulta: str, nombre: str) -> float:
+    # Los titulos suelen venir traducidos ("Los altruistas" = "The Altruists"), asi
+    # que comparamos las palabras que quedan al quitar los articulos.
+    return max(_similitud(consulta, nombre), _similitud_sin_articulos(consulta, nombre))
+
+
 def _candidato_tmdb(
     consulta: str,
     resumen: str,
@@ -395,15 +438,26 @@ def _anio_de_subida(fecha: str) -> str:
     return (fecha or "")[:4]
 
 
+def _anio_encaja(anio_candidato: str, anio: str, anio_pista: str) -> bool:
+    # el año de la tarjeta manda; el de subida solo sirve como pista
+    if anio:
+        return not anio_candidato or anio == anio_candidato
+    if anio_pista and anio_candidato.isdigit():
+        return abs(int(anio_candidato) - int(anio_pista)) <= 2
+    return True
+
+
 def _candidato_cinemeta(consulta: str, anio: str, tipo: str, anio_pista: str = "") -> dict | None:
-    # sin TMDB nos quedamos con el resultado de Cinemeta que más se parezca
+    # Sin TMDB no hay resumen con el que desempatar. Cinemeta ordena por
+    # relevancia y solo devuelve un resultado cuando la busqueda es especifica,
+    # asi que en ese caso su top-1 es de fiar aunque este traducido.
     candidatos = []
     for candidato in _buscar_cinemeta(consulta, tipo)[:10]:
         nombre = candidato.get("name") or ""
         if not candidato.get("id"):
             continue
         candidatos.append({
-            "similitud": _similitud(consulta, nombre),
+            "similitud": _similitud_de_titulo(consulta, nombre),
             "nombre": nombre,
             "anio": str(candidato.get("releaseInfo") or "")[:4],
             "poster": candidato.get("poster") or "",
@@ -415,34 +469,43 @@ def _candidato_cinemeta(consulta: str, anio: str, tipo: str, anio_pista: str = "
     mejor_similitud = max(c["similitud"] for c in candidatos)
     iguales = [c for c in candidatos if c["similitud"] == mejor_similitud]
 
-    # Con el mismo título hay varias opciones (p.ej. "Génesis"): si la web nos
-    # da un año, nos quedamos con la más cercana a esa fecha.
-    if anio and len(iguales) > 1:
-        con_anio = [c for c in iguales if c["anio"] == anio]
-        if con_anio:
-            iguales = con_anio
-        else:
-            con_cerca = sorted(
-                (c for c in iguales if c["anio"].isdigit()),
-                key=lambda c: abs(int(c["anio"]) - int(anio)),
-            )
-            if con_cerca and abs(int(con_cerca[0]["anio"]) - int(anio)) <= 2:
-                iguales = [con_cerca[0]]
-
-    mejor = iguales[0]
-    # sin el resumen no podemos desempatar: exigimos que el título coincida
-    if mejor["similitud"] < UMBRAL_CINEMETA:
-        return None
-    # el año de la tarjeta es el bueno; el de subida solo es una pista
-    if anio and mejor["anio"] and anio != mejor["anio"]:
-        return None
-    if not anio and anio_pista and mejor["anio"].isdigit():
-        if abs(int(mejor["anio"]) - int(anio_pista)) > 2:
+    # Un solo resultado: la busqueda fue especifica y nos fiamos de el,
+    # aunque el titulo este traducido.
+    if len(iguales) == 1 and len(candidatos) == 1:
+        mejor = iguales[0]
+        if not _anio_encaja(mejor["anio"], anio, anio_pista):
             return None
+        return mejor
+
+    # Varios candidatos: solo nos quedan los que se parecen de verdad.
+    parecidos = [c for c in candidatos if c["similitud"] >= UMBRAL_CINEMETA]
+    if not parecidos:
+        return None
+
+    # Si siguen siendo varios, el año de la tarjeta es lo que desempata.
+    if len(parecidos) > 1 and anio:
+        con_anio = [c for c in parecidos if c["anio"] == anio]
+        if len(con_anio) == 1:
+            return con_anio[0]
+        if not con_anio:
+            return None
+    elif len(parecidos) > 1:
+        # sin año no sabemos cual es: descartamos antes de equivocar el título
+        return None
+
+    mejor = max(parecidos, key=lambda c: c["similitud"])
+    if not _anio_encaja(mejor["anio"], anio, anio_pista):
+        return None
     return mejor
 
 
-def _resolver(titulo: str, resumen: str, anio: str, tipo: str, anio_pista: str = "") -> dict | None:
+def _resolver(
+    titulo: str,
+    resumen: str,
+    anio: str,
+    tipo: str,
+    anio_pista: str = "",
+) -> dict | None:
     # buscamos el título en TMDB y, si no hay clave o no aparece, en Cinemeta
     consulta = _limpiar_titulo(titulo)
     if not consulta:

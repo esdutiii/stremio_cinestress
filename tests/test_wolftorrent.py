@@ -5,6 +5,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from core.wolftorrent import (
     CATALOGOS,
+    _anio_encaja,
     _candidato_cinemeta,
     _descripcion,
     _limpiar_titulo,
@@ -13,6 +14,8 @@ from core.wolftorrent import (
     _poster_de,
     _puntuar,
     _similitud,
+    _similitud_de_titulo,
+    _similitud_sin_articulos,
     _tarjetas,
     obtener_fila,
 )
@@ -169,6 +172,28 @@ def test_meta_monta_la_ficha_para_stremio():
     assert "Tagus" in meta["description"]
 
 
+def test_similitud_ignora_los_articulos():
+    # "Los altruistas" y "The Altruists" son el mismo titulo
+    assert _similitud_sin_articulos("Los altruistas", "The Altruists") == 1.0
+    # "del" y "of" tambien sobran
+    assert _similitud_sin_articulos("El Marques del SEPE", "The Marques of SEPE") > 0.6
+    # pero no da lo mismo cualquier cosa
+    assert _similitud_sin_articulos("Los altruistas", "The Vampire Diaries") < 0.5
+
+
+def test_similitud_de_titulo_acepta_las_traducciones():
+    assert _similitud_de_titulo("Los altruistas", "The Altruists") == 1.0
+    assert _similitud_de_titulo("Perfectos mentirosos", "Perfect Liars") < 0.5
+
+
+def test_anio_encaja_respeta_el_ano_de_la_tarjeta():
+    assert _anio_encaja("2026", "2026", "")
+    assert not _anio_encaja("1995", "2026", "")
+    # sin ano en la tarjeta usamos el de subida como pista
+    assert _anio_encaja("2026", "", "2026")
+    assert not _anio_encaja("1995", "", "2026")
+
+
 def test_los_catalogos_declaran_tipo_y_ruta():
     for identificador, definicion in CATALOGOS.items():
         assert definicion["tipo"] in ("movie", "series"), identificador
@@ -248,3 +273,40 @@ def test_si_tambien_falla_el_proxy_avisa(monkeypatch):
         assert "tarjetas" in str(exc)
     else:
         raise AssertionError("deberia lanzar un error si no hay tarjetas")
+
+
+def test_cinemeta_acepta_titulo_traducido_si_la_busqueda_es_especifica(monkeypatch):
+    # Sin TMDB, "Los altruistas" solo se parece a "The Altruists". Pero cuando
+    # Cinemeta devuelve un unico resultado, su top-1 es el que buscamos.
+    from core import wolftorrent
+
+    monkeypatch.setattr(
+        wolftorrent,
+        "_buscar_cinemeta",
+        lambda consulta, tipo: [
+            {"id": "tt36786185", "name": "The Altruists", "releaseInfo": "2026-", "poster": ""}
+        ],
+    )
+
+    candidato = wolftorrent._candidato_cinemeta("Los altruistas", "2026", "series")
+
+    assert candidato is not None
+    assert candidato["imdb_id"] == "tt36786185"
+
+
+def test_cinemeta_descarta_cuando_la_busqueda_es_ambigua(monkeypatch):
+    # Con muchos resultados no sabemos cual es: mejor no mostrar nada que
+    # mostrar el titulo equivocado.
+    from core import wolftorrent
+
+    monkeypatch.setattr(
+        wolftorrent,
+        "_buscar_cinemeta",
+        lambda consulta, tipo: [
+            {"id": "tt0112159", "name": "Neon Genesis Evangelion", "releaseInfo": "1995", "poster": ""},
+            {"id": "tt11737102", "name": "Genesis", "releaseInfo": "2021", "poster": ""},
+            {"id": "tt28790069", "name": "Genesis", "releaseInfo": "2021", "poster": ""},
+        ],
+    )
+
+    assert wolftorrent._candidato_cinemeta("Genesis", "", "series") is None
