@@ -12,7 +12,7 @@
     ],
     "year": "1989",
     "rating": "8.0",
-    "updated": "2026-11-25 02:12:11",
+    "updated": "2026-11-25 17:02:50",
     "type": "series",
     "has_extra_sources": true,
     "extra_sources_count": 2,
@@ -37,7 +37,7 @@
     ],
     "year": "1999",
     "rating": "7.7",
-    "updated": "2026-11-25 02:12:11",
+    "updated": "2026-11-25 17:02:50",
     "type": "series",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -59,7 +59,7 @@
     ],
     "year": "2015",
     "rating": "8.1",
-    "updated": "2026-11-25 02:12:11",
+    "updated": "2026-11-25 17:02:50",
     "type": "series",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -80,7 +80,7 @@
     ],
     "year": "1997",
     "rating": "8.3",
-    "updated": "2026-11-25 02:12:11",
+    "updated": "2026-11-25 17:02:50",
     "type": "series",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -104,7 +104,7 @@
     ],
     "year": "2026",
     "rating": "7.2",
-    "updated": "2026-11-25 02:12:11",
+    "updated": "2026-11-25 17:02:50",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -124,32 +124,41 @@
       "Aventura"
     ],
     "year": "2026",
-    "rating": "9.3",
-    "updated": "2026-11-25 02:12:11",
+    "rating": "9.0",
+    "updated": "2026-11-25 17:02:50",
     "type": "movie"
   },
   {
-    "tmdb": 79481,
-    "title": "Battle Through the Heavens",
-    "plot": "En una tierra donde no hay magia presente. Una tierra donde los fuertes hacen las reglas y los débiles tienen que obedecer. Una tierra llena de atractivos tesoros y belleza, pero también llena de peligro imprevisto. Hace tres años, Xiao Yan, que había mostrado talentos que ninguno había visto en décadas, de repente lo perdió todo. Sus poderes, su reputación y la promesa a su madre. ¿Qué le ha hecho perder todos sus poderes? ¿Y por qué ha aparecido de repente su prometida?",
-    "poster": "https://image.tmdb.org/t/p/w500/oyoahIcdamTXwjIaL3CqZ1v5CLl.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/cTCn2EO69SERNfhaezJMoqBom4G.jpg",
+    "tmdb": 1084244,
+    "title": "Toy Story 5",
+    "plot": "Los juguetes de Bonnie se enfrentan a otra amenaza cuando la niña recibe una tableta llamada Lilypad, la cual absorbe toda su atención y pone en peligro el juego tradicional. Todos deben unirse para competir contra la tecnología y recuperar su lugar.",
+    "poster": "https://image.tmdb.org/t/p/w500/pTjZfbFVWUIwUM5OzX3LVh84ejU.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
     "category": "Dibujos",
     "genres": [
       "Animación",
-      "Action & Adventure"
+      "Familia",
+      "Comedia",
+      "Aventura"
     ],
-    "year": "2017",
+    "year": "2026",
     "rating": "8.2",
-    "updated": "2026-11-25 02:12:11",
-    "type": "series"
+    "updated": "2026-11-25 17:02:50",
+    "type": "movie",
+    "has_extra_sources": true,
+    "extra_sources_count": 6,
+    "extra_sources": [
+      "Peerflix"
+    ],
+    "extra_sources_checked": true,
+    "extra_sources_checked_at": "2026-11-20 12:53:41"
   },
   {
     "tmdb": 1538497,
     "title": "Hechizo: Bienvenidos a Hexe",
     "plot": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
     "poster": "https://image.tmdb.org/t/p/w500/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/eMcrgrIyeAgMHS5R9LltDnuxB5R.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
     "category": "Dibujos",
     "genres": [
       "Aventura",
@@ -159,12 +168,38 @@
       "Comedia"
     ],
     "year": "2026",
-    "rating": "7.6",
-    "updated": "2026-11-25 02:12:11",
+    "rating": "6.3",
+    "updated": "2026-11-25 17:02:50",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
     "extra_sources": [],
+    "extra_sources_checked": true,
+    "extra_sources_checked_at": "2026-11-20 12:53:41"
+  },
+  {
+    "tmdb": 1465063,
+    "title": "La isla olvidada",
+    "plot": "Dos amigas se quedan varadas en el místico mundo de Nakali, donde su único escape podría costarles su vida compartida de recuerdos.",
+    "poster": "https://image.tmdb.org/t/p/w500/s6zlUeVNSZcIFt0nBLGdrDbBMMH.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2o9FzuBzCqrDTdlHRuEVnGD2d5h.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Aventura",
+      "Fantasía",
+      "Comedia",
+      "Familia"
+    ],
+    "year": "2026",
+    "rating": "8.0",
+    "updated": "2026-11-25 17:02:50",
+    "type": "movie",
+    "has_extra_sources": true,
+    "extra_sources_count": 2,
+    "extra_sources": [
+      "Peerflix"
+    ],
     "extra_sources_checked": true,
     "extra_sources_checked_at": "2026-11-20 12:53:41"
   },
@@ -182,7 +217,7 @@
     ],
     "year": "2026",
     "rating": "8.5",
-    "updated": "2026-11-25 02:12:11",
+    "updated": "2026-11-25 17:02:50",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -205,7 +240,7 @@
     ],
     "year": "2026",
     "rating": "7.0",
-    "updated": "2026-11-25 02:12:11",
+    "updated": "2026-11-25 17:02:50",
     "type": "movie"
   },
   {
@@ -223,7 +258,7 @@
     ],
     "year": "2022",
     "rating": "8.5",
-    "updated": "2026-11-25 02:12:11",
+    "updated": "2026-11-25 17:02:50",
     "type": "series",
     "has_extra_sources": true,
     "extra_sources_count": 3,
@@ -250,7 +285,7 @@
     ],
     "year": "2026",
     "rating": "7.3",
-    "updated": "2026-11-25 02:12:11",
+    "updated": "2026-11-25 17:02:50",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -271,7 +306,7 @@
     ],
     "year": "2026",
     "rating": "7.9",
-    "updated": "2026-11-25 02:12:11",
+    "updated": "2026-11-25 17:02:50",
     "type": "movie",
     "has_extra_sources": true,
     "extra_sources_count": 3,
@@ -280,23 +315,6 @@
     ],
     "extra_sources_checked": true,
     "extra_sources_checked_at": "2026-11-20 12:53:41"
-  },
-  {
-    "tmdb": 1187326,
-    "title": "Tadeo Jones y La Lámpara Maravillosa",
-    "plot": "Tadeo y Sara son ahora padres de Olimpia (Oli), una adorable e intrépida niña de dos años. Y Momia no lleva nada bien haber dejado de ser el centro de atención. Mientras están de vacaciones en Londres, Sara sigue la pista hacia un objeto único: la lámpara maravillosa de Las mil y una noches. Y Momia, presa de los celos, pide un deseo: viajar en el tiempo hasta el momento en que era joven y todos le querían. Tadeo y Sara tienen que unir fuerzas para evitar que Momia cambie el curso de la historia y traer al grupo (Jeff, Belzoni y Ramona incluidos) de vuelta a casa, a su época. Esta nueva aventura los llevará a cruzar el Océano Atlántico desde Perú hasta Grecia, y de allí a lo más profundo de Oriente Medio, hasta la misma cueva de Ali Babá y los cuarenta ladrones.",
-    "poster": "https://image.tmdb.org/t/p/w500/h1o41jo5iNvuyQLw5m1ZWGXJ9bj.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/zbpimMxf6Ms96v3Zypuv8WltMSO.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Familia"
-    ],
-    "year": "2026",
-    "rating": "8.3",
-    "updated": "2026-11-25 02:12:11",
-    "type": "movie"
   },
   {
     "tmdb": 1548369,
@@ -311,32 +329,14 @@
       "Aventura"
     ],
     "year": "2026",
-    "rating": "8.9",
-    "updated": "2026-11-25 02:12:11",
+    "rating": "9.0",
+    "updated": "2026-11-25 17:02:50",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
     "extra_sources": [],
     "extra_sources_checked": true,
     "extra_sources_checked_at": "2026-11-20 12:53:41"
-  },
-  {
-    "tmdb": 1384758,
-    "title": "Ice Age: En ebullición",
-    "plot": "Una alocada aventura repleta de dinosaurios y lava lleva a Manny, Sid, Diego, Ellie, Buck, al obsesionado con las bellotas Scrat —acompañado esta vez por el bebé Scrat y el enorme Scrat jurásico— y al resto de la manada a visitar rincones nunca antes vistos del traicionero Mundo Perdido.",
-    "poster": "https://image.tmdb.org/t/p/w500/l4rsiRkdfXyyS4pbnUT8lOsIEJ8.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/5Jmw6B6QHdbRKgi4MYYCZgQTx44.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Aventura",
-      "Animación",
-      "Familia",
-      "Comedia"
-    ],
-    "year": "2027",
-    "rating": "0.0",
-    "updated": "2026-11-25 02:12:11",
-    "type": "movie"
   },
   {
     "tmdb": 314271,
@@ -352,7 +352,7 @@
     ],
     "year": "2026",
     "rating": "7.9",
-    "updated": "2026-11-25 02:12:11",
+    "updated": "2026-11-25 17:02:50",
     "type": "series",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -375,7 +375,7 @@
     ],
     "year": "2026",
     "rating": "7.3",
-    "updated": "2026-11-25 02:12:11",
+    "updated": "2026-11-25 17:02:50",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -398,7 +398,7 @@
     ],
     "year": "2026",
     "rating": "0.0",
-    "updated": "2026-11-25 02:12:11",
+    "updated": "2026-11-25 17:02:50",
     "type": "movie"
   },
   {
@@ -415,29 +415,7 @@
     ],
     "year": "2026",
     "rating": "6.5",
-    "updated": "2026-11-25 02:12:11",
-    "type": "movie",
-    "has_extra_sources": false,
-    "extra_sources_count": 0,
-    "extra_sources": [],
-    "extra_sources_checked": true,
-    "extra_sources_checked_at": "2026-11-20 12:53:41"
-  },
-  {
-    "tmdb": 1572116,
-    "title": "Monstruosa Mia",
-    "plot": "Mia, de 12 años, y su desaliñada rata mascota, Quentin, son enviadas a la misteriosa Academia Rotwood tras acumular demasiados problemas en la escuela. El nuevo colegio le pone los pelos de punta, ¡y Mia necesita encontrar la forma de escapar antes de que los alumnos se den cuenta de que ella no es un monstruo como ellos! Sin embargo, el subdirector Van Vlad siente una especial aversión por los humanos, y Mia teme que él haya descubierto su farsa...",
-    "poster": "https://image.tmdb.org/t/p/w500/mL3UwoaSdzBrXeCsIRnk4f49ibO.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/n6P7q23qH4w0XIdDfvG7Hk7GhSZ.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Fantasía",
-      "Familia"
-    ],
-    "year": "2026",
-    "rating": "7.3",
-    "updated": "2026-11-25 02:12:11",
+    "updated": "2026-11-25 17:02:50",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -459,7 +437,7 @@
     ],
     "year": "2026",
     "rating": "8.1",
-    "updated": "2026-11-25 02:12:11",
+    "updated": "2026-11-25 17:02:50",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -483,7 +461,7 @@
     ],
     "year": "2026",
     "rating": "8.0",
-    "updated": "2026-11-25 02:12:11",
+    "updated": "2026-11-25 17:02:50",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -504,30 +482,7 @@
     ],
     "year": "2026",
     "rating": "10.0",
-    "updated": "2026-11-25 02:12:11",
-    "type": "movie",
-    "has_extra_sources": false,
-    "extra_sources_count": 0,
-    "extra_sources": [],
-    "extra_sources_checked": true,
-    "extra_sources_checked_at": "2026-11-20 12:53:41"
-  },
-  {
-    "tmdb": 1233199,
-    "title": "Exorcism Chronicles: The Beginning",
-    "plot": "El padre Park es un médico convertido en sacerdote que fue excomulgado por realizar exorcismos para una iglesia que negaba la existencia de males sobrenaturales. Cuando su viejo amigo, un monje de un templo secreto y lleno de magia, lo llama para proteger a un niño ingenuo, pero poderoso, de su malvado maestro, el padre Park deberá enfrentarse a su pasado.",
-    "poster": "https://image.tmdb.org/t/p/w500/r8GAbBPNVag854hgEV4LDyWCaPk.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/lDPiNMKFZUg2d1vfBpduYmzTMfs.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Fantasía",
-      "Terror",
-      "Acción"
-    ],
-    "year": "2026",
-    "rating": "7.2",
-    "updated": "2026-11-25 02:12:11",
+    "updated": "2026-11-25 17:02:50",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -549,7 +504,7 @@
     ],
     "year": "2026",
     "rating": "0.0",
-    "updated": "2026-11-25 02:12:11",
+    "updated": "2026-11-25 17:02:50",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -645,57 +600,6 @@
     "has_extra_sources": false,
     "extra_sources_count": 0,
     "extra_sources": [],
-    "extra_sources_checked": true,
-    "extra_sources_checked_at": "2026-11-20 12:53:41"
-  },
-  {
-    "tmdb": 1084244,
-    "title": "Toy Story 5",
-    "plot": "Los juguetes de Bonnie se enfrentan a otra amenaza cuando la niña recibe una tableta llamada Lilypad, la cual absorbe toda su atención y pone en peligro el juego tradicional. Todos deben unirse para competir contra la tecnología y recuperar su lugar.",
-    "poster": "https://image.tmdb.org/t/p/w500/pTjZfbFVWUIwUM5OzX3LVh84ejU.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/8sSKdEmlmqF4kJUd28SqthXC4yZ.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Comedia",
-      "Animación",
-      "Familia",
-      "Aventura"
-    ],
-    "year": "2026",
-    "rating": "7.5",
-    "updated": "2026-11-11 18:03:45",
-    "type": "movie",
-    "has_extra_sources": true,
-    "extra_sources_count": 6,
-    "extra_sources": [
-      "Peerflix"
-    ],
-    "extra_sources_checked": true,
-    "extra_sources_checked_at": "2026-11-20 12:53:41"
-  },
-  {
-    "tmdb": 1465063,
-    "title": "La isla olvidada",
-    "plot": "Dos amigas se quedan varadas en el místico mundo de Nakali, donde su único escape podría costarles su vida compartida de recuerdos.",
-    "poster": "https://image.tmdb.org/t/p/w500/s6zlUeVNSZcIFt0nBLGdrDbBMMH.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/cNICUho5uiAGkfCAQq1ihyaMla4.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Familia",
-      "Aventura",
-      "Fantasía",
-      "Comedia"
-    ],
-    "year": "2026",
-    "rating": "8.0",
-    "updated": "2026-11-11 18:03:45",
-    "type": "movie",
-    "has_extra_sources": true,
-    "extra_sources_count": 2,
-    "extra_sources": [
-      "Peerflix"
-    ],
     "extra_sources_checked": true,
     "extra_sources_checked_at": "2026-11-20 12:53:41"
   },
@@ -1100,6 +1004,23 @@
     ],
     "year": "2007",
     "rating": "5.8",
+    "updated": "2026-11-03 17:56:57",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1187326,
+    "title": "Tadeo Jones y La Lámpara Maravillosa",
+    "plot": "Tadeo y Sara son ahora padres de Olimpia (Oli), una adorable e intrépida niña de dos años. Y Momia no lleva nada bien haber dejado de ser el centro de atención.",
+    "poster": "https://image.tmdb.org/t/p/w500/71G1b8bqa7gzP9yU7q2fgNf2t0D.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/zbpimMxf6Ms96v3Zypuv8WltMSO.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Familia"
+    ],
+    "year": "2026",
+    "rating": "8.1",
     "updated": "2026-11-03 17:56:57",
     "type": "movie"
   },
@@ -2296,6 +2217,85 @@
     "rating": "6.6",
     "updated": "2026-10-24 10:05:20",
     "type": "movie"
+  },
+  {
+    "tmdb": 79481,
+    "title": "Battle Through the Heavens",
+    "plot": "En una tierra donde no hay magia presente. Una tierra donde los fuertes hacen las reglas y los débiles tienen que obedecer. Una tierra llena de atractivos tesoros y belleza, pero también llena de peligro imprevisto. Hace tres años, Xiao Yan, que había mostrado talentos que ninguno había visto en décadas, de repente lo perdió todo. Sus poderes, su reputación y la promesa a su madre. ¿Qué le ha hecho perder todos sus poderes? ¿Y por qué ha aparecido de repente su prometida?",
+    "poster": "https://image.tmdb.org/t/p/w500/oyoahIcdamTXwjIaL3CqZ1v5CLl.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/cTCn2EO69SERNfhaezJMoqBom4G.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Action & Adventure"
+    ],
+    "year": "2017",
+    "rating": "8.2",
+    "updated": "2026-11-25 02:12:11",
+    "type": "series"
+  },
+  {
+    "tmdb": 1384758,
+    "title": "Ice Age: En ebullición",
+    "plot": "Una alocada aventura repleta de dinosaurios y lava lleva a Manny, Sid, Diego, Ellie, Buck, al obsesionado con las bellotas Scrat —acompañado esta vez por el bebé Scrat y el enorme Scrat jurásico— y al resto de la manada a visitar rincones nunca antes vistos del traicionero Mundo Perdido.",
+    "poster": "https://image.tmdb.org/t/p/w500/l4rsiRkdfXyyS4pbnUT8lOsIEJ8.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/5Jmw6B6QHdbRKgi4MYYCZgQTx44.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Aventura",
+      "Animación",
+      "Familia",
+      "Comedia"
+    ],
+    "year": "2027",
+    "rating": "0.0",
+    "updated": "2026-11-25 02:12:11",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1572116,
+    "title": "Monstruosa Mia",
+    "plot": "Mia, de 12 años, y su desaliñada rata mascota, Quentin, son enviadas a la misteriosa Academia Rotwood tras acumular demasiados problemas en la escuela. El nuevo colegio le pone los pelos de punta, ¡y Mia necesita encontrar la forma de escapar antes de que los alumnos se den cuenta de que ella no es un monstruo como ellos! Sin embargo, el subdirector Van Vlad siente una especial aversión por los humanos, y Mia teme que él haya descubierto su farsa...",
+    "poster": "https://image.tmdb.org/t/p/w500/mL3UwoaSdzBrXeCsIRnk4f49ibO.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/n6P7q23qH4w0XIdDfvG7Hk7GhSZ.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Fantasía",
+      "Familia"
+    ],
+    "year": "2026",
+    "rating": "7.3",
+    "updated": "2026-11-25 02:12:11",
+    "type": "movie",
+    "has_extra_sources": false,
+    "extra_sources_count": 0,
+    "extra_sources": [],
+    "extra_sources_checked": true,
+    "extra_sources_checked_at": "2026-11-20 12:53:41"
+  },
+  {
+    "tmdb": 1233199,
+    "title": "Exorcism Chronicles: The Beginning",
+    "plot": "El padre Park es un médico convertido en sacerdote que fue excomulgado por realizar exorcismos para una iglesia que negaba la existencia de males sobrenaturales. Cuando su viejo amigo, un monje de un templo secreto y lleno de magia, lo llama para proteger a un niño ingenuo, pero poderoso, de su malvado maestro, el padre Park deberá enfrentarse a su pasado.",
+    "poster": "https://image.tmdb.org/t/p/w500/r8GAbBPNVag854hgEV4LDyWCaPk.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/lDPiNMKFZUg2d1vfBpduYmzTMfs.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Fantasía",
+      "Terror",
+      "Acción"
+    ],
+    "year": "2026",
+    "rating": "7.2",
+    "updated": "2026-11-25 02:12:11",
+    "type": "movie",
+    "has_extra_sources": false,
+    "extra_sources_count": 0,
+    "extra_sources": [],
+    "extra_sources_checked": true,
+    "extra_sources_checked_at": "2026-11-20 12:53:41"
   },
   {
     "tmdb": 615,

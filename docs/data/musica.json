@@ -12,8 +12,8 @@
       "Música"
     ],
     "year": "2026",
-    "rating": "8.4",
-    "updated": "2026-11-25 02:12:11",
+    "rating": "8.6",
+    "updated": "2026-11-25 17:02:50",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -35,7 +35,7 @@
     ],
     "year": "2026",
     "rating": "6.9",
-    "updated": "2026-11-25 02:12:11",
+    "updated": "2026-11-25 17:02:50",
     "type": "movie",
     "has_extra_sources": true,
     "extra_sources_count": 4,
@@ -46,26 +46,20 @@
     "extra_sources_checked_at": "2026-11-20 12:53:41"
   },
   {
-    "tmdb": 1299799,
-    "title": "Chopin",
-    "plot": "Sin sinopsis disponible.",
-    "poster": "https://image.tmdb.org/t/p/w500/lwEsL7EhbPtEyfgOuvrDUVXbTyQ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/wSM9pIhulPQpKZ26HYkwkYvy6OF.jpg",
+    "tmdb": 1452168,
+    "title": "Behemoth!",
+    "plot": "El talentoso violonchelista Alex Serian regresa a su hogar en Los Ángeles después de 20 años de giras. La música, que ha sido el río constante y absorbente de su vida, comienza a llevarlo a una aventura que lo cambiará para siempre.",
+    "poster": "https://image.tmdb.org/t/p/w500/51kfJbUK3Hf7Wk7KFRceiHNgU09.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
     "category": "Música",
     "genres": [
-      "Drama",
-      "Historia",
-      "Música"
+      "Música",
+      "Drama"
     ],
     "year": "2026",
-    "rating": "6.6",
-    "updated": "2026-11-25 02:12:11",
-    "type": "movie",
-    "has_extra_sources": false,
-    "extra_sources_count": 0,
-    "extra_sources": [],
-    "extra_sources_checked": true,
-    "extra_sources_checked_at": "2026-11-20 12:53:41"
+    "rating": "0.0",
+    "updated": "2026-11-25 17:02:50",
+    "type": "movie"
   },
   {
     "tmdb": 1649403,
@@ -79,13 +73,29 @@
     ],
     "year": "2026",
     "rating": "8.5",
-    "updated": "2026-11-25 02:12:11",
+    "updated": "2026-11-25 17:02:50",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
     "extra_sources": [],
     "extra_sources_checked": true,
     "extra_sources_checked_at": "2026-11-20 12:53:41"
+  },
+  {
+    "tmdb": 1378791,
+    "title": "Todo el mundo quiere a Bill Evans",
+    "plot": "Junio de 1961, Nueva York. El legendario pianista de jazz Bill Evans ha encontrado su propia voz y ha formado el trío perfecto junto al contrabajista Scott LaFaro, su alma gemela musical. Una residencia en el Village Vanguard culmina con la grabación en directo, en un solo día, de dos de los mejores discos de jazz de todos los tiempos. Días después, LaFaro muere trágicamente en un accidente de tráfico. Paralizado por el dolor, Evans deja de tocar por primera vez desde su infancia. Esta es la historia de lo que sucedió poco después para una de las figuras más influyentes y con más talento de la música del siglo XX.",
+    "poster": "https://image.tmdb.org/t/p/w500/tEwxfAQ8hdXEFZbYJZOF4Gp1020.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/tI0XbH8FhvVXLz8UDzEbr7ud4Ma.jpg",
+    "category": "Música",
+    "genres": [
+      "Drama",
+      "Música"
+    ],
+    "year": "2026",
+    "rating": "4.0",
+    "updated": "2026-11-25 17:02:50",
+    "type": "movie"
   },
   {
     "tmdb": 1405002,
@@ -100,28 +110,13 @@
     ],
     "year": "2026",
     "rating": "0.0",
-    "updated": "2026-11-25 02:12:11",
+    "updated": "2026-11-25 17:02:50",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
     "extra_sources": [],
     "extra_sources_checked": true,
     "extra_sources_checked_at": "2026-11-20 12:53:41"
-  },
-  {
-    "tmdb": 1797226,
-    "title": "하이브 치어링 파티",
-    "plot": "Sin sinopsis disponible.",
-    "poster": "https://image.tmdb.org/t/p/w500/8udWFUoL5NxqKR1xtYinhcxY3gn.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/rUzXvbNRIEs9r5qkh2reIGyPHCN.jpg",
-    "category": "Música",
-    "genres": [
-      "Música"
-    ],
-    "year": "2026",
-    "rating": "0.0",
-    "updated": "2026-11-25 02:12:11",
-    "type": "movie"
   },
   {
     "tmdb": 1718478,
@@ -1751,6 +1746,43 @@
     "year": "2022",
     "rating": "7.0",
     "updated": "2026-10-11 15:11:09",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1299799,
+    "title": "Chopin",
+    "plot": "Sin sinopsis disponible.",
+    "poster": "https://image.tmdb.org/t/p/w500/lwEsL7EhbPtEyfgOuvrDUVXbTyQ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/wSM9pIhulPQpKZ26HYkwkYvy6OF.jpg",
+    "category": "Música",
+    "genres": [
+      "Drama",
+      "Historia",
+      "Música"
+    ],
+    "year": "2026",
+    "rating": "6.6",
+    "updated": "2026-11-25 02:12:11",
+    "type": "movie",
+    "has_extra_sources": false,
+    "extra_sources_count": 0,
+    "extra_sources": [],
+    "extra_sources_checked": true,
+    "extra_sources_checked_at": "2026-11-20 12:53:41"
+  },
+  {
+    "tmdb": 1797226,
+    "title": "하이브 치어링 파티",
+    "plot": "Sin sinopsis disponible.",
+    "poster": "https://image.tmdb.org/t/p/w500/8udWFUoL5NxqKR1xtYinhcxY3gn.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/rUzXvbNRIEs9r5qkh2reIGyPHCN.jpg",
+    "category": "Música",
+    "genres": [
+      "Música"
+    ],
+    "year": "2026",
+    "rating": "0.0",
+    "updated": "2026-11-25 02:12:11",
     "type": "movie"
   },
   {
