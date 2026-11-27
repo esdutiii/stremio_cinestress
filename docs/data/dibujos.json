@@ -12,7 +12,7 @@
     ],
     "year": "1989",
     "rating": "8.0",
-    "updated": "2026-11-26 16:43:54",
+    "updated": "2026-11-27 01:38:39",
     "type": "series",
     "has_extra_sources": true,
     "extra_sources_count": 2,
@@ -37,7 +37,7 @@
     ],
     "year": "1999",
     "rating": "7.7",
-    "updated": "2026-11-26 16:43:54",
+    "updated": "2026-11-27 01:38:39",
     "type": "series",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -58,7 +58,7 @@
     ],
     "year": "1997",
     "rating": "8.3",
-    "updated": "2026-11-26 16:43:54",
+    "updated": "2026-11-27 01:38:39",
     "type": "series",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -80,7 +80,7 @@
     ],
     "year": "2015",
     "rating": "8.1",
-    "updated": "2026-11-26 16:43:54",
+    "updated": "2026-11-27 01:38:39",
     "type": "series",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -104,13 +104,30 @@
     ],
     "year": "2026",
     "rating": "7.1",
-    "updated": "2026-11-26 16:43:54",
+    "updated": "2026-11-27 01:38:39",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
     "extra_sources": [],
     "extra_sources_checked": true,
     "extra_sources_checked_at": "2026-11-20 12:53:41"
+  },
+  {
+    "tmdb": 615,
+    "title": "Futurama",
+    "plot": "Serie de animación creada por Matt Groening (creador también de Los Simpson) y David X. Cohen (guionista también de Los Simpson). Ambientada en la ciudad de \"Nueva Nueva York\" en el año 3000, la serie comienza con Philip J. Fry, un joven repartidor de pizza neoyorquino fracasado y desmotivado que es criogénicamente congelado por accidente la Nochevieja de 1999. Mil años después es descongelado, encontrándose en Nueva Nueva York el 31 de diciembre de 2999. El intento de Fry por escapar de la entonces obligatoria asignación laboral como repartidor termina cuando es contratado en Planet Express, una pequeña compañía de mensajería intergaláctica propiedad de su sobrino lejano, como repartidor. La serie trata sobre las aventuras de Fry y sus colegas cuando viajan por el universo haciendo repartos para Planet Express.",
+    "poster": "https://image.tmdb.org/t/p/w500/sqQGouRucsrFV2FgIZEKKkP5fSb.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/4xKG4S1IyLIglHbCYGJDsptgQNh.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Sci-Fi & Fantasy"
+    ],
+    "year": "1999",
+    "rating": "8.4",
+    "updated": "2026-11-27 01:38:39",
+    "type": "series"
   },
   {
     "tmdb": 1538497,
@@ -120,15 +137,13 @@
     "backdrop": "https://image.tmdb.org/t/p/original/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
     "category": "Dibujos",
     "genres": [
-      "Aventura",
       "Animación",
-      "Familia",
       "Fantasía",
-      "Comedia"
+      "Familia"
     ],
     "year": "2026",
-    "rating": "5.7",
-    "updated": "2026-11-26 16:43:54",
+    "rating": "5.8",
+    "updated": "2026-11-27 01:38:39",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -149,7 +164,7 @@
     ],
     "year": "2026",
     "rating": "9.0",
-    "updated": "2026-11-26 16:43:54",
+    "updated": "2026-11-27 01:38:39",
     "type": "movie"
   },
   {
@@ -167,7 +182,7 @@
     ],
     "year": "2026",
     "rating": "8.2",
-    "updated": "2026-11-26 16:43:54",
+    "updated": "2026-11-27 01:38:39",
     "type": "movie",
     "has_extra_sources": true,
     "extra_sources_count": 6,
@@ -176,22 +191,6 @@
     ],
     "extra_sources_checked": true,
     "extra_sources_checked_at": "2026-11-20 12:53:41"
-  },
-  {
-    "tmdb": 79481,
-    "title": "Battle Through the Heavens",
-    "plot": "En una tierra donde no hay magia presente. Una tierra donde los fuertes hacen las reglas y los débiles tienen que obedecer. Una tierra llena de atractivos tesoros y belleza, pero también llena de peligro imprevisto. Hace tres años, Xiao Yan, que había mostrado talentos que ninguno había visto en décadas, de repente lo perdió todo. Sus poderes, su reputación y la promesa a su madre. ¿Qué le ha hecho perder todos sus poderes? ¿Y por qué ha aparecido de repente su prometida?",
-    "poster": "https://image.tmdb.org/t/p/w500/oyoahIcdamTXwjIaL3CqZ1v5CLl.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/cTCn2EO69SERNfhaezJMoqBom4G.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Action & Adventure"
-    ],
-    "year": "2017",
-    "rating": "8.2",
-    "updated": "2026-11-26 16:43:54",
-    "type": "series"
   },
   {
     "tmdb": 1406492,
@@ -208,8 +207,46 @@
     ],
     "year": "2026",
     "rating": "7.0",
-    "updated": "2026-11-26 16:43:54",
+    "updated": "2026-11-27 01:38:39",
     "type": "movie"
+  },
+  {
+    "tmdb": 79481,
+    "title": "Battle Through the Heavens",
+    "plot": "En una tierra donde no hay magia presente. Una tierra donde los fuertes hacen las reglas y los débiles tienen que obedecer. Una tierra llena de atractivos tesoros y belleza, pero también llena de peligro imprevisto. Hace tres años, Xiao Yan, que había mostrado talentos que ninguno había visto en décadas, de repente lo perdió todo. Sus poderes, su reputación y la promesa a su madre. ¿Qué le ha hecho perder todos sus poderes? ¿Y por qué ha aparecido de repente su prometida?",
+    "poster": "https://image.tmdb.org/t/p/w500/oyoahIcdamTXwjIaL3CqZ1v5CLl.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/cTCn2EO69SERNfhaezJMoqBom4G.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Action & Adventure"
+    ],
+    "year": "2017",
+    "rating": "8.2",
+    "updated": "2026-11-27 01:38:39",
+    "type": "series"
+  },
+  {
+    "tmdb": 791523,
+    "title": "Wildwood: El Bosque Salvaje",
+    "plot": "Prue y su compañero de clase Curtis se ven arrastrados a un bosque mágico poblado por criaturas encantadas, aliados leales y adversarios formidables, mientras emprenden una misión desesperada para rescatar al hermano bebé de Prue —secuestrado por una bandada de cuervos liderada por una misteriosa mujer llamada Alexandra—.",
+    "poster": "https://image.tmdb.org/t/p/w500/sJ1uZ4DKsjs2iqLtCX46TifxqoE.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Aventura",
+      "Fantasía"
+    ],
+    "year": "2026",
+    "rating": "8.5",
+    "updated": "2026-11-27 01:38:39",
+    "type": "movie",
+    "has_extra_sources": false,
+    "extra_sources_count": 0,
+    "extra_sources": [],
+    "extra_sources_checked": true,
+    "extra_sources_checked_at": "2026-11-20 12:53:41"
   },
   {
     "tmdb": 1465063,
@@ -227,60 +264,12 @@
     ],
     "year": "2026",
     "rating": "8.0",
-    "updated": "2026-11-26 16:43:54",
+    "updated": "2026-11-27 01:38:39",
     "type": "movie",
     "has_extra_sources": true,
     "extra_sources_count": 2,
     "extra_sources": [
       "Peerflix"
-    ],
-    "extra_sources_checked": true,
-    "extra_sources_checked_at": "2026-11-20 12:53:41"
-  },
-  {
-    "tmdb": 791523,
-    "title": "Wildwood: El Bosque Salvaje",
-    "plot": "Prue y su compañero de clase Curtis se ven arrastrados a un bosque mágico poblado por criaturas encantadas, aliados leales y adversarios formidables, mientras emprenden una misión desesperada para rescatar al hermano bebé de Prue —secuestrado por una bandada de cuervos liderada por una misteriosa mujer llamada Alexandra—.",
-    "poster": "https://image.tmdb.org/t/p/w500/sJ1uZ4DKsjs2iqLtCX46TifxqoE.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Aventura",
-      "Fantasía"
-    ],
-    "year": "2026",
-    "rating": "8.5",
-    "updated": "2026-11-26 16:43:54",
-    "type": "movie",
-    "has_extra_sources": false,
-    "extra_sources_count": 0,
-    "extra_sources": [],
-    "extra_sources_checked": true,
-    "extra_sources_checked_at": "2026-11-20 12:53:41"
-  },
-  {
-    "tmdb": 105248,
-    "title": "Cyberpunk: Edgerunners",
-    "plot": "En una distopía plagada de corrupción e implantes cibernéticos, un chico prodigioso pero temerario trata de convertirse en un mercenario proscrito: un ‘edgerunner’.",
-    "poster": "https://image.tmdb.org/t/p/w500/v3JuB15WybKmxDeT1hWdK3j6eSJ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/bknKZO7DWVYKeByuJMnGI46PFZg.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Action & Adventure",
-      "Sci-Fi & Fantasy",
-      "Crimen"
-    ],
-    "year": "2022",
-    "rating": "8.5",
-    "updated": "2026-11-26 16:43:54",
-    "type": "series",
-    "has_extra_sources": true,
-    "extra_sources_count": 3,
-    "extra_sources": [
-      "Peerflix",
-      "Torrentio"
     ],
     "extra_sources_checked": true,
     "extra_sources_checked_at": "2026-11-20 12:53:41"
@@ -301,7 +290,7 @@
     ],
     "year": "2026",
     "rating": "7.3",
-    "updated": "2026-11-26 16:43:54",
+    "updated": "2026-11-27 01:38:39",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -323,7 +312,7 @@
     ],
     "year": "2026",
     "rating": "8.8",
-    "updated": "2026-11-26 16:43:54",
+    "updated": "2026-11-27 01:38:39",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -344,7 +333,7 @@
     ],
     "year": "2026",
     "rating": "7.9",
-    "updated": "2026-11-26 16:43:54",
+    "updated": "2026-11-27 01:38:39",
     "type": "movie",
     "has_extra_sources": true,
     "extra_sources_count": 3,
@@ -368,7 +357,7 @@
     ],
     "year": "2026",
     "rating": "7.9",
-    "updated": "2026-11-26 16:43:54",
+    "updated": "2026-11-27 01:38:39",
     "type": "series",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -391,7 +380,7 @@
     ],
     "year": "2026",
     "rating": "7.3",
-    "updated": "2026-11-26 16:43:54",
+    "updated": "2026-11-27 01:38:39",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -413,7 +402,7 @@
     ],
     "year": "2026",
     "rating": "6.8",
-    "updated": "2026-11-26 16:43:54",
+    "updated": "2026-11-27 01:38:39",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -435,7 +424,7 @@
     ],
     "year": "2026",
     "rating": "8.1",
-    "updated": "2026-11-26 16:43:54",
+    "updated": "2026-11-27 01:38:39",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -459,7 +448,7 @@
     ],
     "year": "2026",
     "rating": "8.0",
-    "updated": "2026-11-26 16:43:54",
+    "updated": "2026-11-27 01:38:39",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -480,7 +469,7 @@
     ],
     "year": "2026",
     "rating": "10.0",
-    "updated": "2026-11-26 16:43:54",
+    "updated": "2026-11-27 01:38:39",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -502,7 +491,7 @@
     ],
     "year": "2026",
     "rating": "0.0",
-    "updated": "2026-11-26 16:43:54",
+    "updated": "2026-11-27 01:38:39",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -2217,6 +2206,32 @@
     "type": "movie"
   },
   {
+    "tmdb": 105248,
+    "title": "Cyberpunk: Edgerunners",
+    "plot": "En una distopía plagada de corrupción e implantes cibernéticos, un chico prodigioso pero temerario trata de convertirse en un mercenario proscrito: un ‘edgerunner’.",
+    "poster": "https://image.tmdb.org/t/p/w500/v3JuB15WybKmxDeT1hWdK3j6eSJ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/bknKZO7DWVYKeByuJMnGI46PFZg.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy",
+      "Crimen"
+    ],
+    "year": "2022",
+    "rating": "8.5",
+    "updated": "2026-11-26 16:43:54",
+    "type": "series",
+    "has_extra_sources": true,
+    "extra_sources_count": 3,
+    "extra_sources": [
+      "Peerflix",
+      "Torrentio"
+    ],
+    "extra_sources_checked": true,
+    "extra_sources_checked_at": "2026-11-20 12:53:41"
+  },
+  {
     "tmdb": 1300926,
     "title": "Angry Birds 3: La Pelicula",
     "plot": "Red se enfrenta a su mayor desafío hasta la fecha: sobrevivir a la paternidad mientras salva el mundo.",
@@ -2296,23 +2311,6 @@
     "extra_sources": [],
     "extra_sources_checked": true,
     "extra_sources_checked_at": "2026-11-20 12:53:41"
-  },
-  {
-    "tmdb": 615,
-    "title": "Futurama",
-    "plot": "Serie de animación creada por Matt Groening (creador también de Los Simpson) y David X. Cohen (guionista también de Los Simpson). Ambientada en la ciudad de \"Nueva Nueva York\" en el año 3000, la serie comienza con Philip J. Fry, un joven repartidor de pizza neoyorquino fracasado y desmotivado que es criogénicamente congelado por accidente la Nochevieja de 1999. Mil años después es descongelado, encontrándose en Nueva Nueva York el 31 de diciembre de 2999. El intento de Fry por escapar de la entonces obligatoria asignación laboral como repartidor termina cuando es contratado en Planet Express, una pequeña compañía de mensajería intergaláctica propiedad de su sobrino lejano, como repartidor. La serie trata sobre las aventuras de Fry y sus colegas cuando viajan por el universo haciendo repartos para Planet Express.",
-    "poster": "https://image.tmdb.org/t/p/w500/sqQGouRucsrFV2FgIZEKKkP5fSb.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/4xKG4S1IyLIglHbCYGJDsptgQNh.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Sci-Fi & Fantasy"
-    ],
-    "year": "1999",
-    "rating": "8.4",
-    "updated": "2026-11-24 03:55:24",
-    "type": "series"
   },
   {
     "tmdb": 1662511,
