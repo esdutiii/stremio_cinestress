@@ -12,7 +12,7 @@
     ],
     "year": "1989",
     "rating": "8.0",
-    "updated": "2026-12-05 00:49:05",
+    "updated": "2026-12-05 15:28:14",
     "type": "series",
     "has_extra_sources": true,
     "extra_sources_count": 2,
@@ -36,7 +36,7 @@
     ],
     "year": "1999",
     "rating": "7.4",
-    "updated": "2026-12-05 00:49:05",
+    "updated": "2026-12-05 15:28:14",
     "type": "series"
   },
   {
@@ -52,7 +52,7 @@
     ],
     "year": "1997",
     "rating": "8.3",
-    "updated": "2026-12-05 00:49:05",
+    "updated": "2026-12-05 15:28:14",
     "type": "series",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -74,7 +74,7 @@
     ],
     "year": "2015",
     "rating": "8.1",
-    "updated": "2026-12-05 00:49:05",
+    "updated": "2026-12-05 15:28:14",
     "type": "series",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -98,7 +98,7 @@
     ],
     "year": "2026",
     "rating": "6.5",
-    "updated": "2026-12-05 00:49:05",
+    "updated": "2026-12-05 15:28:14",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -122,7 +122,7 @@
     ],
     "year": "2026",
     "rating": "7.2",
-    "updated": "2026-12-05 00:49:05",
+    "updated": "2026-12-05 15:28:14",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -144,13 +144,56 @@
     ],
     "year": "2026",
     "rating": "8.5",
-    "updated": "2026-12-05 00:49:05",
+    "updated": "2026-12-05 15:28:14",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
     "extra_sources": [],
     "extra_sources_checked": true,
     "extra_sources_checked_at": "2026-11-20 12:53:41"
+  },
+  {
+    "tmdb": 1084244,
+    "title": "Toy Story 5",
+    "plot": "Los juguetes de Bonnie se enfrentan a otra amenaza cuando la niña recibe una tableta llamada Lilypad, la cual absorbe toda su atención y pone en peligro el juego tradicional. Todos deben unirse para competir contra la tecnología y recuperar su lugar.",
+    "poster": "https://image.tmdb.org/t/p/w500/pTjZfbFVWUIwUM5OzX3LVh84ejU.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Comedia",
+      "Aventura"
+    ],
+    "year": "2026",
+    "rating": "8.2",
+    "updated": "2026-12-05 15:28:14",
+    "type": "movie",
+    "has_extra_sources": true,
+    "extra_sources_count": 6,
+    "extra_sources": [
+      "Peerflix"
+    ],
+    "extra_sources_checked": true,
+    "extra_sources_checked_at": "2026-11-20 12:53:41"
+  },
+  {
+    "tmdb": 1204680,
+    "title": "Coyote vs. Acme",
+    "plot": "Después de que todos los productos fabricados por ACME Corporation le salgan mal a Wile E. Coyote, en su persecución del Correcaminos, contrata a un abogado humano igualmente desafortunado para demandar a la empresa. Cuando el abogado de Wile E. descubre que el intimidante jefe de su antiguo bufete es el director general de ACME, se une a Wile E. para ganar el juicio contra él.",
+    "poster": "https://image.tmdb.org/t/p/w500/vWFz9spZFBkJvForuYrKK2ntOLB.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Comedia",
+      "Aventura",
+      "Familia",
+      "Animación"
+    ],
+    "year": "2026",
+    "rating": "8.1",
+    "updated": "2026-12-05 15:28:14",
+    "type": "movie"
   },
   {
     "tmdb": 1406492,
@@ -166,8 +209,8 @@
       "Terror"
     ],
     "year": "2026",
-    "rating": "7.0",
-    "updated": "2026-12-05 00:49:05",
+    "rating": "7.1",
+    "updated": "2026-12-05 15:28:14",
     "type": "movie"
   },
   {
@@ -186,7 +229,7 @@
     ],
     "year": "2026",
     "rating": "7.4",
-    "updated": "2026-12-05 00:49:05",
+    "updated": "2026-12-05 15:28:14",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -210,7 +253,7 @@
     ],
     "year": "2026",
     "rating": "8.0",
-    "updated": "2026-12-05 00:49:05",
+    "updated": "2026-12-05 15:28:14",
     "type": "movie",
     "has_extra_sources": true,
     "extra_sources_count": 2,
@@ -219,6 +262,24 @@
     ],
     "extra_sources_checked": true,
     "extra_sources_checked_at": "2026-11-20 12:53:41"
+  },
+  {
+    "tmdb": 1300926,
+    "title": "Angry Birds 3: La Pelicula",
+    "plot": "Red se enfrenta a su mayor desafío hasta la fecha: sobrevivir a la paternidad mientras salva el mundo.",
+    "poster": "https://image.tmdb.org/t/p/w500/Ac6pEfyqB2Aqvw5VQ2gYwESWHNz.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Aventura",
+      "Animación",
+      "Comedia",
+      "Familia"
+    ],
+    "year": "2026",
+    "rating": "0.0",
+    "updated": "2026-12-05 15:28:14",
+    "type": "movie"
   },
   {
     "tmdb": 1519780,
@@ -233,8 +294,8 @@
       "Familia"
     ],
     "year": "2026",
-    "rating": "4.0",
-    "updated": "2026-12-05 00:49:05",
+    "rating": "5.6",
+    "updated": "2026-12-05 15:28:14",
     "type": "movie"
   },
   {
@@ -252,7 +313,7 @@
     ],
     "year": "2026",
     "rating": "9.1",
-    "updated": "2026-12-05 00:49:05",
+    "updated": "2026-12-05 15:28:14",
     "type": "movie"
   },
   {
@@ -271,7 +332,7 @@
     ],
     "year": "2026",
     "rating": "5.8",
-    "updated": "2026-12-05 00:49:05",
+    "updated": "2026-12-05 15:28:14",
     "type": "movie"
   },
   {
@@ -289,8 +350,30 @@
     ],
     "year": "2026",
     "rating": "7.8",
-    "updated": "2026-12-05 00:49:05",
+    "updated": "2026-12-05 15:28:14",
     "type": "movie"
+  },
+  {
+    "tmdb": 314271,
+    "title": "Bass X Machina",
+    "plot": "En un Oeste ‘steampunk’ invadido por forajidos, máquinas y fuerzas sobrenaturales, un padre se ve obligado a ser juez, jurado y verdugo para proteger a su familia.",
+    "poster": "https://image.tmdb.org/t/p/w500/q7eWmFOfdHqm15YrKiYmR8XEVRx.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ygjcwHWhhCaNPaPP965Du7eR2gO.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Western",
+      "Sci-Fi & Fantasy"
+    ],
+    "year": "2026",
+    "rating": "7.8",
+    "updated": "2026-12-05 15:28:14",
+    "type": "series",
+    "has_extra_sources": false,
+    "extra_sources_count": 0,
+    "extra_sources": [],
+    "extra_sources_checked": true,
+    "extra_sources_checked_at": "2026-11-20 12:53:41"
   },
   {
     "tmdb": 1477104,
@@ -307,30 +390,8 @@
     ],
     "year": "2026",
     "rating": "7.2",
-    "updated": "2026-12-05 00:49:05",
+    "updated": "2026-12-05 15:28:14",
     "type": "movie",
-    "has_extra_sources": false,
-    "extra_sources_count": 0,
-    "extra_sources": [],
-    "extra_sources_checked": true,
-    "extra_sources_checked_at": "2026-11-20 12:53:41"
-  },
-  {
-    "tmdb": 314271,
-    "title": "Bass X Machina",
-    "plot": "En un Oeste ‘steampunk’ invadido por forajidos, máquinas y fuerzas sobrenaturales, un padre se ve obligado a ser juez, jurado y verdugo para proteger a su familia.",
-    "poster": "https://image.tmdb.org/t/p/w500/q7eWmFOfdHqm15YrKiYmR8XEVRx.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ygjcwHWhhCaNPaPP965Du7eR2gO.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Western",
-      "Sci-Fi & Fantasy"
-    ],
-    "year": "2026",
-    "rating": "7.8",
-    "updated": "2026-12-05 00:49:05",
-    "type": "series",
     "has_extra_sources": false,
     "extra_sources_count": 0,
     "extra_sources": [],
@@ -351,7 +412,7 @@
     ],
     "year": "2026",
     "rating": "9.0",
-    "updated": "2026-12-05 00:49:05",
+    "updated": "2026-12-05 15:28:14",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -373,7 +434,7 @@
     ],
     "year": "2026",
     "rating": "6.9",
-    "updated": "2026-12-05 00:49:05",
+    "updated": "2026-12-05 15:28:14",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -395,7 +456,7 @@
     ],
     "year": "2026",
     "rating": "8.2",
-    "updated": "2026-12-05 00:49:05",
+    "updated": "2026-12-05 15:28:14",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -419,7 +480,7 @@
     ],
     "year": "2026",
     "rating": "8.0",
-    "updated": "2026-12-05 00:49:05",
+    "updated": "2026-12-05 15:28:14",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -440,13 +501,31 @@
     ],
     "year": "2026",
     "rating": "10.0",
-    "updated": "2026-12-05 00:49:05",
+    "updated": "2026-12-05 15:28:14",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
     "extra_sources": [],
     "extra_sources_checked": true,
     "extra_sources_checked_at": "2026-11-20 12:53:41"
+  },
+  {
+    "tmdb": 261305,
+    "title": "火旺",
+    "plot": "Sin sinopsis disponible.",
+    "poster": "https://image.tmdb.org/t/p/w500/wykPq7U3KZoeE1G1qp6Ub3KynQg.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/avJfwUMWaHtMb97lFGQdl0ZpoFL.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Drama",
+      "Sci-Fi & Fantasy",
+      "Action & Adventure"
+    ],
+    "year": "2026",
+    "rating": "6.0",
+    "updated": "2026-12-05 15:28:14",
+    "type": "series"
   },
   {
     "tmdb": 748681,
@@ -463,7 +542,7 @@
     ],
     "year": "2026",
     "rating": "0.0",
-    "updated": "2026-12-05 00:49:05",
+    "updated": "2026-12-05 15:28:14",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -559,31 +638,6 @@
     "has_extra_sources": false,
     "extra_sources_count": 0,
     "extra_sources": [],
-    "extra_sources_checked": true,
-    "extra_sources_checked_at": "2026-11-20 12:53:41"
-  },
-  {
-    "tmdb": 1084244,
-    "title": "Toy Story 5",
-    "plot": "Los juguetes de Bonnie se enfrentan a otra amenaza cuando la niña recibe una tableta llamada Lilypad, la cual absorbe toda su atención y pone en peligro el juego tradicional. Todos deben unirse para competir contra la tecnología y recuperar su lugar.",
-    "poster": "https://image.tmdb.org/t/p/w500/pTjZfbFVWUIwUM5OzX3LVh84ejU.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/8sSKdEmlmqF4kJUd28SqthXC4yZ.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Comedia",
-      "Animación",
-      "Familia",
-      "Aventura"
-    ],
-    "year": "2026",
-    "rating": "7.5",
-    "updated": "2026-11-11 18:03:45",
-    "type": "movie",
-    "has_extra_sources": true,
-    "extra_sources_count": 6,
-    "extra_sources": [
-      "Peerflix"
-    ],
     "extra_sources_checked": true,
     "extra_sources_checked_at": "2026-11-20 12:53:41"
   },
@@ -2256,42 +2310,6 @@
     "rating": "8.5",
     "updated": "2026-12-04 09:35:14",
     "type": "series"
-  },
-  {
-    "tmdb": 1300926,
-    "title": "Angry Birds 3: La Pelicula",
-    "plot": "Red se enfrenta a su mayor desafío hasta la fecha: sobrevivir a la paternidad mientras salva el mundo.",
-    "poster": "https://image.tmdb.org/t/p/w500/Ac6pEfyqB2Aqvw5VQ2gYwESWHNz.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Aventura",
-      "Animación",
-      "Comedia",
-      "Familia"
-    ],
-    "year": "2026",
-    "rating": "0.0",
-    "updated": "2026-12-04 09:35:14",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1204680,
-    "title": "Coyote vs. Acme",
-    "plot": "Después de que todos los productos fabricados por ACME Corporation le salgan mal a Wile E. Coyote, en su persecución del Correcaminos, contrata a un abogado humano igualmente desafortunado para demandar a la empresa. Cuando el abogado de Wile E. descubre que el intimidante jefe de su antiguo bufete es el director general de ACME, se une a Wile E. para ganar el juicio contra él.",
-    "poster": "https://image.tmdb.org/t/p/w500/vWFz9spZFBkJvForuYrKK2ntOLB.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Comedia",
-      "Aventura",
-      "Familia",
-      "Animación"
-    ],
-    "year": "2026",
-    "rating": "8.2",
-    "updated": "2026-12-03 06:54:43",
-    "type": "movie"
   },
   {
     "tmdb": 1599184,
