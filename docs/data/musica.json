@@ -11,8 +11,8 @@
       "Drama"
     ],
     "year": "2026",
-    "rating": "6.9",
-    "updated": "2026-12-05 15:28:14",
+    "rating": "7.1",
+    "updated": "2026-12-05 23:57:04",
     "type": "movie"
   },
   {
@@ -29,7 +29,7 @@
     ],
     "year": "2026",
     "rating": "6.5",
-    "updated": "2026-12-05 15:28:14",
+    "updated": "2026-12-05 23:57:04",
     "type": "movie"
   },
   {
@@ -46,7 +46,7 @@
     ],
     "year": "2026",
     "rating": "8.5",
-    "updated": "2026-12-05 15:28:14",
+    "updated": "2026-12-05 23:57:04",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -55,21 +55,24 @@
     "extra_sources_checked_at": "2026-11-20 12:53:41"
   },
   {
-    "tmdb": 1801852,
-    "title": "Los Fraguel: Un regalo navideño",
-    "plot": "Es la época navideña en Fraggle Rock y Dudo intenta contagiar su alegría, pero cuando el espíritu festivo decae, Dudo se propone descubrir qué hace que esas fechas sean especiales.",
-    "poster": "https://image.tmdb.org/t/p/w500/lCOJ4ZqBAkwlz3uCtIn0mOUgfxS.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/72GEYmf40psyPIQIRkjQKkv3900.jpg",
+    "tmdb": 1649403,
+    "title": "George Michael: The Faith Tour",
+    "plot": "Sin sinopsis disponible.",
+    "poster": "https://image.tmdb.org/t/p/w500/eUGdToeZasqb8FRbTgezietxfW2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/7jPnBTbEB18yOoQcZm3ubPhn8Fd.jpg",
     "category": "Música",
     "genres": [
-      "Comedia",
-      "Familia",
       "Música"
     ],
     "year": "2026",
-    "rating": "10.0",
-    "updated": "2026-12-05 15:28:14",
-    "type": "movie"
+    "rating": "8.5",
+    "updated": "2026-12-05 23:57:04",
+    "type": "movie",
+    "has_extra_sources": false,
+    "extra_sources_count": 0,
+    "extra_sources": [],
+    "extra_sources_checked": true,
+    "extra_sources_checked_at": "2026-11-20 12:53:41"
   },
   {
     "tmdb": 1378791,
@@ -84,7 +87,7 @@
     ],
     "year": "2026",
     "rating": "5.3",
-    "updated": "2026-12-05 15:28:14",
+    "updated": "2026-12-05 23:57:04",
     "type": "movie"
   },
   {
@@ -100,7 +103,7 @@
     ],
     "year": "2026",
     "rating": "0.0",
-    "updated": "2026-12-05 15:28:14",
+    "updated": "2026-12-05 23:57:04",
     "type": "movie",
     "has_extra_sources": false,
     "extra_sources_count": 0,
@@ -1739,24 +1742,21 @@
     "type": "movie"
   },
   {
-    "tmdb": 1649403,
-    "title": "George Michael: The Faith Tour",
-    "plot": "Sin sinopsis disponible.",
-    "poster": "https://image.tmdb.org/t/p/w500/eUGdToeZasqb8FRbTgezietxfW2.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/7jPnBTbEB18yOoQcZm3ubPhn8Fd.jpg",
+    "tmdb": 1801852,
+    "title": "Los Fraguel: Un regalo navideño",
+    "plot": "Es la época navideña en Fraggle Rock y Dudo intenta contagiar su alegría, pero cuando el espíritu festivo decae, Dudo se propone descubrir qué hace que esas fechas sean especiales.",
+    "poster": "https://image.tmdb.org/t/p/w500/lCOJ4ZqBAkwlz3uCtIn0mOUgfxS.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/72GEYmf40psyPIQIRkjQKkv3900.jpg",
     "category": "Música",
     "genres": [
+      "Comedia",
+      "Familia",
       "Música"
     ],
     "year": "2026",
-    "rating": "8.5",
-    "updated": "2026-12-05 00:49:05",
-    "type": "movie",
-    "has_extra_sources": false,
-    "extra_sources_count": 0,
-    "extra_sources": [],
-    "extra_sources_checked": true,
-    "extra_sources_checked_at": "2026-11-20 12:53:41"
+    "rating": "10.0",
+    "updated": "2026-12-05 15:28:14",
+    "type": "movie"
   },
   {
     "tmdb": 1559980,
