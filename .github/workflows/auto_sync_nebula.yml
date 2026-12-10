@@ -2,8 +2,8 @@ name: Sincronizar Catálogo Nebula
 
 on:
   schedule:
-    # Se ejecuta cada 6 horas (01:00, 07:00, 13:00 y 19:00 UTC) tras el cambio diario de clave
-    - cron: '0 1,7,13,19 * * *'
+    # Dos veces al día: 12:00 y 21:00 hora España (11:00 y 20:00 UTC en horario de invierno)
+    - cron: '0 11,20 * * *'
   workflow_dispatch:
     inputs:
       nebula_key:
