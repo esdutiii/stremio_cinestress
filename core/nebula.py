@@ -256,6 +256,8 @@ def obtener_clave_telethon(
                     clave, _ = _buscar_en_mensaje(msg_tema)
                     if clave:
                         return clave
+                    txt_tema = getattr(msg_tema, "raw_text", None) or getattr(msg_tema, "message", None) or ""
+                    print(f"[Nebula/Telethon] Mensaje raíz id={tema} sin clave (len={len(txt_tema)}, tipo={type(msg_tema).__name__}).")
 
             intentos: list[dict[str, Any]] = []
             if tema.isdigit():
