@@ -209,6 +209,17 @@ def obtener_clave_telethon(
     objetivo = (chat_id or os.environ.get("TELEGRAM_CHAT_ID") or "").strip()
     tema = str(topic_id or os.environ.get("TELEGRAM_TOPIC_ID") or "").strip()
     if not (aid and ahash and sess and objetivo):
+        faltan = [
+            nombre
+            for nombre, val in (
+                ("TELEGRAM_API_ID", aid),
+                ("TELEGRAM_API_HASH", ahash),
+                ("TELEGRAM_STRING_SESSION", sess),
+                ("TELEGRAM_CHAT_ID", objetivo),
+            )
+            if not val
+        ]
+        print(f"[Nebula/Telethon] Faltan variables: {', '.join(faltan)}")
         return None
 
     import asyncio
@@ -218,15 +229,20 @@ def obtener_clave_telethon(
     async def _leer() -> str | None:
         async with TelegramClient(StringSession(sess), int(aid), ahash) as client:
             entidad: Any = int(objetivo) if objetivo.lstrip("-").isdigit() else objetivo
-            kwargs: dict[str, Any] = {"limit": 150}
+            intentos: list[dict[str, Any]] = []
             if tema.isdigit():
-                kwargs["reply_to"] = int(tema)
-                kwargs["limit"] = 20
-            async for msg in client.iter_messages(entidad, **kwargs):
-                texto = getattr(msg, "raw_text", None) or getattr(msg, "message", None) or ""
-                clave = extraer_clave_de_texto(texto)
-                if clave:
-                    return clave
+                intentos.append({"reply_to": int(tema), "limit": 30})
+            intentos.append({"limit": 150})
+
+            for kwargs in intentos:
+                vistos = 0
+                async for msg in client.iter_messages(entidad, **kwargs):
+                    vistos += 1
+                    texto = getattr(msg, "raw_text", None) or getattr(msg, "message", None) or ""
+                    clave = extraer_clave_de_texto(texto)
+                    if clave:
+                        return clave
+                print(f"[Nebula/Telethon] Sin clave en {vistos} mensajes (filtro={kwargs}).")
         return None
 
     return asyncio.run(_leer())
