@@ -250,20 +250,38 @@ def obtener_clave_telethon(
     async def _leer() -> str | None:
         async with TelegramClient(StringSession(sess), int(aid), ahash) as client:
             entidad: Any = int(objetivo) if objetivo.lstrip("-").isdigit() else objetivo
+            candidatos: list[tuple[float, str]] = []
+
+            def _registrar(msg_obj: Any) -> None:
+                clave, _ = _buscar_en_mensaje(msg_obj)
+                if not clave:
+                    return
+                dt = getattr(msg_obj, "edit_date", None) or getattr(msg_obj, "date", None)
+                ts = dt.timestamp() if dt is not None else 0.0
+                candidatos.append((ts, clave))
+
+            # Buscamos en el historial completo del grupo (todos los temas y mensajes editados).
+            for consulta in ("Clave del catálogo", "Clave"):
+                vistos = 0
+                async for msg in client.iter_messages(entidad, search=consulta, limit=20):
+                    vistos += 1
+                    _registrar(msg)
+                if candidatos:
+                    candidatos.sort(key=lambda item: item[0], reverse=True)
+                    return candidatos[0][1]
+                print(f"[Nebula/Telethon] Sin clave en búsqueda {consulta!r} ({vistos} mensajes).")
+
             if tema.isdigit():
                 msg_tema = await client.get_messages(entidad, ids=int(tema))
                 if msg_tema is not None:
-                    clave, _ = _buscar_en_mensaje(msg_tema)
-                    if clave:
-                        return clave
-                    txt_tema = getattr(msg_tema, "raw_text", None) or getattr(msg_tema, "message", None) or ""
-                    print(f"[Nebula/Telethon] Mensaje raíz id={tema} sin clave (len={len(txt_tema)}, tipo={type(msg_tema).__name__}).")
+                    _registrar(msg_tema)
+                    if candidatos:
+                        return candidatos[0][1]
 
             intentos: list[dict[str, Any]] = []
             if tema.isdigit():
                 intentos.append({"reply_to": int(tema), "limit": 30})
             intentos.append({"filter": InputMessagesFilterPinned(), "limit": 20})
-            intentos.append({"limit": 300})
 
             for kwargs in intentos:
                 vistos = 0
@@ -272,17 +290,21 @@ def obtener_clave_telethon(
                     vistos += 1
                     clave, enlaces = _buscar_en_mensaje(msg)
                     if clave:
-                        return clave
+                        _registrar(msg)
                     enlaces_pendientes.extend(enlaces)
+
+                if candidatos:
+                    candidatos.sort(key=lambda item: item[0], reverse=True)
+                    return candidatos[0][1]
 
                 if enlaces_pendientes:
                     destinos = await client.get_messages(entidad, ids=list(dict.fromkeys(enlaces_pendientes)))
                     for dest in destinos or []:
-                        if dest is None:
-                            continue
-                        clave, _ = _buscar_en_mensaje(dest)
-                        if clave:
-                            return clave
+                        if dest is not None:
+                            _registrar(dest)
+                    if candidatos:
+                        candidatos.sort(key=lambda item: item[0], reverse=True)
+                        return candidatos[0][1]
 
                 print(
                     f"[Nebula/Telethon] Sin clave en {vistos} mensajes "
