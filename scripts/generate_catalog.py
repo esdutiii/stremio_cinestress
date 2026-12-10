@@ -198,6 +198,7 @@ def _query_nebula(cur, where_sql: str, params: tuple = (), limit: int = 100):
     """Consultamos nebula_titles con las mismas columnas que pelis/series."""
     if not _nebula_disponible(cur):
         return []
+    where_safe = where_sql.replace("%", "%%") if not params else where_sql
     cur.execute(
         f"""
         SELECT tmdb, title as titulo, overview as plot, poster, backdrop as fondo,
@@ -205,7 +206,7 @@ def _query_nebula(cur, where_sql: str, params: tuple = (), limit: int = 100):
                rating, media_type as type
         FROM nebula_titles
         WHERE tmdb IS NOT NULL AND poster IS NOT NULL AND poster != ''
-          AND ({where_sql})
+          AND ({where_safe})
         ORDER BY updated DESC NULLS LAST
         LIMIT %s
         """,
