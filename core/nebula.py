@@ -225,6 +225,27 @@ def obtener_clave_telethon(
     import asyncio
     from telethon import TelegramClient
     from telethon.sessions import StringSession
+    from telethon.tl.types import InputMessagesFilterPinned
+
+    def _buscar_en_mensaje(msg_obj: Any) -> tuple[str | None, list[int]]:
+        texto = getattr(msg_obj, "raw_text", None) or getattr(msg_obj, "message", None) or ""
+        clave = extraer_clave_de_texto(texto)
+        if clave:
+            return clave, []
+
+        enlaces_msg: list[int] = []
+        markup = getattr(msg_obj, "reply_markup", None)
+        for row in getattr(markup, "rows", None) or []:
+            for btn in getattr(row, "buttons", None) or []:
+                btxt = getattr(btn, "text", "") or ""
+                burl = getattr(btn, "url", "") or ""
+                clave_btn = extraer_clave_de_texto(f"{btxt} {burl}")
+                if clave_btn:
+                    return clave_btn, []
+                m = re.search(r"t\.me/c/\d+/(\d+)", burl)
+                if m:
+                    enlaces_msg.append(int(m.group(1)))
+        return None, enlaces_msg
 
     async def _leer() -> str | None:
         async with TelegramClient(StringSession(sess), int(aid), ahash) as client:
@@ -232,17 +253,32 @@ def obtener_clave_telethon(
             intentos: list[dict[str, Any]] = []
             if tema.isdigit():
                 intentos.append({"reply_to": int(tema), "limit": 30})
-            intentos.append({"limit": 150})
+            intentos.append({"filter": InputMessagesFilterPinned(), "limit": 20})
+            intentos.append({"limit": 300})
 
             for kwargs in intentos:
                 vistos = 0
+                enlaces_pendientes: list[int] = []
                 async for msg in client.iter_messages(entidad, **kwargs):
                     vistos += 1
-                    texto = getattr(msg, "raw_text", None) or getattr(msg, "message", None) or ""
-                    clave = extraer_clave_de_texto(texto)
+                    clave, enlaces = _buscar_en_mensaje(msg)
                     if clave:
                         return clave
-                print(f"[Nebula/Telethon] Sin clave en {vistos} mensajes (filtro={kwargs}).")
+                    enlaces_pendientes.extend(enlaces)
+
+                if enlaces_pendientes:
+                    destinos = await client.get_messages(entidad, ids=list(dict.fromkeys(enlaces_pendientes)))
+                    for dest in destinos or []:
+                        if dest is None:
+                            continue
+                        clave, _ = _buscar_en_mensaje(dest)
+                        if clave:
+                            return clave
+
+                print(
+                    f"[Nebula/Telethon] Sin clave en {vistos} mensajes "
+                    f"(enlaces={enlaces_pendientes[:5]}, filtro={ {k: v for k, v in kwargs.items() if k != 'filter'} })."
+                )
         return None
 
     return asyncio.run(_leer())
