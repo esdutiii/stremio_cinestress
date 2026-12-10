@@ -200,12 +200,14 @@ def obtener_clave_telethon(
     api_hash: str | None = None,
     string_session: str | None = None,
     chat_id: str | None = None,
+    topic_id: str | int | None = None,
 ) -> str | None:
     """Leemos la clave diaria desde un grupo o canal privado usando sesión de usuario (Telethon)."""
     aid = str(api_id or os.environ.get("TELEGRAM_API_ID") or "").strip()
     ahash = (api_hash or os.environ.get("TELEGRAM_API_HASH") or "").strip()
     sess = (string_session or os.environ.get("TELEGRAM_STRING_SESSION") or "").strip()
     objetivo = (chat_id or os.environ.get("TELEGRAM_CHAT_ID") or "").strip()
+    tema = str(topic_id or os.environ.get("TELEGRAM_TOPIC_ID") or "").strip()
     if not (aid and ahash and sess and objetivo):
         return None
 
@@ -216,7 +218,11 @@ def obtener_clave_telethon(
     async def _leer() -> str | None:
         async with TelegramClient(StringSession(sess), int(aid), ahash) as client:
             entidad: Any = int(objetivo) if objetivo.lstrip("-").isdigit() else objetivo
-            async for msg in client.iter_messages(entidad, limit=25):
+            kwargs: dict[str, Any] = {"limit": 150}
+            if tema.isdigit():
+                kwargs["reply_to"] = int(tema)
+                kwargs["limit"] = 20
+            async for msg in client.iter_messages(entidad, **kwargs):
                 texto = getattr(msg, "raw_text", None) or getattr(msg, "message", None) or ""
                 clave = extraer_clave_de_texto(texto)
                 if clave:
