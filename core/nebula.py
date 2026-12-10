@@ -250,6 +250,13 @@ def obtener_clave_telethon(
     async def _leer() -> str | None:
         async with TelegramClient(StringSession(sess), int(aid), ahash) as client:
             entidad: Any = int(objetivo) if objetivo.lstrip("-").isdigit() else objetivo
+            if tema.isdigit():
+                msg_tema = await client.get_messages(entidad, ids=int(tema))
+                if msg_tema is not None:
+                    clave, _ = _buscar_en_mensaje(msg_tema)
+                    if clave:
+                        return clave
+
             intentos: list[dict[str, Any]] = []
             if tema.isdigit():
                 intentos.append({"reply_to": int(tema), "limit": 30})
