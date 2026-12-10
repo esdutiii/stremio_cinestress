@@ -258,19 +258,30 @@ def get_nebula_movie_links(tmdb_id: int) -> list[dict[str, Any]]:
         conn = get_connection()
         cursor = conn.cursor()
         placeholder = "%s" if _is_postgres() else "?"
-        query = (
-            f"SELECT url, calidad, audio, info, key_hex, nonce_hex FROM nebula_movie_links "
-            f"WHERE tmdb = {placeholder}"
-        )
-        cursor.execute(query, (int(tmdb_id),))
+        try:
+            cursor.execute(
+                f"SELECT url, calidad, audio, info, key_hex, nonce_hex FROM nebula_movie_links "
+                f"WHERE tmdb = {placeholder}",
+                (int(tmdb_id),),
+            )
+            con_claves = True
+        except Exception:
+            if _is_postgres():
+                conn.rollback()
+            cursor.execute(
+                f"SELECT url, calidad, audio, info FROM nebula_movie_links "
+                f"WHERE tmdb = {placeholder}",
+                (int(tmdb_id),),
+            )
+            con_claves = False
         return [
             {
                 "url": r["url"],
                 "calidad": r["calidad"] or "1080p",
                 "audio": r["audio"] or "",
                 "info": r["info"] or "",
-                "key_hex": r["key_hex"] or "",
-                "nonce_hex": r["nonce_hex"] or "",
+                "key_hex": (r["key_hex"] or "") if con_claves else "",
+                "nonce_hex": (r["nonce_hex"] or "") if con_claves else "",
             }
             for r in cursor.fetchall()
         ]
@@ -288,19 +299,30 @@ def get_nebula_episode_links(tmdb_id: int, season: int, episode: int) -> list[di
         conn = get_connection()
         cursor = conn.cursor()
         placeholder = "%s" if _is_postgres() else "?"
-        query = (
-            f"SELECT url, calidad, audio, info, key_hex, nonce_hex FROM nebula_episode_links "
-            f"WHERE tmdb = {placeholder} AND temporada = {placeholder} AND episodio = {placeholder}"
-        )
-        cursor.execute(query, (int(tmdb_id), int(season), int(episode)))
+        try:
+            cursor.execute(
+                f"SELECT url, calidad, audio, info, key_hex, nonce_hex FROM nebula_episode_links "
+                f"WHERE tmdb = {placeholder} AND temporada = {placeholder} AND episodio = {placeholder}",
+                (int(tmdb_id), int(season), int(episode)),
+            )
+            con_claves = True
+        except Exception:
+            if _is_postgres():
+                conn.rollback()
+            cursor.execute(
+                f"SELECT url, calidad, audio, info FROM nebula_episode_links "
+                f"WHERE tmdb = {placeholder} AND temporada = {placeholder} AND episodio = {placeholder}",
+                (int(tmdb_id), int(season), int(episode)),
+            )
+            con_claves = False
         return [
             {
                 "url": r["url"],
                 "calidad": r["calidad"] or "1080p",
                 "audio": r["audio"] or "",
                 "info": r["info"] or "",
-                "key_hex": r["key_hex"] or "",
-                "nonce_hex": r["nonce_hex"] or "",
+                "key_hex": (r["key_hex"] or "") if con_claves else "",
+                "nonce_hex": (r["nonce_hex"] or "") if con_claves else "",
             }
             for r in cursor.fetchall()
         ]
