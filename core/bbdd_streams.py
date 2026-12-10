@@ -288,6 +288,8 @@ def _candidatos_bbdd(
                     "rank": rank,
                     "index": base_idx + offset,
                     "estado": None,
+                    "key_hex": (link.get("key_hex") or "").strip(),
+                    "nonce_hex": (link.get("nonce_hex") or "").strip(),
                 }
             )
 

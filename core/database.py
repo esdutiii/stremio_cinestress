@@ -259,7 +259,7 @@ def get_nebula_movie_links(tmdb_id: int) -> list[dict[str, Any]]:
         cursor = conn.cursor()
         placeholder = "%s" if _is_postgres() else "?"
         query = (
-            f"SELECT url, calidad, audio, info FROM nebula_movie_links "
+            f"SELECT url, calidad, audio, info, key_hex, nonce_hex FROM nebula_movie_links "
             f"WHERE tmdb = {placeholder}"
         )
         cursor.execute(query, (int(tmdb_id),))
@@ -269,6 +269,8 @@ def get_nebula_movie_links(tmdb_id: int) -> list[dict[str, Any]]:
                 "calidad": r["calidad"] or "1080p",
                 "audio": r["audio"] or "",
                 "info": r["info"] or "",
+                "key_hex": r["key_hex"] or "",
+                "nonce_hex": r["nonce_hex"] or "",
             }
             for r in cursor.fetchall()
         ]
@@ -287,7 +289,7 @@ def get_nebula_episode_links(tmdb_id: int, season: int, episode: int) -> list[di
         cursor = conn.cursor()
         placeholder = "%s" if _is_postgres() else "?"
         query = (
-            f"SELECT url, calidad, audio, info FROM nebula_episode_links "
+            f"SELECT url, calidad, audio, info, key_hex, nonce_hex FROM nebula_episode_links "
             f"WHERE tmdb = {placeholder} AND temporada = {placeholder} AND episodio = {placeholder}"
         )
         cursor.execute(query, (int(tmdb_id), int(season), int(episode)))
@@ -297,6 +299,8 @@ def get_nebula_episode_links(tmdb_id: int, season: int, episode: int) -> list[di
                 "calidad": r["calidad"] or "1080p",
                 "audio": r["audio"] or "",
                 "info": r["info"] or "",
+                "key_hex": r["key_hex"] or "",
+                "nonce_hex": r["nonce_hex"] or "",
             }
             for r in cursor.fetchall()
         ]

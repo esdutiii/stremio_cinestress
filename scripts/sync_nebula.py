@@ -89,16 +89,36 @@ def init_nebula_tables(conn: Any, is_pg: bool) -> None:
     cur.execute(
         "CREATE TABLE IF NOT EXISTS nebula_movie_links ("
         "id INTEGER PRIMARY KEY, tmdb INTEGER, url TEXT, "
-        "calidad TEXT, audio TEXT, info TEXT)"
+        "calidad TEXT, audio TEXT, info TEXT, key_hex TEXT, nonce_hex TEXT, file_size BIGINT)"
     )
+    link_cols = [("key_hex", "TEXT"), ("nonce_hex", "TEXT"), ("file_size", "BIGINT")]
+    if is_pg:
+        for col, ctype in link_cols:
+            cur.execute(f"ALTER TABLE nebula_movie_links ADD COLUMN IF NOT EXISTS {col} {ctype}")
+    else:
+        cur.execute("PRAGMA table_info(nebula_movie_links)")
+        existentes_m = {r[1] if not hasattr(r, "keys") else r["name"] for r in cur.fetchall()}
+        for col, ctype in link_cols:
+            if col not in existentes_m:
+                cur.execute(f"ALTER TABLE nebula_movie_links ADD COLUMN {col} {ctype}")
     cur.execute(
         "CREATE INDEX IF NOT EXISTS idx_nebula_movie_tmdb ON nebula_movie_links(tmdb)"
     )
     cur.execute(
         "CREATE TABLE IF NOT EXISTS nebula_episode_links ("
         "id INTEGER PRIMARY KEY, tmdb INTEGER, temporada INTEGER, "
-        "episodio INTEGER, url TEXT, calidad TEXT, audio TEXT, info TEXT)"
+        "episodio INTEGER, url TEXT, calidad TEXT, audio TEXT, info TEXT, "
+        "key_hex TEXT, nonce_hex TEXT, file_size BIGINT)"
     )
+    if is_pg:
+        for col, ctype in link_cols:
+            cur.execute(f"ALTER TABLE nebula_episode_links ADD COLUMN IF NOT EXISTS {col} {ctype}")
+    else:
+        cur.execute("PRAGMA table_info(nebula_episode_links)")
+        existentes_e = {r[1] if not hasattr(r, "keys") else r["name"] for r in cur.fetchall()}
+        for col, ctype in link_cols:
+            if col not in existentes_e:
+                cur.execute(f"ALTER TABLE nebula_episode_links ADD COLUMN {col} {ctype}")
     cur.execute(
         "CREATE INDEX IF NOT EXISTS idx_nebula_episode_lookup "
         "ON nebula_episode_links(tmdb, temporada, episodio)"
@@ -226,15 +246,19 @@ def _upsert_rows(
                 str(item.get("quality") or item.get("raw_quality") or "1080p").strip(),
                 str(item.get("audio") or "").strip(),
                 str(item.get("info") or "").strip(),
+                str(item.get("key_hex") or "").strip(),
+                str(item.get("nonce_hex") or "").strip(),
+                _to_int(item.get("file_size")) or 0,
             ))
         if not batch:
             return 0
         sql = (
-            f"INSERT INTO nebula_movie_links (id, tmdb, url, calidad, audio, info) "
-            f"VALUES ({ph}, {ph}, {ph}, {ph}, {ph}, {ph}) "
+            f"INSERT INTO nebula_movie_links (id, tmdb, url, calidad, audio, info, key_hex, nonce_hex, file_size) "
+            f"VALUES ({ph}, {ph}, {ph}, {ph}, {ph}, {ph}, {ph}, {ph}, {ph}) "
             + (
                 "ON CONFLICT (id) DO UPDATE SET tmdb=EXCLUDED.tmdb, url=EXCLUDED.url, "
-                "calidad=EXCLUDED.calidad, audio=EXCLUDED.audio, info=EXCLUDED.info"
+                "calidad=EXCLUDED.calidad, audio=EXCLUDED.audio, info=EXCLUDED.info, "
+                "key_hex=EXCLUDED.key_hex, nonce_hex=EXCLUDED.nonce_hex, file_size=EXCLUDED.file_size"
                 if is_pg
                 else ""
             )
@@ -261,16 +285,20 @@ def _upsert_rows(
                 str(item.get("quality") or item.get("raw_quality") or "1080p").strip(),
                 str(item.get("audio") or "").strip(),
                 str(item.get("info") or "").strip(),
+                str(item.get("key_hex") or "").strip(),
+                str(item.get("nonce_hex") or "").strip(),
+                _to_int(item.get("file_size")) or 0,
             ))
         if not batch:
             return 0
         sql = (
-            f"INSERT INTO nebula_episode_links (id, tmdb, temporada, episodio, url, calidad, audio, info) "
-            f"VALUES ({ph}, {ph}, {ph}, {ph}, {ph}, {ph}, {ph}, {ph}) "
+            f"INSERT INTO nebula_episode_links (id, tmdb, temporada, episodio, url, calidad, audio, info, key_hex, nonce_hex, file_size) "
+            f"VALUES ({ph}, {ph}, {ph}, {ph}, {ph}, {ph}, {ph}, {ph}, {ph}, {ph}, {ph}) "
             + (
                 "ON CONFLICT (id) DO UPDATE SET tmdb=EXCLUDED.tmdb, temporada=EXCLUDED.temporada, "
                 "episodio=EXCLUDED.episodio, url=EXCLUDED.url, calidad=EXCLUDED.calidad, "
-                "audio=EXCLUDED.audio, info=EXCLUDED.info"
+                "audio=EXCLUDED.audio, info=EXCLUDED.info, "
+                "key_hex=EXCLUDED.key_hex, nonce_hex=EXCLUDED.nonce_hex, file_size=EXCLUDED.file_size"
                 if is_pg
                 else ""
             )
@@ -343,6 +371,13 @@ def sync_nebula(explicit_key: str | None = None, database_url: str | None = None
     conn = get_connection(db_url)
     try:
         init_nebula_tables(conn, is_pg)
+        if _get_state(conn, "schema_v2_keys", is_pg) != "1":
+            cur_reset = conn.cursor()
+            cur_reset.execute("DELETE FROM nebula_segments")
+            cur_reset.execute("DELETE FROM nebula_deltas")
+            conn.commit()
+            _set_state(conn, "schema_v2_keys", "1", is_pg)
+
         clave_dia = resolve_daily_key(conn, is_pg, explicit_key=explicit_key)
         clave_datos, indice_b = descargar_indice_nebula(clave_dia)
 

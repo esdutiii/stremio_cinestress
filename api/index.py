@@ -9,7 +9,8 @@ import uuid
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from copy import deepcopy
-from flask import Flask, jsonify, request, redirect, Response, send_from_directory
+from flask import Flask, jsonify, request, redirect, Response, send_from_directory, stream_with_context
+import requests
 
 # Añadimos la raíz del proyecto al sys.path para importaciones relativas
 current_dir = os.path.dirname(os.path.abspath(__file__))
@@ -33,7 +34,12 @@ from core.catalog_search import search_catalog
 from core.crypto import encrypt_playback_token, decrypt_playback_token
 from core.database import get_connection, get_series_structure, save_nebula_state
 from core.id_mapper import get_tmdb_id
-from core.nebula import _chat_coincide, extraer_clave_de_texto
+from core.nebula import (
+    _chat_coincide,
+    extraer_clave_de_texto,
+    iterar_stream_descifrado,
+    parsear_rango_http,
+)
 from core.resolvers import resolve_stream_url
 from core.rate_limit import clave_de_cliente, permitir
 from core.extra_sources import (
@@ -258,21 +264,29 @@ def build_bbdd_streams(
         return []
 
     base = f"{host_url}/{config}" if config else host_url
+    proxy_host = (os.environ.get("NEBULA_STREAM_PROXY_URL") or "").strip().rstrip("/")
+    nebula_base = (f"{proxy_host}/{config}" if config else proxy_host) if proxy_host else base
     streams = []
     for hit in hits:
-        token = encrypt_playback_token(json.dumps({"u": hit["url"], "t": "bbdd"}))
+        payload_token = {"u": hit["url"], "t": "bbdd"}
+        es_cifrado = bool(hit.get("key_hex") and hit.get("nonce_hex"))
+        if es_cifrado:
+            payload_token["k"] = hit["key_hex"]
+            payload_token["n"] = hit["nonce_hex"]
+        token = encrypt_playback_token(json.dumps(payload_token))
         calidad = hit.get("calidad") or "1080p"
         verificado = hit.get("estado") == "ok"
         detalles = " · ".join(
             valor for valor in (hit.get("audio"), hit.get("info")) if valor
         )
+        stream_base = nebula_base if es_cifrado else base
         streams.append({
             "name": f"📚 BBDD [{calidad}]{' ✓' if verificado else ''}",
             "title": (
                 f"📚 Enlace BBDD{(' · ' + detalles) if detalles else ''}"
                 f"{' · verificado' if verificado else ''}"
             ),
-            "url": f"{base}/dl/{token}",
+            "url": f"{stream_base}/dl/{token}",
             "behaviorHints": {
                 "notWebReady": True
             }
@@ -618,9 +632,70 @@ def bbdd_playback_endpoint(token, config=None):
 
         result = resolve_stream_url(target, "alldebrid", {"ad_key": ad_key})
         if result.get("success") and result.get("stream_url"):
-            resp = redirect(result["stream_url"], code=302)
-            resp.headers["Location"] = result["stream_url"]
-            return resp
+            key_hex = (data.get("k") or "").strip()
+            nonce_hex = (data.get("n") or "").strip()
+            if not (key_hex and nonce_hex):
+                resp = redirect(result["stream_url"], code=302)
+                resp.headers["Location"] = result["stream_url"]
+                return resp
+
+            rango = parsear_rango_http(request.headers.get("Range"))
+            req_headers = {}
+            descarte = 0
+            offset_bloque = 0
+            if rango is not None:
+                inicio, fin = rango
+                descarte = inicio % 16
+                offset_bloque = inicio - descarte
+                req_headers["Range"] = (
+                    f"bytes={offset_bloque}-{fin}" if fin is not None else f"bytes={offset_bloque}-"
+                )
+
+            upstream = requests.get(
+                result["stream_url"],
+                headers=req_headers,
+                stream=True,
+                timeout=30,
+            )
+            if upstream.status_code not in (200, 206):
+                upstream.close()
+                return Response(
+                    f"El origen devolvió HTTP {upstream.status_code}.",
+                    status=502,
+                    mimetype="text/plain",
+                )
+
+            resp_headers = {
+                "Accept-Ranges": "bytes",
+                "Content-Type": "video/x-matroska",
+            }
+            status_code = 200
+            if rango is not None and upstream.status_code == 206:
+                inicio, fin = rango
+                cr = upstream.headers.get("Content-Range", "")
+                m_cr = re.match(r"bytes\s+\d+-(\d+)/(\d+|\*)", cr, re.IGNORECASE)
+                if m_cr:
+                    up_end = int(m_cr.group(1))
+                    total = m_cr.group(2)
+                    resp_headers["Content-Range"] = f"bytes {inicio}-{up_end}/{total}"
+                    resp_headers["Content-Length"] = str(max(0, up_end - inicio + 1))
+                status_code = 206
+            elif upstream.headers.get("Content-Length"):
+                resp_headers["Content-Length"] = upstream.headers["Content-Length"]
+
+            return Response(
+                stream_with_context(
+                    iterar_stream_descifrado(
+                        upstream,
+                        key_hex=key_hex,
+                        nonce_hex=nonce_hex,
+                        descarte_inicial=descarte,
+                        offset_bloque=offset_bloque,
+                    )
+                ),
+                status=status_code,
+                headers=resp_headers,
+            )
 
         return Response(
             f"No se pudo abrir el enlace de la BBDD: {mensaje_error_alldebrid(result)}",

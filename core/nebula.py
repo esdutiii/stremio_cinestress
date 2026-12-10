@@ -313,3 +313,60 @@ def obtener_clave_telethon(
         return None
 
     return asyncio.run(_leer())
+
+
+def parsear_rango_http(range_header: str | None) -> tuple[int, int | None] | None:
+    """Extraemos (inicio, fin) de una cabecera HTTP Range: bytes=inicio-fin."""
+    if not range_header:
+        return None
+    m = re.match(r"^\s*bytes=(\d+)-(\d*)\s*$", range_header, re.IGNORECASE)
+    if not m:
+        return None
+    inicio = int(m.group(1))
+    fin = int(m.group(2)) if m.group(2) else None
+    if fin is not None and fin < inicio:
+        return None
+    return inicio, fin
+
+
+def crear_descifrador_ctr(key_hex: str, nonce_hex: str, offset_bytes: int = 0):
+    """Creamos un descifrador AES-128-CTR posicionado en el bloque de offset_bytes."""
+    key = bytes.fromhex(key_hex)
+    nonce = bytes.fromhex(nonce_hex)
+    if len(key) != 16 or len(nonce) != 16:
+        raise ValueError("key_hex y nonce_hex deben tener exactamente 16 bytes (32 hex).")
+    block_index = max(0, offset_bytes) // 16
+    iv_int = (int.from_bytes(nonce, "big") + block_index) % (1 << 128)
+    counter_iv = iv_int.to_bytes(16, "big")
+    return Cipher(algorithms.AES(key), modes.CTR(counter_iv)).decryptor()
+
+
+def iterar_stream_descifrado(
+    upstream_resp: requests.Response,
+    key_hex: str,
+    nonce_hex: str,
+    descarte_inicial: int = 0,
+    offset_bloque: int = 0,
+    chunk_size: int = 262144,
+):
+    """Desciframos en streaming un flujo .dat con AES-128-CTR descartando el desfase inicial."""
+    descifrador = crear_descifrador_ctr(key_hex, nonce_hex, offset_bytes=offset_bloque)
+    pendiente_descartar = max(0, descarte_inicial)
+    try:
+        for trozo in upstream_resp.iter_content(chunk_size=chunk_size):
+            if not trozo:
+                continue
+            plano = descifrador.update(trozo)
+            if pendiente_descartar > 0:
+                if len(plano) <= pendiente_descartar:
+                    pendiente_descartar -= len(plano)
+                    continue
+                plano = plano[pendiente_descartar:]
+                pendiente_descartar = 0
+            if plano:
+                yield plano
+        cola = descifrador.finalize()
+        if cola and pendiente_descartar < len(cola):
+            yield cola[pendiente_descartar:]
+    finally:
+        upstream_resp.close()

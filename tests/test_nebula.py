@@ -257,3 +257,49 @@ def test_combinar_y_deduplicar_catalogo():
         (603, "Matrix Nebula"),
         (100, "Otra"),
     ]
+
+
+def test_descifrado_streaming_ctr_con_range(monkeypatch):
+    key = bytes.fromhex("1873b027c6668f37d73fb340be478b31")
+    nonce = bytes.fromhex("038812f87e7f571ae6e97d6cb598a8b6")
+    plano_original = b"0123456789ABCDEF" * 6 + b"FINAL_DEL_VIDEO"
+    cifrador = Cipher(algorithms.AES(key), modes.CTR(nonce)).encryptor()
+    cifrado = cifrador.update(plano_original) + cifrador.finalize()
+
+    assert nebula.parsear_rango_http("bytes=19-49") == (19, 49)
+    assert nebula.parsear_rango_http("bytes=100-") == (100, None)
+    assert nebula.parsear_rango_http("invalido") is None
+
+    class FakeUpstream:
+        status_code = 206
+        headers = {"Content-Range": f"bytes 16-49/{len(cifrado)}"}
+
+        def iter_content(self, chunk_size=262144):
+            yield cifrado[16:33]
+            yield cifrado[33:50]
+
+        def close(self):
+            return None
+
+    monkeypatch.setattr(
+        api_index,
+        "resolve_stream_url",
+        lambda url, provider, creds: {"success": True, "stream_url": "https://cdn.example/video.dat"},
+    )
+    monkeypatch.setattr(api_index.requests, "get", lambda *a, **kw: FakeUpstream())
+
+    token = api_index.encrypt_playback_token(
+        json.dumps({
+            "u": "https://1fichier.com/?test123",
+            "t": "bbdd",
+            "k": key.hex(),
+            "n": nonce.hex(),
+        })
+    )
+    cfg_token = api_index.encrypt_playback_token(json.dumps({"provider": "alldebrid", "ad_key": "ad-test"}))
+
+    client = api_index.app.test_client()
+    resp = client.get(f"/{cfg_token}/dl/{token}", headers={"Range": "bytes=19-49"})
+    assert resp.status_code == 206
+    assert resp.headers["Content-Range"] == f"bytes 19-49/{len(cifrado)}"
+    assert resp.data == plano_original[19:50]
