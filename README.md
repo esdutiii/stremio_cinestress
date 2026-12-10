@@ -2,7 +2,7 @@
 
 Este complemento añade a **Stremio** los enlaces de la **BBDD de CineStress** y fuentes extra de **Torrentio** y **Peerflix** (y **PeLis** opcional), resueltas al instante con tu cuenta de **AllDebrid**. Todo el contenido va **solo en castellano** y puedes elegir las **calidades** (4K, 1080p, 720p y SD) desde la web de configuración.
 
-Desde la versión **1.5.0** vuelve la sección de BBDD. Si el servidor tiene configurada la cola compartida de keepalive, los enlaces ya verificados aparecen con `✓` y los marcados como muertos se ocultan.
+Desde la versión **1.5.0** vuelve la sección de BBDD. Si el servidor tiene configurada la BBDD de subidas, las copias nuevas de 1fichier se sirven por delante de los enlaces del catálogo, con la etiqueta `Palante`.
 
 Además, desde la **1.7.0** el addon publica unas **filas de catálogo** con lo que se va añadiendo en **wolftorrent.com**: estrenos, películas, series, documentales y animaciones. Cada título se resuelve contra el catálogo real de Stremio, así que al pulsarlo se abre la ficha con carátula y sinopsis, y se pueden pedir los enlaces del addon.
 
@@ -81,7 +81,7 @@ stremio/
 │   ├── extra_sources.py    # Torrentio, Peerflix, filtros, caché y resolución debrid
 │   ├── crypto.py           # Descifrado AES y tokens de reproducción
 │   ├── database.py         # Acceso a datos para el catálogo y los enlaces BBDD
-│   ├── bbdd_streams.py     # Enlaces 1fichier de la BBDD, filtros y estado de keepalive
+│   ├── bbdd_streams.py     # Enlaces 1fichier de la BBDD y de las subidas
 │   ├── rate_limit.py       # Límite de entrada y bloqueos por configuración
 │   ├── resolvers.py        # Cliente de resolución para AllDebrid y 1fichier
 │   ├── id_mapper.py        # Mapeo de IMDb (tt...) a TMDB ID mediante Cinemeta
@@ -187,7 +187,7 @@ Para pruebas locales o si prefieres utilizar tu conexión doméstica con IP resi
 ## 🧠 Cómo Funciona Internamente
 
 1. **Consulta de Stremio**: Stremio pide los streams de una película o serie con su identificador de IMDb (`tt...`).
-2. **Enlaces BBDD**: el addon convierte el IMDb a TMDB, descifra los enlaces de Neon y devuelve los mejores (máximo 6). Si existe la cola de keepalive, usa su estado para priorizar y descartar muertos.
+2. **Enlaces BBDD**: el addon convierte el IMDb a TMDB, descifra los enlaces de Neon y devuelve los mejores (máximo 6). Si existe la BBDD de subidas, las copias nuevas de 1fichier se ponen por delante.
 3. **Consulta de fuentes extra**: en paralelo se consultan Torrentio y Peerflix con tu clave de AllDebrid en la URL. Así solo recibe los torrents que ya están en caché del debrid.
 4. **Filtrado**: se descarta lo que no esté en las calidades marcadas (4K, 1080p, 720p y SD), los torrents no cacheados, los avisos de error, lo marcado como latino y los duplicados; se conservan como máximo 6 por buscador (10 si activas 4K).
 5. **Enlace protegido**: cada resultado se envuelve en un token cifrado. Al pulsar Play, `/dl/<token>` resuelve la BBDD con AllDebrid y `/ext/<token>` redirige a la fuente extra, sin exponer tu clave en Stremio.
@@ -235,10 +235,10 @@ La pestaña de configuración permite activar o desactivar los enlaces de la BBD
 - Se descifran los enlaces 1fichier y se descarta cualquier host que no sea oficial.
 - Se respetan las calidades marcadas; por defecto se descarta el 4K y se prioriza 1080p, después 720p y SD.
 - Se prefieren los enlaces con audio en español/castellano.
-- Si `KEEPALIVE_DATABASE_URL` está configurada, se consulta `keepalive_queue`: los enlaces `ok` salen con `✓`, los `muerto` se ocultan y los pendientes quedan detrás.
+- Si `KEEPALIVE_DATABASE_URL` está configurada, se consulta la tabla `subidas`: las copias nuevas de 1fichier salen los primeros, con la etiqueta `Palante`.
 - Al pulsar Play, `/dl/<token>` resuelve el enlace con AllDebrid y redirige al archivo. La API key no viaja en la URL de Stremio.
 
-La BBDD necesita `DATABASE_URL` en el servidor. La cola de keepalive es opcional; sin ella, los enlaces se muestran sin marca de verificación.
+La BBDD del catálogo necesita `DATABASE_URL` en el servidor. La BBDD de subidas es opcional; sin ella, los enlaces se muestran sin marca de verificación.
 
 La web del catálogo usa el mismo estado: en películas pone `✓` a los enlaces recacheados y oculta los `muerto`; en series marca los episodios con algún enlace verificado y oculta los que están completamente muertos.
 

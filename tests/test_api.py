@@ -66,7 +66,9 @@ def test_el_addon_no_expone_metadatos_ni_playback():
 
 
 def test_media_options_sin_bbdd_devuelve_503(monkeypatch):
+    # Sin ninguna de las dos BBDD configuradas no se intenta consultar nada.
     monkeypatch.delenv("DATABASE_URL", raising=False)
+    monkeypatch.delenv("KEEPALIVE_DATABASE_URL", raising=False)
 
     res = app.test_client().get("/api/media-options?tmdb=603&type=movie")
 
@@ -506,28 +508,14 @@ def test_url_de_pelis_invalida_se_rechaza():
     assert "PeLis" in res.get_json()["error"]
 
 
-def test_keepalive_lease_sin_token():
-    res = app.test_client().post("/api/keepalive/lease", json={"count": 5})
+def test_las_apis_de_cache_ya_no_existen():
+    # La parte de caché se retiró: sus rutas responden 404.
+    client = app.test_client()
 
-    assert res.status_code == 401
-
-
-def test_keepalive_report_sin_token():
-    res = app.test_client().post("/api/keepalive/report", json={"lease_id": "x", "worker": "w"})
-
-    assert res.status_code == 401
-
-
-def test_keepalive_stats_sin_token():
-    res = app.test_client().get("/api/keepalive/stats")
-
-    assert res.status_code == 401
-
-
-def test_keepalive_token_requiere_admin():
-    res = app.test_client().post("/api/keepalive/token", json={"nombre": "prueba"})
-
-    assert res.status_code == 403
+    assert client.post("/api/keepalive/lease", json={"count": 5}).status_code == 404
+    assert client.post("/api/keepalive/report", json={"lease_id": "x"}).status_code == 404
+    assert client.get("/api/keepalive/stats").status_code == 404
+    assert client.post("/api/keepalive/token", json={"nombre": "prueba"}).status_code == 404
 
 
 def test_health():
@@ -537,7 +525,7 @@ def test_health():
     data = res.get_json()
     assert data["status"] == "ok"
     assert "bbdd" in data
-    assert "keepalive_db" in data
+    assert "subidas_db" in data
 
 
 def _falsas_metas(cantidad=2):

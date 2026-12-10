@@ -107,8 +107,9 @@ def test_cors_permite_los_clientes_de_stremio():
         assert res.headers.get("Access-Control-Allow-Origin") == origin
 
 def test_endpoints_de_bbdd_protegidos(monkeypatch):
-    # Sin DATABASE_URL no se intenta descargar la BBDD local: se responde 503.
+    # Sin BBDD configurada no se intenta descargar la BBDD local: se responde 503.
     monkeypatch.delenv("DATABASE_URL", raising=False)
+    monkeypatch.delenv("KEEPALIVE_DATABASE_URL", raising=False)
     client = app.test_client()
 
     assert client.get("/api/search?q=test").status_code == 503

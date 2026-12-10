@@ -415,9 +415,9 @@ async function cargarBbddPelicula(item) {
     }
     const verificados = options.filter(opt => opt.verificado).length;
     const resumen = verificados > 0
-      ? `${verificados} de ${options.length} recacheados`
-      : `${options.length} enlace${options.length > 1 ? 's' : ''} sin recachear`;
-    elements.bbddStatus.textContent = `${resumen}. Los enlaces muertos se ocultan.`;
+      ? `${verificados} de ${options.length} con copia verificada`
+      : `${options.length} enlace${options.length > 1 ? 's' : ''}`;
+    elements.bbddStatus.textContent = `${resumen}. Las copias nuevas (Palante) van primero.`;
     const tmdbId = Number(item.tmdb) || 0;
     elements.bbddOptions.innerHTML = options.map((opt, idx) => {
       const audio = opt.audio ? ` [${escapeHtml(opt.audio)}]` : '';
@@ -528,8 +528,8 @@ async function loadSeriesDownloadOptions(item) {
         if (!todosMuertos) {
           const marca = ok > 0 ? '✓ ' : '';
           const detalle = ok > 0
-            ? `${ok} enlace${ok > 1 ? 's' : ''} recacheado${ok > 1 ? 's' : ''}`
-            : (pendientes > 0 ? 'pendiente de recachear' : 'sin comprobar');
+            ? `${ok} enlace${ok > 1 ? 's' : ''} con copia verificada`
+            : 'sin copia verificada';
           seasonBbddHtml += `
             <button type="button" class="dl-opt-btn" style="padding: 6px 10px; font-size: 0.8rem;" data-action="direct" data-tmdb="${tmdbId}" data-type="series" data-index="0" data-season="${season}" data-episode="${episode}" title="${escapeHtml(detalle)}">
               ${marca}${label} 📥
