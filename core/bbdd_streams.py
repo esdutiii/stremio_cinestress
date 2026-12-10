@@ -5,9 +5,12 @@ from urllib.parse import urlparse
 
 from core.crypto import decrypt_link
 from core.database import (
+    get_all_nebula_series_links,
     get_all_series_links,
     get_connection,
     get_movie_links,
+    get_nebula_episode_links,
+    get_nebula_movie_links,
     get_series_links,
 )
 from core.extra_sources import normalizar_calidades
@@ -26,16 +29,9 @@ _ESTADO_RANK = {
     None: 3,
 }
 
-# Si la cola falla, esperamos un minuto antes de volver a intentarlo.
-_KEEPALIVE_RETRY_SECS = 60
-_keepalive_reintento = 0.0
-
-# Los mirrors nuevos viven en mirror_items (BBDD de keepalive), no en el catálogo.
+# Los mirrors nuevos viven en la tabla 'subidas' (BBDD de keepalive), no en el catálogo.
 _MIRROR_RETRY_SECS = 60
 _mirror_reintento = 0.0
-
-# Tamaño de lote para no enviar miles de parámetros en una sola consulta.
-_CHUNK_URLS = 400
 
 # La disponibilidad de una serie se cachea unos minutos para no repetir el cálculo.
 _AVAILABILITY_TTL = 300
@@ -88,51 +84,9 @@ def _estado_score(estado: str | None) -> int:
 
 
 def _estados_keepalive(urls: list[str]) -> dict[str, str]:
-    # Consultamos la cola compartida para saber qué enlaces ha verificado AllDebrid.
-    global _keepalive_reintento
-    if not urls:
-        return {}
-
-    ahora = time.time()
-    if ahora < _keepalive_reintento:
-        return {}
-
-    database_url = (
-        os.environ.get("KEEPALIVE_DATABASE_URL", "")
-        or os.environ.get("DATABASE_URL", "")
-    ).strip()
-    if not database_url:
-        return {}
-
-    conn = None
-    try:
-        conn = get_connection(database_url)
-        cur = conn.cursor()
-        marca = "%s" if database_url.startswith(("postgres://", "postgresql://")) else "?"
-        estados: dict[str, str] = {}
-
-        # Consultamos por lotes para que una serie larga no supere el límite de parámetros.
-        for inicio in range(0, len(urls), _CHUNK_URLS):
-            lote = urls[inicio:inicio + _CHUNK_URLS]
-            placeholders = ",".join([marca] * len(lote))
-            cur.execute(
-                f"SELECT url, estado FROM keepalive_queue WHERE url IN ({placeholders})",
-                tuple(lote),
-            )
-            for row in cur.fetchall():
-                estados[row["url"]] = row["estado"]
-        return estados
-    except Exception as exc:
-        # La cola es opcional: si falla, servimos los enlaces sin marcar y reintentamos luego.
-        print(f"[BBDD] Keepalive no disponible: {type(exc).__name__}")
-        _keepalive_reintento = ahora + _KEEPALIVE_RETRY_SECS
-        return {}
-    finally:
-        if conn is not None:
-            try:
-                conn.close()
-            except Exception:
-                pass
+    # La cola compartida de keepalive ya no existe: la BBDD guarda ahora solo las
+    # subidas (tabla 'subidas'). Los enlaces del catálogo se sirven sin marcar.
+    return {}
 
 
 def _mirror_db() -> str:
@@ -141,7 +95,7 @@ def _mirror_db() -> str:
 
 def _mirror_links(*, tmdb_id: int, item_type: str, season: int | None = None,
                   episode: int | None = None) -> list[dict[str, Any]]:
-    # Los mirrors resubidos se guardan en mirror_items, dentro de la BBDD de keepalive.
+    # Los mirrors resubidos se guardan en la tabla 'subidas' (BBDD de keepalive).
     global _mirror_reintento
     if not tmdb_id:
         return []
@@ -161,29 +115,30 @@ def _mirror_links(*, tmdb_id: int, item_type: str, season: int | None = None,
             if season is None or episode is None:
                 return []
             cur.execute(
-                "SELECT new_url FROM mirror_items "
-                "WHERE estado = 'ok' AND tipo = 'series' AND tmdb = %s "
+                "SELECT url, calidad, audio FROM subidas "
+                "WHERE estado = 'o' AND tipo = 'series' AND tmdb = %s "
                 "AND temporada = %s AND episodio = %s",
                 (int(tmdb_id), int(season), int(episode)),
             )
         else:
             cur.execute(
-                "SELECT new_url FROM mirror_items "
-                "WHERE estado = 'ok' AND tipo = 'movie' AND tmdb = %s",
+                "SELECT url, calidad, audio FROM subidas "
+                "WHERE estado = 'o' AND tipo = 'movie' AND tmdb = %s",
                 (int(tmdb_id),),
             )
         salida: list[dict[str, Any]] = []
         for fila in cur.fetchall():
-            url = (fila["new_url"] or "").strip()
+            url = (fila["url"] or "").strip()
             if not es_enlace_1fichier(url):
                 continue
+            calidad = (fila["calidad"] or "1080p").strip()
             salida.append(
                 {
                     "url": url,
-                    "calidad": "1080p",
-                    "audio": "",
+                    "calidad": calidad,
+                    "audio": (fila["audio"] or "").strip(),
                     "info": "Palante",
-                    "rank": 1,
+                    "rank": rango_calidad(calidad),
                     "index": -1,
                     "estado": "ok",
                     "mirror": True,
@@ -212,13 +167,13 @@ def _mirror_episodes(tmdb_id: int) -> list[tuple[int, int, str]]:
         conn = get_connection(database_url)
         cur = conn.cursor()
         cur.execute(
-            "SELECT temporada, episodio, new_url FROM mirror_items "
-            "WHERE estado = 'ok' AND tipo = 'series' AND tmdb = %s",
+            "SELECT temporada, episodio, url FROM subidas "
+            "WHERE estado = 'o' AND tipo = 'series' AND tmdb = %s",
             (int(tmdb_id),),
         )
         salida = []
         for fila in cur.fetchall():
-            url = (fila["new_url"] or "").strip()
+            url = (fila["url"] or "").strip()
             if es_enlace_1fichier(url):
                 salida.append((int(fila["temporada"] or 1), int(fila["episodio"] or 1), url))
         return salida
@@ -291,7 +246,7 @@ def _candidatos_bbdd(
 
     estados = _estados_keepalive([c["url"] for c in candidatos])
     for candidato in candidatos:
-        # Los mirrors ya vienen verificados de mirror_items; no los pisamos con la cola.
+        # Los mirrors ya vienen verificados de la tabla 'subidas'; no los pisamos con la cola.
         if candidato.get("mirror"):
             continue
         candidato["estado"] = estados.get(candidato["url"])
@@ -306,6 +261,35 @@ def _candidatos_bbdd(
             continue
         vistos.add(mirror["url"])
         candidatos.append(mirror)
+
+    if _bbdd_disponible():
+        if item_type == "series":
+            nebula_links = get_nebula_episode_links(int(tmdb_id), int(season), int(episode))
+        else:
+            nebula_links = get_nebula_movie_links(int(tmdb_id))
+
+        base_idx = len(candidatos)
+        for offset, link in enumerate(nebula_links or []):
+            url = (link.get("url") or "").strip()
+            if not es_enlace_1fichier(url) or url in vistos:
+                continue
+            calidad = (link.get("calidad") or "1080p").strip()
+            rank = rango_calidad(calidad)
+            if not incluir_4k and rank >= 999:
+                continue
+            vistos.add(url)
+            info = (link.get("info") or "").strip()
+            candidatos.append(
+                {
+                    "url": url,
+                    "calidad": calidad,
+                    "audio": (link.get("audio") or "").strip(),
+                    "info": f"Nebula · {info}" if info else "Nebula",
+                    "rank": rank,
+                    "index": base_idx + offset,
+                    "estado": None,
+                }
+            )
 
     return candidatos
 
@@ -409,6 +393,13 @@ def get_series_availability(tmdb_id: int) -> dict[str, dict[str, dict[str, int]]
             url = decrypt_link(link.get("link") or "").strip()
         except Exception:
             continue
+        if not es_enlace_1fichier(url):
+            continue
+        clave = (int(link.get("temporada") or 1), int(link.get("episodio") or 1))
+        episodios.setdefault(clave, set()).add(url)
+
+    for link in get_all_nebula_series_links(int(tmdb_id)) if _bbdd_disponible() else []:
+        url = (link.get("url") or "").strip()
         if not es_enlace_1fichier(url):
             continue
         clave = (int(link.get("temporada") or 1), int(link.get("episodio") or 1))

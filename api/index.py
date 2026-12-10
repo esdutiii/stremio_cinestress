@@ -31,8 +31,9 @@ from core.bbdd_streams import (
 )
 from core.catalog_search import search_catalog
 from core.crypto import encrypt_playback_token, decrypt_playback_token
-from core.database import get_connection, get_series_structure
+from core.database import get_connection, get_series_structure, save_nebula_state
 from core.id_mapper import get_tmdb_id
+from core.nebula import _chat_coincide, extraer_clave_de_texto
 from core.resolvers import resolve_stream_url
 from core.rate_limit import clave_de_cliente, permitir
 from core.extra_sources import (
@@ -631,7 +632,7 @@ def bbdd_playback_endpoint(token, config=None):
         return Response("No se pudo abrir el enlace de la BBDD.", status=500, mimetype="text/plain")
 
 def bbdd_configurada() -> bool:
-    # Los mirrors viven en keepalive; el catálogo original es opcional.
+    # Las subidas (mirrors) viven en keepalive; el catálogo original es opcional.
     return bool(
         (os.environ.get("DATABASE_URL", "") or "").strip()
         or (os.environ.get("KEEPALIVE_DATABASE_URL", "") or "").strip()
@@ -641,22 +642,6 @@ def bbdd_configurada() -> bool:
 def respuesta_sin_bbdd():
     # Devolvemos un error claro en vez de intentar descargar la BBDD local de Kodi.
     return jsonify({"error": "La BBDD de CineStress no está configurada en el servidor."}), 503
-
-
-def keepalive_database_url() -> str:
-    # Si existe KEEPALIVE_DATABASE_URL usamos esa; si no, la misma BBDD del catálogo
-    return (
-        os.environ.get("KEEPALIVE_DATABASE_URL", "").strip()
-        or os.environ.get("DATABASE_URL", "").strip()
-    )
-
-
-def bbdd_keepalive_configurada() -> bool:
-    return bool(keepalive_database_url())
-
-
-def get_keepalive_connection():
-    return get_connection(keepalive_database_url())
 
 
 def mensaje_error_alldebrid(result: dict) -> str:
@@ -950,308 +935,6 @@ def extra_options_endpoint():
     return jsonify({"type": item_type, "options": options})
 
 
-def _token_keepalive():
-    # Aceptamos el token por body, cabecera Bearer o query
-    payload = request.get_json(silent=True) or {}
-    if not isinstance(payload, dict):
-        payload = {}
-
-    token = str(payload.get("token") or "").strip()
-    auth = request.headers.get("Authorization", "")
-    if not token and auth.lower().startswith("bearer "):
-        token = auth[7:].strip()
-    if not token:
-        token = str(request.args.get("token") or "").strip()
-    return token, payload
-
-
-def _validar_token_keepalive(conn, token):
-    cur = conn.cursor()
-    cur.execute(
-        "SELECT nombre, shard, tipo FROM keepalive_tokens WHERE token=%s AND activo=true",
-        (token,),
-    )
-    return cur.fetchone()
-
-
-def _stats_keepalive(conn, shard=None):
-    cur = conn.cursor()
-    if shard:
-        cur.execute(
-            "SELECT estado, COUNT(*) AS total FROM keepalive_queue WHERE shard=%s GROUP BY estado",
-            (shard,),
-        )
-    else:
-        cur.execute(
-            "SELECT estado, COUNT(*) AS total FROM keepalive_queue GROUP BY estado"
-        )
-    estados = {row["estado"]: int(row["total"]) for row in cur.fetchall()}
-    return {"shard": shard, "total": sum(estados.values()), "estados": estados}
-
-
-@app.route("/api/keepalive/lease", methods=["POST", "OPTIONS"])
-def keepalive_lease_endpoint():
-    # Presta un lote de enlaces a un worker durante 10 minutos
-    if request.method == "OPTIONS":
-        return ("", 204)
-    if not bbdd_keepalive_configurada():
-        return jsonify({"error": "Falta KEEPALIVE_DATABASE_URL o DATABASE_URL."}), 503
-
-    token, payload = _token_keepalive()
-    if not token:
-        return jsonify({"error": "Falta el token de keepalive."}), 401
-
-    try:
-        count = int(payload.get("count", 12))
-    except (ValueError, TypeError):
-        count = 12
-    count = max(1, min(count, 50))
-    worker = str(payload.get("worker") or "web")[:80]
-
-    conn = get_keepalive_connection()
-    try:
-        token_row = _validar_token_keepalive(conn, token)
-        if not token_row:
-            return jsonify({"error": "Token inválido o inactivo."}), 401
-
-        # El token manda: si está limitado a un shard/tipo, no se puede cambiar desde el payload
-        shard = token_row.get("shard") or payload.get("shard")
-        tipo = token_row.get("tipo") or payload.get("tipo")
-        if tipo not in (None, "movie", "series"):
-            return jsonify({"error": "Tipo no válido."}), 400
-
-        lease_id = str(uuid.uuid4())
-        cur = conn.cursor()
-
-        # Devolvemos a la cola los leases caducados
-        cur.execute("""
-            UPDATE keepalive_queue
-            SET estado = 'pendiente',
-                next_check = now(),
-                claimed_by = NULL,
-                claimed_at = NULL,
-                lease_id = NULL,
-                lease_expires = NULL,
-                updated_at = now()
-            WHERE estado = 'procesando'
-              AND lease_expires < now()
-        """)
-
-        cur.execute("""
-            UPDATE keepalive_queue
-            SET estado = 'procesando',
-                claimed_by = %s,
-                claimed_at = now(),
-                lease_id = %s,
-                lease_expires = now() + (%s * interval '30 seconds') + interval '5 minutes',
-                intentos = intentos + 1,
-                updated_at = now()
-            WHERE url IN (
-                SELECT url
-                FROM keepalive_queue
-                WHERE estado IN ('pendiente', 'ok')
-                  AND (next_check IS NULL OR next_check <= now())
-                  AND (%s IS NULL OR shard = %s)
-                  AND (%s IS NULL OR tipo = %s)
-                ORDER BY next_check NULLS FIRST, url
-                FOR UPDATE SKIP LOCKED
-                LIMIT %s
-            )
-            RETURNING url, tipo, tmdb, temporada, episodio, titulo
-        """, (worker, lease_id, count, shard, shard, tipo, tipo, count))
-
-        items = [dict(row) for row in cur.fetchall()]
-        cur.execute("UPDATE keepalive_tokens SET last_seen=now() WHERE token=%s", (token,))
-        conn.commit()
-        return jsonify({
-            "lease_id": lease_id if items else None,
-            "worker": worker,
-            "items": items,
-        })
-    except Exception as exc:
-        print(f"[Keepalive Lease] {type(exc).__name__}")
-        try:
-            conn.rollback()
-        except Exception:
-            pass
-        return jsonify({"error": "No se pudo leer la cola. ¿Ejecutaste la migración online?"}), 503
-    finally:
-        conn.close()
-
-
-@app.route("/api/keepalive/report", methods=["POST", "OPTIONS"])
-def keepalive_report_endpoint():
-    # Guarda el resultado de un lote prestado
-    if request.method == "OPTIONS":
-        return ("", 204)
-    if not bbdd_keepalive_configurada():
-        return jsonify({"error": "Falta KEEPALIVE_DATABASE_URL o DATABASE_URL."}), 503
-
-    token, payload = _token_keepalive()
-    if not token:
-        return jsonify({"error": "Falta el token de keepalive."}), 401
-
-    lease_id = str(payload.get("lease_id") or "").strip()
-    worker = str(payload.get("worker") or "").strip()[:80]
-    results = payload.get("results")
-    if not lease_id or not worker or not isinstance(results, list):
-        return jsonify({"error": "Faltan lease_id, worker o results."}), 400
-    if len(results) > 100:
-        results = results[:100]
-
-    conn = get_keepalive_connection()
-    try:
-        token_row = _validar_token_keepalive(conn, token)
-        if not token_row:
-            return jsonify({"error": "Token inválido o inactivo."}), 401
-
-        cur = conn.cursor()
-        actualizados = 0
-
-        for item in results:
-            if not isinstance(item, dict):
-                continue
-            url = str(item.get("url") or "").strip()
-            estado = str(item.get("status") or "pause").lower()
-            detalle = str(item.get("detail") or "")[:500]
-            if not url:
-                continue
-
-            if estado == "ok":
-                cur.execute("""
-                    UPDATE keepalive_queue
-                    SET estado='ok',
-                        last_checked=now(),
-                        next_check=now() + interval '7 days',
-                        detalle=%s,
-                        claimed_by=NULL,
-                        claimed_at=NULL,
-                        lease_id=NULL,
-                        lease_expires=NULL,
-                        updated_at=now()
-                    WHERE url=%s AND lease_id=%s AND claimed_by=%s
-                """, (detalle or "unlock OK", url, lease_id, worker))
-            elif estado == "dead":
-                cur.execute("""
-                    UPDATE keepalive_queue
-                    SET estado='muerto',
-                        last_checked=now(),
-                        next_check=NULL,
-                        detalle=%s,
-                        claimed_by=NULL,
-                        claimed_at=NULL,
-                        lease_id=NULL,
-                        lease_expires=NULL,
-                        updated_at=now()
-                    WHERE url=%s AND lease_id=%s AND claimed_by=%s
-                """, (detalle or "muerto", url, lease_id, worker))
-            elif estado == "quota":
-                cur.execute("""
-                    UPDATE keepalive_queue
-                    SET estado='pendiente',
-                        next_check=now() + interval '24 hours',
-                        detalle=%s,
-                        claimed_by=NULL,
-                        claimed_at=NULL,
-                        lease_id=NULL,
-                        lease_expires=NULL,
-                        updated_at=now()
-                    WHERE url=%s AND lease_id=%s AND claimed_by=%s
-                """, (detalle or "cuota", url, lease_id, worker))
-            else:
-                cur.execute("""
-                    UPDATE keepalive_queue
-                    SET estado='pendiente',
-                        next_check=now() + interval '1 hour',
-                        detalle=%s,
-                        claimed_by=NULL,
-                        claimed_at=NULL,
-                        lease_id=NULL,
-                        lease_expires=NULL,
-                        updated_at=now()
-                    WHERE url=%s AND lease_id=%s AND claimed_by=%s
-                """, (detalle or estado, url, lease_id, worker))
-
-            actualizados += cur.rowcount
-
-        conn.commit()
-        return jsonify({
-            "ok": True,
-            "actualizados": actualizados,
-            "stats": _stats_keepalive(conn, token_row.get("shard")),
-        })
-    except Exception as exc:
-        print(f"[Keepalive Report] {type(exc).__name__}")
-        try:
-            conn.rollback()
-        except Exception:
-            pass
-        return jsonify({"error": "No se pudo guardar el reporte."}), 503
-    finally:
-        conn.close()
-
-
-@app.route("/api/keepalive/stats", methods=["GET", "OPTIONS"])
-def keepalive_stats_endpoint():
-    if request.method == "OPTIONS":
-        return ("", 204)
-    if not bbdd_keepalive_configurada():
-        return jsonify({"error": "Falta KEEPALIVE_DATABASE_URL o DATABASE_URL."}), 503
-
-    token, _ = _token_keepalive()
-    if not token:
-        return jsonify({"error": "Falta el token de keepalive."}), 401
-
-    conn = get_keepalive_connection()
-    try:
-        token_row = _validar_token_keepalive(conn, token)
-        if not token_row:
-            return jsonify({"error": "Token inválido o inactivo."}), 401
-        shard = token_row.get("shard") or request.args.get("shard")
-        return jsonify(_stats_keepalive(conn, shard))
-    finally:
-        conn.close()
-
-
-@app.route("/api/keepalive/token", methods=["POST", "OPTIONS"])
-def keepalive_token_endpoint():
-    # Solo el administrador puede crear tokens
-    if request.method == "OPTIONS":
-        return ("", 204)
-    if not bbdd_keepalive_configurada():
-        return jsonify({"error": "Falta KEEPALIVE_DATABASE_URL o DATABASE_URL."}), 503
-
-    admin_secret = os.environ.get("ADMIN_SECRET", "")
-    auth = request.headers.get("Authorization", "")
-    if not admin_secret or auth != f"Bearer {admin_secret}":
-        return jsonify({"error": "No autorizado."}), 403
-
-    payload = request.get_json(silent=True) or {}
-    if not isinstance(payload, dict):
-        payload = {}
-
-    nombre = str(payload.get("nombre") or "worker")[:80]
-    shard = payload.get("shard")
-    tipo = payload.get("tipo")
-    if tipo not in (None, "movie", "series"):
-        return jsonify({"error": "Tipo no válido."}), 400
-
-    token = secrets.token_urlsafe(32)
-    conn = get_keepalive_connection()
-    try:
-        cur = conn.cursor()
-        cur.execute(
-            "INSERT INTO keepalive_tokens (token, nombre, shard, tipo) VALUES (%s, %s, %s, %s)",
-            (token, nombre, shard, tipo),
-        )
-        conn.commit()
-        return jsonify({"token": token, "nombre": nombre, "shard": shard, "tipo": tipo})
-    except Exception as exc:
-        print(f"[Keepalive Token] {type(exc).__name__}")
-        return jsonify({"error": "No se pudo crear el token. ¿Ejecutaste la migración online?"}), 503
-    finally:
-        conn.close()
-
 
 @app.route("/debug/config")
 def debug_config():
@@ -1278,13 +961,41 @@ def debug_config():
         "fuentes_extra": "torrentio, peerflix",
     })
 
+@app.route("/api/telegram/nebula-webhook", methods=["POST"])
+def nebula_telegram_webhook():
+    # Recibimos actualizaciones de Telegram Bot API y guardamos la clave diaria de Nebula.
+    secret = (os.environ.get("TELEGRAM_WEBHOOK_SECRET") or "").strip()
+    if not secret:
+        return jsonify({"error": "Webhook no configurado."}), 503
+
+    header_secret = (request.headers.get("X-Telegram-Bot-Api-Secret-Token") or "").strip()
+    if not secrets.compare_digest(header_secret, secret):
+        return jsonify({"error": "No autorizado."}), 403
+
+    payload = request.get_json(silent=True) or {}
+    chat_objetivo = (os.environ.get("TELEGRAM_CHAT_ID") or "").strip()
+    for campo in ("channel_post", "edited_channel_post", "message", "edited_message"):
+        msg = payload.get(campo)
+        if not isinstance(msg, dict):
+            continue
+        if not _chat_coincide(msg, chat_objetivo):
+            continue
+        texto = msg.get("text") or msg.get("caption") or ""
+        clave = extraer_clave_de_texto(texto)
+        if clave:
+            save_nebula_state("last_key", clave)
+            return jsonify({"ok": True, "saved": True})
+
+    return jsonify({"ok": True, "saved": False})
+
+
 @app.route("/health")
 def health_endpoint():
     return jsonify({
         "status": "ok",
         "service": "CineStress Stremio Addon",
         "bbdd": bbdd_configurada(),
-        "keepalive_db": bool((os.environ.get("KEEPALIVE_DATABASE_URL", "") or "").strip()),
+        "subidas_db": bool((os.environ.get("KEEPALIVE_DATABASE_URL", "") or "").strip()),
     })
 
 
@@ -1292,43 +1003,6 @@ def _mask_db_error(text: str) -> str:
     # Ocultamos cualquier credencial que aparezca en el error de conexión.
     return re.sub(r"://[^@\s]+@", "://***@", str(text))[:300]
 
-
-@app.route("/health/keepalive")
-def health_keepalive_endpoint():
-    # Diagnóstico sin secretos: confirma que Render puede leer la cola.
-    url = (os.environ.get("KEEPALIVE_DATABASE_URL", "") or "").strip()
-    if not url:
-        return jsonify({"configured": False, "reachable": False})
-
-    conn = None
-    try:
-        conn = get_connection(url)
-        cur = conn.cursor()
-        cur.execute("SELECT estado, COUNT(*) AS total FROM keepalive_queue GROUP BY estado")
-        estados = {row["estado"]: int(row["total"]) for row in cur.fetchall()}
-        cur.execute(
-            "SELECT estado, COUNT(*) AS total FROM keepalive_queue WHERE tmdb=1019434 GROUP BY estado"
-        )
-        merkel = {row["estado"]: int(row["total"]) for row in cur.fetchall()}
-        return jsonify({
-            "configured": True,
-            "reachable": True,
-            "estados": estados,
-            "merkel": merkel,
-        })
-    except Exception as exc:
-        return jsonify({
-            "configured": True,
-            "reachable": False,
-            "error": type(exc).__name__,
-            "detail": _mask_db_error(exc),
-        })
-    finally:
-        if conn is not None:
-            try:
-                conn.close()
-            except Exception:
-                pass
 
 if __name__ == "__main__":
     # Ejecución local de prueba

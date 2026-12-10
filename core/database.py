@@ -170,18 +170,35 @@ def get_series_structure(tmdb_id: int) -> dict[int, list[int]]:
     placeholder = "%s" if database_url and POSTGRES_AVAILABLE else "?"
     query = f"SELECT DISTINCT temporada, episodio FROM enlaces_series WHERE tmdb = {placeholder} ORDER BY temporada ASC, episodio ASC"
     
-    structure = {}
+    structure: dict[int, list[int]] = {}
     try:
-        cursor.execute(query, (tmdb_id,))
-        rows = cursor.fetchall()
-        for r in rows:
+        try:
+            cursor.execute(query, (tmdb_id,))
+            rows = cursor.fetchall()
+        except Exception:
+            rows = []
+
+        try:
+            cursor.execute(
+                f"SELECT DISTINCT temporada, episodio FROM nebula_episode_links "
+                f"WHERE tmdb = {placeholder} ORDER BY temporada ASC, episodio ASC",
+                (tmdb_id,),
+            )
+            nebula_rows = cursor.fetchall()
+        except Exception:
+            nebula_rows = []
+
+        for r in list(rows) + list(nebula_rows):
             s = int(r["temporada"] or 1)
             e = int(r["episodio"] or 1)
             if s not in structure:
                 structure[s] = []
             if e not in structure[s]:
                 structure[s].append(e)
-        return structure
+
+        for s in structure:
+            structure[s].sort()
+        return dict(sorted(structure.items()))
     except Exception:
         return {}
     finally:
@@ -224,6 +241,143 @@ def get_series_meta(tmdb_id: int) -> dict[str, Any] | None:
         if not row:
             return None
         return dict(row)
+    except Exception:
+        return None
+    finally:
+        conn.close()
+
+
+def _is_postgres() -> bool:
+    return bool(os.environ.get("DATABASE_URL") and POSTGRES_AVAILABLE)
+
+
+def get_nebula_movie_links(tmdb_id: int) -> list[dict[str, Any]]:
+    """Obtenemos los enlaces de Nebula para una película por su ID de TMDB."""
+    conn = None
+    try:
+        conn = get_connection()
+        cursor = conn.cursor()
+        placeholder = "%s" if _is_postgres() else "?"
+        query = (
+            f"SELECT url, calidad, audio, info FROM nebula_movie_links "
+            f"WHERE tmdb = {placeholder}"
+        )
+        cursor.execute(query, (int(tmdb_id),))
+        return [
+            {
+                "url": r["url"],
+                "calidad": r["calidad"] or "1080p",
+                "audio": r["audio"] or "",
+                "info": r["info"] or "",
+            }
+            for r in cursor.fetchall()
+        ]
+    except Exception:
+        return []
+    finally:
+        if conn is not None:
+            conn.close()
+
+
+def get_nebula_episode_links(tmdb_id: int, season: int, episode: int) -> list[dict[str, Any]]:
+    """Obtenemos los enlaces de Nebula para un episodio concreto de una serie."""
+    conn = None
+    try:
+        conn = get_connection()
+        cursor = conn.cursor()
+        placeholder = "%s" if _is_postgres() else "?"
+        query = (
+            f"SELECT url, calidad, audio, info FROM nebula_episode_links "
+            f"WHERE tmdb = {placeholder} AND temporada = {placeholder} AND episodio = {placeholder}"
+        )
+        cursor.execute(query, (int(tmdb_id), int(season), int(episode)))
+        return [
+            {
+                "url": r["url"],
+                "calidad": r["calidad"] or "1080p",
+                "audio": r["audio"] or "",
+                "info": r["info"] or "",
+            }
+            for r in cursor.fetchall()
+        ]
+    except Exception:
+        return []
+    finally:
+        if conn is not None:
+            conn.close()
+
+
+def get_all_nebula_series_links(tmdb_id: int) -> list[dict[str, Any]]:
+    """Obtenemos todos los enlaces de Nebula de una serie para calcular disponibilidad."""
+    conn = None
+    try:
+        conn = get_connection()
+        cursor = conn.cursor()
+        placeholder = "%s" if _is_postgres() else "?"
+        query = (
+            f"SELECT url, temporada, episodio, calidad, audio, info FROM nebula_episode_links "
+            f"WHERE tmdb = {placeholder} ORDER BY temporada ASC, episodio ASC"
+        )
+        cursor.execute(query, (int(tmdb_id),))
+        return [
+            {
+                "url": r["url"],
+                "temporada": r["temporada"],
+                "episodio": r["episodio"],
+                "calidad": r["calidad"] or "1080p",
+                "audio": r["audio"] or "",
+                "info": r["info"] or "",
+            }
+            for r in cursor.fetchall()
+        ]
+    except Exception:
+        return []
+    finally:
+        if conn is not None:
+            conn.close()
+
+
+def save_nebula_state(key: str, value: str) -> None:
+    """Guardamos un valor de estado de Nebula en la tabla nebula_state."""
+    conn = get_connection()
+    cursor = conn.cursor()
+    is_pg = _is_postgres()
+    placeholder = "%s" if is_pg else "?"
+    try:
+        cursor.execute(
+            "CREATE TABLE IF NOT EXISTS nebula_state ("
+            "key TEXT PRIMARY KEY, value TEXT, updated_at TEXT)"
+        )
+        if is_pg:
+            cursor.execute(
+                f"INSERT INTO nebula_state (key, value, updated_at) "
+                f"VALUES ({placeholder}, {placeholder}, CURRENT_TIMESTAMP) "
+                "ON CONFLICT (key) DO UPDATE SET value = EXCLUDED.value, updated_at = CURRENT_TIMESTAMP",
+                (key, value),
+            )
+        else:
+            cursor.execute(
+                f"INSERT OR REPLACE INTO nebula_state (key, value, updated_at) "
+                f"VALUES ({placeholder}, {placeholder}, CURRENT_TIMESTAMP)",
+                (key, value),
+            )
+        conn.commit()
+    finally:
+        conn.close()
+
+
+def get_nebula_state(key: str) -> str | None:
+    """Leemos un valor guardado en nebula_state si existe."""
+    conn = get_connection()
+    cursor = conn.cursor()
+    placeholder = "%s" if _is_postgres() else "?"
+    try:
+        cursor.execute(
+            f"SELECT value FROM nebula_state WHERE key = {placeholder} LIMIT 1",
+            (key,),
+        )
+        row = cursor.fetchone()
+        return row["value"] if row else None
     except Exception:
         return None
     finally:

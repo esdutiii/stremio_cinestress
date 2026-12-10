@@ -1,0 +1,185 @@
+import base64
+import hashlib
+import hmac
+import json
+import os
+import re
+import struct
+import zlib
+from typing import Any
+
+import requests
+from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PublicKey
+from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+
+NEBULA_BASE_URLS = (
+    "https://raw.githubusercontent.com/luperta32/Mipal2027/main/",
+    "https://cdn.jsdelivr.net/gh/luperta32/Mipal2027@main/",
+)
+NEBULA_INDEX_ID = "ccaac3cf9cef6032"
+REQUEST_TIMEOUT = 20
+
+# Patrón de la clave diaria publicada en Telegram (ej. HURQ-WGW3-QRRC-AJLP-AME7).
+_CLAVE_RX = re.compile(r"\b([A-Z0-9]{4}(?:-[A-Z0-9]{4}){4})\b", re.IGNORECASE)
+
+
+def normalizar_clave(clave: str) -> bytes:
+    """Quitamos guiones y espacios y convertimos la clave diaria a mayúsculas."""
+    limpia = re.sub(r"[\s-]+", "", (clave or "").strip()).upper()
+    if not limpia:
+        raise ValueError("La clave diaria de Nebula está vacía.")
+    return limpia.encode("ascii")
+
+
+def extraer_clave_de_texto(texto: str) -> str | None:
+    """Extraemos la última clave con formato XXXX-XXXX-XXXX-XXXX-XXXX de un texto."""
+    if not texto:
+        return None
+    coincidencias = _CLAVE_RX.findall(texto)
+    if not coincidencias:
+        return None
+    return coincidencias[-1].upper()
+
+
+def abrir_sobre_bruto(clave: bytes, blob: bytes) -> bytes:
+    """Verificamos la etiqueta HMAC-SHA256 y desciframos el sobre con AES-128-CTR."""
+    if len(blob) < 32:
+        raise ValueError("Sobre Nebula demasiado corto.")
+
+    enc = hmac.new(clave, b"nbx/enc", hashlib.sha256).digest()[:16]
+    mac = hmac.new(clave, b"nbx/mac", hashlib.sha256).digest()
+
+    iv = blob[:16]
+    cifrado = blob[16:-16]
+    etiqueta = blob[-16:]
+
+    etiqueta_esperada = hmac.new(mac, iv + cifrado, hashlib.sha256).digest()[:16]
+    if not hmac.compare_digest(etiqueta, etiqueta_esperada):
+        raise ValueError("Etiqueta HMAC inválida al abrir sobre Nebula.")
+
+    descifrador = Cipher(algorithms.AES(enc), modes.CTR(iv)).decryptor()
+    return descifrador.update(cifrado) + descifrador.finalize()
+
+
+def abrir_sobre_json(clave: bytes, blob: bytes) -> Any:
+    """Abrimos un sobre comprimido con longitud de 4 bytes + zlib + JSON."""
+    plano = abrir_sobre_bruto(clave, blob)
+    if len(plano) < 4:
+        raise ValueError("Contenido descifrado demasiado corto.")
+    longitud = struct.unpack(">I", plano[:4])[0]
+    if 4 + longitud > len(plano):
+        raise ValueError("Longitud de carga útil inválida en sobre Nebula.")
+    datos_comprimidos = plano[4 : 4 + longitud]
+    return json.loads(zlib.decompress(datos_comprimidos).decode("utf-8"))
+
+
+def verificar_y_decodificar_indice(idx_json: dict[str, Any]) -> dict[str, Any]:
+    """Comprobamos sha256(k) y la firma Ed25519 de p antes de confiar en el índice."""
+    k_bytes = base64.b64decode(idx_json["k"])
+    if not hashlib.sha256(k_bytes).hexdigest().startswith(NEBULA_INDEX_ID):
+        raise ValueError("La clave pública del índice Nebula no coincide con el ID esperado.")
+
+    p_raw = base64.b64decode(idx_json["p"])
+    firma = base64.b64decode(idx_json["s"])
+    pub = Ed25519PublicKey.from_public_bytes(k_bytes)
+    pub.verify(firma, p_raw)
+    return json.loads(p_raw.decode("utf-8"))
+
+
+def obtener_clave_datos(p: dict[str, Any], clave_dia: str) -> bytes:
+    """Derivamos ranura y kr de la clave diaria y abrimos w[ranura]."""
+    clave_bytes = normalizar_clave(clave_dia)
+    ranura = hmac.new(clave_bytes, b"nbx/slot-id", hashlib.sha256).digest()[:6].hex()
+    kr = hmac.new(clave_bytes, b"nbx/slot-key", hashlib.sha256).digest()
+
+    ranuras = p.get("w") or {}
+    if ranura not in ranuras:
+        raise KeyError(f"La clave del día no corresponde a ninguna ranura activa ({ranura}).")
+
+    sobre_clave = base64.b64decode(ranuras[ranura])
+    return abrir_sobre_bruto(kr, sobre_clave)
+
+
+def _descargar_recurso(ruta_relativa: str, timeout: int = REQUEST_TIMEOUT) -> bytes:
+    """Descargamos un recurso de Nebula probando GitHub raw y el mirror de jsDelivr."""
+    ultimo_error: Exception | None = None
+    for base in NEBULA_BASE_URLS:
+        url = base + ruta_relativa.lstrip("/")
+        try:
+            resp = requests.get(url, timeout=timeout)
+            resp.raise_for_status()
+            return resp.content
+        except Exception as exc:
+            ultimo_error = exc
+    raise RuntimeError(f"No se pudo descargar {ruta_relativa} de Nebula: {ultimo_error}")
+
+
+def descargar_indice_nebula(clave_dia: str) -> tuple[bytes, dict[str, Any]]:
+    """Descargamos el índice principal, verificamos su firma y abrimos el índice b."""
+    idx_raw = _descargar_recurso(NEBULA_INDEX_ID)
+    idx_json = json.loads(idx_raw.decode("utf-8"))
+    p = verificar_y_decodificar_indice(idx_json)
+    clave_datos = obtener_clave_datos(p, clave_dia)
+    indice_b = abrir_sobre_json(clave_datos, base64.b64decode(p["b"]))
+    return clave_datos, indice_b
+
+
+def descargar_objeto(nombre: str, clave_datos: bytes) -> dict[str, Any]:
+    """Descargamos y desciframos un segmento o delta o/<nombre>."""
+    blob = _descargar_recurso(f"o/{nombre}")
+    return abrir_sobre_json(clave_datos, blob)
+
+
+def _chat_coincide(mensaje: dict[str, Any], chat_id_objetivo: str) -> bool:
+    """Comprobamos si el mensaje pertenece al canal o grupo configurado."""
+    if not chat_id_objetivo:
+        return True
+    chat = mensaje.get("chat") or {}
+    id_actual = str(chat.get("id") or "").strip()
+    username = str(chat.get("username") or "").strip().lstrip("@").lower()
+    objetivo = chat_id_objetivo.strip()
+    if objetivo.startswith("@"):
+        return username == objetivo.lstrip("@").lower()
+    return id_actual == objetivo
+
+
+def obtener_clave_telegram(
+    bot_token: str | None = None,
+    chat_id: str | None = None,
+    timeout: int = REQUEST_TIMEOUT,
+) -> str | None:
+    """Leemos la clave diaria más reciente desde Telegram Bot API (getUpdates)."""
+    token = (bot_token or os.environ.get("TELEGRAM_BOT_TOKEN") or "").strip()
+    if not token:
+        return None
+    objetivo = (chat_id or os.environ.get("TELEGRAM_CHAT_ID") or "").strip()
+
+    url = f"https://api.telegram.org/bot{token}/getUpdates"
+    resp = requests.get(
+        url,
+        params={
+            "limit": 100,
+            "allowed_updates": json.dumps(
+                ["channel_post", "edited_channel_post", "message", "edited_message"]
+            ),
+        },
+        timeout=timeout,
+    )
+    resp.raise_for_status()
+    data = resp.json()
+    if not data.get("ok"):
+        raise RuntimeError(f"Telegram Bot API devolvió error: {data.get('description')}")
+
+    updates = data.get("result") or []
+    for update in reversed(updates):
+        for campo in ("channel_post", "edited_channel_post", "message", "edited_message"):
+            msg = update.get(campo)
+            if not isinstance(msg, dict):
+                continue
+            if not _chat_coincide(msg, objetivo):
+                continue
+            texto = msg.get("text") or msg.get("caption") or ""
+            clave = extraer_clave_de_texto(texto)
+            if clave:
+                return clave
+    return None

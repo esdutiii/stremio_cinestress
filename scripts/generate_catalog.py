@@ -181,7 +181,53 @@ def process_rows(rows, default_type="movie"):
             "updated": str(r.get("updated") or ""),
             "type": item_type
         })
+    items.sort(key=lambda x: str(x.get("updated") or ""), reverse=True)
     return items
+
+
+def _nebula_disponible(cur) -> bool:
+    """Comprobamos si la tabla nebula_titles existe en PostgreSQL."""
+    cur.execute("SELECT to_regclass('public.nebula_titles') AS tabla")
+    row = cur.fetchone()
+    return bool(row and row.get("tabla"))
+
+
+def _query_nebula(cur, where_sql: str, params: tuple = (), limit: int = 100):
+    """Consultamos nebula_titles con las mismas columnas que pelis/series."""
+    if not _nebula_disponible(cur):
+        return []
+    cur.execute(
+        f"""
+        SELECT tmdb, title as titulo, overview as plot, poster, backdrop as fondo,
+               category as categoria, genres as genero, updated, release_date as fecha,
+               rating, media_type as type
+        FROM nebula_titles
+        WHERE tmdb IS NOT NULL AND poster IS NOT NULL AND poster != ''
+          AND ({where_sql})
+        ORDER BY updated DESC NULLS LAST
+        LIMIT %s
+        """,
+        (*params, limit),
+    )
+    return cur.fetchall()
+
+
+def _combinar_y_deduplicar(rows_base, rows_nebula, limit: int = 100):
+    """Unimos filas de la BBDD principal y Nebula evitando duplicados por (type, tmdb)."""
+    combinadas = list(rows_base) + list(rows_nebula)
+    combinadas.sort(key=lambda r: str(r.get("updated") or ""), reverse=True)
+    vistos = set()
+    salida = []
+    for r in combinadas:
+        clave = (r.get("type", "movie"), r.get("tmdb"))
+        if clave in vistos:
+            continue
+        vistos.add(clave)
+        salida.append(r)
+        if len(salida) >= limit:
+            break
+    return salida
+
 
 def generate_catalog():
     if not DATABASE_URL:
@@ -235,6 +281,33 @@ def generate_catalog():
     row_up = cur.fetchone()
     last_update = str(row_up["max_up"] if row_up and row_up["max_up"] else "Recientemente")
 
+    if _nebula_disponible(cur):
+        cur.execute("""
+            SELECT
+                COUNT(*) FILTER (WHERE media_type = 'movie' AND (category ILIKE '%pel%' OR category IS NULL OR category = '')) AS pelis,
+                COUNT(*) FILTER (WHERE media_type = 'series' AND (category = 'General' OR category ILIKE '%serie%' OR category IS NULL OR category = '')) AS series,
+                COUNT(*) FILTER (WHERE category ILIKE '%anime%') AS anime,
+                COUNT(*) FILTER (WHERE category ILIKE '%dibujo%') AS dibujos,
+                COUNT(*) FILTER (WHERE category ILIKE '%docu%') AS docu,
+                COUNT(*) FILTER (WHERE media_type = 'movie' AND (category ILIKE '%mús%' OR category ILIKE '%mus%' OR category ILIKE '%ms%')) AS musica,
+                COUNT(*) FILTER (WHERE media_type = 'series' AND (category ILIKE '%retro%' OR category ILIKE '%novel%' OR category ILIKE '%realit%')) AS retro,
+                MAX(updated) AS max_up
+            FROM nebula_titles
+        """)
+        neb_stats = cur.fetchone() or {}
+        count_pelis += neb_stats.get("pelis") or 0
+        count_series += neb_stats.get("series") or 0
+        count_anime += neb_stats.get("anime") or 0
+        count_dibujos += neb_stats.get("dibujos") or 0
+        count_docu += neb_stats.get("docu") or 0
+        count_musica += neb_stats.get("musica") or 0
+        count_retro += neb_stats.get("retro") or 0
+        if neb_stats.get("max_up") and str(neb_stats["max_up"]) > last_update:
+            last_update = str(neb_stats["max_up"])
+
+        cur.execute("SELECT (SELECT COUNT(*) FROM nebula_movie_links) + (SELECT COUNT(*) FROM nebula_episode_links) as c")
+        total_links += (cur.fetchone() or {}).get("c") or 0
+
     stats = {
         "movies": count_pelis,
         "series": count_series,
@@ -273,7 +346,8 @@ def generate_catalog():
          ORDER BY updated DESC LIMIT 50)
         ORDER BY updated DESC LIMIT 100
     """)
-    novedades = process_rows(cur.fetchall())
+    novedades_neb = _query_nebula(cur, "1=1", limit=100)
+    novedades = process_rows(_combinar_y_deduplicar(cur.fetchall(), novedades_neb, 100))
     guardar_lista("novedades", novedades, MAX_NOVEDADES)
 
     # 2. Películas
@@ -284,7 +358,12 @@ def generate_catalog():
         WHERE (categoria ILIKE '%pel%' OR categoria IS NULL OR categoria = '') AND poster IS NOT NULL AND poster != ''
         ORDER BY updated DESC LIMIT 100
     """)
-    pelis = process_rows(cur.fetchall(), "movie")
+    pelis_neb = _query_nebula(
+        cur,
+        "media_type = 'movie' AND (category ILIKE '%pel%' OR category IS NULL OR category = '')",
+        limit=100,
+    )
+    pelis = process_rows(_combinar_y_deduplicar(cur.fetchall(), pelis_neb, 100), "movie")
     guardar_lista("peliculas", pelis)
 
     # 3. Series
@@ -295,7 +374,12 @@ def generate_catalog():
         WHERE (categoria = 'General' OR categoria ILIKE '%serie%' OR categoria IS NULL OR categoria = '') AND poster IS NOT NULL AND poster != ''
         ORDER BY updated DESC LIMIT 100
     """)
-    series = process_rows(cur.fetchall(), "series")
+    series_neb = _query_nebula(
+        cur,
+        "media_type = 'series' AND (category = 'General' OR category ILIKE '%serie%' OR category IS NULL OR category = '')",
+        limit=100,
+    )
+    series = process_rows(_combinar_y_deduplicar(cur.fetchall(), series_neb, 100), "series")
     guardar_lista("series", series)
 
     # 4. Anime (Películas + Series)
@@ -310,7 +394,8 @@ def generate_catalog():
          ORDER BY updated DESC LIMIT 50)
         ORDER BY updated DESC LIMIT 100
     """)
-    anime = process_rows(cur.fetchall())
+    anime_neb = _query_nebula(cur, "category ILIKE '%anime%'", limit=100)
+    anime = process_rows(_combinar_y_deduplicar(cur.fetchall(), anime_neb, 100))
     guardar_lista("anime", anime)
 
     # 5. Dibujos / Animación (Películas + Series)
@@ -325,7 +410,8 @@ def generate_catalog():
          ORDER BY updated DESC LIMIT 50)
         ORDER BY updated DESC LIMIT 100
     """)
-    dibujos = process_rows(cur.fetchall())
+    dibujos_neb = _query_nebula(cur, "category ILIKE '%dibujo%'", limit=100)
+    dibujos = process_rows(_combinar_y_deduplicar(cur.fetchall(), dibujos_neb, 100))
     guardar_lista("dibujos", dibujos)
 
     # 6. Documentales (Películas + Series)
@@ -340,7 +426,8 @@ def generate_catalog():
          ORDER BY updated DESC LIMIT 50)
         ORDER BY updated DESC LIMIT 100
     """)
-    docu = process_rows(cur.fetchall())
+    docu_neb = _query_nebula(cur, "category ILIKE '%docu%'", limit=100)
+    docu = process_rows(_combinar_y_deduplicar(cur.fetchall(), docu_neb, 100))
     guardar_lista("documentales", docu)
 
     # 7. Música (Conciertos / Películas musicales)
@@ -351,7 +438,12 @@ def generate_catalog():
         WHERE (categoria ILIKE '%mús%' OR categoria ILIKE '%mus%' OR categoria ILIKE '%ms%') AND poster IS NOT NULL AND poster != ''
         ORDER BY updated DESC LIMIT 100
     """)
-    musica = process_rows(cur.fetchall(), "movie")
+    musica_neb = _query_nebula(
+        cur,
+        "media_type = 'movie' AND (category ILIKE '%mús%' OR category ILIKE '%mus%' OR category ILIKE '%ms%')",
+        limit=100,
+    )
+    musica = process_rows(_combinar_y_deduplicar(cur.fetchall(), musica_neb, 100), "movie")
     guardar_lista("musica", musica)
 
     # 8. Retro, Reality y Telenovelas
@@ -362,7 +454,12 @@ def generate_catalog():
         WHERE (categoria ILIKE '%retro%' OR categoria ILIKE '%novel%' OR categoria ILIKE '%realit%') AND poster IS NOT NULL AND poster != ''
         ORDER BY updated DESC LIMIT 100
     """)
-    retro = process_rows(cur.fetchall(), "series")
+    retro_neb = _query_nebula(
+        cur,
+        "media_type = 'series' AND (category ILIKE '%retro%' OR category ILIKE '%novel%' OR category ILIKE '%realit%')",
+        limit=100,
+    )
+    retro = process_rows(_combinar_y_deduplicar(cur.fetchall(), retro_neb, 100), "series")
     guardar_lista("retro", retro)
 
     conn.close()

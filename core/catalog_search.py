@@ -246,12 +246,53 @@ def search_catalog(query: str, item_type: str = "all", limit: int = 30, include_
             """, (exact_pattern, top_tmdb, extra_tmdbs, f"{exact_pattern}%", pattern, extra_tmdbs, limit))
             series_rows = cur.fetchall()
 
-        # Combinamos los resultados respetando la prioridad
-        combined_rows = list(movie_rows) + list(series_rows)
+        nebula_rows = []
+        nebula_types = []
+        if search_movies:
+            nebula_types.append("movie")
+        if search_series:
+            nebula_types.append("series")
+
+        if nebula_types:
+            try:
+                cur.execute("""
+                    SELECT tmdb, title as titulo, overview as plot, poster, backdrop as fondo,
+                           category as categoria, genres as genero, updated, release_date as fecha,
+                           rating, media_type as type,
+                           (CASE
+                               WHEN title ILIKE %s THEN 0
+                               WHEN tmdb = %s THEN 0
+                               WHEN tmdb = ANY(%s) THEN 1
+                               WHEN title ILIKE %s THEN 2
+                               ELSE 3
+                            END) as priority
+                    FROM nebula_titles
+                    WHERE media_type = ANY(%s)
+                      AND tmdb IS NOT NULL
+                      AND (title ILIKE %s OR tmdb = ANY(%s))
+                      AND poster IS NOT NULL AND poster != ''
+                    ORDER BY priority ASC, updated DESC
+                    LIMIT %s
+                """, (exact_pattern, top_tmdb, extra_tmdbs, f"{exact_pattern}%", nebula_types, pattern, extra_tmdbs, limit))
+                nebula_rows = cur.fetchall()
+            except Exception:
+                nebula_rows = []
+
+        # Combinamos los resultados respetando la prioridad y evitando duplicados por (type, tmdb)
+        combined_rows = list(movie_rows) + list(series_rows) + list(nebula_rows)
         combined_rows.sort(key=lambda r: (r.get("priority", 3), str(r.get("updated") or "")), reverse=False)
 
+        deduped_rows = []
+        vistos = set()
+        for r in combined_rows:
+            clave = (r.get("type", "movie"), r.get("tmdb"))
+            if clave in vistos:
+                continue
+            vistos.add(clave)
+            deduped_rows.append(r)
+
         # Limitamos la lista final
-        selected_rows = combined_rows[:limit]
+        selected_rows = deduped_rows[:limit]
 
         # Formateamos los registros
         items = []
