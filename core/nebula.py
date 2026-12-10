@@ -151,6 +151,7 @@ def obtener_clave_telegram(
     """Leemos la clave diaria más reciente desde Telegram Bot API (getUpdates)."""
     token = (bot_token or os.environ.get("TELEGRAM_BOT_TOKEN") or "").strip()
     if not token:
+        print("[Nebula/Telegram] TELEGRAM_BOT_TOKEN no está configurado.")
         return None
     objetivo = (chat_id or os.environ.get("TELEGRAM_CHAT_ID") or "").strip()
 
@@ -171,15 +172,24 @@ def obtener_clave_telegram(
         raise RuntimeError(f"Telegram Bot API devolvió error: {data.get('description')}")
 
     updates = data.get("result") or []
+    chats_vistos: set[str] = set()
     for update in reversed(updates):
         for campo in ("channel_post", "edited_channel_post", "message", "edited_message"):
             msg = update.get(campo)
             if not isinstance(msg, dict):
                 continue
+            chat = msg.get("chat") or {}
+            if chat.get("id") is not None:
+                chats_vistos.add(str(chat.get("id")))
             if not _chat_coincide(msg, objetivo):
                 continue
             texto = msg.get("text") or msg.get("caption") or ""
             clave = extraer_clave_de_texto(texto)
             if clave:
                 return clave
+
+    print(
+        f"[Nebula/Telegram] Sin clave en {len(updates)} updates "
+        f"(filtro TELEGRAM_CHAT_ID={objetivo or 'ninguno'}, chats vistos={sorted(chats_vistos)})."
+    )
     return None
