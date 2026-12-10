@@ -192,9 +192,9 @@ def search_catalog(query: str, item_type: str = "all", limit: int = 30, include_
     if len(query) < 2:
         return []
 
-    # Buscamos posibles equivalencias de títulos en Cinemeta (ej. Lost -> Perdidos)
-    extra_tmdbs = resolve_tmdb_candidates_from_cinemeta(query)
-    top_tmdb = extra_tmdbs[0] if extra_tmdbs else 0
+    # Buscamos únicamente en nuestra BBDD (pelis, series y Nebula), sin consultar Cinemeta/TMDB.
+    extra_tmdbs: list[int] = []
+    top_tmdb = 0
 
     conn = get_connection()
     try:
