@@ -186,10 +186,12 @@ def process_rows(rows, default_type="movie"):
 
 
 def _nebula_disponible(cur) -> bool:
-    """Comprobamos si la tabla nebula_titles existe en PostgreSQL."""
-    cur.execute("SELECT to_regclass('public.nebula_titles') AS tabla")
-    row = cur.fetchone()
-    return bool(row and row.get("tabla"))
+    """Comprobamos si la tabla nebula_titles existe con el esquema completo en PostgreSQL."""
+    cur.execute(
+        "SELECT 1 FROM information_schema.columns "
+        "WHERE table_schema = 'public' AND table_name = 'nebula_titles' AND column_name = 'category' LIMIT 1"
+    )
+    return cur.fetchone() is not None
 
 
 def _query_nebula(cur, where_sql: str, params: tuple = (), limit: int = 100):
