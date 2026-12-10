@@ -847,6 +847,50 @@ def media_options_endpoint():
         return jsonify({"error": "No se pudieron consultar los enlaces de la BBDD."}), 500
 
 
+def _responder_descarga_bbdd(
+    target: str,
+    ad_key: str,
+    key_hex: str = "",
+    nonce_hex: str = "",
+) -> tuple[Response | None, str | None]:
+    """Resolvemos un enlace de BBDD/Nebula para descarga, descifrando al vuelo si es .dat."""
+    k_hex = (key_hex or "").strip()
+    n_hex = (nonce_hex or "").strip()
+    proxy_host = (os.environ.get("NEBULA_STREAM_PROXY_URL") or "").strip().rstrip("/")
+    if k_hex and n_hex and proxy_host:
+        proxy_tok = encrypt_playback_token(
+            json.dumps({"u": target, "t": "bbdd", "k": k_hex, "n": n_hex, "ak": ad_key, "dl": 1})
+        )
+        return redirect(f"{proxy_host}/dl/{proxy_tok}", code=303), None
+
+    result = resolve_stream_url(target, "alldebrid", {"ad_key": ad_key})
+    if not (result.get("success") and result.get("stream_url")):
+        return None, mensaje_error_alldebrid(result)
+
+    if k_hex and n_hex:
+        upstream = requests.get(result["stream_url"], stream=True, timeout=30)
+        if upstream.status_code not in (200, 206):
+            upstream.close()
+            return Response(
+                f"El origen devolvió HTTP {upstream.status_code}.",
+                status=502,
+                mimetype="text/plain",
+            ), None
+        headers_dl = {
+            "Content-Type": "video/x-matroska",
+            "Content-Disposition": 'attachment; filename="nebula_video.mkv"',
+        }
+        if upstream.headers.get("Content-Length"):
+            headers_dl["Content-Length"] = upstream.headers["Content-Length"]
+        return Response(
+            stream_with_context(iterar_stream_descifrado(upstream, key_hex=k_hex, nonce_hex=n_hex)),
+            status=200,
+            headers=headers_dl,
+        ), None
+
+    return redirect(result["stream_url"], code=303), None
+
+
 @app.route("/api/download", methods=["POST"])
 def direct_download_endpoint():
     # Descarga directa de los enlaces 1fichier de la BBDD, resueltos con AllDebrid.
@@ -875,36 +919,16 @@ def direct_download_endpoint():
             if not target or not es_enlace_1fichier(target):
                 return Response("Enlace de BBDD no válido.", status=400, mimetype="text/plain")
 
-            k_hex = (data.get("k") or "").strip()
-            n_hex = (data.get("n") or "").strip()
-            proxy_host = (os.environ.get("NEBULA_STREAM_PROXY_URL") or "").strip().rstrip("/")
-            if k_hex and n_hex and proxy_host:
-                proxy_tok = encrypt_playback_token(
-                    json.dumps({"u": target, "t": "bbdd", "k": k_hex, "n": n_hex, "ak": ad_key, "dl": 1})
-                )
-                return redirect(f"{proxy_host}/dl/{proxy_tok}", code=303)
-
-            result = resolve_stream_url(target, "alldebrid", {"ad_key": ad_key})
-            if result.get("success") and result.get("stream_url"):
-                if k_hex and n_hex:
-                    upstream = requests.get(result["stream_url"], stream=True, timeout=30)
-                    if upstream.status_code not in (200, 206):
-                        upstream.close()
-                        return Response(f"El origen devolvió HTTP {upstream.status_code}.", status=502, mimetype="text/plain")
-                    headers_dl = {
-                        "Content-Type": "video/x-matroska",
-                        "Content-Disposition": 'attachment; filename="nebula_video.mkv"',
-                    }
-                    if upstream.headers.get("Content-Length"):
-                        headers_dl["Content-Length"] = upstream.headers["Content-Length"]
-                    return Response(
-                        stream_with_context(iterar_stream_descifrado(upstream, key_hex=k_hex, nonce_hex=n_hex)),
-                        status=200,
-                        headers=headers_dl,
-                    )
-                return redirect(result["stream_url"], code=303)
+            resp, err = _responder_descarga_bbdd(
+                target,
+                ad_key,
+                key_hex=data.get("k") or "",
+                nonce_hex=data.get("n") or "",
+            )
+            if resp is not None:
+                return resp
             return Response(
-                f"Error al generar la descarga en AllDebrid: {mensaje_error_alldebrid(result)}",
+                f"Error al generar la descarga en AllDebrid: {err}",
                 status=502,
                 mimetype="text/plain",
             )
@@ -937,19 +961,16 @@ def direct_download_endpoint():
                 )
 
             ultimo_error = None
-            proxy_host = (os.environ.get("NEBULA_STREAM_PROXY_URL") or "").strip().rstrip("/")
             for link in candidatos:
-                k_hex = (link.get("key_hex") or "").strip()
-                n_hex = (link.get("nonce_hex") or "").strip()
-                if k_hex and n_hex and proxy_host:
-                    proxy_tok = encrypt_playback_token(
-                        json.dumps({"u": link["url"], "t": "bbdd", "k": k_hex, "n": n_hex, "ak": ad_key, "dl": 1})
-                    )
-                    return redirect(f"{proxy_host}/dl/{proxy_tok}", code=303)
-                result = resolve_stream_url(link["url"], "alldebrid", {"ad_key": ad_key})
-                if result.get("success") and result.get("stream_url"):
-                    return redirect(result["stream_url"], code=303)
-                ultimo_error = mensaje_error_alldebrid(result)
+                resp, err = _responder_descarga_bbdd(
+                    link["url"],
+                    ad_key,
+                    key_hex=link.get("key_hex") or "",
+                    nonce_hex=link.get("nonce_hex") or "",
+                )
+                if resp is not None:
+                    return resp
+                ultimo_error = err
 
             return Response(
                 f"No se pudo descargar el capítulo (último error: {ultimo_error}).",
@@ -973,10 +994,15 @@ def direct_download_endpoint():
         )
         ultimo_error = None
         for link in candidatos[inicio:]:
-            result = resolve_stream_url(link["url"], "alldebrid", {"ad_key": ad_key})
-            if result.get("success") and result.get("stream_url"):
-                return redirect(result["stream_url"], code=303)
-            ultimo_error = mensaje_error_alldebrid(result)
+            resp, err = _responder_descarga_bbdd(
+                link["url"],
+                ad_key,
+                key_hex=link.get("key_hex") or "",
+                nonce_hex=link.get("nonce_hex") or "",
+            )
+            if resp is not None:
+                return resp
+            ultimo_error = err
 
         return Response(
             f"Error al generar la descarga en AllDebrid: {ultimo_error}",
