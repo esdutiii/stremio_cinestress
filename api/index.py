@@ -622,7 +622,7 @@ def bbdd_playback_endpoint(token, config=None):
 
         user_cfg = parse_config(config)
         _, credentials = get_effective_credentials(user_cfg)
-        ad_key = credentials.get("ad_key")
+        ad_key = (data.get("ak") or credentials.get("ad_key") or "").strip()
         if not ad_key:
             return Response(
                 "Falta tu API Key de AllDebrid. Vuelve a configurar el addon.",
@@ -669,6 +669,8 @@ def bbdd_playback_endpoint(token, config=None):
                 "Accept-Ranges": "bytes",
                 "Content-Type": "video/x-matroska",
             }
+            if data.get("dl"):
+                resp_headers["Content-Disposition"] = 'attachment; filename="nebula_video.mkv"'
             status_code = 200
             if rango is not None and upstream.status_code == 206:
                 inicio, fin = rango
@@ -825,7 +827,11 @@ def media_options_endpoint():
 
         options = []
         for opt in get_bbdd_links(tmdb_id=tmdb_id, item_type="movie"):
-            token = encrypt_playback_token(json.dumps({"u": opt["url"], "t": "bbdd"}))
+            payload_opt = {"u": opt["url"], "t": "bbdd"}
+            if opt.get("key_hex") and opt.get("nonce_hex"):
+                payload_opt["k"] = opt["key_hex"]
+                payload_opt["n"] = opt["nonce_hex"]
+            token = encrypt_playback_token(json.dumps(payload_opt))
             options.append({
                 "index": opt.get("index", 0),
                 "calidad": opt.get("calidad") or "1080p",
@@ -869,8 +875,33 @@ def direct_download_endpoint():
             if not target or not es_enlace_1fichier(target):
                 return Response("Enlace de BBDD no válido.", status=400, mimetype="text/plain")
 
+            k_hex = (data.get("k") or "").strip()
+            n_hex = (data.get("n") or "").strip()
+            proxy_host = (os.environ.get("NEBULA_STREAM_PROXY_URL") or "").strip().rstrip("/")
+            if k_hex and n_hex and proxy_host:
+                proxy_tok = encrypt_playback_token(
+                    json.dumps({"u": target, "t": "bbdd", "k": k_hex, "n": n_hex, "ak": ad_key, "dl": 1})
+                )
+                return redirect(f"{proxy_host}/dl/{proxy_tok}", code=303)
+
             result = resolve_stream_url(target, "alldebrid", {"ad_key": ad_key})
             if result.get("success") and result.get("stream_url"):
+                if k_hex and n_hex:
+                    upstream = requests.get(result["stream_url"], stream=True, timeout=30)
+                    if upstream.status_code not in (200, 206):
+                        upstream.close()
+                        return Response(f"El origen devolvió HTTP {upstream.status_code}.", status=502, mimetype="text/plain")
+                    headers_dl = {
+                        "Content-Type": "video/x-matroska",
+                        "Content-Disposition": 'attachment; filename="nebula_video.mkv"',
+                    }
+                    if upstream.headers.get("Content-Length"):
+                        headers_dl["Content-Length"] = upstream.headers["Content-Length"]
+                    return Response(
+                        stream_with_context(iterar_stream_descifrado(upstream, key_hex=k_hex, nonce_hex=n_hex)),
+                        status=200,
+                        headers=headers_dl,
+                    )
                 return redirect(result["stream_url"], code=303)
             return Response(
                 f"Error al generar la descarga en AllDebrid: {mensaje_error_alldebrid(result)}",
@@ -906,7 +937,15 @@ def direct_download_endpoint():
                 )
 
             ultimo_error = None
+            proxy_host = (os.environ.get("NEBULA_STREAM_PROXY_URL") or "").strip().rstrip("/")
             for link in candidatos:
+                k_hex = (link.get("key_hex") or "").strip()
+                n_hex = (link.get("nonce_hex") or "").strip()
+                if k_hex and n_hex and proxy_host:
+                    proxy_tok = encrypt_playback_token(
+                        json.dumps({"u": link["url"], "t": "bbdd", "k": k_hex, "n": n_hex, "ak": ad_key, "dl": 1})
+                    )
+                    return redirect(f"{proxy_host}/dl/{proxy_tok}", code=303)
                 result = resolve_stream_url(link["url"], "alldebrid", {"ad_key": ad_key})
                 if result.get("success") and result.get("stream_url"):
                     return redirect(result["stream_url"], code=303)
