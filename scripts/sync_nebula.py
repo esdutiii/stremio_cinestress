@@ -13,6 +13,7 @@ from core.nebula import (
     descargar_indice_nebula,
     descargar_objeto,
     obtener_clave_telegram,
+    obtener_clave_telethon,
 )
 
 try:
@@ -320,6 +321,11 @@ def resolve_daily_key(conn: Any, is_pg: bool, explicit_key: str | None = None) -
     if clave_tg:
         _set_state(conn, "last_key", clave_tg, is_pg)
         return clave_tg
+
+    clave_user = obtener_clave_telethon()
+    if clave_user:
+        _set_state(conn, "last_key", clave_user, is_pg)
+        return clave_user
 
     guardada = _get_state(conn, "last_key", is_pg)
     if guardada:

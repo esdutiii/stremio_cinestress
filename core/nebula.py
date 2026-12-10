@@ -193,3 +193,34 @@ def obtener_clave_telegram(
         f"(filtro TELEGRAM_CHAT_ID={objetivo or 'ninguno'}, chats vistos={sorted(chats_vistos)})."
     )
     return None
+
+
+def obtener_clave_telethon(
+    api_id: str | int | None = None,
+    api_hash: str | None = None,
+    string_session: str | None = None,
+    chat_id: str | None = None,
+) -> str | None:
+    """Leemos la clave diaria desde un grupo o canal privado usando sesión de usuario (Telethon)."""
+    aid = str(api_id or os.environ.get("TELEGRAM_API_ID") or "").strip()
+    ahash = (api_hash or os.environ.get("TELEGRAM_API_HASH") or "").strip()
+    sess = (string_session or os.environ.get("TELEGRAM_STRING_SESSION") or "").strip()
+    objetivo = (chat_id or os.environ.get("TELEGRAM_CHAT_ID") or "").strip()
+    if not (aid and ahash and sess and objetivo):
+        return None
+
+    import asyncio
+    from telethon import TelegramClient
+    from telethon.sessions import StringSession
+
+    async def _leer() -> str | None:
+        async with TelegramClient(StringSession(sess), int(aid), ahash) as client:
+            entidad: Any = int(objetivo) if objetivo.lstrip("-").isdigit() else objetivo
+            async for msg in client.iter_messages(entidad, limit=25):
+                texto = getattr(msg, "raw_text", None) or getattr(msg, "message", None) or ""
+                clave = extraer_clave_de_texto(texto)
+                if clave:
+                    return clave
+        return None
+
+    return asyncio.run(_leer())
