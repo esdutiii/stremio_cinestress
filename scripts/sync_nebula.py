@@ -1,6 +1,7 @@
 from datetime import datetime, timezone
 import os
 import sys
+import time
 from typing import Any
 
 current_dir = os.path.dirname(os.path.abspath(__file__))
@@ -404,6 +405,7 @@ def sync_nebula(explicit_key: str | None = None, database_url: str | None = None
                 continue
 
             obj = descargar_objeto(nombre, clave_datos)
+            time.sleep(0.5)
             t_idx = int(obj["t"])
             table_def = schema[t_idx]
             filas = _upsert_rows(conn, table_def["name"], table_def["cols"], obj.get("r") or [], is_pg)
@@ -433,6 +435,7 @@ def sync_nebula(explicit_key: str | None = None, database_url: str | None = None
                 continue
 
             obj = descargar_objeto(dl["n"], clave_datos)
+            time.sleep(0.5)
             default_t = int(dl.get("t", 0))
 
             for grupo in obj.get("u") or []:

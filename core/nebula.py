@@ -5,6 +5,7 @@ import json
 import os
 import re
 import struct
+import time
 import zlib
 from typing import Any
 
@@ -99,17 +100,28 @@ def obtener_clave_datos(p: dict[str, Any], clave_dia: str) -> bytes:
     return abrir_sobre_bruto(kr, sobre_clave)
 
 
-def _descargar_recurso(ruta_relativa: str, timeout: int = REQUEST_TIMEOUT) -> bytes:
-    """Descargamos un recurso de Nebula probando GitHub raw y el mirror de jsDelivr."""
+def _descargar_recurso(ruta_relativa: str, timeout: int = REQUEST_TIMEOUT, reintentos: int = 5) -> bytes:
+    """Descargamos un recurso de Nebula reintentando con espera ante HTTP 429 o errores temporales."""
     ultimo_error: Exception | None = None
+    cabeceras = {"User-Agent": "CineStress-NebulaSync/1.0"}
     for base in NEBULA_BASE_URLS:
         url = base + ruta_relativa.lstrip("/")
-        try:
-            resp = requests.get(url, timeout=timeout)
-            resp.raise_for_status()
-            return resp.content
-        except Exception as exc:
-            ultimo_error = exc
+        for intento in range(reintentos):
+            try:
+                resp = requests.get(url, headers=cabeceras, timeout=timeout)
+                if resp.status_code == 429 or 500 <= resp.status_code < 600:
+                    retry_after = resp.headers.get("Retry-After", "").strip()
+                    espera = float(retry_after) if retry_after.isdigit() else min(30.0, 2.0 * (2 ** intento))
+                    print(f"[Nebula] HTTP {resp.status_code} en {ruta_relativa}; reintentando en {espera:.0f}s...")
+                    time.sleep(espera)
+                    ultimo_error = requests.HTTPError(f"{resp.status_code} for url: {url}")
+                    continue
+                resp.raise_for_status()
+                return resp.content
+            except Exception as exc:
+                ultimo_error = exc
+                if intento < reintentos - 1:
+                    time.sleep(min(15.0, 1.5 * (2 ** intento)))
     raise RuntimeError(f"No se pudo descargar {ruta_relativa} de Nebula: {ultimo_error}")
 
 
