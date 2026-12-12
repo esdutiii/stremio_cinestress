@@ -13,8 +13,7 @@ from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PublicKey
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 
 NEBULA_BASE_URLS = (
-    "https://raw.githubusercontent.com/luperta32/Mipal2027/main/",
-    "https://cdn.jsdelivr.net/gh/luperta32/Mipal2027@main/",
+    "https://gitlab.com/NoSoyManiac/mipal2027/-/raw/main/",
 )
 NEBULA_INDEX_ID = "ccaac3cf9cef6032"
 REQUEST_TIMEOUT = 20
