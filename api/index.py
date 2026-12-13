@@ -48,7 +48,6 @@ from core.extra_sources import (
     normalizar_calidades,
     normalizar_pelis_url,
 )
-from core.wolftorrent import CATALOGOS as CATALOGOS_WOLFTORRENT, obtener_fila
 
 app = Flask(__name__, static_folder=os.path.join(parent_dir, "static"), static_url_path="/static")
 
@@ -84,51 +83,10 @@ ADDON_MANIFEST = {
             "name": "stream",
             "types": ["movie", "series"],
             "idPrefixes": ["tt"]
-        },
-        {
-            "name": "catalog",
-            "types": ["movie", "series"]
         }
     ],
     "types": ["movie", "series"],
-    "catalogs": [
-        {
-            "type": "movie",
-            "id": "wolftorrent-estrenos-peliculas",
-            "name": "WolfTorrent - Estrenos (Películas)",
-            "extra": [{"name": "search", "isRequired": False}]
-        },
-        {
-            "type": "series",
-            "id": "wolftorrent-estrenos-series",
-            "name": "WolfTorrent - Estrenos (Series)",
-            "extra": [{"name": "search", "isRequired": False}]
-        },
-        {
-            "type": "movie",
-            "id": "wolftorrent-peliculas",
-            "name": "WolfTorrent - Películas",
-            "extra": [{"name": "search", "isRequired": False}]
-        },
-        {
-            "type": "series",
-            "id": "wolftorrent-series",
-            "name": "WolfTorrent - Series",
-            "extra": [{"name": "search", "isRequired": False}]
-        },
-        {
-            "type": "series",
-            "id": "wolftorrent-documentales",
-            "name": "WolfTorrent - Documentales",
-            "extra": [{"name": "search", "isRequired": False}]
-        },
-        {
-            "type": "series",
-            "id": "wolftorrent-animaciones",
-            "name": "WolfTorrent - Animaciones",
-            "extra": [{"name": "search", "isRequired": False}]
-        }
-    ],
+    "catalogs": [],
     "idPrefixes": ["tt"],
     "behaviorHints": {
         "configurable": True,
@@ -369,14 +327,11 @@ def add_security_headers(response: Response) -> Response:
 
 @app.after_request
 def after_request(response: Response):
-    # El manifiesto y las filas no se cachean: Stremio guarda la copia que
-    # downloads del addon y, si no cambia, sigue mostrando las filas viejas.
+    # El manifiesto no se cachea para que Stremio recoja cualquier cambio al reinstalar.
     if request.path.endswith("/manifest.json"):
         response.headers["Cache-Control"] = "no-store, no-cache, must-revalidate, max-age=0"
         response.headers["Pragma"] = "no-cache"
         response.headers["Expires"] = "0"
-    elif "/catalog/" in request.path:
-        response.headers["Cache-Control"] = "public, max-age=60, s-maxage=60"
     return add_security_headers(response)
 
 @app.route("/")
@@ -427,12 +382,11 @@ def manifest_endpoint(config=None):
         if partes:
             manifest["description"] = (
                 f"Incluye {' y '.join(partes)} resueltos con AllDebrid en {texto_calidades}, "
-                "solo en castellano. Añade filas con lo nuevo de wolftorrent.com."
+                "solo en castellano."
             )
         else:
             manifest["description"] = (
-                "Añade filas con lo nuevo de wolftorrent.com. Activa los enlaces BBDD "
-                "o las fuentes extra en la web del complemento."
+                "Activa los enlaces BBDD o las fuentes extra en la web del complemento."
             )
 
     return jsonify(manifest)
@@ -516,45 +470,6 @@ def streams_response(item_id: str, item_type: str, season: int | None, episode: 
                 print(f"[Streams] Fallo al construir {nombre}: {type(exc).__name__}")
 
     return jsonify({"streams": streams})
-
-@app.route("/catalog/<content_type>/<path:catalog_id>.json")
-@app.route("/<config>/catalog/<content_type>/<path:catalog_id>.json")
-def catalog_endpoint(content_type: str, catalog_id: str, config=None):
-    # Servimos las filas del catálogo: estrenos y secciones de wolftorrent.
-    if is_rate_limited("catalog", _client_ip(), max_reqs=60, window_secs=60):
-        return jsonify({"metas": []})
-
-    # Stremio compone la ruta así: /catalog/<tipo>/<id>.json y añade los
-    # extras detrás, separados por "/" o por "&": skip=24, search=matrix.
-    partes = []
-    for trozo in catalog_id.split("&"):
-        partes.extend(trozo.split("/"))
-
-    identificador = partes[0].strip()
-    definicion = CATALOGOS_WOLFTORRENT.get(identificador)
-    if not definicion or definicion["tipo"] != content_type:
-        return jsonify({"metas": []})
-
-    skip = 0
-    busqueda = ""
-    for extra in partes[1:]:
-        clave, _, valor = extra.partition("=")
-        if clave == "skip":
-            try:
-                skip = max(0, int(valor))
-            except ValueError:
-                skip = 0
-        elif clave == "search":
-            busqueda = valor.strip()
-
-    try:
-        metas = obtener_fila(identificador, skip=skip, busqueda=busqueda)
-    except Exception as exc:
-        print(f"[WolfTorrent] No se pudo montar la fila {identificador}: {type(exc).__name__}")
-        return jsonify({"metas": []})
-
-    return jsonify({"metas": metas})
-
 
 @app.route("/stream/movie/<path:id_str>")
 @app.route("/<config>/stream/movie/<path:id_str>")

@@ -28,39 +28,23 @@ def test_el_manifiesto_no_se_cachea():
     assert "no-cache" in cache
 
 
-def test_las_filas_se_pueden_cachear_un_rato():
-    res = app.test_client().get("/catalog/movie/wolftorrent-peliculas.json")
-
-    assert "max-age=60" in res.headers.get("Cache-Control", "")
-
-
-def test_manifest_expone_streams_y_las_filas_de_wolftorrent():
+def test_manifest_solo_expone_streams_sin_catalogo():
     client = app.test_client()
     res = client.get("/manifest.json")
 
     assert res.status_code == 200
     manifest = res.get_json()
-    assert [recurso["name"] for recurso in manifest["resources"]] == ["stream", "catalog"]
+    assert [recurso["name"] for recurso in manifest["resources"]] == ["stream"]
     assert manifest["idPrefixes"] == ["tt"]
     assert manifest["version"] == "1.8.0"
-
-    # Las filas del catálogo de wolftorrent, con su tipo y su identificador.
-    catalogs = manifest["catalogs"]
-    assert catalogs, "el manifiesto debe anunciar las filas de wolftorrent"
-    for catalogo in catalogs:
-        assert catalogo["type"] in ("movie", "series")
-        assert catalogo["id"].startswith("wolftorrent-")
-        assert catalogo["name"]
-
-    assert any(c["id"] == "wolftorrent-estrenos-peliculas" for c in catalogs)
-    assert any(c["id"] == "wolftorrent-estrenos-series" for c in catalogs)
-    assert any(c["id"] == "wolftorrent-peliculas" for c in catalogs)
+    assert manifest["catalogs"] == []
 
 
-def test_el_addon_no_expone_metadatos_ni_playback():
+def test_el_addon_no_expone_catalogo_metadatos_ni_playback():
     client = app.test_client()
 
     # El catálogo y los metadatos los sigue aportando Cinemeta.
+    assert client.get("/catalog/movie/wolftorrent-peliculas.json").status_code == 404
     assert client.get("/meta/movie/tmdb:335977.json").status_code == 404
     assert client.get("/playback/token_ficticio").status_code == 404
 
@@ -528,90 +512,4 @@ def test_health():
     assert "subidas_db" in data
 
 
-def _falsas_metas(cantidad=2):
-    return [
-        {
-            "id": f"tt1000000{i}",
-            "type": "movie",
-            "name": f"Pelicula {i}",
-            "poster": "https://image.tmdb.org/t/p/w500/x.jpg",
-            "description": "Sinopsis",
-            "releaseInfo": "2026",
-        }
-        for i in range(cantidad)
-    ]
 
-
-def test_catalogo_devuelve_las_filas_de_wolftorrent(monkeypatch):
-    monkeypatch.setattr("api.index.obtener_fila", lambda catalogo_id, skip=0, busqueda="": _falsas_metas())
-
-    res = app.test_client().get("/catalog/movie/wolftorrent-peliculas.json")
-
-    assert res.status_code == 200
-    metas = res.get_json()["metas"]
-    assert len(metas) == 2
-    assert metas[0]["id"] == "tt10000000"
-    assert metas[0]["type"] == "movie"
-
-
-def test_catalogo_sirve_la_ruta_con_config(monkeypatch):
-    monkeypatch.setattr("api.index.obtener_fila", lambda catalogo_id, skip=0, busqueda="": _falsas_metas(1))
-
-    res = app.test_client().get("/config_privado/catalog/series/wolftorrent-series.json")
-
-    assert res.status_code == 200
-    assert len(res.get_json()["metas"]) == 1
-
-
-def test_catalogo_rechaza_el_tipo_equivocado(monkeypatch):
-    monkeypatch.setattr("api.index.obtener_fila", lambda catalogo_id, skip=0, busqueda="": _falsas_metas())
-
-    res = app.test_client().get("/catalog/series/wolftorrent-peliculas.json")
-
-    assert res.status_code == 200
-    assert res.get_json()["metas"] == []
-
-
-def test_catalogo_ignora_los_extras_desconocidos(monkeypatch):
-    recibidos = {}
-
-    def fake(catalogo_id, skip=0, busqueda=""):
-        recibidos["skip"] = skip
-        recibidos["busqueda"] = busqueda
-        return _falsas_metas()
-
-    monkeypatch.setattr("api.index.obtener_fila", fake)
-
-    app.test_client().get("/catalog/movie/wolftorrent-peliculas&skip=24&search=matrix.json")
-
-    assert recibidos["skip"] == 24
-    assert recibidos["busqueda"] == "matrix"
-
-
-def test_catalogo_acepta_los_extras_con_barra(monkeypatch):
-    # Stremio pide las filas con los extras detrás de la barra: /id/skip=24.json
-    recibidos = {}
-
-    def fake(catalogo_id, skip=0, busqueda=""):
-        recibidos["skip"] = skip
-        recibidos["busqueda"] = busqueda
-        return _falsas_metas()
-
-    monkeypatch.setattr("api.index.obtener_fila", fake)
-
-    app.test_client().get("/catalog/movie/wolftorrent-peliculas/search=matrix/skip=24.json")
-
-    assert recibidos["skip"] == 24
-    assert recibidos["busqueda"] == "matrix"
-
-
-def test_catalogo_devuelve_vacio_si_falla_el_scraper(monkeypatch):
-    def falla(catalogo_id, skip=0, busqueda=""):
-        raise RuntimeError("sin red")
-
-    monkeypatch.setattr("api.index.obtener_fila", falla)
-
-    res = app.test_client().get("/catalog/movie/wolftorrent-peliculas.json")
-
-    assert res.status_code == 200
-    assert res.get_json()["metas"] == []

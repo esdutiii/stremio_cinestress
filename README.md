@@ -4,8 +4,6 @@ Este complemento añade a **Stremio** los enlaces de la **BBDD de CineStress** y
 
 Desde la versión **1.5.0** vuelve la sección de BBDD. Si el servidor tiene configurada la BBDD de subidas, las copias nuevas de 1fichier se sirven por delante de los enlaces del catálogo, con la etiqueta `Palante`.
 
-Además, desde la **1.7.0** el addon publica unas **filas de catálogo** con lo que se va añadiendo en **wolftorrent.com**: estrenos, películas, series, documentales y animaciones. Cada título se resuelve contra el catálogo real de Stremio, así que al pulsarlo se abre la ficha con carátula y sinopsis, y se pueden pedir los enlaces del addon.
-
 Las fichas, carátulas y sinopsis las aporta **Cinemeta**; este addon solo se encarga de encontrar y abrir las fuentes.
 
 ---
@@ -85,7 +83,6 @@ stremio/
 │   ├── rate_limit.py       # Límite de entrada y bloqueos por configuración
 │   ├── resolvers.py        # Cliente de resolución para AllDebrid y 1fichier
 │   ├── id_mapper.py        # Mapeo de IMDb (tt...) a TMDB ID mediante Cinemeta
-│   ├── wolftorrent.py      # Scraper de wolftorrent.com y filas del catálogo
 │   └── downloader.py       # Descargador auxiliar de base de datos
 ├── static/
 │   └── index.html          # Interfaz web de configuración personalizada
@@ -191,40 +188,6 @@ Para pruebas locales o si prefieres utilizar tu conexión doméstica con IP resi
 3. **Consulta de fuentes extra**: en paralelo se consultan Torrentio y Peerflix con tu clave de AllDebrid en la URL. Así solo recibe los torrents que ya están en caché del debrid.
 4. **Filtrado**: se descarta lo que no esté en las calidades marcadas (4K, 1080p, 720p y SD), los torrents no cacheados, los avisos de error, lo marcado como latino y los duplicados; se conservan como máximo 6 por buscador (10 si activas 4K).
 5. **Enlace protegido**: cada resultado se envuelve en un token cifrado. Al pulsar Play, `/dl/<token>` resuelve la BBDD con AllDebrid y `/ext/<token>` redirige a la fuente extra, sin exponer tu clave en Stremio.
-
----
-
-## 🎬 Filas de wolftorrent.com
-
-El addon añade a Stremio unas filas con el contenido que se va SUBIENDO a **wolftorrent.com**, para no tener que entrar en la web y buscar a mano:
-
-| Fila | Qué muestra |
-| --- | --- |
-| WolfTorrent - Estrenos (Películas) | Lo último añadido al catálogo de películas |
-| WolfTorrent - Estrenos (Series) | Lo último añadido a series, animaciones y telenovelas |
-| WolfTorrent - Películas | Las últimas películas de la sección de películas |
-| WolfTorrent - Series | Las últimas series de la sección de series |
-| WolfTorrent - Documentales | Los últimos documentales |
-| WolfTorrent - Animaciones | Las últimas animaciones |
-
-Cada fila trae los títulos con su carátula y su sinopsis. Al pulsar uno se abre la **ficha real de Stremio** y se piden los enlaces del addon (BBDD + Torrentio + Peerflix), igual que con cualquier otra película.
-
-**Cómo funciona por dentro:**
-
-- Se rastrean las secciones públicas de la web (`/ultimos`, `/peliculas`, `/series`...) y se leen las tarjetas de cada contenido: título, resumen, año, formatos y fecha de subida.
-- Cada título se busca en **TMDB** (en castellano) y se puntúa comparando el título, el resumen y el año. El resumen es lo que desempata los títulos homónimos: "Génesis" es una serie de El Bulli, no la de 1995.
-- Del resultado se saca el identificador `tt...` de IMDb, que es el que entiende Stremio y el que espera el addon para devolver los enlaces.
-- Si no hay clave de **TMDB** configurada, se usa **Cinemeta** como respaldo. Ahí los títulos vienen traducidos ("Los altruistas" = "The Altruists"), así que se comparan ignorando artículos y plurales, y se acepta el resultado cuando la búsqueda es específica (Cinemeta devuelve un único resultado). Si la búsqueda es ambigua, se descarta antes de equivocar el título.
-
-**Si el servidor está bloqueado:** algunas IP de datacenter (como las de Vercel o Render) las bloquea Cloudflare. Cuando la descarga directa falla, el scraper lee la misma página a través de un proxy que devuelve el HTML original, así que las filas siguen funcionando sin cambiar nada.
-
-**Si no ves las filas en Stremio:** el addon se instalación con una URL privada (la que lleva tu token). Si ya lo tenías instalado antes de que existieran las filas, Stremio conserva el manifiesto antiguo en caché y sigue mostrando la versión sin filas. **Quita el addon** (papelera en Ajustes → Complementos) y **vuelve a instalarlo** con la misma URL: así descargará el manifiesto nuevo.
-
-**Recomendado:** define `TMDB_API_KEY` en el servidor (Render/Vercel). Con ella el emparejamiento es mucho más preciso; sin ella, la fila sale más corta porque descartamos los títulos dudosos.
-
-Las páginas se guardan en memoria 30 minutos (2 horas las secciones fijas) y cada emparejamiento se guarda 24 horas, así que abrir Stremio varias veces seguidas no vuelve a rastrear la web.
-
-Las filas admiten búsqueda: en el buscador de Stremio, escribe el título y aparecerán los resultados que encuentre en la propia web.
 
 ---
 
