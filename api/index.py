@@ -73,7 +73,7 @@ ALLOWED_ORIGINS = {
 # Definimos el manifiesto base oficial de Stremio
 ADDON_MANIFEST = {
     "id": "org.cinestress.1fichier",
-    "version": "1.8.0",
+    "version": "1.9.0",
     "name": "CineStress (BBDD + Extras)",
     "description": "Enlaces de la BBDD de CineStress y fuentes extra en caché de AllDebrid, solo en castellano y en las calidades que elijas.",
     "logo": "https://stremio-cinestress.vercel.app/static/icon-512.png",

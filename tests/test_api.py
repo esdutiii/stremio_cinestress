@@ -36,7 +36,7 @@ def test_manifest_solo_expone_streams_sin_catalogo():
     manifest = res.get_json()
     assert [recurso["name"] for recurso in manifest["resources"]] == ["stream"]
     assert manifest["idPrefixes"] == ["tt"]
-    assert manifest["version"] == "1.8.0"
+    assert manifest["version"] == "1.9.0"
     assert manifest["catalogs"] == []
 
 
