@@ -1,54 +1,584 @@
 [
   {
-    "tmdb": 27653,
-    "title": "Fievel, el misterio del monstruo nocturno",
-    "plot": "Un feroz monstruo está aterrorizando a todos los ratones de Manhattan y persigue al pobre Fievel en sus pesadillas. Haciendo equipo con un reportero, Fievel y sus amigos inician una caza de la exclusiva del siglo y del propio monstruo. Cuarta película protagonizada por Fievel, al igual que la tercera lanzada directamente al mercado del DVD.",
-    "poster": "https://image.tmdb.org/t/p/w500/cxYyFe6EfUKjDUq1CLviQby2DKM.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/jy18bZ82yg8db16uRfIbPX44szv.jpg",
+    "tmdb": 10199,
+    "title": "El valiente Despereaux",
+    "plot": "Es la historia de tres heroes que no se parecen: un ratón que no encaja, que prefiere leer libros que comérselos y que está terriblemente enamorado de una princesa, una infeliz rata quien planea dejar la oscuridad del calabozo, y una sirvienta con orejas de coliflor, cuyos destinos están entrelazados con el de la princesa del castillo.",
+    "poster": "https://image.tmdb.org/t/p/w500/uvzCRdX3zFf8ouwzIBmblrSK3PC.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/zsroSDR1aERgORUtbHBczq7F0Ke.jpg",
     "category": "Dibujos",
     "genres": [
       "Aventura",
       "Animación",
-      "Fantasía",
-      "Familia",
-      "Misterio"
+      "Familia"
     ],
-    "year": "1999",
-    "rating": "6.3",
-    "updated": "2026-12-14 13:01:21",
+    "year": "2008",
+    "rating": "6.1",
+    "updated": "2026-12-14 14:01:23",
     "type": "movie"
   },
   {
-    "tmdb": 768509,
-    "title": "La mega Naviguay del Capitán Calzoncillos",
-    "plot": "La Navidad se vuelve muy muy rara cuando Berto y Jorge viajan en el tiempo para darle un toque más guay a las tradiciones de esas fiestas entrañables.",
-    "poster": "https://image.tmdb.org/t/p/w500/9hcTQjVELQ2YADehYEjBNt6Byib.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/650xHCrA3hlEXggrfPiVKhkAqmb.jpg",
+    "tmdb": 394759,
+    "title": "Ovejas y lobos",
+    "plot": "En una tierra mágica y lejana, en un pequeño y pintoresco pueblo situado entre verdes prados y colinas, vive un rebaño de ovejas sin preocupaciones. Pero su vida pastoral y libre de estrés se interrumpe cuando una manada de lobos establece su campamento en el barranco cercano. De acuerdo con las tradiciones antiguas, el líder de la manada, Magra, anuncia que su futuro sucesor debe probar su derecho a liderar desbancando a sus rivales. Cuando el poderoso y sanguinario Ragear da un paso adelante, el único lobo lo suficientemente valiente como para desafiarlo es Gris, el favorito de la manada, pero un mete patas sin esperanza. Para llegar a ser un líder y recuperar el amor de Bianca, Gris va hacia el bosque, donde descubre un campamento de conejos gitanos. La adivina conejo Mami le da una mágica poción de la transmutación.Gris la bebe poción y regresa a la cueva de los lobos, pero descubre a su llegada que ya no es otro de ellos. Ahora se ha transformado ¡en una oveja!",
+    "poster": "https://image.tmdb.org/t/p/w500/erfVogV3igwd10jOILhmztyGSu7.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/yTL3cV6sLI0sdhaSS8796OkWCH7.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Fantasía",
+      "Romance",
+      "Comedia",
+      "Familia"
+    ],
+    "year": "2016",
+    "rating": "6.1",
+    "updated": "2026-12-14 14:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 9642,
+    "title": "Astérix y los vikingos",
+    "plot": "La pequeña aldea gala va a recibir a Gudúrix, el sobrino del jefe, que ha encomendado a Astérix y Obélix la misión de convertirlo en un hombre hecho y derecho. Pero, a pesar de sus aires de superioridad, este adolescente de Lutecia no es más que un cobarde redomado, y el entrenamiento de choque al que lo someterán no parece que vaya a cambiar mucho las cosas. Mientras, los vikingos desembarcan en la Galia dispuestos a encontrar a un «campeón del miedo» que, tal y como les ha prometido su mago, sea capaz de enseñarles a volar, ya que, según él, «el miedo da alas». Cuando los vikingos raptan a Gudúrix se desata la catástrofe. Astérix y Obélix deberán hacer lo imposible por encontrarlo. Mientras se lanzan hacia el Gran Norte en busca de su joven protegido, éste, que se ha visto implicado contra su voluntad en un infame complot, conoce a la bella e intrépida Abba y se da cuenta de que el amor puede tener el mismo efecto que un puñetazo. ¡Todo un choque de culturas!",
+    "poster": "https://image.tmdb.org/t/p/w500/dbc8dpHvr1a94RPDqPh7kzW6gbw.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/yBdtVoQe010z8PRJBPaun0iCKso.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Familia",
+      "Animación",
+      "Comedia",
+      "Aventura"
+    ],
+    "year": "2006",
+    "rating": "6.0",
+    "updated": "2026-12-14 14:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 419367,
+    "title": "Dora la exploradora: dia de cortarse el pelo",
+    "plot": "Dora es como cualquier otra niña: una exploradora aficionada. Le encanta buscar y rebuscar, y acompañada de su mono Botas, ha viajado por la playa, la montaña, el río… todo lo que rodea su casa. Y continuamente, Dora encuentra misterios que resolverá con ayuda de los espectadores. Insectos musicales, animales de todo tipo, un buen montón de decorados por explorar hasta el más mínimo rincón y muchísimos misterios por resolver.",
+    "poster": "https://image.tmdb.org/t/p/w500/pxIdz7qk38TeAiiEzg8rltJABGM.jpg",
+    "backdrop": "",
+    "category": "Dibujos",
+    "genres": [
+      "Animación"
+    ],
+    "year": "2013",
+    "rating": "6",
+    "updated": "2026-12-14 14:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 33719,
+    "title": "Rudolph, el reno de la nariz roja",
+    "plot": "Esta es la extraordinaria historia de Rudolph, el reno que con la luz de su roja nariz guía el trineo de Santa Claus. Antes vivirá una gran aventura. Al principio, como todos se ríen de su extraña nariz, Rudolph huye al Polo Norte. Pero Rudolph es valiente y se enfrentará a la malvada reina de los hielos para ayudar a Santa Claus a salvar la Navidad.",
+    "poster": "https://image.tmdb.org/t/p/w500/pNwHtfMVcqmWat1MfMJ9XSVBBXR.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/up2T2KP54vxu89IbVKZUB28fWdj.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Familia"
+    ],
+    "year": "1998",
+    "rating": "6.0",
+    "updated": "2026-12-14 14:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 145316,
+    "title": "Los cuentos de Mate: Air Mate",
+    "plot": "Mate decide que quiere aprender a volar. Después de un curso intensivo, consigue despegar y, por desgracia accidental, es reclutado por un grupo de élite de pilotos de formación, los Falcon Hawks. En la gran exhibición aérea, Mate realiza su truco más peligroso y necesita ser rescatado por nada menos que Rayo McQueen Hawk.",
+    "poster": "https://image.tmdb.org/t/p/w500/66yM4hPKFnoSo7ysaLpYg2YFLjD.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/nuK40XbVmQiDTRjxLQg4PMsCJYq.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Familia"
+    ],
+    "year": "2011",
+    "rating": "6.0",
+    "updated": "2026-12-14 14:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 490594,
+    "title": "La alfombra mágica",
+    "plot": "Hodja es un niño soñador que quiere descubrir el mundo. Eso choca con la forma que tiene su padre de ver las cosas, ya que este insiste en que el niño se quede en casa y se haga cargo de su sastrería. A Hodja se le presenta una gran oportunidad cuando un comerciante le ofrece una alfombra voladora, a cambio de que traiga de vuelta a su pequeña nieta, Diamante, desde la gran ciudad del Sultán. Eso sí, el Sultán desea la alfombra voladora más que cualquier otra cosa, y le pondrá las cosas difíciles al pequeño Hodja.",
+    "poster": "https://image.tmdb.org/t/p/w500/9JGRCYbsQ2EX4f417I7inI1MBVt.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/zKOKHpcDMdHAZ9IbA0XsNXy3Fzr.jpg",
     "category": "Dibujos",
     "genres": [
       "Animación",
       "Familia",
       "Comedia"
     ],
-    "year": "2020",
-    "rating": "6.5",
-    "updated": "2026-12-14 13:01:21",
+    "year": "2018",
+    "rating": "6.0",
+    "updated": "2026-12-14 14:01:23",
     "type": "movie"
   },
   {
-    "tmdb": 218836,
-    "title": "Aviones: Equipo de rescate",
-    "plot": "'Aviones: Equipo de rescate' sigue a una peculiar pandilla de aviones bombero de élite cuyo principal cometido es proteger el histórico Parque Nacional de Piston Peak de un atroz incendio. El popular avión de carreras Dusty descubre que su motor está estropeado, lo que le impide volver a competir. A pesar de la terrible noticia no se desanima y decide utilizar su experiencia para unirse al equipo anti incendios.",
-    "poster": "https://image.tmdb.org/t/p/w500/pZbuCIMWulgQEWdZDzga3n6L8LW.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/4DryRw1Jyh2c7r8glVayvyhNngP.jpg",
+    "tmdb": 835739,
+    "title": "Supermonstruos: Érase una vez un cuento",
+    "plot": "Desde Ricitos de Oro hasta Hansel y Gretel, los supermonstruos consiguen darle un toque mágico y musical a los cuentos de hadas clásicos y otras historias populares",
+    "poster": "https://image.tmdb.org/t/p/w500/unIkHTdCEIdHdtmWjEwfv7Ifllk.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/eK6eBzp7m7WZYaJ3iAnjdPDngiP.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación"
+    ],
+    "year": "2021",
+    "rating": "6.0",
+    "updated": "2026-12-14 14:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 19594,
+    "title": "Bartok el magnífico",
+    "plot": "Bartok es un personaje increíblemente fanfarrón y divertido, pero no muy valiente, que divierte con sus \"fingidos\" actos heroicos a los habitantes de Moscú y, entre ellos, al mismísimo Príncipe Iván. Cuando éste es raptado, se necesitará un héroe de verdad para rescatarle de las garras de la malvada bruja Baba Yaga. Es el momento para que Bartok, ayudado por su inseparable compañero Zozi, saque al héroe que todos llevamos dentro y salve al Príncipe Iván antes de que la malvada Ludmilla, tutora del Príncipe, se apodere del trono de los Romanov...",
+    "poster": "https://image.tmdb.org/t/p/w500/qCQm5rGdhm9BTFVB86U0zhopbBc.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/71MV737vocwbM55qKIv5kn838y3.jpg",
     "category": "Dibujos",
     "genres": [
       "Animación",
       "Comedia",
+      "Familia",
+      "Fantasía"
+    ],
+    "year": "1999",
+    "rating": "6",
+    "updated": "2026-12-14 14:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 34466,
+    "title": "Franklin y el tesoro del lago",
+    "plot": "Franklin está disfrutando de las vacaciones de verano cuando su familia recibe la inesperada visita de la tía Lucie, una arqueóloga entregada en cuerpo y alma a la caza de tesoros. La abuela de Franklin se acuerda entonces de su propio \"tesoro\", una caja que había enterrado cuando era pequeña... Pero al revivir su pasado, cae enferma de forma repentina. Franklin y sus amigos deciden encontrar la caja que podría salvar a su abuelita.",
+    "poster": "https://image.tmdb.org/t/p/w500/yco4qpcSh12xR7NE000FGWfNASX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/jtkwug24dLiYxa3C6xk3u76OMHE.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Fantasía",
+      "Comedia"
+    ],
+    "year": "2006",
+    "rating": "6",
+    "updated": "2026-12-14 14:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 140967,
+    "title": "Los cuentos de Mate: El gran Mate",
+    "plot": "Mate es una famosa estrella de los saltos que hace todo tipo de acrobacias. Sin buscarlo, Rayo McQueen acaba ayudando a Mate a que realice la mayor acrobacia jamás vista.",
+    "poster": "https://image.tmdb.org/t/p/w500/hcMfAZcDKATucfD4mSX8V7fTdWw.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/azRYhZhGAExu3IraRALKQPQ122e.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Comedia"
+    ],
+    "year": "2008",
+    "rating": "6.0",
+    "updated": "2026-12-14 14:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 13700,
+    "title": "Zafarrancho en el rancho",
+    "plot": "Un avaricioso proscrito llamado Alameda Slim planea apoderarse de la vaquería “Patch of Heaven”, pero tres decididas vacas, un caballo karateka llamado Buck y un alegre corral lleno de criaturas unen sus fuerzas para salvar la granja en una aventura loca y frenética. Esta extraña mezcla de animales pondrá su vida en constante peligro para capturar al malvado Slim, y cobrar la recompensa con la ayuda de un misterioso cazarrecompensas llamado Rico.",
+    "poster": "https://image.tmdb.org/t/p/w500/merEoWh2Ju8AoYedYCW0faW9e9O.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/Jghbo8U2XkmGjCfKD9NiMM70ha.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Familia"
+    ],
+    "year": "2004",
+    "rating": "6.0",
+    "updated": "2026-12-14 14:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1186957,
+    "title": "El conejo de terciopelo",
+    "plot": "William, de siete años, recibe un juguete nuevo por Navidad, conoce a un amigo que le durará toda la vida y entra en un mundo mágico.",
+    "poster": "https://image.tmdb.org/t/p/w500/sp9gKDSWOpAiyoWLBddgqfilgQl.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/pTIny6C5BQYuvHJXmmxuociYcMw.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Fantasía"
+    ],
+    "year": "2023",
+    "rating": "6.9",
+    "updated": "2026-12-14 14:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 520946,
+    "title": "100% Wolf: Pequeño gran lobo",
+    "plot": "Freddy Lupin pertenece a una orgullosa familia de hombres lobo. Confiado de que pronto se convertirá en un hombre lobo de los más temidos, Freddy se queda sorprendido cuando descubre que no es todo lo feroz que esperaba.",
+    "poster": "https://image.tmdb.org/t/p/w500/4uyDEzcIn5NDPDsjQVjLHFKCI9L.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/7TxeZVg2evMG42p0uSbMJpWNQ8A.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Fantasía",
+      "Aventura"
+    ],
+    "year": "2020",
+    "rating": "6.1",
+    "updated": "2026-12-14 14:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 19325,
+    "title": "Bionicle: La Máscara de la Luz",
+    "plot": "El fiel capitán de la guardia Jaller y su mejor amigo, el impulsivo y aventurero Takua, emprenderán un emocionante viaje para encontrar al séptimo Toa, un misterioso guardián que les ayudará a proteger su isla, Mata Nui. Guiados por la Máscara de la Luz y gracias a la ayuda de los otros seis Toa, estos valientes compañeros deberán vencer al poderoso amo de la sombra, Makuta y a sus malvados discípulos, los Rahkshi. Jaller y Takua no pueden fallar, ya que si pierden, la isla de Mata Nui estaría condenada a la oscuridad eterna.",
+    "poster": "https://image.tmdb.org/t/p/w500/sa9Hr1Vn2NmwlnALhfMysRBJcef.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/iNguJxLdfL1xxGXMt1xaHiCD1jb.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Acción",
+      "Animación",
+      "Fantasía",
+      "Familia"
+    ],
+    "year": "2003",
+    "rating": "5.9",
+    "updated": "2026-12-14 14:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 366143,
+    "title": "Binky Nelson Sin Chupete",
+    "plot": "La familia Nelson regresa de atracar un museo situado a las afueras de Nueva York, pero se dan cuenta de que el chupete de Binky se ha perdido. Los padres no le dan importancia, pero para Binky es muy importante, así que decide volver al museo para recuperarlo. No le será fácil ya que además de superar el sistema de seguridad deberá lidiar con un guardia de seguridad. (FILMAFFINITY)",
+    "poster": "https://image.tmdb.org/t/p/w500/eRQYw7weV8uwB9EzSayXQlp7XBl.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/v9VIpUX6vEo7dyTJ7amGHss5q1s.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Familia",
+      "Animación"
+    ],
+    "year": "2015",
+    "rating": "6.0",
+    "updated": "2026-12-14 14:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 12180,
+    "title": "Star Wars: Clone Wars",
+    "plot": "Mientras las Guerras Clon barren la galaxia, Anakin Skywalker y su nueva aprendiz Padawan, Ahsoka Tano, se aventuran en una arriesgada misión para rescatar al hijo secuestrado de Jabba el Hutt, el señor del Crimen. El renegado Conde Dooku y su letal y cruel vasalla Asajj Ventress harán todo lo posible por hacerles fracasar, haciendo que la misión de Anakin Skywalker tenga graves consecuencias.Mientras, en la línea de batalla, Obi-Wan Kenobi y el maestro Yoda lideran el masivo ejército clon en un valiente esfuerzo por derrotar al ejército droide y resistir a las fuerzas del lado oscuro.",
+    "poster": "https://image.tmdb.org/t/p/w500/4RUVVMtmJvNPg74njR6mXaabBoY.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/eVA4ztLIuPEsokkgQ3NRt9rTRVh.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Acción",
+      "Ciencia ficción",
+      "Aventura"
+    ],
+    "year": "2008",
+    "rating": "6.1",
+    "updated": "2026-12-14 14:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 28302,
+    "title": "La princesa Cisne III: El misterio del reino encantado",
+    "plot": "La princesa Odette y el príncipe Derek preparan un gran festival, en el que tendrán lugar diferentes atracciones, competiciones y degustación de los más exquisitos manjares, todo ello con motivo de la conmemoración de las Fiestas del Reino del Lago. No obstante sus planes están en peligro ya que ambos han despertado la envidia de la terrible bruja del bosque Zelda, la cual, cegada por su ira, encierra a Odette en una inexpugnable bola de fuego, y a Derek le hace caer en una peligrosa trampa. La simpática cuadrilla formada por la Tortuga Veloz, la rana Jean Bob, el pájaro Puffin y Whizzer son la única esperanza para liberar a los príncipes y devolver la paz al Reino del Lago.",
+    "poster": "https://image.tmdb.org/t/p/w500/kzmFrHuvxRXN8HWaOZMa6cOf0Yc.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/pRBZaDEt0cAr3vIPgk3k1BTVQ4t.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Familia",
+      "Fantasía",
+      "Animación",
+      "Misterio"
+    ],
+    "year": "1998",
+    "rating": "6",
+    "updated": "2026-12-14 14:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 264490,
+    "title": "Thomas y sus Amigos: Thomas hace Pop",
+    "plot": "Sin sinopsis disponible.",
+    "poster": "https://image.tmdb.org/t/p/w500/uzN1uJo5p3qcijSCZUBwseUcw1D.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/xr5NZgy60xuOqQQIIIjaiWgOJOX.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Familia",
+      "Animación"
+    ],
+    "year": "2011",
+    "rating": "6.0",
+    "updated": "2026-12-14 14:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 65759,
+    "title": "Happy Feet 2",
+    "plot": "El pingüino Mumble tiene un problema: su hijo Erik, que se resiste a bailar, se encuentra con El poderoso Sven, un pingüino que puede volar. Las cosas se ponen feas para Mumble cuando el mundo se ve sacudido por fuerzas poderosas, forzándole a reunir a los países de los pingüinos y sus aliados para intentar resolver los problemas.",
+    "poster": "https://image.tmdb.org/t/p/w500/kCGdzG0XUij3BqIsygdNEAuFM1Z.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/icAAqHhVXuSQlKNvUfL257AFTwN.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Familia"
+    ],
+    "year": "2011",
+    "rating": "6.1",
+    "updated": "2026-12-14 14:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 364598,
+    "title": "Las aventuras del pequeño Colón",
+    "plot": "Para tratar de salvar a su familia de la bancarrota, el joven Cris (Cristóbal Colón) y sus amigos Leo da Vinci y Mona Lisa seguirán la pista de un antiguo mapa donde aparece la legendaria “Isla de Brasil”. La leyenda cuenta que en ese lugar por explorar, se esconden grandes tesoros. Pero las cosas no son tan sencillas como parecen y en su camino se interpondrán los habitantes del Reino del Mar y su terrible bestia Nautilus. Es hora de sacar a flote el ingenio del pequeño Colón, los inventos de Leo y la valentía de Mona Lisa. La aventura por el tesoro se ha convertido en otra completamente distinta: tratar de llegar sanos y salvos a casa",
+    "poster": "https://image.tmdb.org/t/p/w500/cRtlggGZnLoOX18NsvvLue3JSam.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/jn16J6mNvPVxOZtWIfV8GE32KpG.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
       "Aventura",
       "Familia"
     ],
+    "year": "2016",
+    "rating": "6",
+    "updated": "2026-12-14 14:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 16225,
+    "title": "Heavy Metal 2000",
+    "plot": "F. A. K. K. es el mundo de Julie, una heroína futurista que tiene que encontrar a su hermana y defender a su comunidad, amenazada por un loco que busca la inmortalidad. Para ello luchará con todos los medios disponibles: su fuerza, su belleza y el manejo de las armas.",
+    "poster": "https://image.tmdb.org/t/p/w500/dCggUkmi3Fyc1HrSnyaSxKPrG4n.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/f5C03doOWiauu37bToKXtpgP5bS.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Animación",
+      "Fantasía",
+      "Ciencia ficción"
+    ],
+    "year": "2000",
+    "rating": "6",
+    "updated": "2026-12-14 14:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 539626,
+    "title": "Luchadores por la libertad: el rayo",
+    "plot": "El reportero Raymond \"Ray\" Terrill está investigando a un grupo de científicos del gobierno que están desarrollando un arma que usa la luz, cuando es atacado con una \"bomba de luz genética\" que termina por otorgarle súper poderes basados ​​en la luz.",
+    "poster": "https://image.tmdb.org/t/p/w500/zVd2uNTGvd2os3bWsJc4fFJaXIf.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/OBVPrR3htm4WC6v6SsUSKZRvFD.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Acción",
+      "Fantasía"
+    ],
+    "year": "2018",
+    "rating": "6.3",
+    "updated": "2026-12-14 14:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 398810,
+    "title": "Decorado",
+    "plot": "Decorado es un cortometraje de animación protagonizado por animales antropomorfos que propone una irónica fábula existencialista sobre el destino y la libertad del ser humano. Se narra una historia que gira sobre diversos temas, tales como la crisis personal y de pareja, las convenciones sociales o el control que ejerce la sociedad en el individuo.",
+    "poster": "https://image.tmdb.org/t/p/w500/usEYA6nusYJiopsvAFv0XGDKRW3.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/qtDism1qcd1QR5SryzUSo9nXvvi.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Terror"
+    ],
+    "year": "2016",
+    "rating": "7.0",
+    "updated": "2026-12-14 14:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 506596,
+    "title": "PLOEY: Nunca Volarás Solo",
+    "plot": "Un pequeño chorlito no aprendió a volar cuando su familia emigra en el otoño. Debe sobrevivir al invierno ártico, a los enemigos viciosos y a él mismo para reunirse con su amada la próxima primavera.",
+    "poster": "https://image.tmdb.org/t/p/w500/hKuuSKUTw5SZ11ANfamPbCzkvS8.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/akTll16NkiPoNrFyg0E7qrj98NC.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Familia"
+    ],
+    "year": "2018",
+    "rating": "6.3",
+    "updated": "2026-12-14 14:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 552095,
+    "title": "La Patrulla Canina, poderosa patrulla",
+    "plot": "Cuando su último plan sale mal, el alcalde Humdinger y su sobrino Harold desvían accidentalmente un meteoro hacia Adventure Bay. La energía dorada del meteoro otorga superpoderes a la Patrulla Canina. Los heroicos Mighty Pups están en racha para salvar el día.",
+    "poster": "https://image.tmdb.org/t/p/w500/tHcVkfjPZ8bocEV3tsZtdpln9Az.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/AseABzwquvPFMpVQUDeDifYjLkF.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Aventura",
+      "Animación",
+      "Familia",
+      "Acción"
+    ],
+    "year": "2018",
+    "rating": "7.5",
+    "updated": "2026-12-14 14:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 10555,
+    "title": "El espantatiburones",
+    "plot": "Oscar es un pececito de verbo rápido que sueña con ser un pez gordo. Pero sus sueños le meten en agua estancada cuando una gran mentira le convierte en un improbable héroe. Al principio los demás peces se tragan el anzuelo de Oscar y le llueve la fama y la fortuna. Todo va con la marea a favor hasta que empieza a quedar claro que la historia que ha propagado Oscar de que es el gran defensor del atolón hace agua por todas partes. El pececito descubre que ser un héroe significa que su vida está de rebajas: su mentira le va a convertir en la pesca del día. Oscar debe aprender a navegar entre dos aguas para volver a encontrar la corriente a su favor.",
+    "poster": "https://image.tmdb.org/t/p/w500/3vI17Q3mfkIEpvwItomxMy5w1gw.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/7ZmZxar3bYORcl0TPA4oceyxcaE.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Acción",
+      "Comedia",
+      "Familia"
+    ],
+    "year": "2004",
+    "rating": "6.0",
+    "updated": "2026-12-14 14:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 834404,
+    "title": "Teen Titans Go! - Los Titans ven Space Jam",
+    "plot": "Los Jóvenes Titanes son visitados por los Nerdlucks, los villanos de Space Jam que intentaron capturar a Michael Jordan y los Looney Tunes. Asombrado de descubrir que sus compañeros Titanes nunca han visto Space Jam, Cyborg organiza una fiesta de observación exclusiva. Por supuesto, si los Titanes están viendo una película, no espere que el silencio sea dorado. Raven y Starfire brindan el comentario, Cyborg presenta los hechos divertidos, Beast Boy señala los tiros a tope y Robin, pero Robin no confía en sus nuevos amigos alienígenas. ¿Están los Nerdlucks aquí para asistir a una fiesta de vigilancia inocente, o tienen motivos más siniestros bajo la manga?",
+    "poster": "https://image.tmdb.org/t/p/w500/rDZOdMlT6pQHupWdKt4yAie5TaF.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/1MxdxiUvKCbuKDoeiuq668eIKb8.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Familia",
+      "Fantasía",
+      "Ciencia ficción"
+    ],
+    "year": "2021",
+    "rating": "6.1",
+    "updated": "2026-12-14 14:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 292014,
+    "title": "Orm en el reino de las nieves",
+    "plot": "Los trolls han abrazado su recién adquirida libertad con toda la pasión posible. Al haber sido una pieza clave de la derrota de la Reina de las Nieves, Orm se ha convertido en un héroe. Pero no es suficiente para él, así que decide empezar a desvirtuar la historia para hacerla más espectacular, diciendo que fue él quien acabó con la Reina, y por eso está destinado a casarse con la princesa y heredar una fortuna. ¿Pero dónde le llevarán sus mentiras?",
+    "poster": "https://image.tmdb.org/t/p/w500/dPaAtC8u7gVyNKR8j0yuK7biRvl.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/wwW1jZSTSPW7HCcPFXgjcRVaeHM.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Fantasía",
+      "Familia",
+      "Aventura"
+    ],
     "year": "2014",
+    "rating": "6.1",
+    "updated": "2026-12-14 13:01:21",
+    "type": "movie"
+  },
+  {
+    "tmdb": 763539,
+    "title": "El Regreso de Gulliver",
+    "plot": "El viajero mundial y aventurero Gulliver está invitado a regresar a Lilliput, la ciudad que previamente salvó de la flota enemiga del vecino Blefuscu.",
+    "poster": "https://image.tmdb.org/t/p/w500/1LvKDo5cly2vFz26N36FZyuZ3su.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/gBzyD14X6jzHmX7FLroOCFfj9GM.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Aventura",
+      "Fantasía"
+    ],
+    "year": "2021",
+    "rating": "6.0",
+    "updated": "2026-12-14 13:01:21",
+    "type": "movie"
+  },
+  {
+    "tmdb": 576925,
+    "title": "La princesa y el monstruo",
+    "plot": "Un escándalo en la familia real: la descarriada princesa Bárbara escapó del palacio y atravesó el bosque en busca de un apuesto príncipe. Sin embargo, en lugar del preciado encuentro con su amado, es capturada por Buka, el ladrón más peligroso del reino. Pero pronto queda claro que la enérgica princesa está lista para convertir la vida de Buka en una pesadilla, solo para alcanzar su objetivo. Entonces la inquieta Varvara comienza a establecer su propio orden en el bosque.",
+    "poster": "https://image.tmdb.org/t/p/w500/j14T7JfdN0XEgLao56aYKQoGwq7.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/nYla7faWqM3nLCY9arQH1DwXC84.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Aventura",
+      "Familia"
+    ],
+    "year": "2021",
+    "rating": "6.0",
+    "updated": "2026-12-14 13:01:21",
+    "type": "movie"
+  },
+  {
+    "tmdb": 342917,
+    "title": "Batman Unlimited: Monstermania",
+    "plot": "Es la noche de Halloween en Ciudad Gótica y Espantapájaros, Calyface, Silver Banshee y Solomon Grundy golpean las calles en busca de problemas. Batman está tras la pista de los temibles villanos de la ciudad mientras las cosas se complican y el Principe Payaso del Crimen en persona, el Guasón, gobierna su misteriosa banda de criminales. Es cosa del Caballero Oscuro detener a esta enorme banda antes de que puedan desatar la “risa digital”, un virus informático que forma parte de un diábolico plan para poner en jaque toda la tecnología vital de la ciudad. Batman, Green Arrow, Cyborg, Nightwing y Red Robin deberán combinar fuerzas para combatir a estos malhechores y salvar la ciudad.",
+    "poster": "https://image.tmdb.org/t/p/w500/cwyebkMwyL19sxgin02G9LqIDgx.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/b2PukjpOQOv11Ymd7smZLIMYZwg.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Acción",
+      "Animación",
+      "Familia"
+    ],
+    "year": "2015",
+    "rating": "6.2",
+    "updated": "2026-12-14 13:01:21",
+    "type": "movie"
+  },
+  {
+    "tmdb": 286189,
+    "title": "Historias de Radiador Springs: Las 500 millas y ½ de Radiador Springs",
+    "plot": "Un paseo de placer se convierte en una experiencia accidentada cuando los coches 'boogie' van al pueblo y desafían a Rayo McQueen a una carrera campo a través.",
+    "poster": "https://image.tmdb.org/t/p/w500/aVp0IHQBjmjT1QOHZRoxBSLaVSq.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/o5GX0iM5vwYVR4WPuY3hh8Kl5cU.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Comedia"
+    ],
+    "year": "2014",
+    "rating": "6.2",
+    "updated": "2026-12-14 13:01:21",
+    "type": "movie"
+  },
+  {
+    "tmdb": 17337,
+    "title": "En busca del valle encantado VI: El secreto de la roca del saurio",
+    "plot": "En el lejano horizonte del Gran Valle se encuentra la misteriosa Roca del Saurio y los pequeños gemelos Dinah y Dana corren para encontrarla. Es tarea de Piecito, Cera, Púas, Petrie traerles de vuelta. La leyenda dice que la Roca del Saurio mantienen la mala suerte fuera del Gran Valle. ¿Será esto verdad?",
+    "poster": "https://image.tmdb.org/t/p/w500/ac47Ub1d4sz3bumHHMZ7CfZB3Pw.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/qIkSCWFsXGDYInpQCqtKqCsatKl.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Aventura",
+      "Familia"
+    ],
+    "year": "1998",
     "rating": "6.2",
     "updated": "2026-12-14 13:01:21",
     "type": "movie"
@@ -73,89 +603,20 @@
     "type": "movie"
   },
   {
-    "tmdb": 17337,
-    "title": "En busca del valle encantado VI: El secreto de la roca del saurio",
-    "plot": "En el lejano horizonte del Gran Valle se encuentra la misteriosa Roca del Saurio y los pequeños gemelos Dinah y Dana corren para encontrarla. Es tarea de Piecito, Cera, Púas, Petrie traerles de vuelta. La leyenda dice que la Roca del Saurio mantienen la mala suerte fuera del Gran Valle. ¿Será esto verdad?",
-    "poster": "https://image.tmdb.org/t/p/w500/ac47Ub1d4sz3bumHHMZ7CfZB3Pw.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/qIkSCWFsXGDYInpQCqtKqCsatKl.jpg",
+    "tmdb": 218836,
+    "title": "Aviones: Equipo de rescate",
+    "plot": "'Aviones: Equipo de rescate' sigue a una peculiar pandilla de aviones bombero de élite cuyo principal cometido es proteger el histórico Parque Nacional de Piston Peak de un atroz incendio. El popular avión de carreras Dusty descubre que su motor está estropeado, lo que le impide volver a competir. A pesar de la terrible noticia no se desanima y decide utilizar su experiencia para unirse al equipo anti incendios.",
+    "poster": "https://image.tmdb.org/t/p/w500/pZbuCIMWulgQEWdZDzga3n6L8LW.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/4DryRw1Jyh2c7r8glVayvyhNngP.jpg",
     "category": "Dibujos",
     "genres": [
       "Animación",
+      "Comedia",
       "Aventura",
       "Familia"
     ],
-    "year": "1998",
+    "year": "2014",
     "rating": "6.2",
-    "updated": "2026-12-14 13:01:21",
-    "type": "movie"
-  },
-  {
-    "tmdb": 342917,
-    "title": "Batman Unlimited: Monstermania",
-    "plot": "Es la noche de Halloween en Ciudad Gótica y Espantapájaros, Calyface, Silver Banshee y Solomon Grundy golpean las calles en busca de problemas. Batman está tras la pista de los temibles villanos de la ciudad mientras las cosas se complican y el Principe Payaso del Crimen en persona, el Guasón, gobierna su misteriosa banda de criminales. Es cosa del Caballero Oscuro detener a esta enorme banda antes de que puedan desatar la “risa digital”, un virus informático que forma parte de un diábolico plan para poner en jaque toda la tecnología vital de la ciudad. Batman, Green Arrow, Cyborg, Nightwing y Red Robin deberán combinar fuerzas para combatir a estos malhechores y salvar la ciudad.",
-    "poster": "https://image.tmdb.org/t/p/w500/cwyebkMwyL19sxgin02G9LqIDgx.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/b2PukjpOQOv11Ymd7smZLIMYZwg.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Acción",
-      "Animación",
-      "Familia"
-    ],
-    "year": "2015",
-    "rating": "6.2",
-    "updated": "2026-12-14 13:01:21",
-    "type": "movie"
-  },
-  {
-    "tmdb": 24102,
-    "title": "En busca del valle encantado VII: La misteriosa piedra de fuego",
-    "plot": "Piecito, Cera, Púas, Patito y Petrie están en una nueva y emocionante aventura de la serie en busca del valle encantado. Piecito ha visto algo increíble, la Misteriosa Piedra de Fuego que cruzó el cielo de la noche y aterrizó en algún lugar de las Montañas de Humo. Pero Piecito ha sido el único que lo ha visto y necesita encontrar a alguien que lo crea.",
-    "poster": "https://image.tmdb.org/t/p/w500/bOfZKSPxdMl2jKlwIV16j6ReQY3.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/3qxj5PFU2rbvaryLfBnpCJfkXcQ.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Aventura",
-      "Animación",
-      "Drama",
-      "Familia"
-    ],
-    "year": "2000",
-    "rating": "6.1",
-    "updated": "2026-12-14 13:01:21",
-    "type": "movie"
-  },
-  {
-    "tmdb": 576925,
-    "title": "La princesa y el monstruo",
-    "plot": "Un escándalo en la familia real: la descarriada princesa Bárbara escapó del palacio y atravesó el bosque en busca de un apuesto príncipe. Sin embargo, en lugar del preciado encuentro con su amado, es capturada por Buka, el ladrón más peligroso del reino. Pero pronto queda claro que la enérgica princesa está lista para convertir la vida de Buka en una pesadilla, solo para alcanzar su objetivo. Entonces la inquieta Varvara comienza a establecer su propio orden en el bosque.",
-    "poster": "https://image.tmdb.org/t/p/w500/j14T7JfdN0XEgLao56aYKQoGwq7.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/nYla7faWqM3nLCY9arQH1DwXC84.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Aventura",
-      "Familia"
-    ],
-    "year": "2021",
-    "rating": "6.0",
-    "updated": "2026-12-14 13:01:21",
-    "type": "movie"
-  },
-  {
-    "tmdb": 749435,
-    "title": "Blue & Malone: Casos imposibles",
-    "plot": "Berta (Aura Garrido), una joven periodista aplastada por el estrés, visita el viejo teatro en el que trabajaba su abuela la noche antes de que lo derriben, pero no está del todo abandonado. Mortando Malone (Alex O´Dogherty) y Big Blue Cat, sus antiguos amigos imaginarios, le ayudarán a resolver un caso imposible: recuperar sus ganas de soñar.",
-    "poster": "https://image.tmdb.org/t/p/w500/kfnuAz9WuXbLgb6cNfeKuuaGwZB.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/n4OLz0jWa69LXXgIFIiTGDSbg2i.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Familia",
-      "Animación",
-      "Fantasía",
-      "Aventura"
-    ],
-    "year": "2019",
-    "rating": "6.1",
     "updated": "2026-12-14 13:01:21",
     "type": "movie"
   },
@@ -193,6 +654,78 @@
     "type": "movie"
   },
   {
+    "tmdb": 24102,
+    "title": "En busca del valle encantado VII: La misteriosa piedra de fuego",
+    "plot": "Piecito, Cera, Púas, Patito y Petrie están en una nueva y emocionante aventura de la serie en busca del valle encantado. Piecito ha visto algo increíble, la Misteriosa Piedra de Fuego que cruzó el cielo de la noche y aterrizó en algún lugar de las Montañas de Humo. Pero Piecito ha sido el único que lo ha visto y necesita encontrar a alguien que lo crea.",
+    "poster": "https://image.tmdb.org/t/p/w500/bOfZKSPxdMl2jKlwIV16j6ReQY3.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/3qxj5PFU2rbvaryLfBnpCJfkXcQ.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Aventura",
+      "Animación",
+      "Drama",
+      "Familia"
+    ],
+    "year": "2000",
+    "rating": "6.1",
+    "updated": "2026-12-14 13:01:21",
+    "type": "movie"
+  },
+  {
+    "tmdb": 27653,
+    "title": "Fievel, el misterio del monstruo nocturno",
+    "plot": "Un feroz monstruo está aterrorizando a todos los ratones de Manhattan y persigue al pobre Fievel en sus pesadillas. Haciendo equipo con un reportero, Fievel y sus amigos inician una caza de la exclusiva del siglo y del propio monstruo. Cuarta película protagonizada por Fievel, al igual que la tercera lanzada directamente al mercado del DVD.",
+    "poster": "https://image.tmdb.org/t/p/w500/cxYyFe6EfUKjDUq1CLviQby2DKM.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/jy18bZ82yg8db16uRfIbPX44szv.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Aventura",
+      "Animación",
+      "Fantasía",
+      "Familia",
+      "Misterio"
+    ],
+    "year": "1999",
+    "rating": "6.3",
+    "updated": "2026-12-14 13:01:21",
+    "type": "movie"
+  },
+  {
+    "tmdb": 749435,
+    "title": "Blue & Malone: Casos imposibles",
+    "plot": "Berta (Aura Garrido), una joven periodista aplastada por el estrés, visita el viejo teatro en el que trabajaba su abuela la noche antes de que lo derriben, pero no está del todo abandonado. Mortando Malone (Alex O´Dogherty) y Big Blue Cat, sus antiguos amigos imaginarios, le ayudarán a resolver un caso imposible: recuperar sus ganas de soñar.",
+    "poster": "https://image.tmdb.org/t/p/w500/kfnuAz9WuXbLgb6cNfeKuuaGwZB.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/n4OLz0jWa69LXXgIFIiTGDSbg2i.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Familia",
+      "Animación",
+      "Fantasía",
+      "Aventura"
+    ],
+    "year": "2019",
+    "rating": "6.1",
+    "updated": "2026-12-14 13:01:21",
+    "type": "movie"
+  },
+  {
+    "tmdb": 768509,
+    "title": "La mega Naviguay del Capitán Calzoncillos",
+    "plot": "La Navidad se vuelve muy muy rara cuando Berto y Jorge viajan en el tiempo para darle un toque más guay a las tradiciones de esas fiestas entrañables.",
+    "poster": "https://image.tmdb.org/t/p/w500/9hcTQjVELQ2YADehYEjBNt6Byib.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/650xHCrA3hlEXggrfPiVKhkAqmb.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Comedia"
+    ],
+    "year": "2020",
+    "rating": "6.5",
+    "updated": "2026-12-14 13:01:21",
+    "type": "movie"
+  },
+  {
     "tmdb": 774810,
     "title": "Navidades con Basurete",
     "plot": "Cuando Santa aterriza en el depósito de chatarra en Nochebuena, Hank, Trash Truck y sus amigos animales colaboran para rescatar las vacaciones para todos.",
@@ -210,137 +743,20 @@
     "type": "movie"
   },
   {
-    "tmdb": 763539,
-    "title": "El Regreso de Gulliver",
-    "plot": "El viajero mundial y aventurero Gulliver está invitado a regresar a Lilliput, la ciudad que previamente salvó de la flota enemiga del vecino Blefuscu.",
-    "poster": "https://image.tmdb.org/t/p/w500/1LvKDo5cly2vFz26N36FZyuZ3su.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/gBzyD14X6jzHmX7FLroOCFfj9GM.jpg",
+    "tmdb": 460793,
+    "title": "Frozen: Una aventura de Olaf",
+    "plot": "Olaf y Sven trabajan juntos en una alegre misión: traer las mejores tradiciones navideñas del reino a casa y salvar la Navidad de Anna y Elsa.",
+    "poster": "https://image.tmdb.org/t/p/w500/vtDqtd3jifF3pEGcMUZXwW8yuem.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/64Rw7FFXTzx59qlugqxPB6YctFD.jpg",
     "category": "Dibujos",
     "genres": [
       "Animación",
+      "Familia",
       "Aventura",
-      "Fantasía"
-    ],
-    "year": "2021",
-    "rating": "6.0",
-    "updated": "2026-12-14 13:01:21",
-    "type": "movie"
-  },
-  {
-    "tmdb": 292014,
-    "title": "Orm en el reino de las nieves",
-    "plot": "Los trolls han abrazado su recién adquirida libertad con toda la pasión posible. Al haber sido una pieza clave de la derrota de la Reina de las Nieves, Orm se ha convertido en un héroe. Pero no es suficiente para él, así que decide empezar a desvirtuar la historia para hacerla más espectacular, diciendo que fue él quien acabó con la Reina, y por eso está destinado a casarse con la princesa y heredar una fortuna. ¿Pero dónde le llevarán sus mentiras?",
-    "poster": "https://image.tmdb.org/t/p/w500/dPaAtC8u7gVyNKR8j0yuK7biRvl.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/wwW1jZSTSPW7HCcPFXgjcRVaeHM.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Fantasía",
-      "Familia",
-      "Aventura"
-    ],
-    "year": "2014",
-    "rating": "6.1",
-    "updated": "2026-12-14 13:01:21",
-    "type": "movie"
-  },
-  {
-    "tmdb": 286189,
-    "title": "Historias de Radiador Springs: Las 500 millas y ½ de Radiador Springs",
-    "plot": "Un paseo de placer se convierte en una experiencia accidentada cuando los coches 'boogie' van al pueblo y desafían a Rayo McQueen a una carrera campo a través.",
-    "poster": "https://image.tmdb.org/t/p/w500/aVp0IHQBjmjT1QOHZRoxBSLaVSq.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/o5GX0iM5vwYVR4WPuY3hh8Kl5cU.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Familia",
-      "Comedia"
-    ],
-    "year": "2014",
-    "rating": "6.2",
-    "updated": "2026-12-14 13:01:21",
-    "type": "movie"
-  },
-  {
-    "tmdb": 400157,
-    "title": "El parque mágico",
-    "plot": "June es una niña optimista y alegre que un día descubre un parque de atracciones llamado \"Wonderland\" escondido en el bosque. Allí conoce a una serie de divertidos animales que le explican que el parque, su hogar durante muchos años, está prácticamente en ruinas. Sólo June, con la ayuda de su imaginación y de sus nuevos amigos, podrá arreglarlo para salvar así a los animales que en él habitan, llevando de vuelta la magia a un lugar de ensueño.",
-    "poster": "https://image.tmdb.org/t/p/w500/dDoGKgriAh6qr25l4NY8dMQhStF.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/h5Vxa8BRTeuY2MEu6lnJjv6p2Zr.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Comedia",
-      "Animación",
-      "Aventura",
-      "Familia",
-      "Fantasía"
-    ],
-    "year": "2019",
-    "rating": "6.5",
-    "updated": "2026-12-14 12:01:18",
-    "type": "movie"
-  },
-  {
-    "tmdb": 877183,
-    "title": "Los Simpson en Plusniversario",
-    "plot": "Los Simpson organizan una fiesta de Disney + Day y todos están en la lista ... excepto Homer. Con amigos de todo el servicio y música digna de una princesa de Disney, Plusaversary es el evento del año de Springfield.",
-    "poster": "https://image.tmdb.org/t/p/w500/y48Hg3jyL0TljAlRdSa0AX2PbcQ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/djnEP20aAs5mVXNANJsjmVhkzrk.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
       "Comedia",
       "Fantasía"
     ],
-    "year": "2021",
-    "rating": "6.4",
-    "updated": "2026-12-14 12:01:18",
-    "type": "movie"
-  },
-  {
-    "tmdb": 579884,
-    "title": "La gran aventura suiza",
-    "plot": "Esta es la historia de un sencillo y afable joven de 16 años llamado Grisha, quien tendrá que separarse de su amada Sonya y emprender un gran viaje, ya que, por voluntad del destino, deberá servir al invencible comandante Alexander Vasilyevich Suvorov. Grisha participará en emocionantes aventuras, pero deberá ser testigo de los eventos clave de la legendaria campaña suiza de Surovov y tendrá que participar en peligrosas intrigas para poder demostrar que todos pueden convertirse en héroes.",
-    "poster": "https://image.tmdb.org/t/p/w500/91aQLM2U4GFkgMTbiOYsLVKdzlH.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/f0nRX5F6VjzXMMzezZn48EQwjUn.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación"
-    ],
-    "year": "2022",
-    "rating": "6.3",
-    "updated": "2026-12-14 12:01:18",
-    "type": "movie"
-  },
-  {
-    "tmdb": 72197,
-    "title": "¡Piratas!",
-    "plot": "Un peculiar grupo de piratas y su capitán desean, por encima de todo, ganar el premio al Pirata del Año. Sus aventuras los llevarán desde las orillas de Isla Sangrienta hasta las calles de Londres. Tendrán que enfrentarse con piratas rivales, pero también se encontrarán con Charles Darwin e incluso con un chimpancé parlante.",
-    "poster": "https://image.tmdb.org/t/p/w500/5fAyXplv9aXXdfsxyouOV8b5wOS.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/9UZnCIeUVHzZQLDXN7lht2T4ndB.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Aventura",
-      "Familia",
-      "Comedia"
-    ],
-    "year": "2012",
-    "rating": "6.5",
-    "updated": "2026-12-14 12:01:18",
-    "type": "movie"
-  },
-  {
-    "tmdb": 260720,
-    "title": "Dreamworks Historias Espeluznantes",
-    "plot": "Shrek propone a sus amigos que cada uno traiga una historia de miedo que contar en un castillo encantado.  Después, Ginormica y los Monstruos se enfrentan a las calabazas alienígenas.",
-    "poster": "https://image.tmdb.org/t/p/w500/hrpbTlzf9oHxHSosYpwJqgIUJUA.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/nbV5ulikPws5SNiX68yIBN8Y1nx.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación"
-    ],
-    "year": "2012",
+    "year": "2017",
     "rating": "6.4",
     "updated": "2026-12-14 12:01:18",
     "type": "movie"
@@ -363,20 +779,54 @@
     "type": "movie"
   },
   {
-    "tmdb": 13647,
-    "title": "Iron Man: El invencible",
-    "plot": "En una nueva aventura de Iron Man, revela sus orígenes. Tony Stark, inventor y empresario, inventa un traje de hierro muy sofisticado y repleto de armas para combatir contra cuatro guerreros chinos, que tienen como objetivo obtener cinco anillos para resucitar al Mandarín. Lanzada directamente a vídeo y DVD.",
-    "poster": "https://image.tmdb.org/t/p/w500/fIvF6VGIFkNsCTgKYXwTX2q1rzF.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/x6gi2yn51sjRBMt6xeVTPVGFeSB.jpg",
+    "tmdb": 764807,
+    "title": "Félix y el tesoro de Morgäa",
+    "plot": "Félix es un niño de 12 años que está convencido de que su padre, desaparecido en el mar hace dos años, sigue con vida. Un día decide salir en su búsqueda acompañado por Tom, un marinero retirado; Squak, un loro pirata; y Rover, un gato que se comporta como un perro. Su aventura les lleva hasta la isla de Darkshadow, donde encuentran una ciudad subterránea secreta en la que reina Morgäa, una tirana que guarda un increíble secreto.",
+    "poster": "https://image.tmdb.org/t/p/w500/q4zguMDVS4BQWltxrGsc0kKxdRa.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/c5tRqtD4V7exDFmLprtZBhTO4G1.jpg",
     "category": "Dibujos",
     "genres": [
+      "Familia",
       "Aventura",
-      "Animación",
-      "Acción",
-      "Ciencia ficción"
+      "Animación"
     ],
-    "year": "2007",
-    "rating": "6.1",
+    "year": "2021",
+    "rating": "6.5",
+    "updated": "2026-12-14 12:01:18",
+    "type": "movie"
+  },
+  {
+    "tmdb": 15653,
+    "title": "Explosivamente Goofy",
+    "plot": "Nuevas aventuras de Goofy y su hijo adolescente Max. En esta ocasión, Max se ha matriculado en la universidad, y dedica su tiempo libre a practicar todo tipo de arriesgados deportes. Goofy le echa tanto de menos, que se da cuenta de que hasta entonces ha dedicado demasiado tiempo al trabajo y muy poco a su hijo. Así que toma una decisión radical: se matricula también en la universidad. Secuela directa a DVD de la película \"Goofy e hijo\", dirigida por Kevin Lima en 1995.",
+    "poster": "https://image.tmdb.org/t/p/w500/bRQbaTkzxuHcsNy1NK1aRuueFLs.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2XoHSRRhwSdv42suJMJBgEyWy5b.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Comedia"
+    ],
+    "year": "2000",
+    "rating": "6.4",
+    "updated": "2026-12-14 12:01:18",
+    "type": "movie"
+  },
+  {
+    "tmdb": 72197,
+    "title": "¡Piratas!",
+    "plot": "Un peculiar grupo de piratas y su capitán desean, por encima de todo, ganar el premio al Pirata del Año. Sus aventuras los llevarán desde las orillas de Isla Sangrienta hasta las calles de Londres. Tendrán que enfrentarse con piratas rivales, pero también se encontrarán con Charles Darwin e incluso con un chimpancé parlante.",
+    "poster": "https://image.tmdb.org/t/p/w500/5fAyXplv9aXXdfsxyouOV8b5wOS.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/9UZnCIeUVHzZQLDXN7lht2T4ndB.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Aventura",
+      "Familia",
+      "Comedia"
+    ],
+    "year": "2012",
+    "rating": "6.5",
     "updated": "2026-12-14 12:01:18",
     "type": "movie"
   },
@@ -414,6 +864,145 @@
     "type": "movie"
   },
   {
+    "tmdb": 13647,
+    "title": "Iron Man: El invencible",
+    "plot": "En una nueva aventura de Iron Man, revela sus orígenes. Tony Stark, inventor y empresario, inventa un traje de hierro muy sofisticado y repleto de armas para combatir contra cuatro guerreros chinos, que tienen como objetivo obtener cinco anillos para resucitar al Mandarín. Lanzada directamente a vídeo y DVD.",
+    "poster": "https://image.tmdb.org/t/p/w500/fIvF6VGIFkNsCTgKYXwTX2q1rzF.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/x6gi2yn51sjRBMt6xeVTPVGFeSB.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Aventura",
+      "Animación",
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "year": "2007",
+    "rating": "6.1",
+    "updated": "2026-12-14 12:01:18",
+    "type": "movie"
+  },
+  {
+    "tmdb": 400157,
+    "title": "El parque mágico",
+    "plot": "June es una niña optimista y alegre que un día descubre un parque de atracciones llamado \"Wonderland\" escondido en el bosque. Allí conoce a una serie de divertidos animales que le explican que el parque, su hogar durante muchos años, está prácticamente en ruinas. Sólo June, con la ayuda de su imaginación y de sus nuevos amigos, podrá arreglarlo para salvar así a los animales que en él habitan, llevando de vuelta la magia a un lugar de ensueño.",
+    "poster": "https://image.tmdb.org/t/p/w500/dDoGKgriAh6qr25l4NY8dMQhStF.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/h5Vxa8BRTeuY2MEu6lnJjv6p2Zr.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Comedia",
+      "Animación",
+      "Aventura",
+      "Familia",
+      "Fantasía"
+    ],
+    "year": "2019",
+    "rating": "6.5",
+    "updated": "2026-12-14 12:01:18",
+    "type": "movie"
+  },
+  {
+    "tmdb": 260720,
+    "title": "Dreamworks Historias Espeluznantes",
+    "plot": "Shrek propone a sus amigos que cada uno traiga una historia de miedo que contar en un castillo encantado.  Después, Ginormica y los Monstruos se enfrentan a las calabazas alienígenas.",
+    "poster": "https://image.tmdb.org/t/p/w500/hrpbTlzf9oHxHSosYpwJqgIUJUA.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/nbV5ulikPws5SNiX68yIBN8Y1nx.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación"
+    ],
+    "year": "2012",
+    "rating": "6.4",
+    "updated": "2026-12-14 12:01:18",
+    "type": "movie"
+  },
+  {
+    "tmdb": 57800,
+    "title": "Ice Age 4: La formación de los continentes",
+    "plot": "La loca persecución de Scrat por su escurridiza bellota desde el principio de los tiempos, tiene consecuencias que cambiarán el mundo: un cataclismo continental que desencadenará la mayor de las aventuras para Manny, Diego y Sid. En medio de estas agitaciones, Sid se reencuentra con su Abuelita Gruñona y la manada tropieza con una extraña cuadrilla de piratas de altamar decididos a impedirles su regreso a casa.",
+    "poster": "https://image.tmdb.org/t/p/w500/qYiZOCXkOYtYfolUUdJKoZ8xPsL.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/scLQDnf1m2AqEEQSjAEdMRD6K9I.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Aventura",
+      "Familia"
+    ],
+    "year": "2012",
+    "rating": "6.3",
+    "updated": "2026-12-14 12:01:18",
+    "type": "movie"
+  },
+  {
+    "tmdb": 834802,
+    "title": "Ben 10: Ben 10.010",
+    "plot": "En un futuro lejano, donde Gwen es la presidenta de los Estados Unidos, la Tierra está siendo atacada por una horda alienígena. Gwen lidera la resistencia contra la amenaza. Ben, por otro lado, ha estado fuera de contacto con su familia durante mucho tiempo. Después de ser persuadido de que abandone la jubilación, el Ben adulto regresa al pasado para pedirle ayuda al joven Ben. Solo juntos pueden repeler un ataque que amenaza el futuro",
+    "poster": "https://image.tmdb.org/t/p/w500/6aDh4yH5FHaMfjdsqw4n97rl7FJ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/4h42eQj0i65VIkMeM1XzPPXSWcC.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Acción"
+    ],
+    "year": "2021",
+    "rating": "6.3",
+    "updated": "2026-12-14 12:01:18",
+    "type": "movie"
+  },
+  {
+    "tmdb": 809717,
+    "title": "Lunáticos",
+    "plot": "Cuando Peter emprende un viaje mágico para rescatar a su hermana pequeña Anne, necesita viajar a un territorio misterioso: ¡la Luna! Anne fue secuestrada por el malvado Moon Man cuando trató de ayudar al escarabajo Sr. Zoomzeman en la búsqueda de su esposa. En su fantástica aventura, Peter aterriza en Star Meadow donde conoce al somnoliento Sr. Sandman. Él sabe, solo en la cena del Hada Nocturna en el castillo en las nubes, pueden averiguar dónde está Anne, pero no hay suficientes asientos para todos. Así que se unen a la carrera salvaje a lo largo de la Vía Láctea contra los cinco Espíritus de la Naturaleza: Gigante Tormenta, Bruja Relámpago, Henry Hail, Rainy Robin y Mother Frost ...",
+    "poster": "https://image.tmdb.org/t/p/w500/oE9PGYg34DRxCayrsEXte5gJcYW.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ubty43lOcYeeWMnWxszdNsrzf1z.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Familia"
+    ],
+    "year": "2021",
+    "rating": "6.4",
+    "updated": "2026-12-14 12:01:18",
+    "type": "movie"
+  },
+  {
+    "tmdb": 411736,
+    "title": "Batman: El regreso de los cruzados enmascarados",
+    "plot": "Batman y Robin, el chico maravilla, entran en acción cuando la Tierra se ve amenazada por las más malévolas mentes-criminales de la ciudad de Gotham: El Guasón, Enigma, Pingüino y Gatúbela! El Dúo Dinámico tratará de salvar el día cuando Batman se transforma de bueno a malo. Ahora Gatúbela y Robin deben unirse para detenerlo de hacerse cargo de la ciudad de Gotham y, en definitiva, del mundo.",
+    "poster": "https://image.tmdb.org/t/p/w500/juHiAq7lvRoaEiBYXn2B8XAANs2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/oBwzYKdcbT7K8CEkKDbTspPAJkG.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Acción",
+      "Animación",
+      "Aventura",
+      "Familia",
+      "Ciencia ficción"
+    ],
+    "year": "2016",
+    "rating": "6.5",
+    "updated": "2026-12-14 12:01:18",
+    "type": "movie"
+  },
+  {
+    "tmdb": 20455,
+    "title": "Digimon: La película",
+    "plot": "Originalmente cuatro OVAs distribuidas en Japón, esta película es fruto de una fusión producida por Fox Kids de las películas originales, que duraban 40 minutos. Se utilizo una voz en off para unir las historias, y se eliminaron numerosas escenas para acortar la duración de las historias.  La primera historia se centra en Tai y Kari Kamiya. Muestra su primer encuentro con un Digimon y lo que pasó con los niños elegidos.  La segunda historia transcurre tras los sucesos de la serie original. Diaboromon es un malvado Digimon que está a punto de alcanzar su evolución máxima, alimentándose de los datos que circulan por las redes digitales de telecomunicaciones.  La tercera historia esta representada con el estilo de dibujo de la secuela de Digimon, Digimon 02 y originalmente eran dos peliculas. Transcurre tras los sucesos de Digimon 02, y trata sobre un viaje de Kari Kamiya y Takeru Takaishi a EEUU, donde deberán averiguar la verdad acerca de un digimon que les ataca.",
+    "poster": "https://image.tmdb.org/t/p/w500/bbYOMqXoRrBmYChPyAoqX2va2Xf.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/1ZFUt0LtYkF568iCkRXCScgBP5g.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Fantasía",
+      "Animación",
+      "Ciencia ficción",
+      "Familia"
+    ],
+    "year": "2000",
+    "rating": "6.4",
+    "updated": "2026-12-14 12:01:18",
+    "type": "movie"
+  },
+  {
     "tmdb": 9408,
     "title": "Locos por el surf",
     "plot": "Los pingüinos, que como todo el mundo sabe inventaron el surf, se enfrentan en una arriesgada y espectacular competición: la \"Copa Mundial de Surf de Pingüinos\". El adolescente pingüino Rockhopper, Cody Maverick, es un surfero en ciernes que se introduce en su primera competición profesional. Seguido por un equipo de cámara para documentar sus experiencias, Cody deja su familia y su hogar en Shiverpool, la Antártida, para viajar a la isla de Pen Gu para el Campeonato de Surf en Memoria de Big Z. En el camino, Cody conoce al surfero de Sheboygan, Chicken Joe, al famoso promotor de surf Reggie Belafonte, el cazatalentos de surf Mikey Abromowitz, y la enérgica vigilante Lani Aliikai, que reconocen la pasión de Cody por el surf, aunque en ocasiones esté un poco mal encauzado. Cody cree que esa voluntad para ganar le dará la admiración y el respeto que desea, pero cuando inesperadamente se enfrenta con un viejo surfero acabado, Cody empieza a encontrar su propio camino...",
@@ -427,6 +1016,24 @@
     ],
     "year": "2007",
     "rating": "6.5",
+    "updated": "2026-12-14 12:01:18",
+    "type": "movie"
+  },
+  {
+    "tmdb": 10898,
+    "title": "La sirenita 2: Regreso al mar",
+    "plot": "Ariel y el Príncipe Eric viven felices desde que por fin consiguieron casarse, superando todos los obstáculos a los que se enfrentaron en ”La Sirenita”, y ambos son padres de una preciosa niña, Melody. Ahora que la malvada Úrsula ya no existe, la vida sonríe a Ariel y al resto de la familia. Sin embargo, la llegada de la hermana de Úrsula, Morgana, pone en peligro el futuro de la pequeña. Para proteger a su hija, Ariel y Eric deciden no hablarle del pasado de Ariel como sirena, y construyen una enorme muralla para mantener el castillo aislado del mar...",
+    "poster": "https://image.tmdb.org/t/p/w500/1m6JsSmBa4X1Kp35YW3QPbMpByF.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/rNOeiC5uruGnr5n7YW8hvnrbX9q.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Aventura",
+      "Familia",
+      "Comedia"
+    ],
+    "year": "2000",
+    "rating": "6.3",
     "updated": "2026-12-14 12:01:18",
     "type": "movie"
   },
@@ -452,72 +1059,35 @@
     "type": "movie"
   },
   {
-    "tmdb": 57800,
-    "title": "Ice Age 4: La formación de los continentes",
-    "plot": "La loca persecución de Scrat por su escurridiza bellota desde el principio de los tiempos, tiene consecuencias que cambiarán el mundo: un cataclismo continental que desencadenará la mayor de las aventuras para Manny, Diego y Sid. En medio de estas agitaciones, Sid se reencuentra con su Abuelita Gruñona y la manada tropieza con una extraña cuadrilla de piratas de altamar decididos a impedirles su regreso a casa.",
-    "poster": "https://image.tmdb.org/t/p/w500/qYiZOCXkOYtYfolUUdJKoZ8xPsL.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/scLQDnf1m2AqEEQSjAEdMRD6K9I.jpg",
+    "tmdb": 18269,
+    "title": "La dama y el vagabundo 2: Las aventuras de Golfillo",
+    "plot": "Los encantadores perritos Reina y Golfo han sido padres de cuatro cachorros: Anette, Colette, Daniela y Golfillo. Este último es el más travieso de todos y se ve atraído por la libertad del mundo exterior lejos de las normas domésticas. Una noche escapa de casa y conoce a Ángela, una preciosa perrita huérfana que vive en las calles. Junto a ella y un grupo de nuevos amigos descubrirá un mundo desconocido para él. ¿Encontrará Golfillo la aventura de su vida en las calles, o aprenderá a valorar el amor que le brinda la familia que dejó atrás?",
+    "poster": "https://image.tmdb.org/t/p/w500/wHVa5xmRD4r2RT4peQMSQqz1hNs.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/rPIVGon9dNpgMvlGKqG2tvIG8vo.jpg",
     "category": "Dibujos",
     "genres": [
       "Animación",
-      "Comedia",
-      "Aventura",
-      "Familia"
+      "Familia",
+      "Romance",
+      "Aventura"
     ],
-    "year": "2012",
+    "year": "2001",
     "rating": "6.3",
     "updated": "2026-12-14 12:01:18",
     "type": "movie"
   },
   {
-    "tmdb": 15653,
-    "title": "Explosivamente Goofy",
-    "plot": "Nuevas aventuras de Goofy y su hijo adolescente Max. En esta ocasión, Max se ha matriculado en la universidad, y dedica su tiempo libre a practicar todo tipo de arriesgados deportes. Goofy le echa tanto de menos, que se da cuenta de que hasta entonces ha dedicado demasiado tiempo al trabajo y muy poco a su hijo. Así que toma una decisión radical: se matricula también en la universidad. Secuela directa a DVD de la película \"Goofy e hijo\", dirigida por Kevin Lima en 1995.",
-    "poster": "https://image.tmdb.org/t/p/w500/bRQbaTkzxuHcsNy1NK1aRuueFLs.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/2XoHSRRhwSdv42suJMJBgEyWy5b.jpg",
+    "tmdb": 579884,
+    "title": "La gran aventura suiza",
+    "plot": "Esta es la historia de un sencillo y afable joven de 16 años llamado Grisha, quien tendrá que separarse de su amada Sonya y emprender un gran viaje, ya que, por voluntad del destino, deberá servir al invencible comandante Alexander Vasilyevich Suvorov. Grisha participará en emocionantes aventuras, pero deberá ser testigo de los eventos clave de la legendaria campaña suiza de Surovov y tendrá que participar en peligrosas intrigas para poder demostrar que todos pueden convertirse en héroes.",
+    "poster": "https://image.tmdb.org/t/p/w500/91aQLM2U4GFkgMTbiOYsLVKdzlH.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/f0nRX5F6VjzXMMzezZn48EQwjUn.jpg",
     "category": "Dibujos",
     "genres": [
-      "Animación",
-      "Familia",
-      "Comedia"
+      "Animación"
     ],
-    "year": "2000",
-    "rating": "6.4",
-    "updated": "2026-12-14 12:01:18",
-    "type": "movie"
-  },
-  {
-    "tmdb": 834802,
-    "title": "Ben 10: Ben 10.010",
-    "plot": "En un futuro lejano, donde Gwen es la presidenta de los Estados Unidos, la Tierra está siendo atacada por una horda alienígena. Gwen lidera la resistencia contra la amenaza. Ben, por otro lado, ha estado fuera de contacto con su familia durante mucho tiempo. Después de ser persuadido de que abandone la jubilación, el Ben adulto regresa al pasado para pedirle ayuda al joven Ben. Solo juntos pueden repeler un ataque que amenaza el futuro",
-    "poster": "https://image.tmdb.org/t/p/w500/6aDh4yH5FHaMfjdsqw4n97rl7FJ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/4h42eQj0i65VIkMeM1XzPPXSWcC.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Acción"
-    ],
-    "year": "2021",
+    "year": "2022",
     "rating": "6.3",
-    "updated": "2026-12-14 12:01:18",
-    "type": "movie"
-  },
-  {
-    "tmdb": 460793,
-    "title": "Frozen: Una aventura de Olaf",
-    "plot": "Olaf y Sven trabajan juntos en una alegre misión: traer las mejores tradiciones navideñas del reino a casa y salvar la Navidad de Anna y Elsa.",
-    "poster": "https://image.tmdb.org/t/p/w500/vtDqtd3jifF3pEGcMUZXwW8yuem.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/64Rw7FFXTzx59qlugqxPB6YctFD.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Familia",
-      "Aventura",
-      "Comedia",
-      "Fantasía"
-    ],
-    "year": "2017",
-    "rating": "6.4",
     "updated": "2026-12-14 12:01:18",
     "type": "movie"
   },
@@ -535,60 +1105,6 @@
       "Comedia"
     ],
     "year": "2008",
-    "rating": "6.5",
-    "updated": "2026-12-14 12:01:18",
-    "type": "movie"
-  },
-  {
-    "tmdb": 411736,
-    "title": "Batman: El regreso de los cruzados enmascarados",
-    "plot": "Batman y Robin, el chico maravilla, entran en acción cuando la Tierra se ve amenazada por las más malévolas mentes-criminales de la ciudad de Gotham: El Guasón, Enigma, Pingüino y Gatúbela! El Dúo Dinámico tratará de salvar el día cuando Batman se transforma de bueno a malo. Ahora Gatúbela y Robin deben unirse para detenerlo de hacerse cargo de la ciudad de Gotham y, en definitiva, del mundo.",
-    "poster": "https://image.tmdb.org/t/p/w500/juHiAq7lvRoaEiBYXn2B8XAANs2.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/oBwzYKdcbT7K8CEkKDbTspPAJkG.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Acción",
-      "Animación",
-      "Aventura",
-      "Familia",
-      "Ciencia ficción"
-    ],
-    "year": "2016",
-    "rating": "6.5",
-    "updated": "2026-12-14 12:01:18",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1084117,
-    "title": "Super Wombat: La Patrulla Salvaje",
-    "plot": "La vida se ha vuelto demasiado rutinaria para Maggie Diggins, también conocida como Super Wombat. Con la criminalidad en mínimos históricos en Ciudad Santuario, sus días transcurren entre tareas mundanas como desatascar tuberías o hacer declaraciones de impuestos. Muy lejos de salvar el mundo.  Pero todo cambia cuando un genio tecnológico, tan brillante como peligroso, amenaza con encerrar a toda la ciudad en un metaverso “perfecto”. Ante este nuevo desafío, Maggie y Terroncito deberán unir fuerzas para detenerlo. Lo que está en juego no es solo la ciudad, sino también el futuro de este inseparable dúo. ¿Será esta su última gran aventura juntos?",
-    "poster": "https://image.tmdb.org/t/p/w500/a1NKqX9cwfGWHTC1LXtoIgJRcvs.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/jpTww2MaDju4JrE4ZjriwbBln6B.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Acción",
-      "Comedia",
-      "Animación",
-      "Familia"
-    ],
-    "year": "2024",
-    "rating": "6.3",
-    "updated": "2026-12-14 12:01:18",
-    "type": "movie"
-  },
-  {
-    "tmdb": 764807,
-    "title": "Félix y el tesoro de Morgäa",
-    "plot": "Félix es un niño de 12 años que está convencido de que su padre, desaparecido en el mar hace dos años, sigue con vida. Un día decide salir en su búsqueda acompañado por Tom, un marinero retirado; Squak, un loro pirata; y Rover, un gato que se comporta como un perro. Su aventura les lleva hasta la isla de Darkshadow, donde encuentran una ciudad subterránea secreta en la que reina Morgäa, una tirana que guarda un increíble secreto.",
-    "poster": "https://image.tmdb.org/t/p/w500/q4zguMDVS4BQWltxrGsc0kKxdRa.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/c5tRqtD4V7exDFmLprtZBhTO4G1.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Familia",
-      "Aventura",
-      "Animación"
-    ],
-    "year": "2021",
     "rating": "6.5",
     "updated": "2026-12-14 12:01:18",
     "type": "movie"
@@ -614,69 +1130,34 @@
     "type": "movie"
   },
   {
-    "tmdb": 20455,
-    "title": "Digimon: La película",
-    "plot": "Originalmente cuatro OVAs distribuidas en Japón, esta película es fruto de una fusión producida por Fox Kids de las películas originales, que duraban 40 minutos. Se utilizo una voz en off para unir las historias, y se eliminaron numerosas escenas para acortar la duración de las historias.  La primera historia se centra en Tai y Kari Kamiya. Muestra su primer encuentro con un Digimon y lo que pasó con los niños elegidos.  La segunda historia transcurre tras los sucesos de la serie original. Diaboromon es un malvado Digimon que está a punto de alcanzar su evolución máxima, alimentándose de los datos que circulan por las redes digitales de telecomunicaciones.  La tercera historia esta representada con el estilo de dibujo de la secuela de Digimon, Digimon 02 y originalmente eran dos peliculas. Transcurre tras los sucesos de Digimon 02, y trata sobre un viaje de Kari Kamiya y Takeru Takaishi a EEUU, donde deberán averiguar la verdad acerca de un digimon que les ataca.",
-    "poster": "https://image.tmdb.org/t/p/w500/bbYOMqXoRrBmYChPyAoqX2va2Xf.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/1ZFUt0LtYkF568iCkRXCScgBP5g.jpg",
+    "tmdb": 1084117,
+    "title": "Super Wombat: La Patrulla Salvaje",
+    "plot": "La vida se ha vuelto demasiado rutinaria para Maggie Diggins, también conocida como Super Wombat. Con la criminalidad en mínimos históricos en Ciudad Santuario, sus días transcurren entre tareas mundanas como desatascar tuberías o hacer declaraciones de impuestos. Muy lejos de salvar el mundo.  Pero todo cambia cuando un genio tecnológico, tan brillante como peligroso, amenaza con encerrar a toda la ciudad en un metaverso “perfecto”. Ante este nuevo desafío, Maggie y Terroncito deberán unir fuerzas para detenerlo. Lo que está en juego no es solo la ciudad, sino también el futuro de este inseparable dúo. ¿Será esta su última gran aventura juntos?",
+    "poster": "https://image.tmdb.org/t/p/w500/a1NKqX9cwfGWHTC1LXtoIgJRcvs.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/jpTww2MaDju4JrE4ZjriwbBln6B.jpg",
     "category": "Dibujos",
     "genres": [
-      "Fantasía",
+      "Acción",
+      "Comedia",
       "Animación",
-      "Ciencia ficción",
       "Familia"
     ],
-    "year": "2000",
-    "rating": "6.4",
-    "updated": "2026-12-14 12:01:18",
-    "type": "movie"
-  },
-  {
-    "tmdb": 18269,
-    "title": "La dama y el vagabundo 2: Las aventuras de Golfillo",
-    "plot": "Los encantadores perritos Reina y Golfo han sido padres de cuatro cachorros: Anette, Colette, Daniela y Golfillo. Este último es el más travieso de todos y se ve atraído por la libertad del mundo exterior lejos de las normas domésticas. Una noche escapa de casa y conoce a Ángela, una preciosa perrita huérfana que vive en las calles. Junto a ella y un grupo de nuevos amigos descubrirá un mundo desconocido para él. ¿Encontrará Golfillo la aventura de su vida en las calles, o aprenderá a valorar el amor que le brinda la familia que dejó atrás?",
-    "poster": "https://image.tmdb.org/t/p/w500/wHVa5xmRD4r2RT4peQMSQqz1hNs.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/rPIVGon9dNpgMvlGKqG2tvIG8vo.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Familia",
-      "Romance",
-      "Aventura"
-    ],
-    "year": "2001",
+    "year": "2024",
     "rating": "6.3",
     "updated": "2026-12-14 12:01:18",
     "type": "movie"
   },
   {
-    "tmdb": 10898,
-    "title": "La sirenita 2: Regreso al mar",
-    "plot": "Ariel y el Príncipe Eric viven felices desde que por fin consiguieron casarse, superando todos los obstáculos a los que se enfrentaron en ”La Sirenita”, y ambos son padres de una preciosa niña, Melody. Ahora que la malvada Úrsula ya no existe, la vida sonríe a Ariel y al resto de la familia. Sin embargo, la llegada de la hermana de Úrsula, Morgana, pone en peligro el futuro de la pequeña. Para proteger a su hija, Ariel y Eric deciden no hablarle del pasado de Ariel como sirena, y construyen una enorme muralla para mantener el castillo aislado del mar...",
-    "poster": "https://image.tmdb.org/t/p/w500/1m6JsSmBa4X1Kp35YW3QPbMpByF.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/rNOeiC5uruGnr5n7YW8hvnrbX9q.jpg",
+    "tmdb": 877183,
+    "title": "Los Simpson en Plusniversario",
+    "plot": "Los Simpson organizan una fiesta de Disney + Day y todos están en la lista ... excepto Homer. Con amigos de todo el servicio y música digna de una princesa de Disney, Plusaversary es el evento del año de Springfield.",
+    "poster": "https://image.tmdb.org/t/p/w500/y48Hg3jyL0TljAlRdSa0AX2PbcQ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/djnEP20aAs5mVXNANJsjmVhkzrk.jpg",
     "category": "Dibujos",
     "genres": [
       "Animación",
-      "Aventura",
-      "Familia",
-      "Comedia"
-    ],
-    "year": "2000",
-    "rating": "6.3",
-    "updated": "2026-12-14 12:01:18",
-    "type": "movie"
-  },
-  {
-    "tmdb": 809717,
-    "title": "Lunáticos",
-    "plot": "Cuando Peter emprende un viaje mágico para rescatar a su hermana pequeña Anne, necesita viajar a un territorio misterioso: ¡la Luna! Anne fue secuestrada por el malvado Moon Man cuando trató de ayudar al escarabajo Sr. Zoomzeman en la búsqueda de su esposa. En su fantástica aventura, Peter aterriza en Star Meadow donde conoce al somnoliento Sr. Sandman. Él sabe, solo en la cena del Hada Nocturna en el castillo en las nubes, pueden averiguar dónde está Anne, pero no hay suficientes asientos para todos. Así que se unen a la carrera salvaje a lo largo de la Vía Láctea contra los cinco Espíritus de la Naturaleza: Gigante Tormenta, Bruja Relámpago, Henry Hail, Rainy Robin y Mother Frost ...",
-    "poster": "https://image.tmdb.org/t/p/w500/oE9PGYg34DRxCayrsEXte5gJcYW.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ubty43lOcYeeWMnWxszdNsrzf1z.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Familia"
+      "Comedia",
+      "Fantasía"
     ],
     "year": "2021",
     "rating": "6.4",
@@ -684,19 +1165,20 @@
     "type": "movie"
   },
   {
-    "tmdb": 1061785,
-    "title": "Zorro y Liebre salvan el bosque",
-    "plot": "En un claro del bosque, el Castor, que es un animalito muy vanidoso, inaugura su gran obra maestra, una presa.  Mientras tanto, en el bosque, Zorro y Liebre hacen una fiesta con sus amigos Cresta, Pingüi, Jack, Foca, Sirena y Búho. Después de la fiesta, Búho vuelve hacia su árbol para hacer su turno de vigilancia nocturna como cada noche y se da cuenta de que el árbol está rodeado de hilos de agua. Al día siguiente por la mañana, Zorro y Liebre se dan cuenta de que Búho ha desaparecido. Lo buscan con sus amigos pero, de repente, descubren un lago que no conocían. ¿De dónde ha salido toda esta agua?",
-    "poster": "https://image.tmdb.org/t/p/w500/keLGW2az1vUgV39sqjn1QoUkhql.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/4sHXKmoUZan9oGFFHSUADGVza6p.jpg",
+    "tmdb": 12242,
+    "title": "Mulán 2",
+    "plot": "La leyenda de Mulán continúa en esta nueva aventura. La bella y valiente heroína Mulán, siempre acompañada por su dragón guardián, Mushu y sus nuevos amigos, recibe la noticia más emocionante de su vida cuando el General Shang pide su mano en matrimonio, pero las sorpresas acaban de comenzar... El travieso Mushu intentará separar a la feliz pareja durante el tiempo que sea posible para mantener así su trabajo como dragón guardián. Además Mulan y Shang tendrán que escoltar por toda China a tres princesas que se dirigen a celebrar sus respectivos matrimonios, previamente concertados. Cuando Mulan descubre que ninguna de ellas desea estos matrimonios tomará una decisión que cambiará el curso de la historia.",
+    "poster": "https://image.tmdb.org/t/p/w500/lQbZiWh4ZDSd2co0FMz8U3LGvL7.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2Zv86BI4QqztR19fwFErXyr59h.jpg",
     "category": "Dibujos",
     "genres": [
       "Animación",
-      "Aventura",
-      "Familia"
+      "Comedia",
+      "Familia",
+      "Aventura"
     ],
-    "year": "2024",
-    "rating": "6.3",
+    "year": "2004",
+    "rating": "6.5",
     "updated": "2026-12-14 11:01:16",
     "type": "movie"
   },
@@ -718,19 +1200,19 @@
     "type": "movie"
   },
   {
-    "tmdb": 22794,
-    "title": "Lluvia de albóndigas",
-    "plot": "Adaptación del libro homónimo de Judi Barrett, una parodia animada de los films de catástrofes, como Armageddon, Twister o Independence Day. El protagonista es Flint, un joven científico que sueña con inventar algo que le mejore la vida a todos sus vecinos. Tras muchos intentos consigue crear algo que realmente funciona: una máquina que hace caer comida del cielo.",
-    "poster": "https://image.tmdb.org/t/p/w500/cMs3pxK1xjse7fJooGZsWAlrk6Q.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/doNIj6jX27hhfcbD6GEb22ydLSF.jpg",
+    "tmdb": 1061785,
+    "title": "Zorro y Liebre salvan el bosque",
+    "plot": "En un claro del bosque, el Castor, que es un animalito muy vanidoso, inaugura su gran obra maestra, una presa.  Mientras tanto, en el bosque, Zorro y Liebre hacen una fiesta con sus amigos Cresta, Pingüi, Jack, Foca, Sirena y Búho. Después de la fiesta, Búho vuelve hacia su árbol para hacer su turno de vigilancia nocturna como cada noche y se da cuenta de que el árbol está rodeado de hilos de agua. Al día siguiente por la mañana, Zorro y Liebre se dan cuenta de que Búho ha desaparecido. Lo buscan con sus amigos pero, de repente, descubren un lago que no conocían. ¿De dónde ha salido toda esta agua?",
+    "poster": "https://image.tmdb.org/t/p/w500/keLGW2az1vUgV39sqjn1QoUkhql.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/4sHXKmoUZan9oGFFHSUADGVza6p.jpg",
     "category": "Dibujos",
     "genres": [
       "Animación",
-      "Comedia",
+      "Aventura",
       "Familia"
     ],
-    "year": "2009",
-    "rating": "6.6",
+    "year": "2024",
+    "rating": "6.3",
     "updated": "2026-12-14 11:01:16",
     "type": "movie"
   },
@@ -752,20 +1234,87 @@
     "type": "movie"
   },
   {
-    "tmdb": 12242,
-    "title": "Mulán 2",
-    "plot": "La leyenda de Mulán continúa en esta nueva aventura. La bella y valiente heroína Mulán, siempre acompañada por su dragón guardián, Mushu y sus nuevos amigos, recibe la noticia más emocionante de su vida cuando el General Shang pide su mano en matrimonio, pero las sorpresas acaban de comenzar... El travieso Mushu intentará separar a la feliz pareja durante el tiempo que sea posible para mantener así su trabajo como dragón guardián. Además Mulan y Shang tendrán que escoltar por toda China a tres princesas que se dirigen a celebrar sus respectivos matrimonios, previamente concertados. Cuando Mulan descubre que ninguna de ellas desea estos matrimonios tomará una decisión que cambiará el curso de la historia.",
-    "poster": "https://image.tmdb.org/t/p/w500/lQbZiWh4ZDSd2co0FMz8U3LGvL7.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/2Zv86BI4QqztR19fwFErXyr59h.jpg",
+    "tmdb": 54551,
+    "title": "Minions: Banana",
+    "plot": "Los Minions se enfrentan para obtener una deliciosa banana. Spin-off de la película \"Gru, mi villano favorito\".",
+    "poster": "https://image.tmdb.org/t/p/w500/s0ZhQstHF4YN7Ze4U7TjPNKnj2J.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/fDjknkPghKnkFqqG268QEaW79X1.jpg",
     "category": "Dibujos",
     "genres": [
       "Animación",
-      "Comedia",
+      "Familia",
+      "Comedia"
+    ],
+    "year": "2010",
+    "rating": "7.0",
+    "updated": "2026-12-14 11:01:16",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1045944,
+    "title": "El extra navideño del Bebé Jefazo",
+    "plot": "La Nochebuena se complica cuando el Bebé Jefazo ocupa el lugar de uno de los elfos de Papá Noel por error y se queda atrapado en el Polo Norte.",
+    "poster": "https://image.tmdb.org/t/p/w500/oYqSHD0bYRZFyZIocUsKXzDJULK.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/nITzFbM1JS7WEvFjjGL0kCb2yPr.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
       "Familia",
       "Aventura"
     ],
-    "year": "2004",
-    "rating": "6.5",
+    "year": "2022",
+    "rating": "6.6",
+    "updated": "2026-12-14 11:01:16",
+    "type": "movie"
+  },
+  {
+    "tmdb": 10010,
+    "title": "Hermano oso 2",
+    "plot": "La trama se centra de nuevo en Kenai (que había sido transformado en oso durante la primera parte) y sus aventuras en la pintoresca costa del Pacífico Norte al final de la Edad de Hielo. Kenai sueña repetidamente con su anterior vida como humano, cuando era niño y su mejor amiga era Nita, la hija del jefe de la tribu. Ahora ambos revivirán este pasado común cuando se ven obligados a embarcarse en una peligrosa aventura.",
+    "poster": "https://image.tmdb.org/t/p/w500/tHvNX0SSyCW9MyPeWK5myc9lTLS.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/dMqbyB5GQvDujXiKdKPhWT0VTRw.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Aventura",
+      "Animación",
+      "Familia"
+    ],
+    "year": "2006",
+    "rating": "6.6",
+    "updated": "2026-12-14 11:01:16",
+    "type": "movie"
+  },
+  {
+    "tmdb": 974397,
+    "title": "Una familia monstruosa",
+    "plot": "En la cúspide de su cumpleaños número 13, Betty Flood, músico en ciernes y ser mágico, solo quiere ser como el resto de su fabulosa, pero muy diferente familia, entonces, ¿por qué su mágica madre está tan en contra? Mientras Betty lucha con esto, también aprende la asombrosa verdad sobre su familia y descubre que lo no tan normal, lo mágico y lo musical son parte de su fabulosa y extraña familia. Es muy extraño, así que enloquece raro ahh deaky peaky neaky seaky peaky poo.",
+    "poster": "https://image.tmdb.org/t/p/w500/pns4fLXmKjyMNVzgpBg0ZXFK3es.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/qDAvAUsnRrvkFO5EtNq1XFfyYTL.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Fantasía"
+    ],
+    "year": "2024",
+    "rating": "7",
+    "updated": "2026-12-14 11:01:16",
+    "type": "movie"
+  },
+  {
+    "tmdb": 411840,
+    "title": "Locos por el surf 2: Olamanía",
+    "plot": "Cody, Chicken Joe y Lani han vuelto con su aventura más épica. El Dream Team de los surferos, los Hang 5 pone a prueba a Cody y a sus amigos y les enseñan el significado de trabajar en equipo mientras se dirigen al lugar más legendario del mundo para surfear.",
+    "poster": "https://image.tmdb.org/t/p/w500/x67ohNuOdwcAvu0cTCHywnClEyt.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/3ozfGOxzwsVS5C5QiJN3qOD8CZE.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Comedia"
+    ],
+    "year": "2017",
+    "rating": "5.8",
     "updated": "2026-12-14 11:01:16",
     "type": "movie"
   },
@@ -789,88 +1338,88 @@
     "type": "movie"
   },
   {
-    "tmdb": 411840,
-    "title": "Locos por el surf 2: Olamanía",
-    "plot": "Cody, Chicken Joe y Lani han vuelto con su aventura más épica. El Dream Team de los surferos, los Hang 5 pone a prueba a Cody y a sus amigos y les enseñan el significado de trabajar en equipo mientras se dirigen al lugar más legendario del mundo para surfear.",
-    "poster": "https://image.tmdb.org/t/p/w500/x67ohNuOdwcAvu0cTCHywnClEyt.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/3ozfGOxzwsVS5C5QiJN3qOD8CZE.jpg",
+    "tmdb": 1008102,
+    "title": "Rally Road Racers",
+    "plot": "Los corredores compiten en un rally de alto riesgo a lo largo de la famosa ruta comercial Silk Road.",
+    "poster": "https://image.tmdb.org/t/p/w500/e9L7N5z3qHHgSNUIUuBSaicQvpT.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/scjAlhOtyd0VfNN3YSPmvhMqJji.jpg",
     "category": "Dibujos",
     "genres": [
       "Animación",
       "Familia",
       "Comedia"
     ],
-    "year": "2017",
-    "rating": "5.8",
+    "year": "2023",
+    "rating": "6.3",
     "updated": "2026-12-14 11:01:16",
     "type": "movie"
   },
   {
-    "tmdb": 54551,
-    "title": "Minions: Banana",
-    "plot": "Los Minions se enfrentan para obtener una deliciosa banana. Spin-off de la película \"Gru, mi villano favorito\".",
-    "poster": "https://image.tmdb.org/t/p/w500/s0ZhQstHF4YN7Ze4U7TjPNKnj2J.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/fDjknkPghKnkFqqG268QEaW79X1.jpg",
+    "tmdb": 1320531,
+    "title": "Greatest Cartoons of the Golden Era Vol. 3",
+    "plot": "Sin sinopsis disponible.",
+    "poster": "https://image.tmdb.org/t/p/w500/33AZe7I1yMR7cysRJgKBtmTXD43.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/9Lx9GTpE3HPnFH1PhwqnMHhxrbA.jpg",
     "category": "Dibujos",
     "genres": [
-      "Animación",
-      "Familia",
-      "Comedia"
-    ],
-    "year": "2010",
-    "rating": "7.0",
-    "updated": "2026-12-14 11:01:16",
-    "type": "movie"
-  },
-  {
-    "tmdb": 974397,
-    "title": "Una familia monstruosa",
-    "plot": "En la cúspide de su cumpleaños número 13, Betty Flood, músico en ciernes y ser mágico, solo quiere ser como el resto de su fabulosa, pero muy diferente familia, entonces, ¿por qué su mágica madre está tan en contra? Mientras Betty lucha con esto, también aprende la asombrosa verdad sobre su familia y descubre que lo no tan normal, lo mágico y lo musical son parte de su fabulosa y extraña familia. Es muy extraño, así que enloquece raro ahh deaky peaky neaky seaky peaky poo.",
-    "poster": "https://image.tmdb.org/t/p/w500/pns4fLXmKjyMNVzgpBg0ZXFK3es.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/qDAvAUsnRrvkFO5EtNq1XFfyYTL.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Familia",
-      "Fantasía"
+      "Animación"
     ],
     "year": "2024",
-    "rating": "7",
-    "updated": "2026-12-14 11:01:16",
-    "type": "movie"
-  },
-  {
-    "tmdb": 172385,
-    "title": "Río 2",
-    "plot": "Secuela de la película \"Río\" (2010) dirigida por Carlos Saldanha, encargado también de esta segunda parte.. Blu, Perla y sus pequeños disfrutan de una vida cómoda, alegre y perfecta en la ciudad de Río de Janeiro, Brasil. Pero Perla tiene muy claro que sus hijos deben aprender a vivir como los pájaros libres y salvajes que son, y para ello está convencida de que lo mejor es trasladarse al Amazonas. Una vez allí, Blu tendrá que enfrentarse a sus nuevos vecinos y a la idea terrible de perder a Perla y a sus hijos porque decidan vivir en la naturaleza salvaje para siempre.",
-    "poster": "https://image.tmdb.org/t/p/w500/n52k2FD0ub5I3goqnj5qr98ROk4.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/eg2jxQ1FFi6ENDfyMIMC5odpcU0.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Aventura",
-      "Comedia",
-      "Familia"
-    ],
-    "year": "2014",
     "rating": "6.5",
     "updated": "2026-12-14 11:01:16",
     "type": "movie"
   },
   {
-    "tmdb": 15655,
-    "title": "La película de Tigger",
-    "plot": "Tigger y Rito hacen una minuciosa búsqueda en el Bosque de los Cien Acres reuniendo pistas sobre la familia de Tigger.",
-    "poster": "https://image.tmdb.org/t/p/w500/zMEky5WS29EjnmeSXvSm4YATV2R.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/60JMvMGuLHSlVjoUpi86UiB5Lmq.jpg",
+    "tmdb": 396330,
+    "title": "LEGO La Liga de la Justicia: Fuga de Gotham",
+    "plot": "Batman se enfrenta con su mayor desafío hasta la fecha: ¡LAS VACACIONES! Renuentemente, el héroe encapuchado acepta que Batgirl y Nightwing lo lleven a unas muy merecidas vacaciones para descansar de la lucha contra el crimen mientras que Superman y Justice League vigilan Gotham City. Ninguna de las operaciones resultan según lo planeado cuando las vacaciones de Batman se acortan debido a peligros por su pasado e invasores provenientes del centro de la Tierra. Superman y los demás miembros de League of Justice se dan cuenta de lo ocupado que Batman típicamente está con los villanos de Gotham City.",
+    "poster": "https://image.tmdb.org/t/p/w500/PpDU8QkX4viQImWO5CH4RsdjQb.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/gYsTNci1Cl2rLZkuV2a4pzIqRxX.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Aventura",
+      "Acción",
+      "Comedia"
+    ],
+    "year": "2016",
+    "rating": "6.6",
+    "updated": "2026-12-14 11:01:16",
+    "type": "movie"
+  },
+  {
+    "tmdb": 166076,
+    "title": "Superman: Sin límites",
+    "plot": "Un androide imparable en el horizonte. Una bola de fuego misteriosa que se dirige a toda velocidad hacia la tierra. Una bella e intrépida reportera que no se detendrá ante nada para conseguir su historia. Es sólo otro día para el héroe Hombre de Acero…sólo que esta vez, para bien o para mal, tiene a su impredecible prima, Supergirl, a su lado. La aventura comienza cuando Superman se entera de la fuerza implacable del conocido Brainiac, quien se ha apoderado de la ciudad de Krypton, capital de Kandor, y la ha miniaturizado. Decidido a liberar a la metrópoli capturada y a proteger su planeta del creciente poder de Brainiac, Superman se enfrenta a su mayor enemigo en esta película de animación original de DC Universe basada en la miniserie de los cómics.",
+    "poster": "https://image.tmdb.org/t/p/w500/yNuYHiZTr1zl4qPcTVXTW8QAxT6.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/y53r9qgxybrfuknz9356I7V8CP4.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+    ],
+    "year": "2013",
+    "rating": "6.5",
+    "updated": "2026-12-14 11:01:16",
+    "type": "movie"
+  },
+  {
+    "tmdb": 19405,
+    "title": "La Banda del Patio: La película",
+    "plot": "El año escolar está por fin terminando y T. J. Detweiler está deseando que lleguen las vacaciones de verano. Pero no tarda en aburrirse al quedarse solo, ya que todos sus amigos se van de campamento. Entonces T. J. descubre los planes del antiguo director del colegio, el resentido Dr. Benedict, de utilizar un complejo rayo láser para modificar el tiempo y provocar el invierno perpetuo. T. J. movilizará entonces a sus amigos para que regresen y se pondrá en marcha para intentar salvar el verano y, sobre todo, las vacaciones.",
+    "poster": "https://image.tmdb.org/t/p/w500/uUDP58pE7VW3PeUVGNRbdXxpJfz.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/v69OaHOYjdihRz0o0nVUylUyraa.jpg",
     "category": "Dibujos",
     "genres": [
       "Animación",
       "Familia",
       "Comedia"
     ],
-    "year": "2000",
-    "rating": "6.6",
+    "year": "2001",
+    "rating": "6.5",
     "updated": "2026-12-14 11:01:16",
     "type": "movie"
   },
@@ -894,19 +1443,39 @@
     "type": "movie"
   },
   {
-    "tmdb": 1008102,
-    "title": "Rally Road Racers",
-    "plot": "Los corredores compiten en un rally de alto riesgo a lo largo de la famosa ruta comercial Silk Road.",
-    "poster": "https://image.tmdb.org/t/p/w500/e9L7N5z3qHHgSNUIUuBSaicQvpT.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/scjAlhOtyd0VfNN3YSPmvhMqJji.jpg",
+    "tmdb": 16340,
+    "title": "Rugrats en París: La película",
+    "plot": "Chas, el papá de Chuckie, empieza a salir otra vez con chicas, y a Chuckie le parece bien porque desea que encuentre una nueva mamá para él. Stu Pickles recibe el encargo de desarrollar su nuevo invento, el Reptar, en el nuevo y maravilloso parque de atracciones de París, llamado EuroReptarlandia. Tommy, Chuckie, Angelica, Phil, Lil, Baby Dil y Didi, toda la pandilla acompaña a Stu a la capital del amor. Pero en la nueva gran aventura de los Rugrats hay más cosas que glamour, fashion y quesos de fuerte olor. Chuckie aprende una lección: las princesas y mamis potenciales no siempre son lo que parecen. Chas descubre que encontrar a la mujer ideal puede resultar difícil en cualquier lenguaje. Y los Rugrats recorren París de la torre Eiffel a Notre Dame y descubren excitantes novedades sobre el valor, la lealdad, la confianza y el amor verdadero.",
+    "poster": "https://image.tmdb.org/t/p/w500/i0cJBn2qZsztorBpzRNf5ohTWfT.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/4JbPQv5OiEhDypNFlF6jCvhdzWq.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Aventura",
+      "Animación",
+      "Comedia",
+      "Familia",
+      "Romance"
+    ],
+    "year": "2000",
+    "rating": "6.6",
+    "updated": "2026-12-14 11:01:16",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1059264,
+    "title": "Héroes de Central Park",
+    "plot": "Un títere de Don Quijote fugitivo con una imaginación ilimitada, y DJ Doggy Dog, un peluche abandonado que necesita un amigo, cruzarán sus caminos en Central Park y se unirán contra viento y marea para una épica aventura de amistad en la ciudad de Nueva York.",
+    "poster": "https://image.tmdb.org/t/p/w500/t9j3tntCqqlF45e2uuNBsp2u3Ti.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/x9rn8kXmI29hwra7FroKRzeyQR2.jpg",
     "category": "Dibujos",
     "genres": [
       "Animación",
-      "Familia",
-      "Comedia"
+      "Aventura",
+      "Comedia",
+      "Familia"
     ],
     "year": "2023",
-    "rating": "6.3",
+    "rating": "6.5",
     "updated": "2026-12-14 11:01:16",
     "type": "movie"
   },
@@ -931,87 +1500,19 @@
     "type": "movie"
   },
   {
-    "tmdb": 1320531,
-    "title": "Greatest Cartoons of the Golden Era Vol. 3",
-    "plot": "Sin sinopsis disponible.",
-    "poster": "https://image.tmdb.org/t/p/w500/33AZe7I1yMR7cysRJgKBtmTXD43.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/9Lx9GTpE3HPnFH1PhwqnMHhxrbA.jpg",
+    "tmdb": 19789,
+    "title": "My Little Pony: El paseo de la princesa",
+    "plot": "Pony Alegría resplandece de orgullo: sus jardines florecen, sus amiguitos se encuentran en la ciudad y es la época del maravilloso desfile de primavera de Ponyville, la celebración definitiva de las flores, flores y más flores. Pero las cosas no salen como estaban planeadas cuando, por accidente, Pony Alegría despierta a Spike el Dragón, de más de mil años y muy dormilón y algo tonto. La leyenda dice que cuando un dragón se despierta, una nueva princesa va a ser coronada. ¿Pero quién es la princesa de Ponyville? Únete a este paseo y descubre lo que se necesita para ser princesa, lo que implica ser un amigo de verdad... y por qué es importante ser fiel a uno mismo, sin importar que lleves o no una tiara. (FILMAFFINITY)",
+    "poster": "https://image.tmdb.org/t/p/w500/i7cK8rcrRVUegVZzj2WjmQAfeUo.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/gWdEb16BN1RS3DoeZJuYXJFGQyX.jpg",
     "category": "Dibujos",
     "genres": [
-      "Animación"
-    ],
-    "year": "2024",
-    "rating": "6.5",
-    "updated": "2026-12-14 11:01:16",
-    "type": "movie"
-  },
-  {
-    "tmdb": 16340,
-    "title": "Rugrats en París: La película",
-    "plot": "Chas, el papá de Chuckie, empieza a salir otra vez con chicas, y a Chuckie le parece bien porque desea que encuentre una nueva mamá para él. Stu Pickles recibe el encargo de desarrollar su nuevo invento, el Reptar, en el nuevo y maravilloso parque de atracciones de París, llamado EuroReptarlandia. Tommy, Chuckie, Angelica, Phil, Lil, Baby Dil y Didi, toda la pandilla acompaña a Stu a la capital del amor. Pero en la nueva gran aventura de los Rugrats hay más cosas que glamour, fashion y quesos de fuerte olor. Chuckie aprende una lección: las princesas y mamis potenciales no siempre son lo que parecen. Chas descubre que encontrar a la mujer ideal puede resultar difícil en cualquier lenguaje. Y los Rugrats recorren París de la torre Eiffel a Notre Dame y descubren excitantes novedades sobre el valor, la lealdad, la confianza y el amor verdadero.",
-    "poster": "https://image.tmdb.org/t/p/w500/i0cJBn2qZsztorBpzRNf5ohTWfT.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/4JbPQv5OiEhDypNFlF6jCvhdzWq.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Aventura",
       "Animación",
-      "Comedia",
       "Familia",
-      "Romance"
+      "Fantasía"
     ],
-    "year": "2000",
+    "year": "2006",
     "rating": "6.6",
-    "updated": "2026-12-14 11:01:16",
-    "type": "movie"
-  },
-  {
-    "tmdb": 19405,
-    "title": "La Banda del Patio: La película",
-    "plot": "El año escolar está por fin terminando y T. J. Detweiler está deseando que lleguen las vacaciones de verano. Pero no tarda en aburrirse al quedarse solo, ya que todos sus amigos se van de campamento. Entonces T. J. descubre los planes del antiguo director del colegio, el resentido Dr. Benedict, de utilizar un complejo rayo láser para modificar el tiempo y provocar el invierno perpetuo. T. J. movilizará entonces a sus amigos para que regresen y se pondrá en marcha para intentar salvar el verano y, sobre todo, las vacaciones.",
-    "poster": "https://image.tmdb.org/t/p/w500/uUDP58pE7VW3PeUVGNRbdXxpJfz.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/v69OaHOYjdihRz0o0nVUylUyraa.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Familia",
-      "Comedia"
-    ],
-    "year": "2001",
-    "rating": "6.5",
-    "updated": "2026-12-14 11:01:16",
-    "type": "movie"
-  },
-  {
-    "tmdb": 21078,
-    "title": "Tom y Jerry: Rumbo a marte",
-    "plot": "Tom y Jerry, van a ser el primer gato y ratón en viajar al lejano planeta Marte, al quedarse atrapados en una nave espacial que ha despegado rumbo a Marte. Nuestros queridos personajes protagonizarán un divertidísimo viaje por el espacio y al llegar aMarte, los graciosos extraterrestres piensan que Tom ¡es un gigante delespacio y que Jerry es el jefe de todos los marcianos! ¿Conseguirá nuestra pareja de dibujos favorita dejar de perseguirse y salvar a la Tierra de una invasión marciana? Necesitarán las 7 vidas del gato Tom para trinfar en su misión en Marte en esta maravillosa aventura extraterrestre.",
-    "poster": "https://image.tmdb.org/t/p/w500/jG2x8sduIeGCLcXjy5dhinIuan4.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/qKTyt2DTGVcx36nsD09h8mU8bqb.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Familia"
-    ],
-    "year": "2005",
-    "rating": "6.5",
-    "updated": "2026-12-14 11:01:16",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1059264,
-    "title": "Héroes de Central Park",
-    "plot": "Un títere de Don Quijote fugitivo con una imaginación ilimitada, y DJ Doggy Dog, un peluche abandonado que necesita un amigo, cruzarán sus caminos en Central Park y se unirán contra viento y marea para una épica aventura de amistad en la ciudad de Nueva York.",
-    "poster": "https://image.tmdb.org/t/p/w500/t9j3tntCqqlF45e2uuNBsp2u3Ti.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/x9rn8kXmI29hwra7FroKRzeyQR2.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Aventura",
-      "Comedia",
-      "Familia"
-    ],
-    "year": "2023",
-    "rating": "6.5",
     "updated": "2026-12-14 11:01:16",
     "type": "movie"
   },
@@ -1033,36 +1534,19 @@
     "type": "movie"
   },
   {
-    "tmdb": 10010,
-    "title": "Hermano oso 2",
-    "plot": "La trama se centra de nuevo en Kenai (que había sido transformado en oso durante la primera parte) y sus aventuras en la pintoresca costa del Pacífico Norte al final de la Edad de Hielo. Kenai sueña repetidamente con su anterior vida como humano, cuando era niño y su mejor amiga era Nita, la hija del jefe de la tribu. Ahora ambos revivirán este pasado común cuando se ven obligados a embarcarse en una peligrosa aventura.",
-    "poster": "https://image.tmdb.org/t/p/w500/tHvNX0SSyCW9MyPeWK5myc9lTLS.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/dMqbyB5GQvDujXiKdKPhWT0VTRw.jpg",
+    "tmdb": 10567,
+    "title": "Dinosaurio",
+    "plot": "Prehistoria, hace 65 millones de años, al final del periodo cretáceo. Un iguanodonte de tres toneladas llamado Aladar se cría separado de los de su especie y crece en una isla paradisiaca al amparo de un clan de lémures. Cuando una devastadora lluvia de meteoritos provoca el caos en su pacífico mundo, Aladar pone rumbo a tierra firme y se une a un grupo de dinosaurios que buscan desesperadamente un lugar donde anidar en paz. Pero el agua y la comida empiezan a escasear, y los carnotaurios, sedientos de sangre fresca, representan un peligro constante. Es entonces cuando Aladar se ve obligado a desafiar el \"orden establecido\" y demuestra que saber adaptarse a cualquier situación es la mejor manera de sobrevivir.",
+    "poster": "https://image.tmdb.org/t/p/w500/ilwycGvqymMw16Z9AOPWh5ihteZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/laeEtakR2pLKu3CeRwB2lU5Y53X.jpg",
     "category": "Dibujos",
     "genres": [
       "Aventura",
       "Animación",
+      "Drama",
       "Familia"
     ],
-    "year": "2006",
-    "rating": "6.6",
-    "updated": "2026-12-14 11:01:16",
-    "type": "movie"
-  },
-  {
-    "tmdb": 166076,
-    "title": "Superman: Sin límites",
-    "plot": "Un androide imparable en el horizonte. Una bola de fuego misteriosa que se dirige a toda velocidad hacia la tierra. Una bella e intrépida reportera que no se detendrá ante nada para conseguir su historia. Es sólo otro día para el héroe Hombre de Acero…sólo que esta vez, para bien o para mal, tiene a su impredecible prima, Supergirl, a su lado. La aventura comienza cuando Superman se entera de la fuerza implacable del conocido Brainiac, quien se ha apoderado de la ciudad de Krypton, capital de Kandor, y la ha miniaturizado. Decidido a liberar a la metrópoli capturada y a proteger su planeta del creciente poder de Brainiac, Superman se enfrenta a su mayor enemigo en esta película de animación original de DC Universe basada en la miniserie de los cómics.",
-    "poster": "https://image.tmdb.org/t/p/w500/yNuYHiZTr1zl4qPcTVXTW8QAxT6.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/y53r9qgxybrfuknz9356I7V8CP4.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Acción",
-      "Aventura",
-      "Ciencia ficción"
-    ],
-    "year": "2013",
+    "year": "2000",
     "rating": "6.5",
     "updated": "2026-12-14 11:01:16",
     "type": "movie"
@@ -1080,6 +1564,42 @@
       "Película de TV"
     ],
     "year": "2020",
+    "rating": "6.6",
+    "updated": "2026-12-14 11:01:16",
+    "type": "movie"
+  },
+  {
+    "tmdb": 82703,
+    "title": "Las aventuras de Peabody y Sherman",
+    "plot": "Los personajes de la serie animada de los 60 The Rocky &amp; Bullwinkle Show, Mr. Peabody y Sherman, se cuelan en la gran pantalla adquiriendo una nueva dimensión 3D.  En esta ocasión el perro parlante más inteligente del mundo, Mr. Peabody y su mascota Sherman, un enérgico niño bastante ingenuo, se adentrarán en nueva una aventura determinante en el curso de la historia universal. Cuando Sherman desastrosamente avería la máquina del tiempo, la peculiar pareja se ve obligada a recomponer los hechos y arreglar la máquina antes de que sea demasiado tarde y el continuo espacio-tiempo se destruya afectando irreparablemente a nuestra existencia.",
+    "poster": "https://image.tmdb.org/t/p/w500/jslyF6EUJcU47cGhY2zc1S8TmLx.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/bJKoNFCLC0C3viZtsvP4lSDDXNO.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Ciencia ficción",
+      "Comedia",
+      "Aventura",
+      "Familia"
+    ],
+    "year": "2014",
+    "rating": "6.7",
+    "updated": "2026-12-14 11:01:16",
+    "type": "movie"
+  },
+  {
+    "tmdb": 22794,
+    "title": "Lluvia de albóndigas",
+    "plot": "Adaptación del libro homónimo de Judi Barrett, una parodia animada de los films de catástrofes, como Armageddon, Twister o Independence Day. El protagonista es Flint, un joven científico que sueña con inventar algo que le mejore la vida a todos sus vecinos. Tras muchos intentos consigue crear algo que realmente funciona: una máquina que hace caer comida del cielo.",
+    "poster": "https://image.tmdb.org/t/p/w500/cMs3pxK1xjse7fJooGZsWAlrk6Q.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/doNIj6jX27hhfcbD6GEb22ydLSF.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Familia"
+    ],
+    "year": "2009",
     "rating": "6.6",
     "updated": "2026-12-14 11:01:16",
     "type": "movie"
@@ -1104,6 +1624,21 @@
     "type": "movie"
   },
   {
+    "tmdb": 22751,
+    "title": "El verano loco de Mickey",
+    "plot": "Mickey, Donald y el resto de la banda Disney pasan mil y una aventuras en esta colección de las vacaciones más salvajes que jamás hayan experimentado. Recopilatorio de varios cortometrajes clásicos de Mickey y compañía. Lista completa: \"Mickey y la Foca\", \"Mickey en Australia\", \"La caravana de Mickey\", \"La partida de Golf\", \"Cómo jugar al béisbol\" y \"Los alpinistas\".",
+    "poster": "https://image.tmdb.org/t/p/w500/3OQdfHjFPdqdn9I1nThVzTUYFKp.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/b4WCEfaf7S5DskDOtX0v1fjIaed.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación"
+    ],
+    "year": "2006",
+    "rating": "6.5",
+    "updated": "2026-12-14 11:01:16",
+    "type": "movie"
+  },
+  {
     "tmdb": 431562,
     "title": "LEGO Frozen: Luces mágicas",
     "plot": "Especial televisivo navideño basado en las figuras de LEGO y la película Frozen, formado por cuatro episodios",
@@ -1122,21 +1657,20 @@
     "type": "movie"
   },
   {
-    "tmdb": 82703,
-    "title": "Las aventuras de Peabody y Sherman",
-    "plot": "Los personajes de la serie animada de los 60 The Rocky &amp; Bullwinkle Show, Mr. Peabody y Sherman, se cuelan en la gran pantalla adquiriendo una nueva dimensión 3D.  En esta ocasión el perro parlante más inteligente del mundo, Mr. Peabody y su mascota Sherman, un enérgico niño bastante ingenuo, se adentrarán en nueva una aventura determinante en el curso de la historia universal. Cuando Sherman desastrosamente avería la máquina del tiempo, la peculiar pareja se ve obligada a recomponer los hechos y arreglar la máquina antes de que sea demasiado tarde y el continuo espacio-tiempo se destruya afectando irreparablemente a nuestra existencia.",
-    "poster": "https://image.tmdb.org/t/p/w500/jslyF6EUJcU47cGhY2zc1S8TmLx.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/bJKoNFCLC0C3viZtsvP4lSDDXNO.jpg",
+    "tmdb": 172385,
+    "title": "Río 2",
+    "plot": "Secuela de la película \"Río\" (2010) dirigida por Carlos Saldanha, encargado también de esta segunda parte.. Blu, Perla y sus pequeños disfrutan de una vida cómoda, alegre y perfecta en la ciudad de Río de Janeiro, Brasil. Pero Perla tiene muy claro que sus hijos deben aprender a vivir como los pájaros libres y salvajes que son, y para ello está convencida de que lo mejor es trasladarse al Amazonas. Una vez allí, Blu tendrá que enfrentarse a sus nuevos vecinos y a la idea terrible de perder a Perla y a sus hijos porque decidan vivir en la naturaleza salvaje para siempre.",
+    "poster": "https://image.tmdb.org/t/p/w500/n52k2FD0ub5I3goqnj5qr98ROk4.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/eg2jxQ1FFi6ENDfyMIMC5odpcU0.jpg",
     "category": "Dibujos",
     "genres": [
       "Animación",
-      "Ciencia ficción",
-      "Comedia",
       "Aventura",
+      "Comedia",
       "Familia"
     ],
     "year": "2014",
-    "rating": "6.7",
+    "rating": "6.5",
     "updated": "2026-12-14 11:01:16",
     "type": "movie"
   },
@@ -1158,6 +1692,39 @@
     "type": "movie"
   },
   {
+    "tmdb": 21078,
+    "title": "Tom y Jerry: Rumbo a marte",
+    "plot": "Tom y Jerry, van a ser el primer gato y ratón en viajar al lejano planeta Marte, al quedarse atrapados en una nave espacial que ha despegado rumbo a Marte. Nuestros queridos personajes protagonizarán un divertidísimo viaje por el espacio y al llegar aMarte, los graciosos extraterrestres piensan que Tom ¡es un gigante delespacio y que Jerry es el jefe de todos los marcianos! ¿Conseguirá nuestra pareja de dibujos favorita dejar de perseguirse y salvar a la Tierra de una invasión marciana? Necesitarán las 7 vidas del gato Tom para trinfar en su misión en Marte en esta maravillosa aventura extraterrestre.",
+    "poster": "https://image.tmdb.org/t/p/w500/jG2x8sduIeGCLcXjy5dhinIuan4.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/qKTyt2DTGVcx36nsD09h8mU8bqb.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Familia"
+    ],
+    "year": "2005",
+    "rating": "6.5",
+    "updated": "2026-12-14 11:01:16",
+    "type": "movie"
+  },
+  {
+    "tmdb": 15655,
+    "title": "La película de Tigger",
+    "plot": "Tigger y Rito hacen una minuciosa búsqueda en el Bosque de los Cien Acres reuniendo pistas sobre la familia de Tigger.",
+    "poster": "https://image.tmdb.org/t/p/w500/zMEky5WS29EjnmeSXvSm4YATV2R.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/60JMvMGuLHSlVjoUpi86UiB5Lmq.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Comedia"
+    ],
+    "year": "2000",
+    "rating": "6.6",
+    "updated": "2026-12-14 11:01:16",
+    "type": "movie"
+  },
+  {
     "tmdb": 20760,
     "title": "Lilo & Stitch 2: El efecto del defecto",
     "plot": "Un adorable alienígena se adapta a la vida en Hawái, y todo va como la seda hasta que se le \"cruzan los cables\" y todo se vuelve un caos. Ahora todos tienen que ayudar para salvar a su divertido amigo.",
@@ -1171,92 +1738,6 @@
       "Ciencia ficción"
     ],
     "year": "2005",
-    "rating": "6.6",
-    "updated": "2026-12-14 11:01:16",
-    "type": "movie"
-  },
-  {
-    "tmdb": 22751,
-    "title": "El verano loco de Mickey",
-    "plot": "Mickey, Donald y el resto de la banda Disney pasan mil y una aventuras en esta colección de las vacaciones más salvajes que jamás hayan experimentado. Recopilatorio de varios cortometrajes clásicos de Mickey y compañía. Lista completa: \"Mickey y la Foca\", \"Mickey en Australia\", \"La caravana de Mickey\", \"La partida de Golf\", \"Cómo jugar al béisbol\" y \"Los alpinistas\".",
-    "poster": "https://image.tmdb.org/t/p/w500/3OQdfHjFPdqdn9I1nThVzTUYFKp.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/b4WCEfaf7S5DskDOtX0v1fjIaed.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación"
-    ],
-    "year": "2006",
-    "rating": "6.5",
-    "updated": "2026-12-14 11:01:16",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1045944,
-    "title": "El extra navideño del Bebé Jefazo",
-    "plot": "La Nochebuena se complica cuando el Bebé Jefazo ocupa el lugar de uno de los elfos de Papá Noel por error y se queda atrapado en el Polo Norte.",
-    "poster": "https://image.tmdb.org/t/p/w500/oYqSHD0bYRZFyZIocUsKXzDJULK.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/nITzFbM1JS7WEvFjjGL0kCb2yPr.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Familia",
-      "Aventura"
-    ],
-    "year": "2022",
-    "rating": "6.6",
-    "updated": "2026-12-14 11:01:16",
-    "type": "movie"
-  },
-  {
-    "tmdb": 10567,
-    "title": "Dinosaurio",
-    "plot": "Prehistoria, hace 65 millones de años, al final del periodo cretáceo. Un iguanodonte de tres toneladas llamado Aladar se cría separado de los de su especie y crece en una isla paradisiaca al amparo de un clan de lémures. Cuando una devastadora lluvia de meteoritos provoca el caos en su pacífico mundo, Aladar pone rumbo a tierra firme y se une a un grupo de dinosaurios que buscan desesperadamente un lugar donde anidar en paz. Pero el agua y la comida empiezan a escasear, y los carnotaurios, sedientos de sangre fresca, representan un peligro constante. Es entonces cuando Aladar se ve obligado a desafiar el \"orden establecido\" y demuestra que saber adaptarse a cualquier situación es la mejor manera de sobrevivir.",
-    "poster": "https://image.tmdb.org/t/p/w500/ilwycGvqymMw16Z9AOPWh5ihteZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/laeEtakR2pLKu3CeRwB2lU5Y53X.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Aventura",
-      "Animación",
-      "Drama",
-      "Familia"
-    ],
-    "year": "2000",
-    "rating": "6.5",
-    "updated": "2026-12-14 11:01:16",
-    "type": "movie"
-  },
-  {
-    "tmdb": 19789,
-    "title": "My Little Pony: El paseo de la princesa",
-    "plot": "Pony Alegría resplandece de orgullo: sus jardines florecen, sus amiguitos se encuentran en la ciudad y es la época del maravilloso desfile de primavera de Ponyville, la celebración definitiva de las flores, flores y más flores. Pero las cosas no salen como estaban planeadas cuando, por accidente, Pony Alegría despierta a Spike el Dragón, de más de mil años y muy dormilón y algo tonto. La leyenda dice que cuando un dragón se despierta, una nueva princesa va a ser coronada. ¿Pero quién es la princesa de Ponyville? Únete a este paseo y descubre lo que se necesita para ser princesa, lo que implica ser un amigo de verdad... y por qué es importante ser fiel a uno mismo, sin importar que lleves o no una tiara. (FILMAFFINITY)",
-    "poster": "https://image.tmdb.org/t/p/w500/i7cK8rcrRVUegVZzj2WjmQAfeUo.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/gWdEb16BN1RS3DoeZJuYXJFGQyX.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Familia",
-      "Fantasía"
-    ],
-    "year": "2006",
-    "rating": "6.6",
-    "updated": "2026-12-14 11:01:16",
-    "type": "movie"
-  },
-  {
-    "tmdb": 396330,
-    "title": "LEGO La Liga de la Justicia: Fuga de Gotham",
-    "plot": "Batman se enfrenta con su mayor desafío hasta la fecha: ¡LAS VACACIONES! Renuentemente, el héroe encapuchado acepta que Batgirl y Nightwing lo lleven a unas muy merecidas vacaciones para descansar de la lucha contra el crimen mientras que Superman y Justice League vigilan Gotham City. Ninguna de las operaciones resultan según lo planeado cuando las vacaciones de Batman se acortan debido a peligros por su pasado e invasores provenientes del centro de la Tierra. Superman y los demás miembros de League of Justice se dan cuenta de lo ocupado que Batman típicamente está con los villanos de Gotham City.",
-    "poster": "https://image.tmdb.org/t/p/w500/PpDU8QkX4viQImWO5CH4RsdjQb.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/gYsTNci1Cl2rLZkuV2a4pzIqRxX.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Familia",
-      "Aventura",
-      "Acción",
-      "Comedia"
-    ],
-    "year": "2016",
     "rating": "6.6",
     "updated": "2026-12-14 11:01:16",
     "type": "movie"
@@ -1811,23 +2292,6 @@
     ],
     "year": "2024",
     "rating": "6.9",
-    "updated": "2026-12-14 09:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 398810,
-    "title": "Decorado",
-    "plot": "Decorado es un cortometraje de animación protagonizado por animales antropomorfos que propone una irónica fábula existencialista sobre el destino y la libertad del ser humano. Se narra una historia que gira sobre diversos temas, tales como la crisis personal y de pareja, las convenciones sociales o el control que ejerce la sociedad en el individuo.",
-    "poster": "https://image.tmdb.org/t/p/w500/usEYA6nusYJiopsvAFv0XGDKRW3.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/qtDism1qcd1QR5SryzUSo9nXvvi.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Terror"
-    ],
-    "year": "2016",
-    "rating": "7.0",
     "updated": "2026-12-14 09:01:17",
     "type": "movie"
   },
@@ -3043,471 +3507,6 @@
     "year": "2003",
     "rating": "8.1",
     "updated": "2026-12-14 06:02:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 586380,
-    "title": "La aventura infinita",
-    "plot": "En la antigüedad, personas y criaturas fabulosas vivían juntas. Hasta que el Fantasma Blanco, un monstruo despiadado capaz de destruir el mundo entero, llegó al principado de Divnozemskoye. Pero sólo un héroe puede detener al monstruo. Es joven, fuerte, guapo y además conduce una bicicleta... Su nombre es Koschey.",
-    "poster": "https://image.tmdb.org/t/p/w500/e4ViBsE19EVaDNMtAkqKW3nI1EU.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/fusetKkz02aghPOW4cX0aBmkKh0.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Aventura",
-      "Familia"
-    ],
-    "year": "2021",
-    "rating": "7.5",
-    "updated": "2026-12-14 06:02:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 638507,
-    "title": "Cómo entrenar a tu dragón: Vuelta a casa",
-    "plot": "Han pasado diez años desde que los dragones se mudaron al Mundo Oculto, y aunque Toothless ya no vive en New Berk, Hiccup continúa las tradiciones navideñas que una vez compartió con su mejor amigo. Pero los vikingos de New Berk comenzaban a olvidarse de su amistad con los dragones. Hiccup, Astrid y Gobber saben exactamente qué hacer para mantener a los dragones en los corazones de los aldeanos. Y al otro lado del mar, los dragones tienen un plan propio ...",
-    "poster": "https://image.tmdb.org/t/p/w500/n12wESAYZNqa88h4EzdD25bJRYR.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/lI2AHx0QQrNnEkUqUG01QHUdLDW.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Fantasía",
-      "Aventura",
-      "Familia"
-    ],
-    "year": "2019",
-    "rating": "8.0",
-    "updated": "2026-12-14 06:02:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 431296,
-    "title": "Pixi Post y los genios de Navidad",
-    "plot": "En época de Navidad, hay muchos encargados de llevar juguetes a los niños de todo el mundo para hacerles felices. Algunos de ellos son Santa Claus, los tres Reyes Magos, el Niño Cristo, la bruja Befana o el Abuelo de las Nieves. Todos estos personajes se llaman a sí mismos “genios”, y todos ellos trabajan juntos para llenar de felicidad la vida de los niños durante esos mágicos días.  Sin embargo, un día todo cambia: uno de ellos no regresa a la base central. Y, por si eso fuera poco, varios de estos genios también comienzan a desaparecer. La confusión y la preocupación crecen en este grupo de mágicos individuos. ¿Qué está pasando? ¿Dónde están sus amigos? ¿Tendrá algo que ver su enemigo común Monopolish con estas extrañas desapariciones?  Los genios pronto se dan cuenta de que necesitan a alguien que les ayude. La elegida para tan importante tarea es Pixi Post. Pero, ¿estará preparada para asumirla?",
-    "poster": "https://image.tmdb.org/t/p/w500/e8CCZeCSPoSdDy0XQBzdIEza2yn.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/5pp6KfokSRI1ayE9oMi3gDzkidD.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Aventura",
-      "Animación"
-    ],
-    "year": "2016",
-    "rating": "8",
-    "updated": "2026-12-14 06:02:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 393559,
-    "title": "La vida de Calabacín",
-    "plot": "Calabacín es un niño valiente que después de perder a su madre tiene que ingresar en un hogar de acogida, con otros niños huérfanos de su edad. En un primer momento se esfuerza por encontrar su lugar en este nuevo medio hostil. Sin embargo, con la ayuda de sus nuevos amigos, Calabacín aprende a confiar, encuentra el verdadero amor y una nueva familia.",
-    "poster": "https://image.tmdb.org/t/p/w500/dKRtEi8YleBEZeBGOsYzoq8QW3h.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/lTOr8fcxlsLrGfe2lqZLCjhvrIH.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Drama"
-    ],
-    "year": "2016",
-    "rating": "7.7",
-    "updated": "2026-12-14 06:02:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 260343,
-    "title": "Fábulas Disney - Vol.5",
-    "plot": "Otras seis historias animadas de los estudios Disney. 'Los Tres Mosqueteros Ciegos' sigue las desventuras del trío indignante. En 'Los Tres Cerditos', el Gran Lobo Malo está haciendo todo lo posible para atrapar astutamente a los inocentes cerditos, mientras que en 'Tres Pequeños Lobos' va un paso más y decide disfrazar y entrenar a sus propios hijos para atraerlos a su pliegue . 'Funny Little Bunnies' explora el misterio del Conejo de Pascua. 'Lambert, el León' es un león adorable, tímido que arranca el valor para proteger a su familia adoptada de ovejas y carneros. 'Ferdinando el Toro' se mete en una plaza de toros de Madrid cuando es picado por una abeja y la multitud lo confunde con un toro de lucha.",
-    "poster": "https://image.tmdb.org/t/p/w500/mooNeFE8ziSsaY8GhP2i1JSQVrm.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/b6g6Zln4VG6GTTMUUEwjgpqM2EP.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Familia",
-      "Comedia"
-    ],
-    "year": "2004",
-    "rating": "7.5",
-    "updated": "2026-12-14 06:02:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 567811,
-    "title": "10 vidas",
-    "plot": "Beckett es un gato mimado y egoísta que da por sentada la suerte que le ha tocado. Sin embargo, todo eso está a punto de cambiar cuando pierde por descuido su novena vida. Ante lo inevitable, suplica que le permitan volver a su vida perfecta.",
-    "poster": "https://image.tmdb.org/t/p/w500/4clvunwVxvwjem4y1BjuqImlPB.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/xEPQxkqAVIXrZKQIQCKqyRHzc1t.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Familia",
-      "Fantasía"
-    ],
-    "year": "2024",
-    "rating": "7.6",
-    "updated": "2026-12-14 06:02:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 433694,
-    "title": "Sargento Stubby, un héroe muy especial",
-    "plot": "La verdadera historia de un perro callejero que se que se convierte en un héroe durante la Primera Guerra Mundial. Gracias al joven Robert Conroy, del ejército estadounidense, la vida de este perro cambia para siempre. Ahora tendrá el nombre de Stubby y la oportunidad de embarcarse en una aventura que definiría un siglo. Por sus acciones valerosas, el sargento canino Stubby será reconocido como el perro más condecorado de la historia de Estados Unidos.  Esta película de animación basada en una historia real está dirigida por Richard Lanni (Road to Victory) y en la versión original cuenta con las voces de Logan Lerman (Percy Jackson y el mar de los monstruos), Gérard Depardieu (Enamorado de mi mujer) y Helena Bonham Carter (Ocean's 8).",
-    "poster": "https://image.tmdb.org/t/p/w500/xXeXUDBWjzrntL1D9vo1y4jIEdH.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/4pEbf7P2xlifhNmwAemcdAbomyZ.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Aventura",
-      "Familia",
-      "Historia",
-      "Bélica"
-    ],
-    "year": "2018",
-    "rating": "7.9",
-    "updated": "2026-12-14 06:02:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 662427,
-    "title": "El árbol de las almas perdidas",
-    "plot": "El árbol de las almas perdidas trata de la historia de Lili, una niña introvertida de 11 años cuyo mundo va desmoronándose con la desaparición de su padre, la ignorancia de su madre hacía ella, la traición en la amistad y la desilusión en el amor.",
-    "poster": "https://image.tmdb.org/t/p/w500/qnBiYCc1ZyyyABazBZpFTTKjfiM.jpg",
-    "backdrop": "",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Fantasía",
-      "Drama"
-    ],
-    "year": "2019",
-    "rating": "8",
-    "updated": "2026-12-14 06:02:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 382581,
-    "title": "Monster High: Un viaje la mar de monstruoso",
-    "plot": "Únete a las Monster High en una nueva aventura acúatica cuando se sumergen en las profundas y cristalinas aguas azules de Great Scarrier Reef. Cuando las chicas son empujadas a la pileta escolar, se verán transportadas a un mundo de corales y flores - un salvaje mundo de fantasía debajo del agua!",
-    "poster": "https://image.tmdb.org/t/p/w500/iaMOSySHSfwZwMUQ9URqpaWoBUD.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/zF6iZAzu43JSvyLPARoTe3ExkIq.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Familia",
-      "Animación"
-    ],
-    "year": "2016",
-    "rating": "7.6",
-    "updated": "2026-12-14 06:02:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 100614,
-    "title": "Mortadelo y Filemón: Agencia de Información",
-    "plot": "Mortadelo y Filemón: Agencia de información es una serie de cortometrajes de animación españoles creados por Estudios Vara en los años 60, adaptación de las historietas de la serie Mortadelo y Filemón. Está compuesta por 23 episodios divididos en 3 temporadas.\n\nTodos ellos fueron reunidos en 3 largometrajes titulados: \"Primer Festival de Mortadelo y Filemón, agencia de información\" (1969), \"Segundo Festival de Mortadelo y Filemón, agencia de información\" (1970), \"Mortadelo y Filemón: El armario del tiempo\" (1971).",
-    "poster": "https://image.tmdb.org/t/p/w500/qYORe6iPOG0iFg9P7wi4KSIjpMK.jpg",
-    "backdrop": "",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Misterio",
-      "Sci-Fi & Fantasy"
-    ],
-    "year": "1967",
-    "rating": "10",
-    "updated": "2026-12-14 06:02:17",
-    "type": "series"
-  },
-  {
-    "tmdb": 496450,
-    "title": "Prodigiosa: Las aventuras de Ladybug: La película",
-    "plot": "Cuando un despiadado villano amenaza con robar dos joyas mágicas con facultades extraordinarias —los Miraculous—, la frágil adolescente Marinette es elegida para ponerse el traje de superheroína Ladybug.  Haciendo malabares con sus nuevos poderes y con la escuela, une fuerzas con un carismático luchador contra el crimen, Cat Noir.  Pero no sabe que detrás de la máscara se esconde Adrien, el tímido compañero de clase del que se ha enamorado. A medida que sus secretos y corazones chocan, el caótico dúo emprende una arriesgada misión para frustrar el despreciable plan de Hawk Moth.  Desde las espeluznantes catacumbas de París hasta las deslumbrantes alturas de Notre-Dame, es finalmente el amor lo que los arrastra en un viaje inolvidable.",
-    "poster": "https://image.tmdb.org/t/p/w500/bVlB5J2KYkbwBnWJSJEAbvPFaqm.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/iEFuHjqrE059SmflBva1JzDJutE.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Fantasía",
-      "Acción",
-      "Romance",
-      "Familia"
-    ],
-    "year": "2023",
-    "rating": "7.6",
-    "updated": "2026-12-14 06:02:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 273148,
-    "title": "Dora la Exploradora: Aventura de Navidad",
-    "plot": "Cuando el zorro Swiper roba en el día de Navidad, Santa Claus lo castiga poniéndolo en la lista de los niños malos. Pero con ayuda de Dora, que cree que Swiper podrá volverse bueno, viajarán en el tiempo para conseguir que Santa Claus lo vuelva a poner en la lista de los buenos",
-    "poster": "https://image.tmdb.org/t/p/w500/6lfyGp8GzKEJMarlYFtsBln5OTE.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/l5GECvNjxrcx0M00sVOsFJyVmFC.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Familia",
-      "Animación"
-    ],
-    "year": "2009",
-    "rating": "5",
-    "updated": "2026-12-14 05:01:40",
-    "type": "movie"
-  },
-  {
-    "tmdb": 14704,
-    "title": "Donkey Xote",
-    "plot": "Rucio, el burro de Sancho Panza, decide contar la historia de Don Quijote. De hecho Rucio insiste en que el caballero no es tan loco y fuera de lo común como muchos piensan.",
-    "poster": "https://image.tmdb.org/t/p/w500/lqKoFcMzzMdHw5DZ9MP1DbM6LWD.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/AmEvUvU4ktoL4rb3KA94t9LyEaD.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Familia",
-      "Aventura",
-      "Animación"
-    ],
-    "year": "2007",
-    "rating": "5.4",
-    "updated": "2026-12-14 05:01:40",
-    "type": "movie"
-  },
-  {
-    "tmdb": 90110,
-    "title": "Down and Dirty Duck",
-    "plot": "Willard, un tasador de seguros apacible, se une a un pájaro malhablado que lleva a Willard a una búsqueda surrealista para volverse menos tenso y posiblemente echar un polvo en el proceso.",
-    "poster": "https://image.tmdb.org/t/p/w500/xclcevYz1NcN2rSIZ5BV6KZhIXG.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/3NjdN4B7xkc668TXp7AP7YARSO6.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia"
-    ],
-    "year": "1974",
-    "rating": "4.6",
-    "updated": "2026-12-14 05:01:40",
-    "type": "movie"
-  },
-  {
-    "tmdb": 367961,
-    "title": "Savva: el corazón del guerrero",
-    "plot": "Un cuento sobre la travesía de un niño de 10 años de edad dedicado a ayudar a su madre, Savva, y su compañero para ayudar a la gente del pueblo a liberarse de las hienas feroces.",
-    "poster": "https://image.tmdb.org/t/p/w500/arwfYJjPY4MtiS5eQynZ96VQorQ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/yiMkPecuBN1ln4qL14W11VDlc4M.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Fantasía",
-      "Aventura",
-      "Animación",
-      "Familia"
-    ],
-    "year": "2015",
-    "rating": "5.5",
-    "updated": "2026-12-14 05:01:40",
-    "type": "movie"
-  },
-  {
-    "tmdb": 946700,
-    "title": "La orquesta terrestre",
-    "plot": "Manu, siendo niño, se enamoró platónicamente de la gran Pianista Stella Panini y su sueño es conocerla. Para ello, siguiendo el consejo de un turbio personaje, Stefano Salegi, que luego se convertirá en manager, formará una orquesta. Pero Manu, además de un soñador con mayúsculas, es también un incomprendido, un outsider que va por libre, empezando por la peculiaridad de su instrumento, que no es otro que la escoba… Ello no le impide crear una peculiar orquesta formada por una contrabajista que siente picores en la axila cuando está nerviosa, dos hermanos gemelos que tocan los vientos y cuentan con un olfato sobrenatural, un contratenor bigotudo y un percusionista que toca un triángulo en el que se posa un jilguero. Les acompaña, además, una cabra gitana que hace el número de la escalera.",
-    "poster": "https://image.tmdb.org/t/p/w500/bWjM6D3d6CtaJevK2PwbpceYMGZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/lRFDTddGLYAb23TbpagJXpbDt5C.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Aventura",
-      "Comedia",
-      "Música"
-    ],
-    "year": "2022",
-    "rating": "4.6",
-    "updated": "2026-12-14 05:01:40",
-    "type": "movie"
-  },
-  {
-    "tmdb": 9904,
-    "title": "Salvaje (The Wild)",
-    "plot": "Salvaje cuenta la historia de un joven león del Zoo de Nueva York que es embarcado accidentalmente en un barco con destino a África, separándole de los suyos. Varios de sus intrépidos compañeros intentarán rescatarle.",
-    "poster": "https://image.tmdb.org/t/p/w500/muDdhFdx4qZvqmO3DjIPaBR3qRW.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/mT3nr5RtXV50vxh6b8L8VgNAcp3.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Acción",
-      "Aventura",
-      "Animación",
-      "Comedia",
-      "Familia"
-    ],
-    "year": "2006",
-    "rating": "5.5",
-    "updated": "2026-12-14 05:01:40",
-    "type": "movie"
-  },
-  {
-    "tmdb": 378236,
-    "title": "Emoji: La película",
-    "plot": "Los protagonistas habitarán la misteriosa tierra de Textopolis, donde todos los emojis favoritos de la gente cobran vida, mientras esperan ser seleccionados por el usuario del teléfono. Todos los personajes tienen una sola expresión facial a excepción de Gen, un emoji que nació sin filtro y se llena de múltiples expresiones. Para lograr ser normal, Gen se embarcará en una aventura o “app-ventura”, junto a sus amigos Hi-5 y Jailbreak. Pero pronto, una gran amenaza hará que el destino de estos personajes dependa de los tres amigos, teniendo que salvar su mundo antes que sea borrado por completo.",
-    "poster": "https://image.tmdb.org/t/p/w500/3Gsc5NFpeT22l43sEHd7rVZSbXK.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/kTrgxhRSj2sun89bDbnGCPBiey6.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Familia",
-      "Comedia"
-    ],
-    "year": "2017",
-    "rating": "5.3",
-    "updated": "2026-12-14 05:01:40",
-    "type": "movie"
-  },
-  {
-    "tmdb": 690969,
-    "title": "El valle de las linternas",
-    "plot": "Una anciana anclada en el pasado pone en peligro el futuro de su familia.",
-    "poster": "https://image.tmdb.org/t/p/w500/1jpMGO0qIzcR3MQr9x4AzWuMJl.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/70Ebgn1ZfBQ8IqektswNt48pLiq.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación"
-    ],
-    "year": "2018",
-    "rating": "5.0",
-    "updated": "2026-12-14 05:01:40",
-    "type": "movie"
-  },
-  {
-    "tmdb": 474498,
-    "title": "La primera Navidad de Mariah y Jack",
-    "plot": "La película se centra en la joven Mariah, una niña que sueña con tener un perro para Navidad después de ver a un cachorro llamado Princess en la tienda de mascotas local. Para ver si está lista para la responsabilidad, Mariah tiene la tarea de cuidar a su tío",
-    "poster": "https://image.tmdb.org/t/p/w500/mz4GbSfoPXJ4uwrMeEOoHVY42hj.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/6cVT6q7fnmueR2n3DZH9HY7x9xf.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Familia"
-    ],
-    "year": "2017",
-    "rating": "5.5",
-    "updated": "2026-12-14 05:01:40",
-    "type": "movie"
-  },
-  {
-    "tmdb": 260310,
-    "title": "Space Dogs: Aventura en el espacio",
-    "plot": "Pushok, un atrevido cachorro astronauta, está en una misión para encontrar a su padre, que se encuentra atrapado en la luna. Desafi ando todas las posibilidades, Pushok despega en un cohete para rescatar a su familia, pero rápidamente descubre que no se encuentra solo y se topa en su camino con un mono y con pequeños alienígenas. ¿Podrá Pushok salvar a su familia? ¿Será esta una misión imposible?",
-    "poster": "https://image.tmdb.org/t/p/w500/85JSesbw7AFvmvn5smrxCXdWgM5.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/bAmw3veZOgNbJ0XgeGudDIrQjl2.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Aventura",
-      "Animación",
-      "Comedia",
-      "Familia"
-    ],
-    "year": "2014",
-    "rating": "4.5",
-    "updated": "2026-12-14 05:01:40",
-    "type": "movie"
-  },
-  {
-    "tmdb": 50007,
-    "title": "Gisaku",
-    "plot": "En algún lugar de España, un samurai espera paciente para cumplir una misión que antaño le fue encomendada: proteger la Llave de Izanagi del mal. La Llave, formada por poderosas piezas, cierra una puerta que franquea el umbral del mundo. Gisaku es la historia de una lucha entre el bien y el mal, en la que un grupo de personajes muy opuestos deberán trabajar en equipo para impedir a Gorkan, el Señor de las Tinieblas, que cumplan su objetivo: invadir el mundo con sus hordas demoníacas. En el transcurso de su misión Riki, Gisaku, Yohei, Linceto y Moira se verán obligados a vencer sus conflictos internos y superar numerosas dificultades. (FILMAFFINITY)",
-    "poster": "https://image.tmdb.org/t/p/w500/8op96HUtPVQ22MnSo1ohSwdXQvh.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/8Zc58UHkqOK1gLgrlfIepABKfuI.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Acción",
-      "Animación",
-      "Fantasía",
-      "Aventura"
-    ],
-    "year": "2005",
-    "rating": "6",
-    "updated": "2026-12-14 05:01:40",
-    "type": "movie"
-  },
-  {
-    "tmdb": 67821,
-    "title": "El pequeño rey Macius - La película",
-    "plot": "La muerte repentina de su padre le tomará a Macius la enorme responsabilidad que conlleva ser rey, a pesar de tener solo nueve años. Después de ser presentado como el nuevo rey, tendrá el poder de cambiar el mundo y las cosas que no le gustan. Aunque su principal enemigo, General, intentará por todos los medios evitar que Macius realice un buen trabajo como soberano, el joven rey tiene buenos amigos para ayudarlo en todo lo que necesita.",
-    "poster": "https://image.tmdb.org/t/p/w500/dp9oxtbOGIcb9pfMboxWRQy3YlX.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/kWbejfQMDI46fGxXB7zQqnKBkJm.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Familia"
-    ],
-    "year": "2007",
-    "rating": "4",
-    "updated": "2026-12-14 05:01:40",
-    "type": "movie"
-  },
-  {
-    "tmdb": 752885,
-    "title": "Los Octonautas y la Gran Barrera de Coral",
-    "plot": "Sin sinopsis disponible.",
-    "poster": "https://image.tmdb.org/t/p/w500/bk4RqSZ8FtCwMzXwiuxxoFZUHmU.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/7wVJt26bMAxDy0tkPtS8iuEXE85.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Familia",
-      "Animación",
-      "Aventura"
-    ],
-    "year": "2020",
-    "rating": "5.4",
-    "updated": "2026-12-14 05:01:40",
-    "type": "movie"
-  },
-  {
-    "tmdb": 134414,
-    "title": "Ruy, el pequeño Cid: el caballero de la espada de madera",
-    "plot": "En la España del siglo XI, asolada por la guerra, Ruy de Vivar, apenas un niño, sueña con convertirse en un guerrero invencible.",
-    "poster": "https://image.tmdb.org/t/p/w500/3rQz40KwTNrksU8vmQYIaYKvnBb.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/nT36W40Xe4PjBtNk3oCHglRcxjj.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Aventura",
-      "Película de TV"
-    ],
-    "year": "2002",
-    "rating": "4",
-    "updated": "2026-12-14 05:01:40",
-    "type": "movie"
-  },
-  {
-    "tmdb": 420279,
-    "title": "La isla de los monstruos",
-    "plot": "Lucas descubre que no es humano después de que sorpresivamente se transforma en monstruo frente a los niños más populares de su escuela. Su búsqueda por Isla Calaca y sus monstruosas raíces lo llevan a un misterioso pero increíble viaje que lo pone cara a cara con muchos tentáculos, colmillos y situaciones fuera de control. Inclusive antes de que pueda controlar sus nuevas alas.",
-    "poster": "https://image.tmdb.org/t/p/w500/b32oJ5btwbIcYQrpcHHg7WFR4QL.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/cpbzBC4OtR650tE5RIXlpbFnTJX.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Aventura",
-      "Familia",
-      "Comedia"
-    ],
-    "year": "2017",
-    "rating": "5.1",
-    "updated": "2026-12-14 05:01:40",
-    "type": "movie"
-  },
-  {
-    "tmdb": 34700,
-    "title": "Kalle Stropp y Grodan Boll",
-    "plot": "Cuando secuestran a Hönan, los bromistas verdes Kalle Stropp y Grodan Boll inician la búsqueda con buen pie. Después de muchas dificultades peligrosas, logran salvar a su amigo. Pero nunca lo habrían conseguido sin la ayuda de Plåt-Nickla.",
-    "poster": "https://image.tmdb.org/t/p/w500/qbgBZHkaz94rlVPupTbG40mU6FZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/pOphaWh3TpgSb5RuHfRQ74lmca9.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Aventura",
-      "Familia"
-    ],
-    "year": "1987",
-    "rating": "6.0",
-    "updated": "2026-12-14 05:01:40",
     "type": "movie"
   }
 ]
