@@ -1,39 +1,19 @@
 [
   {
-    "tmdb": 3854,
-    "title": "El Espectacular Spiderman",
-    "plot": "La serie presenta a Peter Parker como un estudiante de preparatoria que en meses recientes ha adquirido los poderes y la identidad de Spider-Man.  Sus mejores amigos son Harry Osborn y Gwen Stacy, y mas adelante conoce a Mary Jane Watson.\n\nObtiene su primer empleo en el diario \"Daily Bugle\" dirigido por J. Jonah Jameson, e intenta conseguir algo de dinero para ayudar a su tia May.\n\nMientras debe lidiar con los problemas tipicos de todo adolecente y combatir el crimen en la Ciudad de New York.",
-    "poster": "https://image.tmdb.org/t/p/w500/957mnVq6w3xIZwhO1isb4RWPatr.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/fypGcrQCyb9vQ7L8AM6PHCjQSBC.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Action & Adventure",
-      "Animación",
-      "Kids",
-      "Familia"
-    ],
-    "year": "2008",
-    "rating": "8.6",
-    "updated": "2026-12-15 04:01:18",
-    "type": "series"
-  },
-  {
-    "tmdb": 40075,
-    "title": "Gravity Falls",
-    "plot": "Narra las aventuras de los mellizos de 12 años Dipper y Mabel Pines, que ven cómo se desvanecen sus planes para el verano cuando sus padres deciden mandarlos con su tío-abuelo Grunkle Stan, que vive en el corazón de Gravity Falls. Pronto, Dipper y Mabel descubren que en Gravity Falls no todo es lo que parece y confían el uno en el otro y en sus nuevos amigos para descubrir lo que REALMENTE está sucediendo en este extraño lugar...",
-    "poster": "https://image.tmdb.org/t/p/w500/gX9NP6pWG47oAkq723TfxtkG4Pr.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/l0XvAI856XdyDYEfr1njztjH7u0.jpg",
+    "tmdb": 61222,
+    "title": "BoJack Horseman",
+    "plot": "Conoce al caballo más querido de los 90… veinte años después. Vive en Los Ángeles donde humanos y animales antropomórficos coexisten, BoJack Horseman es la historia de un hombre (bueno, un caballo-hombre) que llegó muy rápido a la cima y ahora tiene que averiguar qué hacer.",
+    "poster": "https://image.tmdb.org/t/p/w500/6JFWzlChcGgLiIUo2COgNlWGFKy.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/81BCTObfPk0EvarJpUgnGXHvM9x.jpg",
     "category": "Dibujos",
     "genres": [
       "Animación",
-      "Action & Adventure",
       "Comedia",
-      "Misterio",
-      "Familia"
+      "Drama"
     ],
-    "year": "2012",
-    "rating": "8.6",
-    "updated": "2026-12-15 04:01:18",
+    "year": "2014",
+    "rating": "8.5",
+    "updated": "2026-12-15 05:01:20",
     "type": "series"
   },
   {
@@ -57,6 +37,25 @@
     "type": "movie"
   },
   {
+    "tmdb": 40075,
+    "title": "Gravity Falls",
+    "plot": "Narra las aventuras de los mellizos de 12 años Dipper y Mabel Pines, que ven cómo se desvanecen sus planes para el verano cuando sus padres deciden mandarlos con su tío-abuelo Grunkle Stan, que vive en el corazón de Gravity Falls. Pronto, Dipper y Mabel descubren que en Gravity Falls no todo es lo que parece y confían el uno en el otro y en sus nuevos amigos para descubrir lo que REALMENTE está sucediendo en este extraño lugar...",
+    "poster": "https://image.tmdb.org/t/p/w500/gX9NP6pWG47oAkq723TfxtkG4Pr.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/l0XvAI856XdyDYEfr1njztjH7u0.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Action & Adventure",
+      "Comedia",
+      "Misterio",
+      "Familia"
+    ],
+    "year": "2012",
+    "rating": "8.6",
+    "updated": "2026-12-15 04:01:18",
+    "type": "series"
+  },
+  {
     "tmdb": 449406,
     "title": "Vivo",
     "plot": "Narra la vida de Vivo, un kinkajú («oso de la miel» de la selva tropical) dotado de un brillante talento para la música, que busca la forma de viajar desde La Habana hasta Miami para entregarle una canción al antiguo amor de su adorado dueño.",
@@ -73,6 +72,24 @@
     "rating": "7.2",
     "updated": "2026-12-15 04:01:18",
     "type": "movie"
+  },
+  {
+    "tmdb": 3854,
+    "title": "El Espectacular Spiderman",
+    "plot": "La serie presenta a Peter Parker como un estudiante de preparatoria que en meses recientes ha adquirido los poderes y la identidad de Spider-Man.  Sus mejores amigos son Harry Osborn y Gwen Stacy, y mas adelante conoce a Mary Jane Watson.\n\nObtiene su primer empleo en el diario \"Daily Bugle\" dirigido por J. Jonah Jameson, e intenta conseguir algo de dinero para ayudar a su tia May.\n\nMientras debe lidiar con los problemas tipicos de todo adolecente y combatir el crimen en la Ciudad de New York.",
+    "poster": "https://image.tmdb.org/t/p/w500/957mnVq6w3xIZwhO1isb4RWPatr.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/fypGcrQCyb9vQ7L8AM6PHCjQSBC.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Action & Adventure",
+      "Animación",
+      "Kids",
+      "Familia"
+    ],
+    "year": "2008",
+    "rating": "8.6",
+    "updated": "2026-12-15 04:01:18",
+    "type": "series"
   },
   {
     "tmdb": 585,
@@ -235,17 +252,20 @@
     "type": "series"
   },
   {
-    "tmdb": 236962,
-    "title": "Roni",
-    "plot": "Roni es un joven e inseguro pintor de Barcelona con delirios de grandeza que sueña con convertirse en el artista más importante de todos los tiempos, el nuevo Picasso. Con la ayuda de sus amigos, un vecino muy especial, una madre sobreprotectora y la aparición de las figuras más representativas del mundo del arte, tanto vivas como muertas, vivirá aventuras llenas de fantasía y surrealismo mientras intenta conseguir su primera gran oportunidad, lucha contra los fantasmas del pasado y descubre que es realmente esto del ARTE y quién es él como artista.",
-    "poster": "https://image.tmdb.org/t/p/w500/ish6XBM5esuedpTYDRDenHC4mC2.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/1a4X36v4oIAJmjRRbnH1001jKP7.jpg",
+    "tmdb": 234586,
+    "title": "Los misterios de Barbie",
+    "plot": "Las mejores amigas Brooklyn y Malibú convierten su pódcast de viajes en uno de misterio en el que relatan sus aventuras mientras resuelven misterios por todo el mundo.",
+    "poster": "https://image.tmdb.org/t/p/w500/vLRnaOX1eyvuyNHEJB7CA1YJhVT.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/dBIelopypLFRCK8vLoVimOHctV8.jpg",
     "category": "Dibujos",
     "genres": [
-      "Animación"
+      "Animación",
+      "Kids",
+      "Misterio",
+      "Familia"
     ],
-    "year": "2023",
-    "rating": "8.8",
+    "year": "2024",
+    "rating": "5.0",
     "updated": "2026-12-14 23:01:44",
     "type": "series"
   },
@@ -266,19 +286,17 @@
     "type": "series"
   },
   {
-    "tmdb": 249018,
-    "title": "Dinosaurios despistados",
-    "plot": "Una familia de tiranosaurios adorables y pillos explora su variopinto mundo prehistórico mientras hace de las suyas con los atolondrados dinosaurios con los que conviven.",
-    "poster": "https://image.tmdb.org/t/p/w500/ddmAXx9nKvnvSTu6pWHjZrgjoZg.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/xKEhjg4PLWncQihSj8HKnrIoPak.jpg",
+    "tmdb": 236962,
+    "title": "Roni",
+    "plot": "Roni es un joven e inseguro pintor de Barcelona con delirios de grandeza que sueña con convertirse en el artista más importante de todos los tiempos, el nuevo Picasso. Con la ayuda de sus amigos, un vecino muy especial, una madre sobreprotectora y la aparición de las figuras más representativas del mundo del arte, tanto vivas como muertas, vivirá aventuras llenas de fantasía y surrealismo mientras intenta conseguir su primera gran oportunidad, lucha contra los fantasmas del pasado y descubre que es realmente esto del ARTE y quién es él como artista.",
+    "poster": "https://image.tmdb.org/t/p/w500/ish6XBM5esuedpTYDRDenHC4mC2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/1a4X36v4oIAJmjRRbnH1001jKP7.jpg",
     "category": "Dibujos",
     "genres": [
-      "Comedia",
-      "Animación",
-      "Kids"
+      "Animación"
     ],
-    "year": "2024",
-    "rating": "5.3",
+    "year": "2023",
+    "rating": "8.8",
     "updated": "2026-12-14 23:01:44",
     "type": "series"
   },
@@ -330,19 +348,19 @@
     "type": "movie"
   },
   {
-    "tmdb": 299236,
-    "title": "Las hermanas Grimm",
-    "plot": "Un año tras la misteriosa desaparición de sus padres, las hermanas Sabrina y Daphne se mudan a un pueblo mágico donde los cuentos de hadas son reales y los secretos las acechan.",
-    "poster": "https://image.tmdb.org/t/p/w500/wSCKHoXV7wMrDu8TT13cURYMH5b.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/mTb7picysLAZ15uv9H5iRD5llCg.jpg",
+    "tmdb": 249018,
+    "title": "Dinosaurios despistados",
+    "plot": "Una familia de tiranosaurios adorables y pillos explora su variopinto mundo prehistórico mientras hace de las suyas con los atolondrados dinosaurios con los que conviven.",
+    "poster": "https://image.tmdb.org/t/p/w500/ddmAXx9nKvnvSTu6pWHjZrgjoZg.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/xKEhjg4PLWncQihSj8HKnrIoPak.jpg",
     "category": "Dibujos",
     "genres": [
-      "Action & Adventure",
-      "Sci-Fi & Fantasy",
-      "Animación"
+      "Comedia",
+      "Animación",
+      "Kids"
     ],
-    "year": "2025",
-    "rating": "7.5",
+    "year": "2024",
+    "rating": "5.3",
     "updated": "2026-12-14 23:01:44",
     "type": "series"
   },
@@ -360,23 +378,6 @@
     ],
     "year": "1984",
     "rating": "4.5",
-    "updated": "2026-12-14 23:01:44",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1133792,
-    "title": "Pequeña osa",
-    "plot": "Milagros es una osa que después de vivir muchas aventuras decide cumplir con su destino: preservar su especie y contar su historia para así crear conciencia sobre la conservación de la vida silvestre.",
-    "poster": "https://image.tmdb.org/t/p/w500/qOsKJx4dvVopH5XI9IW97zWxZpM.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/smXFzjCct6sYVr38wx2WBzrVOC4.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Aventura"
-    ],
-    "year": "2023",
-    "rating": "7.5",
     "updated": "2026-12-14 23:01:44",
     "type": "movie"
   },
@@ -476,39 +477,58 @@
     "type": "movie"
   },
   {
-    "tmdb": 220759,
-    "title": "Bossy Bear",
-    "plot": "En la ciudad coreana de Pleasantburg, inspirada en un pueblo, viven Bossy Bear y Turtle, un par de mejores amigas que son totalmente opuestas. Mientras Bossy es ruidoso, enérgico y súper comprometido con sus ideas descabelladas, Turtle es tranquilo, reflexivo y siempre está ahí para ser su voz de la razón. A pesar de sus diferencias, este dúo es inseparable, está emocionalmente sincronizado y siempre está listo para navegar juntos a través de aventuras divertidas y extravagantes.",
-    "poster": "https://image.tmdb.org/t/p/w500/u805SENWjcOvBI9qSMEkiQlwRKH.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/9rx6i2p00GrTdDIzwZ2xzVbnIYb.jpg",
+    "tmdb": 260310,
+    "title": "Space Dogs: Aventura en el espacio",
+    "plot": "Pushok, un atrevido cachorro astronauta, está en una misión para encontrar a su padre, que se encuentra atrapado en la luna. Desafi ando todas las posibilidades, Pushok despega en un cohete para rescatar a su familia, pero rápidamente descubre que no se encuentra solo y se topa en su camino con un mono y con pequeños alienígenas. ¿Podrá Pushok salvar a su familia? ¿Será esta una misión imposible?",
+    "poster": "https://image.tmdb.org/t/p/w500/85JSesbw7AFvmvn5smrxCXdWgM5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/bAmw3veZOgNbJ0XgeGudDIrQjl2.jpg",
     "category": "Dibujos",
     "genres": [
-      "Kids",
+      "Aventura",
       "Animación",
-      "Comedia"
+      "Comedia",
+      "Familia"
     ],
-    "year": "2023",
-    "rating": "10",
+    "year": "2014",
+    "rating": "4.5",
+    "updated": "2026-12-14 23:01:44",
+    "type": "movie"
+  },
+  {
+    "tmdb": 224024,
+    "title": "Max y la pandilla medieval",
+    "plot": "Max quiere convertirse en caballero y guía a sus amigos por una aventura épica en el fantástico reino medieval de Byjovia. Inteligente, amable y muy atrevida, Max siempre está dispuesta a echar una mano, o una espada, cuando alguien necesita ayuda.",
+    "poster": "https://image.tmdb.org/t/p/w500/5o8XZUngjs9wHzd3Kra9JPID9Cp.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/9QlPvdElQENr9XfYpoF6VL2AFPW.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Sci-Fi & Fantasy",
+      "Action & Adventure",
+      "Comedia",
+      "Familia"
+    ],
+    "year": "2024",
+    "rating": "7.5",
     "updated": "2026-12-14 23:01:44",
     "type": "series"
   },
   {
-    "tmdb": 234586,
-    "title": "Los misterios de Barbie",
-    "plot": "Las mejores amigas Brooklyn y Malibú convierten su pódcast de viajes en uno de misterio en el que relatan sus aventuras mientras resuelven misterios por todo el mundo.",
-    "poster": "https://image.tmdb.org/t/p/w500/vLRnaOX1eyvuyNHEJB7CA1YJhVT.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/dBIelopypLFRCK8vLoVimOHctV8.jpg",
+    "tmdb": 1133792,
+    "title": "Pequeña osa",
+    "plot": "Milagros es una osa que después de vivir muchas aventuras decide cumplir con su destino: preservar su especie y contar su historia para así crear conciencia sobre la conservación de la vida silvestre.",
+    "poster": "https://image.tmdb.org/t/p/w500/qOsKJx4dvVopH5XI9IW97zWxZpM.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/smXFzjCct6sYVr38wx2WBzrVOC4.jpg",
     "category": "Dibujos",
     "genres": [
       "Animación",
-      "Kids",
-      "Misterio",
-      "Familia"
+      "Comedia",
+      "Aventura"
     ],
-    "year": "2024",
-    "rating": "5.0",
+    "year": "2023",
+    "rating": "7.5",
     "updated": "2026-12-14 23:01:44",
-    "type": "series"
+    "type": "movie"
   },
   {
     "tmdb": 20542,
@@ -628,22 +648,6 @@
     ],
     "year": "2007",
     "rating": "5.0",
-    "updated": "2026-12-14 23:01:44",
-    "type": "movie"
-  },
-  {
-    "tmdb": 348746,
-    "title": "Pixies",
-    "plot": "Joe Beck ha perdido el amor de su vida gracias a la Maldición de un Duendecillo y ahora tiene que entender cómo recuperar a su muchacha, aprender más sobre los Duendecillos misteriosos y deshacer un hecho malo que hizo hace mucho",
-    "poster": "https://image.tmdb.org/t/p/w500/hX9TgZ3bnCu3QGwC0ISAowAiNfJ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/vief1bhPXQAnMK6XyYVS238qAyf.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Comedia",
-      "Animación"
-    ],
-    "year": "2015",
-    "rating": "4.6",
     "updated": "2026-12-14 23:01:44",
     "type": "movie"
   },
@@ -841,18 +845,18 @@
     "type": "movie"
   },
   {
-    "tmdb": 14683,
-    "title": "Las nueve vidas de Fritz el gato",
-    "plot": "Fritz, ahora casado y con un hijo, está desesperado por salir del infierno interno en el que ahora se encuentra. Encendiendo porros, empieza a soñar con sus otras ocho vidas, con la esperanza de encontrar una que sea más distraída y agradable. Entre los viajes que le inducen las drogas se incluyen el ser astronauta, el psiquiatra de Hitler, un mensajero que viaja por territorio hostil durante una campaña militar, y el ser el alumno de un gurú indio, viviendo en las alcantarillas de Nueva York. (FILMAFFINITY)",
-    "poster": "https://image.tmdb.org/t/p/w500/6aqDIrtkIsVqyaJxH6G8d2ksfFU.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/eQRv4LzpUuAgGovRlagr1rp7Rtj.jpg",
+    "tmdb": 348746,
+    "title": "Pixies",
+    "plot": "Joe Beck ha perdido el amor de su vida gracias a la Maldición de un Duendecillo y ahora tiene que entender cómo recuperar a su muchacha, aprender más sobre los Duendecillos misteriosos y deshacer un hecho malo que hizo hace mucho",
+    "poster": "https://image.tmdb.org/t/p/w500/hX9TgZ3bnCu3QGwC0ISAowAiNfJ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/vief1bhPXQAnMK6XyYVS238qAyf.jpg",
     "category": "Dibujos",
     "genres": [
-      "Animación",
-      "Comedia"
+      "Comedia",
+      "Animación"
     ],
-    "year": "1974",
-    "rating": "5.1",
+    "year": "2015",
+    "rating": "4.6",
     "updated": "2026-12-14 23:01:44",
     "type": "movie"
   },
@@ -907,17 +911,18 @@
     "type": "movie"
   },
   {
-    "tmdb": 1070830,
-    "title": "Una aventura gigante",
-    "plot": "Cuenta la historia de Sebastián, Sophia y el pequeño Wawa, quienes emprenderán un inesperado y extraordinario viaje que los llevará a un mundo desconocido inspirado en la cultura Nazca.",
-    "poster": "https://image.tmdb.org/t/p/w500/Aayn0BuqROMfgKWrOVWxEc4aZ0X.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/voRVjMH4RneZCNAFdPlBmQ0hCBn.jpg",
+    "tmdb": 14683,
+    "title": "Las nueve vidas de Fritz el gato",
+    "plot": "Fritz, ahora casado y con un hijo, está desesperado por salir del infierno interno en el que ahora se encuentra. Encendiendo porros, empieza a soñar con sus otras ocho vidas, con la esperanza de encontrar una que sea más distraída y agradable. Entre los viajes que le inducen las drogas se incluyen el ser astronauta, el psiquiatra de Hitler, un mensajero que viaja por territorio hostil durante una campaña militar, y el ser el alumno de un gurú indio, viviendo en las alcantarillas de Nueva York. (FILMAFFINITY)",
+    "poster": "https://image.tmdb.org/t/p/w500/6aqDIrtkIsVqyaJxH6G8d2ksfFU.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/eQRv4LzpUuAgGovRlagr1rp7Rtj.jpg",
     "category": "Dibujos",
     "genres": [
-      "Animación"
+      "Animación",
+      "Comedia"
     ],
-    "year": "2023",
-    "rating": "7.6",
+    "year": "1974",
+    "rating": "5.1",
     "updated": "2026-12-14 23:01:44",
     "type": "movie"
   },
@@ -933,6 +938,38 @@
     ],
     "year": "2018",
     "rating": "0",
+    "updated": "2026-12-14 23:01:44",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1070830,
+    "title": "Una aventura gigante",
+    "plot": "Cuenta la historia de Sebastián, Sophia y el pequeño Wawa, quienes emprenderán un inesperado y extraordinario viaje que los llevará a un mundo desconocido inspirado en la cultura Nazca.",
+    "poster": "https://image.tmdb.org/t/p/w500/Aayn0BuqROMfgKWrOVWxEc4aZ0X.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/voRVjMH4RneZCNAFdPlBmQ0hCBn.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación"
+    ],
+    "year": "2023",
+    "rating": "7.6",
+    "updated": "2026-12-14 23:01:44",
+    "type": "movie"
+  },
+  {
+    "tmdb": 668448,
+    "title": "Lur y Amets",
+    "plot": "Los padres de Lur y Amets tienen que ir a una boda este fin de semana. Por eso, dejan a los gemelos en casa de la abuela Andere. Sin embargo, no va a ser un fin de semana convencional gracias a sus poderes mágicos y su gato Baltaxar. Emprenderán un viaje inolvidable viajando a diferentes épocas y viviendo nuevas aventuras a lo largo de la historia del País Vasco. Aunque son los personajes principales de cada historia, Andere y Baltaxar los ayudarán. Desafortunadamente, dos hombres malvados siempre les pisarán los talones.",
+    "poster": "https://image.tmdb.org/t/p/w500/m6qtMF1IofqUfmh1sUlM6IF8BB1.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/sUt5kUUahnqqBZKHsz6q9Gupo4H.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Aventura",
+      "Familia"
+    ],
+    "year": "2020",
+    "rating": "5.3",
     "updated": "2026-12-14 23:01:44",
     "type": "movie"
   },
@@ -956,23 +993,6 @@
     "type": "movie"
   },
   {
-    "tmdb": 668448,
-    "title": "Lur y Amets",
-    "plot": "Los padres de Lur y Amets tienen que ir a una boda este fin de semana. Por eso, dejan a los gemelos en casa de la abuela Andere. Sin embargo, no va a ser un fin de semana convencional gracias a sus poderes mágicos y su gato Baltaxar. Emprenderán un viaje inolvidable viajando a diferentes épocas y viviendo nuevas aventuras a lo largo de la historia del País Vasco. Aunque son los personajes principales de cada historia, Andere y Baltaxar los ayudarán. Desafortunadamente, dos hombres malvados siempre les pisarán los talones.",
-    "poster": "https://image.tmdb.org/t/p/w500/m6qtMF1IofqUfmh1sUlM6IF8BB1.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/sUt5kUUahnqqBZKHsz6q9Gupo4H.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Aventura",
-      "Familia"
-    ],
-    "year": "2020",
-    "rating": "5.3",
-    "updated": "2026-12-14 23:01:44",
-    "type": "movie"
-  },
-  {
     "tmdb": 494092,
     "title": "Beat Bugs: All Together Now",
     "plot": "Con ayuda de los legendarios Beatles, cinco simpáticos bichitos aprenden cosas importantísimas del mundo que los rodea... y sin salir de su jardín.",
@@ -991,22 +1011,21 @@
     "type": "movie"
   },
   {
-    "tmdb": 260310,
-    "title": "Space Dogs: Aventura en el espacio",
-    "plot": "Pushok, un atrevido cachorro astronauta, está en una misión para encontrar a su padre, que se encuentra atrapado en la luna. Desafi ando todas las posibilidades, Pushok despega en un cohete para rescatar a su familia, pero rápidamente descubre que no se encuentra solo y se topa en su camino con un mono y con pequeños alienígenas. ¿Podrá Pushok salvar a su familia? ¿Será esta una misión imposible?",
-    "poster": "https://image.tmdb.org/t/p/w500/85JSesbw7AFvmvn5smrxCXdWgM5.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/bAmw3veZOgNbJ0XgeGudDIrQjl2.jpg",
+    "tmdb": 220759,
+    "title": "Bossy Bear",
+    "plot": "En la ciudad coreana de Pleasantburg, inspirada en un pueblo, viven Bossy Bear y Turtle, un par de mejores amigas que son totalmente opuestas. Mientras Bossy es ruidoso, enérgico y súper comprometido con sus ideas descabelladas, Turtle es tranquilo, reflexivo y siempre está ahí para ser su voz de la razón. A pesar de sus diferencias, este dúo es inseparable, está emocionalmente sincronizado y siempre está listo para navegar juntos a través de aventuras divertidas y extravagantes.",
+    "poster": "https://image.tmdb.org/t/p/w500/u805SENWjcOvBI9qSMEkiQlwRKH.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/9rx6i2p00GrTdDIzwZ2xzVbnIYb.jpg",
     "category": "Dibujos",
     "genres": [
-      "Aventura",
+      "Kids",
       "Animación",
-      "Comedia",
-      "Familia"
+      "Comedia"
     ],
-    "year": "2014",
-    "rating": "4.5",
+    "year": "2023",
+    "rating": "10",
     "updated": "2026-12-14 23:01:44",
-    "type": "movie"
+    "type": "series"
   },
   {
     "tmdb": 223447,
@@ -1023,25 +1042,6 @@
     ],
     "year": "2024",
     "rating": "8.1",
-    "updated": "2026-12-14 23:01:44",
-    "type": "series"
-  },
-  {
-    "tmdb": 224024,
-    "title": "Max y la pandilla medieval",
-    "plot": "Max quiere convertirse en caballero y guía a sus amigos por una aventura épica en el fantástico reino medieval de Byjovia. Inteligente, amable y muy atrevida, Max siempre está dispuesta a echar una mano, o una espada, cuando alguien necesita ayuda.",
-    "poster": "https://image.tmdb.org/t/p/w500/5o8XZUngjs9wHzd3Kra9JPID9Cp.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/9QlPvdElQENr9XfYpoF6VL2AFPW.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Sci-Fi & Fantasy",
-      "Action & Adventure",
-      "Comedia",
-      "Familia"
-    ],
-    "year": "2024",
-    "rating": "7.5",
     "updated": "2026-12-14 23:01:44",
     "type": "series"
   },
@@ -1684,6 +1684,23 @@
     "rating": "4.9",
     "updated": "2026-12-14 23:01:44",
     "type": "movie"
+  },
+  {
+    "tmdb": 299236,
+    "title": "Las hermanas Grimm",
+    "plot": "Un año tras la misteriosa desaparición de sus padres, las hermanas Sabrina y Daphne se mudan a un pueblo mágico donde los cuentos de hadas son reales y los secretos las acechan.",
+    "poster": "https://image.tmdb.org/t/p/w500/wSCKHoXV7wMrDu8TT13cURYMH5b.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/mTb7picysLAZ15uv9H5iRD5llCg.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Action & Adventure",
+      "Sci-Fi & Fantasy",
+      "Animación"
+    ],
+    "year": "2025",
+    "rating": "7.5",
+    "updated": "2026-12-14 23:01:44",
+    "type": "series"
   },
   {
     "tmdb": 316832,
@@ -3397,25 +3414,6 @@
       "Ciencia ficción"
     ],
     "year": "2021",
-    "rating": "6.1",
-    "updated": "2026-12-14 14:01:23",
-    "type": "movie"
-  },
-  {
-    "tmdb": 394759,
-    "title": "Ovejas y lobos",
-    "plot": "En una tierra mágica y lejana, en un pequeño y pintoresco pueblo situado entre verdes prados y colinas, vive un rebaño de ovejas sin preocupaciones. Pero su vida pastoral y libre de estrés se interrumpe cuando una manada de lobos establece su campamento en el barranco cercano. De acuerdo con las tradiciones antiguas, el líder de la manada, Magra, anuncia que su futuro sucesor debe probar su derecho a liderar desbancando a sus rivales. Cuando el poderoso y sanguinario Ragear da un paso adelante, el único lobo lo suficientemente valiente como para desafiarlo es Gris, el favorito de la manada, pero un mete patas sin esperanza. Para llegar a ser un líder y recuperar el amor de Bianca, Gris va hacia el bosque, donde descubre un campamento de conejos gitanos. La adivina conejo Mami le da una mágica poción de la transmutación.Gris la bebe poción y regresa a la cueva de los lobos, pero descubre a su llegada que ya no es otro de ellos. Ahora se ha transformado ¡en una oveja!",
-    "poster": "https://image.tmdb.org/t/p/w500/erfVogV3igwd10jOILhmztyGSu7.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/yTL3cV6sLI0sdhaSS8796OkWCH7.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Fantasía",
-      "Romance",
-      "Comedia",
-      "Familia"
-    ],
-    "year": "2016",
     "rating": "6.1",
     "updated": "2026-12-14 14:01:23",
     "type": "movie"
