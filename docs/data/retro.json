@@ -1,5 +1,20 @@
 [
   {
+    "tmdb": 322803,
+    "title": "Supervivencia en equipo: La jungla",
+    "plot": "En una remota isla tropical, 16 participantes deben sobrevivir en la naturaleza, superar a sus rivales y formar equipo para ganar un premio de un millón de dólares.",
+    "poster": "https://image.tmdb.org/t/p/w500/mkhpV2EgA3S4xFyl7KPOpxORa04.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/vOQUiJ8sokhHTUzaH8VO0fDsEXk.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2026",
+    "rating": "7.1",
+    "updated": "2026-12-16 12:01:22",
+    "type": "series"
+  },
+  {
     "tmdb": 245684,
     "title": "Guerra de cucharas blancas contra negras",
     "plot": "Ochenta cocineros aficionados con el don del sabor se enfrentan a veinte chefs de talla mundial en una dura competición culinaria de cien contendientes.",
@@ -27,21 +42,6 @@
     "year": "2019",
     "rating": "8",
     "updated": "2026-12-16 01:02:15",
-    "type": "series"
-  },
-  {
-    "tmdb": 223669,
-    "title": "La Firma",
-    "plot": "En esta competencia, jóvenes artistas deben impresionar a íconos de la música en español como Rauw Alejandro, Nicki Nicole y Yandel para firmar el contrato de sus vidas.",
-    "poster": "https://image.tmdb.org/t/p/w500/afcfxkHgfTAaWSdGQAHBIrdxtN9.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/n3VUxEL7Gxemf3U5YSpAavzHeen.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2023",
-    "rating": "7.6",
-    "updated": "2026-12-15 23:01:58",
     "type": "series"
   },
   {
@@ -198,6 +198,21 @@
     ],
     "year": "2022",
     "rating": "8.4",
+    "updated": "2026-12-15 23:01:58",
+    "type": "series"
+  },
+  {
+    "tmdb": 223669,
+    "title": "La Firma",
+    "plot": "En esta competencia, jóvenes artistas deben impresionar a íconos de la música en español como Rauw Alejandro, Nicki Nicole y Yandel para firmar el contrato de sus vidas.",
+    "poster": "https://image.tmdb.org/t/p/w500/afcfxkHgfTAaWSdGQAHBIrdxtN9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/n3VUxEL7Gxemf3U5YSpAavzHeen.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2023",
+    "rating": "7.6",
     "updated": "2026-12-15 23:01:58",
     "type": "series"
   },
