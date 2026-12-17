@@ -1,34 +1,363 @@
 [
   {
-    "tmdb": 821881,
-    "title": "Las nadadoras",
-    "plot": "Desde Siria hasta las Olimpiadas de Río de 2016, dos hermanas emprenden un arriesgado viaje durante el que recurren de forma heroica a sus dotes de campeonas de natación.",
-    "poster": "https://image.tmdb.org/t/p/w500/4GA7Gxf85TFf3Q9dhdtyHsF4p5L.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/pQQYGl6JzyUzzd6TxjkVah3H8wq.jpg",
+    "tmdb": 11059,
+    "title": "House of the Dead",
+    "plot": "Durante las vacaciones de primavera -Spring Break- un grupo de jóvenes viaja a una isla donde asisten a una fiesta rave. La misteriosa isla es llamada \"de la muerte\" y siglos atrás, cuenta la leyenda, un brujo experimentó con un elixir para burlar a la muerte. Los jóvenes, una vez en la isla, descubren que el brujo sigue vivo, y que se alimenta de los humanos que caen en sus manos. Ahora, atrapados en la isla, tendrán que usar cualquier arma disponible para luchar contra las hordas de zombies asesinos que están bajo el influjo del malvado hechicero.",
+    "poster": "https://image.tmdb.org/t/p/w500/diBiHcy9xZ6gIWt3AVtIjTYCukq.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/aNUEHLNsNMprLZt6fjf5nqDq6er.jpg",
+    "category": "Película",
+    "genres": [
+      "Terror",
+      "Acción",
+      "Suspense"
+    ],
+    "year": "2003",
+    "rating": "3.1",
+    "updated": "2026-12-17 20:01:25",
+    "type": "movie"
+  },
+  {
+    "tmdb": 394661,
+    "title": "El sacrificio",
+    "plot": "Tora Hamilton es una forastera en una pequeña población en la punta noroeste de Escocia. Aunque su esposo creció en ese lugar, es la primera vez en 20 años que vuelve. Mientras excava en la tierra dentro de su propiedad, Tora descubre un cuerpo humano que, a primera vista, tiene siglos de antigüedad. Pero pronto se dan cuenta de que en realidad el cuerpo es mucho más reciente, de que el corazón de la mujer ha sido cortado y de que murió a los pocos días de tener un hijo. Tora se obsesiona con descubrir lo que sucedió, aún cuando la policía, sus colegas e incluso su marido le advierten que deje de investigar.",
+    "poster": "https://image.tmdb.org/t/p/w500/eVrlNY7SbWmTslaRlJvo3sMsZm4.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/5hmW7NJaWBpUS4GMmUsiqWGjDAI.jpg",
+    "category": "Película",
+    "genres": [
+      "Suspense",
+      "Crimen",
+      "Misterio"
+    ],
+    "year": "2016",
+    "rating": "5.3",
+    "updated": "2026-12-17 20:01:25",
+    "type": "movie"
+  },
+  {
+    "tmdb": 162145,
+    "title": "Deuda criminal",
+    "plot": "Cuando Adam, un chico de 19 años, decide hacer de chófer para el novio de su madre, un gángster llamado Peter, inicia sin saberlo un viaje de 24 horas que lo llevará al mundo del crimen, el sexo, el tráfico de drogas y la venganza.",
+    "poster": "https://image.tmdb.org/t/p/w500/3OFewsSqCxieXs8xD302Ty7USbe.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/9qWT9XN6ei6edEIwmIZDGnqb7x4.jpg",
+    "category": "Película",
+    "genres": [
+      "Suspense",
+      "Comedia",
+      "Crimen"
+    ],
+    "year": "2012",
+    "rating": "5.6",
+    "updated": "2026-12-17 20:01:25",
+    "type": "movie"
+  },
+  {
+    "tmdb": 570131,
+    "title": "Amor a segunda vista",
+    "plot": "Un hombre intenta que su esposa se enamore de él nuevamente, luego de despertarse en una realidad alternativa donde ella nunca lo conoció.",
+    "poster": "https://image.tmdb.org/t/p/w500/edjM8ubrnkXVjCttCBj31y8HwKj.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/oxcaIxASeu57f6VSn8awiXz6yZS.jpg",
+    "category": "Película",
+    "genres": [
+      "Comedia",
+      "Romance",
+      "Fantasía"
+    ],
+    "year": "2019",
+    "rating": "7.0",
+    "updated": "2026-12-17 20:01:25",
+    "type": "movie"
+  },
+  {
+    "tmdb": 597146,
+    "title": "Una nueva identidad",
+    "plot": "Camille Fiore no puede tener una vida mejor. Además de tener una buena carrera, y una hija estupenda, su novio le sorprende con un anillo de compromiso. Pero cuando Camille le hace una visita inesperada antes de que él se vaya a un viaje de negocios, descubre una siniestra verdad detrás de la encantadora fachada de su novio.",
+    "poster": "https://image.tmdb.org/t/p/w500/pzgAaMreoZXZLFIBRULveTgZ0q8.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/nwoLKaJp0KT1ny8Z16zBOzYU2ll.jpg",
+    "category": "Película",
+    "genres": [
+      "Suspense",
+      "Película de TV"
+    ],
+    "year": "2019",
+    "rating": "5.6",
+    "updated": "2026-12-17 20:01:25",
+    "type": "movie"
+  },
+  {
+    "tmdb": 348411,
+    "title": "La venganza de Eva",
+    "plot": "La joven Eva viaja a Inglaterra después de fallecer su madre, con el fin de buscar a su padre Ernest Holmes. Éste, años antes había vuelto a su país, para divorciarse de su esposa Louisa, pero nunca regresó. Al enterarse de que su padre ha fallecido también, Eva contrata a un abogado para intentar recuperar su herencia, para lo cual tendrá que enfrentarse con la esposa de su padre y sus hermanastros.",
+    "poster": "https://image.tmdb.org/t/p/w500/wvUwq8Btiu5J90HEo1AzbcHRRTK.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/a9rPFzfuZGDxBER6dfY6AOtXxxP.jpg",
+    "category": "Película",
+    "genres": [
+      "Drama"
+    ],
+    "year": "2014",
+    "rating": "3.5",
+    "updated": "2026-12-17 20:01:25",
+    "type": "movie"
+  },
+  {
+    "tmdb": 168055,
+    "title": "El amor está en el aire",
+    "plot": "Julie es una mujer muy atractiva que va a coger un avión a París puesto que va a casarse. Lo que no espera es reencontrarse con la persona a la que quiso tres años antes y que ahora compartirá siete horas de vuelo con ella, que no desaprovechará para evitar el matrimonio.  Antoine es su antiguo amor y como ella muy atractivo. Es lo que se conoce como un play boy, es decir, un hombre que siempre está enamorando mujeres y que suele tener relaciones con ellas, casi siempre con varias a la vez.  Ahora se encuentra con su antigua novia y tratará por todos los medios de convencerla para que vuelva con él, usando para ello las horas de vuelo que los dos van a compartir. Julie lo va a tener difícil para escapar de sus garras, ya que dentro del avión no puede ir a ninguna parte.  En esas horas ambos volverán la vista atrás y podremos ver cómo eran sus vidas hace unos años, cómo empezó su relación, etc.",
+    "poster": "https://image.tmdb.org/t/p/w500/mNPzEEZwkDIoZpbhucJWBtzelcH.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/mOzQklElA7ZBg3dSniCG7Npot7U.jpg",
+    "category": "Película",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "year": "2013",
+    "rating": "5.9",
+    "updated": "2026-12-17 20:01:25",
+    "type": "movie"
+  },
+  {
+    "tmdb": 7459,
+    "title": "Speed Racer",
+    "plot": "Basada en una popular serie de animación japonesa de los años sesenta, sigue las aventuras de Speed Racer (Emile Hirsch), que parece haber nacido para conducir coches de carreras. Es un piloto agresivo y temerario. Su ídolo es su hermano, el legendario Rex Racer, muerto en un accidente durante una carrera. Speed apoya el negocio familiar automovilístico que dirige su padre (John Goodman), el diseñador del potente bólido Mach 5. Cuando Speed rechaza una oferta muy lucrativa y tentadora de las Industrias Royalton, no sólo hace enfurecer al maniático dueño de la empresa (Roger Allam), sino que, además, descubre un terrible secreto: algunas de las carreras más importantes están siendo manipuladas por unos desalmados empresarios. Si Speed no pilota para la escudería de Royalton, el Mach 5 no podrá nunca ganar una carrera. Si quiere salvar el negocio familiar y el deporte que ama, tendrá que ganarle la partida Royalton.",
+    "poster": "https://image.tmdb.org/t/p/w500/2qSweN78MRsv2zbiJ1KeFYH99zV.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/4CLeg52cRU2hBZk2O6bvsAf57sD.jpg",
+    "category": "Película",
+    "genres": [
+      "Familia",
+      "Acción",
+      "Aventura",
+      "Comedia"
+    ],
+    "year": "2008",
+    "rating": "6.3",
+    "updated": "2026-12-17 20:01:25",
+    "type": "movie"
+  },
+  {
+    "tmdb": 290864,
+    "title": "Kung Fu jungle",
+    "plot": "Un asesino va por Hong Kong matando a los máximos exponentes de las artes marciales. Cuando Xia, asesino convicto y experto en kung fu, se entera de esto ofrece a la policía atrapar al asesino y recuperar su libertad. Sin embargo, el astuto asesino se le escapa una y otra vez, aunque dejando claro que Xia será su último desafío. Este se niega a dejarse arrastrar a un duelo a vida o muerte, hasta que el asesino amenaza a la mujer que más le importa.",
+    "poster": "https://image.tmdb.org/t/p/w500/7IRm1un1QdSkWKaEsw0wn9kNqAn.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ezzptVQEg44CLDriFOE5TqEpXUf.jpg",
+    "category": "Película",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Crimen",
+      "Aventura"
+    ],
+    "year": "2014",
+    "rating": "6.8",
+    "updated": "2026-12-17 20:01:25",
+    "type": "movie"
+  },
+  {
+    "tmdb": 736506,
+    "title": "Claw",
+    "plot": "Dos amigos obligados a pasar la noche en un pueblo fantasma son perseguidos por un depredador prehistórico.",
+    "poster": "https://image.tmdb.org/t/p/w500/dxTNKxMrUEmIAITiR4O73otQ09s.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/d8hDxy5yRTxPmSK3BkWcdSMOVlb.jpg",
+    "category": "Película",
+    "genres": [
+      "Terror",
+      "Ciencia ficción"
+    ],
+    "year": "2021",
+    "rating": "5.1",
+    "updated": "2026-12-17 20:01:25",
+    "type": "movie"
+  },
+  {
+    "tmdb": 114047,
+    "title": "Trece campanadas",
+    "plot": "Jacobo, un joven escultor, vuelve a su ciudad natal después de 20 años de ausencia. La razón de su regreso es la delicada salud de su madre, hospitalizada en un psiquiátrico. Allí se reencuentra con personas casi olvidadas, que le ayudarán a enfrentarse a una hechos de los que lleva media vida huyendo. Esto le llevará al centro de una pesadilla sin salida, en la que descubrirá algo terrible: es la pieza fundamental de un enigmático plan.",
+    "poster": "https://image.tmdb.org/t/p/w500/pWAE375sVrHOFXAfvIsFHrohnYP.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/fvLyLxWkb1ploAc1Z7DvEifylFa.jpg",
+    "category": "Película",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "year": "2002",
+    "rating": "5",
+    "updated": "2026-12-17 20:01:25",
+    "type": "movie"
+  },
+  {
+    "tmdb": 303991,
+    "title": "Demolición",
+    "plot": "Un exitoso banquero de inversión lucha después de perder a su esposa en un trágico accidente automovilístico. Con la ayuda de un representante de servicio al cliente y su hijo, comienza a reconstruirse a partir de la demolición de la vida que una vez conoció.",
+    "poster": "https://image.tmdb.org/t/p/w500/vGAQasaiocRmXkabQuvM2o1kjBB.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/dapUorbOMzlaB12dACCtaiuaTQz.jpg",
+    "category": "Película",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "year": "2016",
+    "rating": "6.8",
+    "updated": "2026-12-17 20:01:25",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1145291,
+    "title": "Juego prohibido (The Forbidden Play)",
+    "plot": "Cuando la directora de vídeos para internet Hiroko Kurasawa visita la casa de su antiguo colega Naoto Ihara, quien ha perdido a su esposa, ve a su hijo Haruto recitando un extraño hechizo en dirección a un montículo de tierra en su jardín. Un encantamiento misterioso, la cola de un lagarto, un dedo, una sombra pálida, un montón de tierra ondulante y una casa sellada... Alrededor de Hiroko comienzan a producirse fenómenos extraños y lo que comenzó como el deseo inocente de un niño se convierte en una maldad desatada.",
+    "poster": "https://image.tmdb.org/t/p/w500/mU4irjSMrIe6xPVTi5d1hz7fmjS.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/b7nIR8bOossgN9J55hp9ggYjtoj.jpg",
+    "category": "Película",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "year": "2023",
+    "rating": "5.5",
+    "updated": "2026-12-17 20:01:25",
+    "type": "movie"
+  },
+  {
+    "tmdb": 548859,
+    "title": "Dominios Oscuros",
+    "plot": "Horror en el contexto de Bangkok, Tailandia. Después de que una persecución policial de alta velocidad conduce a un choque inesperado, dos ladrones de bancos estadounidenses y sus tres rehenes locales se refugian en una misteriosa mansión en el bosque. Mientras los delincuentes planean su próximo movimiento y los rehenes intentan escapar, comienzan a darse cuenta de que nadie está a salvo del mal que acecha dentro de la casa.",
+    "poster": "https://image.tmdb.org/t/p/w500/uacT9boa1XgysL1RCIMg2EpbzVb.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/6E0ng1l8EOSWDEUqkbcTeFFZUAy.jpg",
+    "category": "Película",
+    "genres": [
+      "Terror",
+      "Misterio"
+    ],
+    "year": "2017",
+    "rating": "4.3",
+    "updated": "2026-12-17 20:01:25",
+    "type": "movie"
+  },
+  {
+    "tmdb": 28047,
+    "title": "Phoenix",
+    "plot": "A pesar de ser un profesional intachable como policía, Harry (Ray Liotta), en su vida privada, es un jugador empedernido cargado de innumerables deudas. Los problemas surgen cuando, junto con dos amigos, decide estafar al dueño de un club nocturno para hacer frente a sus acreedores. (FILMAFFINITY)",
+    "poster": "https://image.tmdb.org/t/p/w500/zKjakgxrE3xSyd3JQuY43VT3uPn.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/h0pxtAQCGWcArbPxqudW5NbmUNc.jpg",
     "category": "Película",
     "genres": [
       "Drama",
-      "Historia"
+      "Suspense",
+      "Crimen"
     ],
-    "year": "2022",
-    "rating": "7.4",
+    "year": "1998",
+    "rating": "5.5",
+    "updated": "2026-12-17 20:01:25",
+    "type": "movie"
+  },
+  {
+    "tmdb": 160070,
+    "title": "Apartamento 1303: La maldición",
+    "plot": "El apartamento 1303, aunque está situado en el piso trece de un edificio, es céntrico y bonito, pero corre una leyenda urbana de que todas las chicas que entran a vivir en él acaban saltando al vacío desde sus ventanas. La última en suicidarse ha sido Janet y su hermana Lara no logra comprender qué ha podido ocurrir. En su intento por encontrar una explicación se mudará al apartamento 1303 y descubrirá que entre las paredes del apartamento hay mucho más que horror del que se puede ver, incluido el espíritu de alguien muy cercano, que lucha por descansar en paz.",
+    "poster": "https://image.tmdb.org/t/p/w500/2aU7phzYlKrNRfbjDmhxqjkp7c4.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/53Gmnw4IEcsLiYEw7GXh8wi1xyU.jpg",
+    "category": "Película",
+    "genres": [
+      "Terror"
+    ],
+    "year": "2012",
+    "rating": "3.5",
+    "updated": "2026-12-17 20:01:25",
+    "type": "movie"
+  },
+  {
+    "tmdb": 192145,
+    "title": "En tercera persona",
+    "plot": "Tres historias de amor tienen lugar simultáneamente en tres ciudades: Nueva York, París y Roma. Un escritor neoyorquino (Liam Neeson), que acaba de separarse de su esposa y se encuentra en París, mantiene una relación más bien problemática con su amante (Olivia Wilde). Una madre neoyorquina (Mila Kunis) niega tajantemente ser la responsable de un accidente que casi le cuesta la vida a su hijo. El padre del niño (James Franco) intenta que culpen a su mujer de negligencia para conseguir la custodia. En Roma, un empresario estadounidense (Adrien Brody), se enamora hasta tal punto de una gitana (Moran Atias) que participa en la liberación de la hija de su amante, a la que ha secuestrado un mafioso.",
+    "poster": "https://image.tmdb.org/t/p/w500/sGcREsgTOAu7QFoVmQi8ZsLe5mo.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/sKnbKlgMDCTDTtKm91wJ4vSbyIH.jpg",
+    "category": "Película",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "year": "2014",
+    "rating": "5.9",
     "updated": "2026-12-17 19:01:22",
     "type": "movie"
   },
   {
-    "tmdb": 242928,
-    "title": "Los Niños Invisibles",
-    "plot": "Para poder lograr este objetivo deben robarse una gallina y sacarle la molleja¸ sacrificar un gato y extraerle el corazón y quitarle a un escapulario la foto de la Virgen del Carmen para colocar allí las vísceras de los animales sacrificados. A medianoche de un día de luna llena en un cementerio¸ el escogido para este experimento deberá ponerse el escapulario¸ y así¸ con la ayuda de las fuerzas de oscuridad logrará hacerse invisible.",
-    "poster": "https://image.tmdb.org/t/p/w500/qNDhkrCaxGsxQmxhE5Nm0TnqbEC.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/89YxH3TdrEEPcrHzt5vr7FIEKTC.jpg",
+    "tmdb": 741397,
+    "title": "Harami",
+    "plot": "Un carterista adolescente y huérfano que trabaja en los trenes de Mumbai junto con su pandilla, se embarca en un viaje que le cambia la vida cuando se enfrenta a la hija de una de sus víctimas que se suicidó después de ser robada.",
+    "poster": "https://image.tmdb.org/t/p/w500/5fLd31wBLZWbPYbDvfJrwR3l9l2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/3I9ffSjCX74barf5JyTX8qAugn5.jpg",
     "category": "Película",
     "genres": [
-      "Ciencia ficción",
-      "Comedia",
-      "Drama"
+      "Crimen",
+      "Drama",
+      "Romance"
     ],
-    "year": "2001",
-    "rating": "5.5",
+    "year": "2021",
+    "rating": "7.5",
+    "updated": "2026-12-17 19:01:22",
+    "type": "movie"
+  },
+  {
+    "tmdb": 965890,
+    "title": "Vincent debe morir",
+    "plot": "Vincent empieza a ser atacado por la gente que lo rodea sin motivo aparente. Su anodina existencia se descontrola y, conforme la violencia crece, no tiene más remedio que huir. Pero ¿adónde?",
+    "poster": "https://image.tmdb.org/t/p/w500/4apwg36eU0w49JRMnvt9bsKZoLJ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/32E8LziFHOD1xEtVh5tXpUBR93R.jpg",
+    "category": "Película",
+    "genres": [
+      "Fantasía",
+      "Terror",
+      "Suspense"
+    ],
+    "year": "2023",
+    "rating": "6.2",
+    "updated": "2026-12-17 19:01:22",
+    "type": "movie"
+  },
+  {
+    "tmdb": 474568,
+    "title": "Amor traicionado",
+    "plot": "Cinco años después de la muerte de su hijo, Tess Ford está lista para vivir nuevamente. Pero un romance de una noche con un apuesto soldado arroja su vida nuevamente al caos, ya que la atracción del joven resulta ser una obsesión aterradora.",
+    "poster": "https://image.tmdb.org/t/p/w500/a4EvAIKfgVKMa7CufPfzAh8Oie0.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ij5snGiNIWKbrKegBWHhtwO43dd.jpg",
+    "category": "Película",
+    "genres": [
+      "Suspense",
+      "Película de TV"
+    ],
+    "year": "2017",
+    "rating": "5.1",
+    "updated": "2026-12-17 19:01:22",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1053592,
+    "title": "Todos los nombres de Dios",
+    "plot": "Tras verse implicado en un atentado terrorista, Santi, un taxista, es tomado como rehén por uno de los autores.",
+    "poster": "https://image.tmdb.org/t/p/w500/y1OIPQA0UIFzm68uCdwZF2L3W0M.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/AvH5bT6g00Iy7cv31BTokIa2KRi.jpg",
+    "category": "Película",
+    "genres": [
+      "Drama",
+      "Acción",
+      "Suspense"
+    ],
+    "year": "2023",
+    "rating": "6.5",
+    "updated": "2026-12-17 19:01:22",
+    "type": "movie"
+  },
+  {
+    "tmdb": 8960,
+    "title": "Hancock",
+    "plot": "Hancock es un sarcástico e incomprendido superhéroe que ha perdido el cariño de la gente. Cuando Hancock accede a regañadientes a una operación de lavado de imagen por parte del publicista Ray Embrey, su vida y su reputación emergen de las cenizas y todo parece ir bien de nuevo. Hasta que conoce a una preciosa mujer.",
+    "poster": "https://image.tmdb.org/t/p/w500/5QkoSqDPwSVWx51r2lBCUre7GzE.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/xh0ZRdnL4pSqfW73HBf97xiNEFP.jpg",
+    "category": "Película",
+    "genres": [
+      "Fantasía",
+      "Acción"
+    ],
+    "year": "2008",
+    "rating": "6.3",
     "updated": "2026-12-17 19:01:22",
     "type": "movie"
   },
@@ -44,6 +373,38 @@
     ],
     "year": "2017",
     "rating": "4.6",
+    "updated": "2026-12-17 19:01:22",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1058424,
+    "title": "Hope",
+    "plot": "Los refuerzos se han desviado para combatir los incendios forestales y se han cortado todas las comunicaciones. El jefe del puesto policial de Hope, Bum-seok, y la agente Sung-ae luchan por defender un pueblo de ancianos, mientras que en las montañas, Sung-ki y los lugareños que se han lanzado a la búsqueda de la bestia se ven, por el contrario, acosados por ella. Lo que comienza como ignorancia siembra la semilla del desastre, que se intensifica a través del conflicto humano hasta convertirse en una tragedia de proporciones cósmicas.",
+    "poster": "https://image.tmdb.org/t/p/w500/lkWqvj24NG3vEgu19ZQ9erG3Vj7.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
+    "category": "Película",
+    "genres": [
+      "Ciencia ficción",
+      "Misterio",
+      "Acción"
+    ],
+    "year": "2026",
+    "rating": "7.0",
+    "updated": "2026-12-17 19:01:22",
+    "type": "movie"
+  },
+  {
+    "tmdb": 373453,
+    "title": "Naman el brahmán",
+    "plot": "Narra las aventuras de Naman, el campeón escolar de los concursos de preguntas y respuestas que lleva a sus amigos nerds en un viaje a Calcuta para ganar un premio universitario importante. El trío está dispuesto a ganar el concurso y, de paso, hará lo imposible por perder la virginidad.",
+    "poster": "https://image.tmdb.org/t/p/w500/4h9Pn8gcyOk3ziqVXmI0amu6uOB.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/yl3N4YZ7RNBDSOmMoV6gQrektd8.jpg",
+    "category": "Película",
+    "genres": [
+      "Comedia"
+    ],
+    "year": "2016",
+    "rating": "5.4",
     "updated": "2026-12-17 19:01:22",
     "type": "movie"
   },
@@ -65,19 +426,35 @@
     "type": "movie"
   },
   {
-    "tmdb": 965890,
-    "title": "Vincent debe morir",
-    "plot": "Vincent empieza a ser atacado por la gente que lo rodea sin motivo aparente. Su anodina existencia se descontrola y, conforme la violencia crece, no tiene más remedio que huir. Pero ¿adónde?",
-    "poster": "https://image.tmdb.org/t/p/w500/4apwg36eU0w49JRMnvt9bsKZoLJ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/32E8LziFHOD1xEtVh5tXpUBR93R.jpg",
+    "tmdb": 242928,
+    "title": "Los Niños Invisibles",
+    "plot": "Para poder lograr este objetivo deben robarse una gallina y sacarle la molleja¸ sacrificar un gato y extraerle el corazón y quitarle a un escapulario la foto de la Virgen del Carmen para colocar allí las vísceras de los animales sacrificados. A medianoche de un día de luna llena en un cementerio¸ el escogido para este experimento deberá ponerse el escapulario¸ y así¸ con la ayuda de las fuerzas de oscuridad logrará hacerse invisible.",
+    "poster": "https://image.tmdb.org/t/p/w500/qNDhkrCaxGsxQmxhE5Nm0TnqbEC.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/89YxH3TdrEEPcrHzt5vr7FIEKTC.jpg",
     "category": "Película",
     "genres": [
-      "Fantasía",
-      "Terror",
-      "Suspense"
+      "Ciencia ficción",
+      "Comedia",
+      "Drama"
     ],
-    "year": "2023",
-    "rating": "6.2",
+    "year": "2001",
+    "rating": "5.5",
+    "updated": "2026-12-17 19:01:22",
+    "type": "movie"
+  },
+  {
+    "tmdb": 821881,
+    "title": "Las nadadoras",
+    "plot": "Desde Siria hasta las Olimpiadas de Río de 2016, dos hermanas emprenden un arriesgado viaje durante el que recurren de forma heroica a sus dotes de campeonas de natación.",
+    "poster": "https://image.tmdb.org/t/p/w500/4GA7Gxf85TFf3Q9dhdtyHsF4p5L.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/pQQYGl6JzyUzzd6TxjkVah3H8wq.jpg",
+    "category": "Película",
+    "genres": [
+      "Drama",
+      "Historia"
+    ],
+    "year": "2022",
+    "rating": "7.4",
     "updated": "2026-12-17 19:01:22",
     "type": "movie"
   },
@@ -100,105 +477,6 @@
     "type": "movie"
   },
   {
-    "tmdb": 8960,
-    "title": "Hancock",
-    "plot": "Hancock es un sarcástico e incomprendido superhéroe que ha perdido el cariño de la gente. Cuando Hancock accede a regañadientes a una operación de lavado de imagen por parte del publicista Ray Embrey, su vida y su reputación emergen de las cenizas y todo parece ir bien de nuevo. Hasta que conoce a una preciosa mujer.",
-    "poster": "https://image.tmdb.org/t/p/w500/5QkoSqDPwSVWx51r2lBCUre7GzE.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/xh0ZRdnL4pSqfW73HBf97xiNEFP.jpg",
-    "category": "Película",
-    "genres": [
-      "Fantasía",
-      "Acción"
-    ],
-    "year": "2008",
-    "rating": "6.3",
-    "updated": "2026-12-17 19:01:22",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1058424,
-    "title": "Hope",
-    "plot": "Los refuerzos se han desviado para combatir los incendios forestales y se han cortado todas las comunicaciones. El jefe del puesto policial de Hope, Bum-seok, y la agente Sung-ae luchan por defender un pueblo de ancianos, mientras que en las montañas, Sung-ki y los lugareños que se han lanzado a la búsqueda de la bestia se ven, por el contrario, acosados por ella. Lo que comienza como ignorancia siembra la semilla del desastre, que se intensifica a través del conflicto humano hasta convertirse en una tragedia de proporciones cósmicas.",
-    "poster": "https://image.tmdb.org/t/p/w500/lkWqvj24NG3vEgu19ZQ9erG3Vj7.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
-    "category": "Película",
-    "genres": [
-      "Ciencia ficción",
-      "Misterio",
-      "Acción"
-    ],
-    "year": "2026",
-    "rating": "7.0",
-    "updated": "2026-12-17 19:01:22",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1053592,
-    "title": "Todos los nombres de Dios",
-    "plot": "Tras verse implicado en un atentado terrorista, Santi, un taxista, es tomado como rehén por uno de los autores.",
-    "poster": "https://image.tmdb.org/t/p/w500/y1OIPQA0UIFzm68uCdwZF2L3W0M.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/AvH5bT6g00Iy7cv31BTokIa2KRi.jpg",
-    "category": "Película",
-    "genres": [
-      "Drama",
-      "Acción",
-      "Suspense"
-    ],
-    "year": "2023",
-    "rating": "6.5",
-    "updated": "2026-12-17 19:01:22",
-    "type": "movie"
-  },
-  {
-    "tmdb": 474568,
-    "title": "Amor traicionado",
-    "plot": "Cinco años después de la muerte de su hijo, Tess Ford está lista para vivir nuevamente. Pero un romance de una noche con un apuesto soldado arroja su vida nuevamente al caos, ya que la atracción del joven resulta ser una obsesión aterradora.",
-    "poster": "https://image.tmdb.org/t/p/w500/a4EvAIKfgVKMa7CufPfzAh8Oie0.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ij5snGiNIWKbrKegBWHhtwO43dd.jpg",
-    "category": "Película",
-    "genres": [
-      "Suspense",
-      "Película de TV"
-    ],
-    "year": "2017",
-    "rating": "5.1",
-    "updated": "2026-12-17 19:01:22",
-    "type": "movie"
-  },
-  {
-    "tmdb": 741397,
-    "title": "Harami",
-    "plot": "Un carterista adolescente y huérfano que trabaja en los trenes de Mumbai junto con su pandilla, se embarca en un viaje que le cambia la vida cuando se enfrenta a la hija de una de sus víctimas que se suicidó después de ser robada.",
-    "poster": "https://image.tmdb.org/t/p/w500/5fLd31wBLZWbPYbDvfJrwR3l9l2.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/3I9ffSjCX74barf5JyTX8qAugn5.jpg",
-    "category": "Película",
-    "genres": [
-      "Crimen",
-      "Drama",
-      "Romance"
-    ],
-    "year": "2021",
-    "rating": "7.5",
-    "updated": "2026-12-17 19:01:22",
-    "type": "movie"
-  },
-  {
-    "tmdb": 192145,
-    "title": "En tercera persona",
-    "plot": "Tres historias de amor tienen lugar simultáneamente en tres ciudades: Nueva York, París y Roma. Un escritor neoyorquino (Liam Neeson), que acaba de separarse de su esposa y se encuentra en París, mantiene una relación más bien problemática con su amante (Olivia Wilde). Una madre neoyorquina (Mila Kunis) niega tajantemente ser la responsable de un accidente que casi le cuesta la vida a su hijo. El padre del niño (James Franco) intenta que culpen a su mujer de negligencia para conseguir la custodia. En Roma, un empresario estadounidense (Adrien Brody), se enamora hasta tal punto de una gitana (Moran Atias) que participa en la liberación de la hija de su amante, a la que ha secuestrado un mafioso.",
-    "poster": "https://image.tmdb.org/t/p/w500/sGcREsgTOAu7QFoVmQi8ZsLe5mo.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/sKnbKlgMDCTDTtKm91wJ4vSbyIH.jpg",
-    "category": "Película",
-    "genres": [
-      "Drama",
-      "Romance"
-    ],
-    "year": "2014",
-    "rating": "5.9",
-    "updated": "2026-12-17 19:01:22",
-    "type": "movie"
-  },
-  {
     "tmdb": 21246,
     "title": "Revuelo En Las Aulas",
     "plot": "Un grupo de alumnos del instituto unen sus fuerzas para enfrentarse a la estricta directora que tienen. Cansados de las continuas normas y de la dictadura que soportan, los jóvenes deciden tramar un plan para defender lo que ellos creen sus derechos: ¡más educación sexual y más libertad de palabra! Para ello contarán con un gran aliado, un profesor muy mosqueado y con muchas ganas de montar una auténtica revolución...",
@@ -210,21 +488,6 @@
       "Drama"
     ],
     "year": "2005",
-    "rating": "5.4",
-    "updated": "2026-12-17 19:01:22",
-    "type": "movie"
-  },
-  {
-    "tmdb": 373453,
-    "title": "Naman el brahmán",
-    "plot": "Narra las aventuras de Naman, el campeón escolar de los concursos de preguntas y respuestas que lleva a sus amigos nerds en un viaje a Calcuta para ganar un premio universitario importante. El trío está dispuesto a ganar el concurso y, de paso, hará lo imposible por perder la virginidad.",
-    "poster": "https://image.tmdb.org/t/p/w500/4h9Pn8gcyOk3ziqVXmI0amu6uOB.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/yl3N4YZ7RNBDSOmMoV6gQrektd8.jpg",
-    "category": "Película",
-    "genres": [
-      "Comedia"
-    ],
-    "year": "2016",
     "rating": "5.4",
     "updated": "2026-12-17 19:01:22",
     "type": "movie"
@@ -264,22 +527,6 @@
     "type": "movie"
   },
   {
-    "tmdb": 13825,
-    "title": "Proyecto Lazarus",
-    "plot": "Un hombre que pierde todo lo que ama debe enfrentarse a obstáculos de origen místico, soportar innumerables pruebas de fe, luchar por mantener la cordura y explorar la profundidad y la fuerza de su alma, para recuperar lo que amaba.",
-    "poster": "https://image.tmdb.org/t/p/w500/3pzuBOVeVFLGSTJjguaWtp5Lp5Q.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/g3aLgQI4aw7aCucYSqXM4CzNYMu.jpg",
-    "category": "Película",
-    "genres": [
-      "Drama",
-      "Suspense"
-    ],
-    "year": "2008",
-    "rating": "5.9",
-    "updated": "2026-12-17 18:01:26",
-    "type": "movie"
-  },
-  {
     "tmdb": 300596,
     "title": "Las ovejas no pierden el tren",
     "plot": "Luisa y Alberto se han visto obligados a irse a vivir al campo, pero la idílica vida rural enseguida empieza a mostrar su cara menos amable. A pesar de que la pareja no atraviesa por sus mejores momentos, Luisa está obsesionada con tener un segundo hijo, aunque el precio sea el sexo más apático imaginable. Quien ni se plantea pisar el campo es Juan, el hermano de Alberto, periodista en horas bajas que, con 45 años, sale con Natalia, una joven entusiasta de 25 años en la que Juan ve una tabla de salvación. Por su parte la hermana de Luisa, Sara, está acostumbrada a canalizar su ansiedad a través de los hombres, con quienes no acaba de encajar, hasta que aparece Paco, un periodista deportivo que parece incluso dispuesto a llevarla al altar. O eso cree ella...",
@@ -291,6 +538,23 @@
     ],
     "year": "2015",
     "rating": "5.8",
+    "updated": "2026-12-17 18:01:26",
+    "type": "movie"
+  },
+  {
+    "tmdb": 466081,
+    "title": "The Informer",
+    "plot": "En Nueva York, el exconvicto Pete Koslow, relacionado con la mafia polaca, debe lidiar tanto con Klimek el General, su despiadado jefe, como con las retorcidas ambiciones de dos agentes federales, mientras intenta sobrevivir y proteger las vidas de sus seres queridos.",
+    "poster": "https://image.tmdb.org/t/p/w500/zIgwclVvD8HOgeY1yzQdZUoRbcy.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/98sIdYdvnh68Va1JLjcyAuFGZO5.jpg",
+    "category": "Película",
+    "genres": [
+      "Drama",
+      "Crimen",
+      "Suspense"
+    ],
+    "year": "2019",
+    "rating": "6.5",
     "updated": "2026-12-17 18:01:26",
     "type": "movie"
   },
@@ -312,53 +576,18 @@
     "type": "movie"
   },
   {
-    "tmdb": 446101,
-    "title": "Nación salvaje",
-    "plot": "Salem ya no es el de los juicios por brujería. De hecho, el Salem de los smartphones es mucho peor. El hackeo y la publicación de buena parte de la información íntima de sus ciudadanos hará que la gente de Salem pierda los papeles, desencadenando una ola de violencia que termina arrastrando a cuatro chicas, acusadas de estar detrás de este hurto cibernético y perseguidas como si fuesen brujas de nuestros tiempos.",
-    "poster": "https://image.tmdb.org/t/p/w500/iOxF8dMdMSjyubsq2jdIvndepVI.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/kDlwxlCzJmmJra99LlIwr4o9nbZ.jpg",
-    "category": "Película",
-    "genres": [
-      "Suspense",
-      "Terror",
-      "Comedia"
-    ],
-    "year": "2018",
-    "rating": "6.2",
-    "updated": "2026-12-17 18:01:26",
-    "type": "movie"
-  },
-  {
-    "tmdb": 667141,
-    "title": "12 Hour Shift",
-    "plot": "Los cuerpos comienzan a acumularse cuando una enfermera drogadicta y su prima intentan encontrar un riñón de reemplazo para un traficante de órganos",
-    "poster": "https://image.tmdb.org/t/p/w500/y40lD9qpKxnzsdKqAA1TiEKX5gb.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/2LL1jHtNKJhTDc3tA1difsAnLui.jpg",
+    "tmdb": 24123,
+    "title": "Bodas por encargo",
+    "plot": "Pippa McGee (Heather Graham) es una escritora independiente de guías de viaje, un \"espíritu libre\" contrario a cualquier tipo de relación. Un día, su padre sufre un ataque de corazón y le pide que se haga cargo de la edición de su revista, Campanas de Boda. La joven finalmente accede a la petición, una decisión que cambiará su vida y que quizá le lleve a encontrar el camino del amor...",
+    "poster": "https://image.tmdb.org/t/p/w500/wC5736fLGqpZmeyPLmvZbNcQgCF.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/6TtOZzchMybpJw4tKuO6sgP3FDM.jpg",
     "category": "Película",
     "genres": [
       "Comedia",
-      "Crimen",
-      "Terror"
-    ],
-    "year": "2020",
-    "rating": "5.5",
-    "updated": "2026-12-17 18:01:26",
-    "type": "movie"
-  },
-  {
-    "tmdb": 11400,
-    "title": "El nuevo mundo",
-    "plot": "Ambientada en la América colonial, a principios de siglo XVII, \"El nuevo mundo\" es una aventura épica sobre el encuentro de las culturas europea y nativa americana durante la creación de la colonia Jamestown en 1607. Inspirada en la leyenda de John Smith y Pocahontas, un ambicioso colonizador y una apasionada nativa de alto linaje que se encuentran divididos entre sus deberes y sus sentimientos.",
-    "poster": "https://image.tmdb.org/t/p/w500/AloFW4KnDYNlH9WOFmJUZusSORh.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/o93a6StbLWPV3iV9ZO0pG4uO0gI.jpg",
-    "category": "Película",
-    "genres": [
-      "Drama",
-      "Historia",
       "Romance"
     ],
     "year": "2005",
-    "rating": "6.5",
+    "rating": "4.8",
     "updated": "2026-12-17 18:01:26",
     "type": "movie"
   },
@@ -378,50 +607,18 @@
     "type": "movie"
   },
   {
-    "tmdb": 24123,
-    "title": "Bodas por encargo",
-    "plot": "Pippa McGee (Heather Graham) es una escritora independiente de guías de viaje, un \"espíritu libre\" contrario a cualquier tipo de relación. Un día, su padre sufre un ataque de corazón y le pide que se haga cargo de la edición de su revista, Campanas de Boda. La joven finalmente accede a la petición, una decisión que cambiará su vida y que quizá le lleve a encontrar el camino del amor...",
-    "poster": "https://image.tmdb.org/t/p/w500/wC5736fLGqpZmeyPLmvZbNcQgCF.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/6TtOZzchMybpJw4tKuO6sgP3FDM.jpg",
+    "tmdb": 12444,
+    "title": "Harry Potter y las Reliquias de la Muerte - Parte 1",
+    "plot": "Una tarea casi imposible cae sobre los hombros de Harry: deberá encontrar y destruir los horrocruxes restantes para dar fin al reinado de Lord Voldemort. En el episodio final de la saga, el hechicero de 17 años parte junto con sus amigos Hermione Granger y Ron Weasley en un peligroso viaje por Inglaterra para encontrar los objetos que contienen los fragmentos del alma del Señor Tenebroso, los cuales garantizan su longevidad. Pero el camino no será fácil pues el lado oscuro adquiere más poder con cada minuto que pasa y las lealtades serán puestas a prueba. Harry deberá usar todos los conocimientos que gracias a Dumbledore ha adquirido sobre su enemigo para poder encontrar la forma de sobrevivir a esta última aventura.",
+    "poster": "https://image.tmdb.org/t/p/w500/w6wsYKdXERaXRdByPsI2O9rn20b.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/slW0M2G9txC0aUbftCTm1nYX1K8.jpg",
     "category": "Película",
     "genres": [
-      "Comedia",
-      "Romance"
+      "Aventura",
+      "Fantasía"
     ],
-    "year": "2005",
-    "rating": "4.8",
-    "updated": "2026-12-17 18:01:26",
-    "type": "movie"
-  },
-  {
-    "tmdb": 649880,
-    "title": "Amor en Islandia",
-    "plot": "Cloe y un grupo de amigos de la universidad se embarcan en un emocionante viaje a Islandia en busca de aventuras y nuevos recuerdos. Sin embargo, para sorpresa de Cloe, uno de los amigos que se une al viaje es Charlie, su ex pareja, con quien no terminó su relación de la mejor manera.",
-    "poster": "https://image.tmdb.org/t/p/w500/6Ms64L6H4ffrjz6NwA6NAw1rGjZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/bNjhGMu5sF8cnkFTssdGl6WdNYS.jpg",
-    "category": "Película",
-    "genres": [
-      "Romance",
-      "Película de TV"
-    ],
-    "year": "2020",
-    "rating": "6.4",
-    "updated": "2026-12-17 18:01:26",
-    "type": "movie"
-  },
-  {
-    "tmdb": 262840,
-    "title": "WolfCop",
-    "plot": "No es extraño para un policía alcohólico como es Lou Garou perder el conocimiento y despertar al día siguiente en un lugar desconocido, pero últimamente los acontecimientos han tomado un giro extraño. Las escenas del crimen que visitan le resulta extrañamente familiares. Además sus sentidos se agudizan, y cuando la luna llena domina la noche, Lou se convierte en un poderoso hombre lobo.",
-    "poster": "https://image.tmdb.org/t/p/w500/kOhgErWiWKX2yg4xEXfG2yTFti5.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/hbSUc2PM1UWBP5wefqsms7hAwXA.jpg",
-    "category": "Película",
-    "genres": [
-      "Terror",
-      "Comedia"
-    ],
-    "year": "2014",
-    "rating": "5.2",
+    "year": "2010",
+    "rating": "7.7",
     "updated": "2026-12-17 18:01:26",
     "type": "movie"
   },
@@ -462,35 +659,101 @@
     "type": "movie"
   },
   {
-    "tmdb": 12444,
-    "title": "Harry Potter y las Reliquias de la Muerte - Parte 1",
-    "plot": "Una tarea casi imposible cae sobre los hombros de Harry: deberá encontrar y destruir los horrocruxes restantes para dar fin al reinado de Lord Voldemort. En el episodio final de la saga, el hechicero de 17 años parte junto con sus amigos Hermione Granger y Ron Weasley en un peligroso viaje por Inglaterra para encontrar los objetos que contienen los fragmentos del alma del Señor Tenebroso, los cuales garantizan su longevidad. Pero el camino no será fácil pues el lado oscuro adquiere más poder con cada minuto que pasa y las lealtades serán puestas a prueba. Harry deberá usar todos los conocimientos que gracias a Dumbledore ha adquirido sobre su enemigo para poder encontrar la forma de sobrevivir a esta última aventura.",
-    "poster": "https://image.tmdb.org/t/p/w500/w6wsYKdXERaXRdByPsI2O9rn20b.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/slW0M2G9txC0aUbftCTm1nYX1K8.jpg",
+    "tmdb": 11400,
+    "title": "El nuevo mundo",
+    "plot": "Ambientada en la América colonial, a principios de siglo XVII, \"El nuevo mundo\" es una aventura épica sobre el encuentro de las culturas europea y nativa americana durante la creación de la colonia Jamestown en 1607. Inspirada en la leyenda de John Smith y Pocahontas, un ambicioso colonizador y una apasionada nativa de alto linaje que se encuentran divididos entre sus deberes y sus sentimientos.",
+    "poster": "https://image.tmdb.org/t/p/w500/AloFW4KnDYNlH9WOFmJUZusSORh.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/o93a6StbLWPV3iV9ZO0pG4uO0gI.jpg",
     "category": "Película",
     "genres": [
-      "Aventura",
-      "Fantasía"
+      "Drama",
+      "Historia",
+      "Romance"
     ],
-    "year": "2010",
-    "rating": "7.7",
+    "year": "2005",
+    "rating": "6.5",
     "updated": "2026-12-17 18:01:26",
     "type": "movie"
   },
   {
-    "tmdb": 466081,
-    "title": "The Informer",
-    "plot": "En Nueva York, el exconvicto Pete Koslow, relacionado con la mafia polaca, debe lidiar tanto con Klimek el General, su despiadado jefe, como con las retorcidas ambiciones de dos agentes federales, mientras intenta sobrevivir y proteger las vidas de sus seres queridos.",
-    "poster": "https://image.tmdb.org/t/p/w500/zIgwclVvD8HOgeY1yzQdZUoRbcy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/98sIdYdvnh68Va1JLjcyAuFGZO5.jpg",
+    "tmdb": 446101,
+    "title": "Nación salvaje",
+    "plot": "Salem ya no es el de los juicios por brujería. De hecho, el Salem de los smartphones es mucho peor. El hackeo y la publicación de buena parte de la información íntima de sus ciudadanos hará que la gente de Salem pierda los papeles, desencadenando una ola de violencia que termina arrastrando a cuatro chicas, acusadas de estar detrás de este hurto cibernético y perseguidas como si fuesen brujas de nuestros tiempos.",
+    "poster": "https://image.tmdb.org/t/p/w500/iOxF8dMdMSjyubsq2jdIvndepVI.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/kDlwxlCzJmmJra99LlIwr4o9nbZ.jpg",
+    "category": "Película",
+    "genres": [
+      "Suspense",
+      "Terror",
+      "Comedia"
+    ],
+    "year": "2018",
+    "rating": "6.2",
+    "updated": "2026-12-17 18:01:26",
+    "type": "movie"
+  },
+  {
+    "tmdb": 262840,
+    "title": "WolfCop",
+    "plot": "No es extraño para un policía alcohólico como es Lou Garou perder el conocimiento y despertar al día siguiente en un lugar desconocido, pero últimamente los acontecimientos han tomado un giro extraño. Las escenas del crimen que visitan le resulta extrañamente familiares. Además sus sentidos se agudizan, y cuando la luna llena domina la noche, Lou se convierte en un poderoso hombre lobo.",
+    "poster": "https://image.tmdb.org/t/p/w500/kOhgErWiWKX2yg4xEXfG2yTFti5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/hbSUc2PM1UWBP5wefqsms7hAwXA.jpg",
+    "category": "Película",
+    "genres": [
+      "Terror",
+      "Comedia"
+    ],
+    "year": "2014",
+    "rating": "5.2",
+    "updated": "2026-12-17 18:01:26",
+    "type": "movie"
+  },
+  {
+    "tmdb": 667141,
+    "title": "12 Hour Shift",
+    "plot": "Los cuerpos comienzan a acumularse cuando una enfermera drogadicta y su prima intentan encontrar un riñón de reemplazo para un traficante de órganos",
+    "poster": "https://image.tmdb.org/t/p/w500/y40lD9qpKxnzsdKqAA1TiEKX5gb.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2LL1jHtNKJhTDc3tA1difsAnLui.jpg",
+    "category": "Película",
+    "genres": [
+      "Comedia",
+      "Crimen",
+      "Terror"
+    ],
+    "year": "2020",
+    "rating": "5.5",
+    "updated": "2026-12-17 18:01:26",
+    "type": "movie"
+  },
+  {
+    "tmdb": 13825,
+    "title": "Proyecto Lazarus",
+    "plot": "Un hombre que pierde todo lo que ama debe enfrentarse a obstáculos de origen místico, soportar innumerables pruebas de fe, luchar por mantener la cordura y explorar la profundidad y la fuerza de su alma, para recuperar lo que amaba.",
+    "poster": "https://image.tmdb.org/t/p/w500/3pzuBOVeVFLGSTJjguaWtp5Lp5Q.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/g3aLgQI4aw7aCucYSqXM4CzNYMu.jpg",
     "category": "Película",
     "genres": [
       "Drama",
-      "Crimen",
       "Suspense"
     ],
-    "year": "2019",
-    "rating": "6.5",
+    "year": "2008",
+    "rating": "5.9",
+    "updated": "2026-12-17 18:01:26",
+    "type": "movie"
+  },
+  {
+    "tmdb": 649880,
+    "title": "Amor en Islandia",
+    "plot": "Cloe y un grupo de amigos de la universidad se embarcan en un emocionante viaje a Islandia en busca de aventuras y nuevos recuerdos. Sin embargo, para sorpresa de Cloe, uno de los amigos que se une al viaje es Charlie, su ex pareja, con quien no terminó su relación de la mejor manera.",
+    "poster": "https://image.tmdb.org/t/p/w500/6Ms64L6H4ffrjz6NwA6NAw1rGjZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/bNjhGMu5sF8cnkFTssdGl6WdNYS.jpg",
+    "category": "Película",
+    "genres": [
+      "Romance",
+      "Película de TV"
+    ],
+    "year": "2020",
+    "rating": "6.4",
     "updated": "2026-12-17 18:01:26",
     "type": "movie"
   },
@@ -529,33 +792,18 @@
     "type": "movie"
   },
   {
-    "tmdb": 449755,
-    "title": "Herencia navideña",
-    "plot": "Antes de que la ambiciosa Ellen Langford pueda heredar la empresa de regalos de su padre, deberá mandar una postal navideña al excompañero de su padre a Snow Falls, la ciudad natal que nunca conoció. Cuando una tormenta de nieve la atrapa en la posada del pueblo, es forzada a trabajar para sustentarse y, en el proceso, encontrará el amor y descubrirá el verdadero regalo de la Navidad.",
-    "poster": "https://image.tmdb.org/t/p/w500/xvJMNDSizLT7cEyeJmnzKvMCRvJ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/n1daj6hS4yf858HgPfe7kGyjISp.jpg",
+    "tmdb": 589820,
+    "title": "La interpretación de Rose",
+    "plot": "Una niña adoptada de Dublín se propone encontrar a su madre biológica en Londres, a pesar de saber que la mujer no desea reunirse con ella.",
+    "poster": "https://image.tmdb.org/t/p/w500/sUCZFHWi4l8weOLUKt2yHnylhAM.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/aKlObNiMgEzwljUiVox7wZHVDnQ.jpg",
     "category": "Película",
     "genres": [
-      "Romance",
-      "Comedia"
+      "Drama",
+      "Suspense"
     ],
-    "year": "2017",
-    "rating": "6.2",
-    "updated": "2026-12-17 17:01:27",
-    "type": "movie"
-  },
-  {
-    "tmdb": 335796,
-    "title": "Ouija: el origen del mal",
-    "plot": "En 1967, en Los Angeles, una viuda y sus hijas invitan a una siniestra presencia a entrar en su hogar sin darse cuenta de lo peligrosa que es.",
-    "poster": "https://image.tmdb.org/t/p/w500/yr6VLo3diWRMuDZUTqgXt9M8kPW.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/gcwRlIbVurhcqbpYeCJU9HJgYmQ.jpg",
-    "category": "Película",
-    "genres": [
-      "Terror"
-    ],
-    "year": "2016",
-    "rating": "6.1",
+    "year": "2021",
+    "rating": "5.8",
     "updated": "2026-12-17 17:01:27",
     "type": "movie"
   },
@@ -577,34 +825,84 @@
     "type": "movie"
   },
   {
-    "tmdb": 589820,
-    "title": "La interpretación de Rose",
-    "plot": "Una niña adoptada de Dublín se propone encontrar a su madre biológica en Londres, a pesar de saber que la mujer no desea reunirse con ella.",
-    "poster": "https://image.tmdb.org/t/p/w500/sUCZFHWi4l8weOLUKt2yHnylhAM.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/aKlObNiMgEzwljUiVox7wZHVDnQ.jpg",
+    "tmdb": 449755,
+    "title": "Herencia navideña",
+    "plot": "Antes de que la ambiciosa Ellen Langford pueda heredar la empresa de regalos de su padre, deberá mandar una postal navideña al excompañero de su padre a Snow Falls, la ciudad natal que nunca conoció. Cuando una tormenta de nieve la atrapa en la posada del pueblo, es forzada a trabajar para sustentarse y, en el proceso, encontrará el amor y descubrirá el verdadero regalo de la Navidad.",
+    "poster": "https://image.tmdb.org/t/p/w500/xvJMNDSizLT7cEyeJmnzKvMCRvJ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/n1daj6hS4yf858HgPfe7kGyjISp.jpg",
     "category": "Película",
     "genres": [
-      "Drama",
-      "Suspense"
+      "Romance",
+      "Comedia"
     ],
-    "year": "2021",
+    "year": "2017",
+    "rating": "6.2",
+    "updated": "2026-12-17 17:01:27",
+    "type": "movie"
+  },
+  {
+    "tmdb": 63706,
+    "title": "Las ruinas 2",
+    "plot": "Una expedición liderada por el aventurero Darren McCall y financiada por el adinerado Harry Vargas les lleva a la impenetrable selva para recuperar una legendaria daga enjoyada de un antiguo cementerio. Pero retirando la daga de su lugar de descanso, despiertan a una criatura con forma de planta larga que había permanecido durante mucho tiempo inactiva; parte planta, parte animal y completamente sedienta de sangre.",
+    "poster": "https://image.tmdb.org/t/p/w500/ljTq1NyDKg43y22eA1kPJQpjlUZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/4dOWRVgkkDjmut1L1PvVrY8fbpZ.jpg",
+    "category": "Película",
+    "genres": [
+      "Terror",
+      "Película de TV"
+    ],
+    "year": "2010",
+    "rating": "3.5",
+    "updated": "2026-12-17 17:01:27",
+    "type": "movie"
+  },
+  {
+    "tmdb": 996727,
+    "title": "El precio de la venganza",
+    "plot": "Tras realizar un accidentado robo en una casa de empeños, dos delincuentes toman la decisión de refugiarse en una remota granja para escapar de la policía. Ellos creen estar seguros en ese escondite, pero pronto descubrirán una amenaza mucho más grande que la de las fuerzas del orden.",
+    "poster": "https://image.tmdb.org/t/p/w500/wIajYnoa4ictwmoKb0Dq729alRH.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/f9PSbuMeBS5CuHEOVyymg5lcq8J.jpg",
+    "category": "Película",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Misterio",
+      "Crimen",
+      "Terror"
+    ],
+    "year": "2023",
     "rating": "5.8",
     "updated": "2026-12-17 17:01:27",
     "type": "movie"
   },
   {
-    "tmdb": 3432,
-    "title": "Mr. Brooks",
-    "plot": "Earl Brooks (Kevin Costner), un brillante hombre de negocios que lleva una vida aparentemente tranquila, es en realidad un asesino en serie. Brooks se esfuerza por reprimir sus instintos homicidas, pero su alter ego (William Hurt) se lo impide. Una dura y tenaz detective (Demi Moore) capta la atención del misterioso asesino al que persigue.",
-    "poster": "https://image.tmdb.org/t/p/w500/evn6nqHs1HAEeTJ1tF2vYxNTvZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/6M2IeELPSKZZ4iAPz2w0i7wdm6X.jpg",
+    "tmdb": 335796,
+    "title": "Ouija: el origen del mal",
+    "plot": "En 1967, en Los Angeles, una viuda y sus hijas invitan a una siniestra presencia a entrar en su hogar sin darse cuenta de lo peligrosa que es.",
+    "poster": "https://image.tmdb.org/t/p/w500/yr6VLo3diWRMuDZUTqgXt9M8kPW.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/gcwRlIbVurhcqbpYeCJU9HJgYmQ.jpg",
     "category": "Película",
     "genres": [
-      "Crimen",
-      "Suspense"
+      "Terror"
     ],
-    "year": "2007",
-    "rating": "6.9",
+    "year": "2016",
+    "rating": "6.1",
+    "updated": "2026-12-17 17:01:27",
+    "type": "movie"
+  },
+  {
+    "tmdb": 512019,
+    "title": "Gente que viene y bah",
+    "plot": "Todo va bien en la vida de Bea, una joven y talentosa arquitecta, hasta que en la misma semana pilla a su novio enrollándose con una de las presentadoras más guapas de la tele y es despedida con una indemnización ridícula. Con el desastre en los talones, Bea no tiene más remedio que volver a su pueblo natal, donde, además de un paisaje idílico, le espera un futuro incierto, una familia como poco peculiar y un vecino «misterioso»",
+    "poster": "https://image.tmdb.org/t/p/w500/nHaZbu9rtmDheImnkKz1kLHM86I.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/jEmib2xjkgWeSVhqKXKEkHWK14H.jpg",
+    "category": "Película",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "year": "2019",
+    "rating": "6.1",
     "updated": "2026-12-17 17:01:27",
     "type": "movie"
   },
@@ -644,53 +942,18 @@
     "type": "movie"
   },
   {
-    "tmdb": 63706,
-    "title": "Las ruinas 2",
-    "plot": "Una expedición liderada por el aventurero Darren McCall y financiada por el adinerado Harry Vargas les lleva a la impenetrable selva para recuperar una legendaria daga enjoyada de un antiguo cementerio. Pero retirando la daga de su lugar de descanso, despiertan a una criatura con forma de planta larga que había permanecido durante mucho tiempo inactiva; parte planta, parte animal y completamente sedienta de sangre.",
-    "poster": "https://image.tmdb.org/t/p/w500/ljTq1NyDKg43y22eA1kPJQpjlUZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/4dOWRVgkkDjmut1L1PvVrY8fbpZ.jpg",
+    "tmdb": 3432,
+    "title": "Mr. Brooks",
+    "plot": "Earl Brooks (Kevin Costner), un brillante hombre de negocios que lleva una vida aparentemente tranquila, es en realidad un asesino en serie. Brooks se esfuerza por reprimir sus instintos homicidas, pero su alter ego (William Hurt) se lo impide. Una dura y tenaz detective (Demi Moore) capta la atención del misterioso asesino al que persigue.",
+    "poster": "https://image.tmdb.org/t/p/w500/evn6nqHs1HAEeTJ1tF2vYxNTvZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/6M2IeELPSKZZ4iAPz2w0i7wdm6X.jpg",
     "category": "Película",
     "genres": [
-      "Terror",
-      "Película de TV"
-    ],
-    "year": "2010",
-    "rating": "3.5",
-    "updated": "2026-12-17 17:01:27",
-    "type": "movie"
-  },
-  {
-    "tmdb": 512019,
-    "title": "Gente que viene y bah",
-    "plot": "Todo va bien en la vida de Bea, una joven y talentosa arquitecta, hasta que en la misma semana pilla a su novio enrollándose con una de las presentadoras más guapas de la tele y es despedida con una indemnización ridícula. Con el desastre en los talones, Bea no tiene más remedio que volver a su pueblo natal, donde, además de un paisaje idílico, le espera un futuro incierto, una familia como poco peculiar y un vecino «misterioso»",
-    "poster": "https://image.tmdb.org/t/p/w500/nHaZbu9rtmDheImnkKz1kLHM86I.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/jEmib2xjkgWeSVhqKXKEkHWK14H.jpg",
-    "category": "Película",
-    "genres": [
-      "Comedia",
-      "Romance"
-    ],
-    "year": "2019",
-    "rating": "6.1",
-    "updated": "2026-12-17 17:01:27",
-    "type": "movie"
-  },
-  {
-    "tmdb": 996727,
-    "title": "El precio de la venganza",
-    "plot": "Tras realizar un accidentado robo en una casa de empeños, dos delincuentes toman la decisión de refugiarse en una remota granja para escapar de la policía. Ellos creen estar seguros en ese escondite, pero pronto descubrirán una amenaza mucho más grande que la de las fuerzas del orden.",
-    "poster": "https://image.tmdb.org/t/p/w500/wIajYnoa4ictwmoKb0Dq729alRH.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/f9PSbuMeBS5CuHEOVyymg5lcq8J.jpg",
-    "category": "Película",
-    "genres": [
-      "Acción",
-      "Suspense",
-      "Misterio",
       "Crimen",
-      "Terror"
+      "Suspense"
     ],
-    "year": "2023",
-    "rating": "5.8",
+    "year": "2007",
+    "rating": "6.9",
     "updated": "2026-12-17 17:01:27",
     "type": "movie"
   },
@@ -774,23 +1037,6 @@
     ],
     "year": "2006",
     "rating": "6.7",
-    "updated": "2026-12-17 16:01:21",
-    "type": "movie"
-  },
-  {
-    "tmdb": 374416,
-    "title": "Un italiano en Noruega",
-    "plot": "Narra las peripecias de un funcionario de una administración provincial, con quince años de servicio, que se dedica a la rutinaria pero cómoda tarea de expedir las licencias de caza y pesca. Vive feliz en casa de sus padres, mimado por su madre, y con una novia con la cual no tiene intención de casarse ni tener hijos. Pero su mundo se derrumba cuando el Estado decide eliminar las provincias. Antes que aceptar una indemnización y buscar otro trabajo, el protagonista acepta varios traslados a regiones remotas de Italia y finalmente se aviene incluso a trasladarse a Noruega para trabajar como guardián de una estación científica italiana en el Polo Norte.",
-    "poster": "https://image.tmdb.org/t/p/w500/w8TIGiHngcn9iHiifmFYZJkoCVD.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/fwIJa5Me3AX9WTL0fzdpn4X6f7A.jpg",
-    "category": "Película",
-    "genres": [
-      "Comedia",
-      "Familia",
-      "Aventura"
-    ],
-    "year": "2016",
-    "rating": "6.8",
     "updated": "2026-12-17 16:01:21",
     "type": "movie"
   },
@@ -893,20 +1139,19 @@
     "type": "movie"
   },
   {
-    "tmdb": 666265,
-    "title": "The Amaranth",
-    "plot": "The Amaranth es un comunidad de lujo aislada, donde los privilegiados y poderosos viven sus años de retiro con una vitalidad asombrosa.",
-    "poster": "https://image.tmdb.org/t/p/w500/xrWqduZWXYxVotZJCXHiENEGC9F.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/9P0PvhVRJQ3PqIpKqapvCkRrlic.jpg",
+    "tmdb": 9567,
+    "title": "Lágrimas del sol",
+    "plot": "Un equipo liderado por un veterano oficial de la unidad especial SEAL, el teniente Waters, se adentra en el corazón de África con la misión de rescatar a la Dra. Lena Kendrick, una bella doctora de nacionalidad americana en la zona conflictiva. Pero cuando la encuentran, ella se niega a abandonar a los refugiados, pidiendo a Waters que les escolte por la peligrosa jungla nigeriana. El oficial se verá en el conflicto de elegir entre seguir las órdenes recibidas o los dictados de su propia conciencia.",
+    "poster": "https://image.tmdb.org/t/p/w500/h4r3AwNkYdrDYZeM8gG9zheiW7r.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/cMkUwVCe6dpQnDqDwn0KwyBB2iv.jpg",
     "category": "Película",
     "genres": [
-      "Drama",
-      "Misterio",
-      "Suspense",
-      "Ciencia ficción"
+      "Bélica",
+      "Acción",
+      "Drama"
     ],
-    "year": "2018",
-    "rating": "4.3",
+    "year": "2003",
+    "rating": "6.9",
     "updated": "2026-12-17 16:01:21",
     "type": "movie"
   },
@@ -927,20 +1172,86 @@
     "type": "movie"
   },
   {
-    "tmdb": 9567,
-    "title": "Lágrimas del sol",
-    "plot": "Un equipo liderado por un veterano oficial de la unidad especial SEAL, el teniente Waters, se adentra en el corazón de África con la misión de rescatar a la Dra. Lena Kendrick, una bella doctora de nacionalidad americana en la zona conflictiva. Pero cuando la encuentran, ella se niega a abandonar a los refugiados, pidiendo a Waters que les escolte por la peligrosa jungla nigeriana. El oficial se verá en el conflicto de elegir entre seguir las órdenes recibidas o los dictados de su propia conciencia.",
-    "poster": "https://image.tmdb.org/t/p/w500/h4r3AwNkYdrDYZeM8gG9zheiW7r.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/cMkUwVCe6dpQnDqDwn0KwyBB2iv.jpg",
+    "tmdb": 374416,
+    "title": "Un italiano en Noruega",
+    "plot": "Narra las peripecias de un funcionario de una administración provincial, con quince años de servicio, que se dedica a la rutinaria pero cómoda tarea de expedir las licencias de caza y pesca. Vive feliz en casa de sus padres, mimado por su madre, y con una novia con la cual no tiene intención de casarse ni tener hijos. Pero su mundo se derrumba cuando el Estado decide eliminar las provincias. Antes que aceptar una indemnización y buscar otro trabajo, el protagonista acepta varios traslados a regiones remotas de Italia y finalmente se aviene incluso a trasladarse a Noruega para trabajar como guardián de una estación científica italiana en el Polo Norte.",
+    "poster": "https://image.tmdb.org/t/p/w500/w8TIGiHngcn9iHiifmFYZJkoCVD.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/fwIJa5Me3AX9WTL0fzdpn4X6f7A.jpg",
     "category": "Película",
     "genres": [
-      "Bélica",
-      "Acción",
+      "Comedia",
+      "Familia",
+      "Aventura"
+    ],
+    "year": "2016",
+    "rating": "6.8",
+    "updated": "2026-12-17 16:01:21",
+    "type": "movie"
+  },
+  {
+    "tmdb": 666265,
+    "title": "The Amaranth",
+    "plot": "The Amaranth es un comunidad de lujo aislada, donde los privilegiados y poderosos viven sus años de retiro con una vitalidad asombrosa.",
+    "poster": "https://image.tmdb.org/t/p/w500/xrWqduZWXYxVotZJCXHiENEGC9F.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/9P0PvhVRJQ3PqIpKqapvCkRrlic.jpg",
+    "category": "Película",
+    "genres": [
+      "Drama",
+      "Misterio",
+      "Suspense",
+      "Ciencia ficción"
+    ],
+    "year": "2018",
+    "rating": "4.3",
+    "updated": "2026-12-17 16:01:21",
+    "type": "movie"
+  },
+  {
+    "tmdb": 979924,
+    "title": "Secuestro en directo",
+    "plot": "Elvis lleva 25 años aconsejando a sus oyentes en directo en su emblemático programa nocturno de entrevistas. Es uno de los últimos míticos locutores de radio que quedan y su sobrada experiencia le hace ignorar las advertencias de su jefa sobre su comportamiento en el programa. Cada noche llega a sus oyentes con su inconfundible voz y sus agudas réplicas. Tiene una opinión sobre prácticamente todo y se embarra en toda clase de polémicas. Hasta que una noche recibe la llamada de un hombre que está a punto de hacer algo terrible. Esta llamada podría destruir la carrera de Elvis, a su familia y toda su vida por completo.",
+    "poster": "https://image.tmdb.org/t/p/w500/17KUBVVPyjXYqn1P6vouLBe8laB.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/26D4G7okoLYbDf5MFYFlSRM6jMv.jpg",
+    "category": "Película",
+    "genres": [
+      "Suspense",
       "Drama"
     ],
-    "year": "2003",
-    "rating": "6.9",
-    "updated": "2026-12-17 16:01:21",
+    "year": "2022",
+    "rating": "6.0",
+    "updated": "2026-12-17 15:01:30",
+    "type": "movie"
+  },
+  {
+    "tmdb": 763152,
+    "title": "Donde caben dos",
+    "plot": "Una pareja atrapada en la rutina, un joven desengañado de su última relación amorosa, una novia desesperada, dos primos separados desde su último verano en el pueblo, un grupo de amigos con ganas de experimentar… Durante una noche, todos ellos vivirán situaciones descabelladas en las que jamás hubieran pensado encontrarse, para terminar, a la mañana siguiente, de la mejor manera posible: muy juntos y muy revueltos.",
+    "poster": "https://image.tmdb.org/t/p/w500/uShw8wJ7K4ySrPtUWjGe8wwJ5fj.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/4v64DRdMtx8fQGUZ7hE1R2iChCr.jpg",
+    "category": "Película",
+    "genres": [
+      "Comedia",
+      "Romance"
+    ],
+    "year": "2021",
+    "rating": "6.6",
+    "updated": "2026-12-17 15:01:30",
+    "type": "movie"
+  },
+  {
+    "tmdb": 517024,
+    "title": "Break, pánico en las alturas",
+    "plot": "Cinco jóvenes, deciden celebrar la víspera de Año Nuevo en la cima de una montaña, pero en su intento quedan atrapados en un teleférico. Lo que comenzó como una fiesta de aventura, pronto se convertirá en su peor pesadilla. El frío, la altura y el miedo a una muerte lenta hacen que revelen su verdadera esencia.",
+    "poster": "https://image.tmdb.org/t/p/w500/y9VEVAsqNocNkTYAVNmug6bfpvA.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/sEXO8VGcVrXbXYXOtKlFqsBhnba.jpg",
+    "category": "Película",
+    "genres": [
+      "Suspense",
+      "Terror"
+    ],
+    "year": "2019",
+    "rating": "5.3",
+    "updated": "2026-12-17 15:01:30",
     "type": "movie"
   },
   {
@@ -956,38 +1267,6 @@
     ],
     "year": "2023",
     "rating": "6.5",
-    "updated": "2026-12-17 15:01:30",
-    "type": "movie"
-  },
-  {
-    "tmdb": 19823,
-    "title": "El cadillac de Dolan",
-    "plot": "Un profesor de ciencia de una escuela de Las Vegas (Wes Bentley) intentará vengarse de los asesinos de su mujer (Emmanuelle Vaugier), una banda mafiosa liderada por el temible Jimmy Dolan (Christian Slater). Adaptación de la historia corta de Stephen King.",
-    "poster": "https://image.tmdb.org/t/p/w500/e9uwppYmLH1sPMPZHFUbmfcLKn4.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/sDd8fQMUyE3HnIwpKjL61FTW4J.jpg",
-    "category": "Película",
-    "genres": [
-      "Crimen",
-      "Suspense"
-    ],
-    "year": "2009",
-    "rating": "5.9",
-    "updated": "2026-12-17 15:01:30",
-    "type": "movie"
-  },
-  {
-    "tmdb": 402298,
-    "title": "Negación",
-    "plot": "Cuando la famosa historiadora norteamericana Deborah E. Lipstadt acusa a determinados periodistas e historiadores de negacionistas en su libro \"La Negación del Holocausto\", es denunciada por el negacionista británico David Irving, el famoso periodista e historiador admirador de Hitler, y se querella contra ella en 1996 por difamaciones. Entonces Lipstadt se propone derrotar a Irving y los negacionistas en Inglaterra sólo con expertos en el ámbito académico: sin llamar a declarar siquiera a un sólo superviviente de la Shoah.",
-    "poster": "https://image.tmdb.org/t/p/w500/fAQ8StdThqEWEvrFhRrGmm2OMVI.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/rnNj2g7BhPIjxs0WR5VS2f0im7.jpg",
-    "category": "Película",
-    "genres": [
-      "Drama",
-      "Historia"
-    ],
-    "year": "2016",
-    "rating": "6.8",
     "updated": "2026-12-17 15:01:30",
     "type": "movie"
   },
@@ -1009,17 +1288,17 @@
     "type": "movie"
   },
   {
-    "tmdb": 979924,
-    "title": "Secuestro en directo",
-    "plot": "Elvis lleva 25 años aconsejando a sus oyentes en directo en su emblemático programa nocturno de entrevistas. Es uno de los últimos míticos locutores de radio que quedan y su sobrada experiencia le hace ignorar las advertencias de su jefa sobre su comportamiento en el programa. Cada noche llega a sus oyentes con su inconfundible voz y sus agudas réplicas. Tiene una opinión sobre prácticamente todo y se embarra en toda clase de polémicas. Hasta que una noche recibe la llamada de un hombre que está a punto de hacer algo terrible. Esta llamada podría destruir la carrera de Elvis, a su familia y toda su vida por completo.",
-    "poster": "https://image.tmdb.org/t/p/w500/17KUBVVPyjXYqn1P6vouLBe8laB.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/26D4G7okoLYbDf5MFYFlSRM6jMv.jpg",
+    "tmdb": 216282,
+    "title": "En el ojo de la tormenta",
+    "plot": "En el transcurso de un solo día, la ciudad de Silverton es azotada por una serie de tornados sin precedentes. Toda la ciudad está a merced de ciclones erráticos y mortales, mientras que los cazadores de tormentas predicen que lo peor está aún por llegar. La mayoría de las personas buscan refugio, mientras que otras corren hacia el vórtice, poniendo a prueba hasta dónde está dispuesto a llegar un cazador de tormentas para conseguir esa foto única que sólo se hace una vez en la vida. Contada a través de los ojos y de los objetivos fotográficos de cazadores profesionales de tormentas, aficionados en busca de emociones y valientes vecinos de la ciudad, “En el ojo de la tormenta” te lleva directamente al ojo de la tormenta para experimentar lo que ofrece la Madre Naturaleza en sus momentos más extremos.",
+    "poster": "https://image.tmdb.org/t/p/w500/3uXIByYUDDhRgkY4uyIE9bgTdA3.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/965wciBY5wAbQPd6AJyVgBZSk1i.jpg",
     "category": "Película",
     "genres": [
-      "Suspense",
-      "Drama"
+      "Acción",
+      "Suspense"
     ],
-    "year": "2022",
+    "year": "2014",
     "rating": "6.0",
     "updated": "2026-12-17 15:01:30",
     "type": "movie"
@@ -1036,22 +1315,6 @@
     ],
     "year": "2012",
     "rating": "5.5",
-    "updated": "2026-12-17 15:01:30",
-    "type": "movie"
-  },
-  {
-    "tmdb": 763152,
-    "title": "Donde caben dos",
-    "plot": "Una pareja atrapada en la rutina, un joven desengañado de su última relación amorosa, una novia desesperada, dos primos separados desde su último verano en el pueblo, un grupo de amigos con ganas de experimentar… Durante una noche, todos ellos vivirán situaciones descabelladas en las que jamás hubieran pensado encontrarse, para terminar, a la mañana siguiente, de la mejor manera posible: muy juntos y muy revueltos.",
-    "poster": "https://image.tmdb.org/t/p/w500/uShw8wJ7K4ySrPtUWjGe8wwJ5fj.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/4v64DRdMtx8fQGUZ7hE1R2iChCr.jpg",
-    "category": "Película",
-    "genres": [
-      "Comedia",
-      "Romance"
-    ],
-    "year": "2021",
-    "rating": "6.6",
     "updated": "2026-12-17 15:01:30",
     "type": "movie"
   },
@@ -1073,34 +1336,18 @@
     "type": "movie"
   },
   {
-    "tmdb": 216282,
-    "title": "En el ojo de la tormenta",
-    "plot": "En el transcurso de un solo día, la ciudad de Silverton es azotada por una serie de tornados sin precedentes. Toda la ciudad está a merced de ciclones erráticos y mortales, mientras que los cazadores de tormentas predicen que lo peor está aún por llegar. La mayoría de las personas buscan refugio, mientras que otras corren hacia el vórtice, poniendo a prueba hasta dónde está dispuesto a llegar un cazador de tormentas para conseguir esa foto única que sólo se hace una vez en la vida. Contada a través de los ojos y de los objetivos fotográficos de cazadores profesionales de tormentas, aficionados en busca de emociones y valientes vecinos de la ciudad, “En el ojo de la tormenta” te lleva directamente al ojo de la tormenta para experimentar lo que ofrece la Madre Naturaleza en sus momentos más extremos.",
-    "poster": "https://image.tmdb.org/t/p/w500/3uXIByYUDDhRgkY4uyIE9bgTdA3.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/965wciBY5wAbQPd6AJyVgBZSk1i.jpg",
+    "tmdb": 402298,
+    "title": "Negación",
+    "plot": "Cuando la famosa historiadora norteamericana Deborah E. Lipstadt acusa a determinados periodistas e historiadores de negacionistas en su libro \"La Negación del Holocausto\", es denunciada por el negacionista británico David Irving, el famoso periodista e historiador admirador de Hitler, y se querella contra ella en 1996 por difamaciones. Entonces Lipstadt se propone derrotar a Irving y los negacionistas en Inglaterra sólo con expertos en el ámbito académico: sin llamar a declarar siquiera a un sólo superviviente de la Shoah.",
+    "poster": "https://image.tmdb.org/t/p/w500/fAQ8StdThqEWEvrFhRrGmm2OMVI.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/rnNj2g7BhPIjxs0WR5VS2f0im7.jpg",
     "category": "Película",
     "genres": [
-      "Acción",
-      "Suspense"
+      "Drama",
+      "Historia"
     ],
-    "year": "2014",
-    "rating": "6.0",
-    "updated": "2026-12-17 15:01:30",
-    "type": "movie"
-  },
-  {
-    "tmdb": 517024,
-    "title": "Break, pánico en las alturas",
-    "plot": "Cinco jóvenes, deciden celebrar la víspera de Año Nuevo en la cima de una montaña, pero en su intento quedan atrapados en un teleférico. Lo que comenzó como una fiesta de aventura, pronto se convertirá en su peor pesadilla. El frío, la altura y el miedo a una muerte lenta hacen que revelen su verdadera esencia.",
-    "poster": "https://image.tmdb.org/t/p/w500/y9VEVAsqNocNkTYAVNmug6bfpvA.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/sEXO8VGcVrXbXYXOtKlFqsBhnba.jpg",
-    "category": "Película",
-    "genres": [
-      "Suspense",
-      "Terror"
-    ],
-    "year": "2019",
-    "rating": "5.3",
+    "year": "2016",
+    "rating": "6.8",
     "updated": "2026-12-17 15:01:30",
     "type": "movie"
   },
@@ -1120,6 +1367,22 @@
     ],
     "year": "1999",
     "rating": "6",
+    "updated": "2026-12-17 15:01:30",
+    "type": "movie"
+  },
+  {
+    "tmdb": 19823,
+    "title": "El cadillac de Dolan",
+    "plot": "Un profesor de ciencia de una escuela de Las Vegas (Wes Bentley) intentará vengarse de los asesinos de su mujer (Emmanuelle Vaugier), una banda mafiosa liderada por el temible Jimmy Dolan (Christian Slater). Adaptación de la historia corta de Stephen King.",
+    "poster": "https://image.tmdb.org/t/p/w500/e9uwppYmLH1sPMPZHFUbmfcLKn4.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/sDd8fQMUyE3HnIwpKjL61FTW4J.jpg",
+    "category": "Película",
+    "genres": [
+      "Crimen",
+      "Suspense"
+    ],
+    "year": "2009",
+    "rating": "5.9",
     "updated": "2026-12-17 15:01:30",
     "type": "movie"
   },
@@ -3002,265 +3265,6 @@
     "year": "2024",
     "rating": "5",
     "updated": "2026-12-17 04:01:19",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1475730,
-    "title": "El Vendedor",
-    "plot": "Arturo, un talentoso vendedor, se queda inesperadamente viudo con dos hijos y siente que toda su magia y talento se desvanecieron con su esposa. Sacudido y casi en bancarrota, hará lo que sea necesario para mantener a sus hijos, sin importar las consecuencias.",
-    "poster": "https://image.tmdb.org/t/p/w500/2bKgWyktppondM1ndUvxoAVXjoB.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/tlQsaGQKKipSyQRRmxnXSwa5qm1.jpg",
-    "category": "Película",
-    "genres": [
-      "Comedia"
-    ],
-    "year": "2024",
-    "rating": "4.6",
-    "updated": "2026-12-17 04:01:19",
-    "type": "movie"
-  },
-  {
-    "tmdb": 269579,
-    "title": "Un cuento de circo y una canción de amor",
-    "plot": "Un cuento de circo & a Love Song es la historia de Refugio, un niño nacido en el circo que se embarca en la búsqueda de su primer amor perdido años atrás. Una historia de esperanza, redención y de los azares del destino.",
-    "poster": "https://image.tmdb.org/t/p/w500/tlIlnukPAESeSRu76MDUSWE9cTY.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/20cBkPeLPV4P4BcAXXHosHgpRoW.jpg",
-    "category": "Película",
-    "genres": [
-      "Romance",
-      "Drama"
-    ],
-    "year": "2024",
-    "rating": "6.5",
-    "updated": "2026-12-17 04:01:19",
-    "type": "movie"
-  },
-  {
-    "tmdb": 653346,
-    "title": "El reino del planeta de los simios",
-    "plot": "Ambientada varias generaciones en el futuro tras el reinado de César, en la que los simios son la especie dominante que vive en armonía y los humanos se han visto reducidos a vivir en la sombra. Mientras un nuevo y tiránico líder simio construye su imperio, un joven simio emprende un angustioso viaje que le llevará a cuestionarse todo lo que sabe sobre el pasado y a tomar decisiones que definirán el futuro de simios y humanos por igual.",
-    "poster": "https://image.tmdb.org/t/p/w500/kkFn3KM47Qq4Wjhd8GuFfe3LX27.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/fqv8v6AycXKsivp1T5yKtLbGXce.jpg",
-    "category": "Película",
-    "genres": [
-      "Ciencia ficción",
-      "Aventura",
-      "Acción"
-    ],
-    "year": "2024",
-    "rating": "7.0",
-    "updated": "2026-12-17 04:01:19",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1357886,
-    "title": "Django imbatible",
-    "plot": "Decidido a exigir justicia, Django se enfrenta a peligrosos desafíos y sangrientos enfrentamientos para restaurar el orden en un territorio dominado por la anarquía y la injusticia.",
-    "poster": "https://image.tmdb.org/t/p/w500/l33smCkbpVFvNxGLILrx1PEyxyw.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/nvdLEfAWcfTNn45SpwBnLGBmOR1.jpg",
-    "category": "Película",
-    "genres": [
-      "Western"
-    ],
-    "year": "2024",
-    "rating": "6.8",
-    "updated": "2026-12-17 04:01:19",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1061990,
-    "title": "City Hunter",
-    "plot": "Ryo Saeba, detective privado de puntería extraordinaria y mujeriego redomado, se alía a regañadientes con la hermana de su difunto compañero para investigar su muerte.",
-    "poster": "https://image.tmdb.org/t/p/w500/fDvLdchCAhBNaTFs7CFwxtl7qWl.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/fKjC37jKT1Ks1WAFzdX9Eu2DOWS.jpg",
-    "category": "Película",
-    "genres": [
-      "Acción",
-      "Comedia"
-    ],
-    "year": "2024",
-    "rating": "6.5",
-    "updated": "2026-12-17 04:01:19",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1010600,
-    "title": "Strangers: Capítulo 1",
-    "plot": "Tras sufrir una avería en su coche en un pequeño e inquietante pueblecito de Oregón, una joven pareja (Madelaine Petsch y Froy Gutiérrez) se ve obligada a pasar la noche en una aislada cabaña en medio del bosque. El pánico se apodera de ellos cuando son aterrorizados por tres extraños enmascarados que les atacan sin piedad ni motivo alguno.",
-    "poster": "https://image.tmdb.org/t/p/w500/rTIRrFSbTB7ei6dYSo8XrWeQi4s.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/59AJ2w9tKRSbBpnxKfB5UyIg6Jf.jpg",
-    "category": "Película",
-    "genres": [
-      "Terror",
-      "Suspense"
-    ],
-    "year": "2024",
-    "rating": "5.6",
-    "updated": "2026-12-17 04:01:19",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1192195,
-    "title": "Niégalo siempre",
-    "plot": "François Marsault, antiguo oficial superior de la marina, está ferozmente apegado a la tradición. Para un hombre de principios como él, cuando se entera de que su mujer le engañó 40 años antes, sólo hay una solución: el divorcio. Pero a sus 73 años y después de 50 de matrimonio, no es tan sencillo...",
-    "poster": "https://image.tmdb.org/t/p/w500/u2BiUdrGx4SFODn8Ug6b5c81cMG.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/swwpwEcexMbLgpMBaw1W0GkVcyj.jpg",
-    "category": "Película",
-    "genres": [
-      "Comedia"
-    ],
-    "year": "2024",
-    "rating": "5.9",
-    "updated": "2026-12-17 04:01:19",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1226578,
-    "title": "Longlegs",
-    "plot": "Lee Harker, una nueva y talentosa agente del FBI, ha sido asignada a un caso sin resolver de un asesino en serie. A medida que la investigación se complica y se descubren pruebas ocultistas, Harker se da cuenta de que existe un vínculo personal con el despiadado asesino y debe actuar con rapidez para evitar otro asesinato familiar.",
-    "poster": "https://image.tmdb.org/t/p/w500/tMdOL2d6bTv2ZhRbbUuNBrRAZ1G.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/6ToGkmqn0KG0UGGGUAC1Ww0e5CM.jpg",
-    "category": "Película",
-    "genres": [
-      "Crimen",
-      "Terror",
-      "Misterio"
-    ],
-    "year": "2024",
-    "rating": "6.5",
-    "updated": "2026-12-17 04:01:19",
-    "type": "movie"
-  },
-  {
-    "tmdb": 639720,
-    "title": "Amigos imaginarios",
-    "plot": "Una niña pasa por una experiencia difícil y entonces empieza a ver a los amigos imaginarios de todo el mundo que se han ido quedando atrás a medida que sus amigos de la vida real han ido creciendo.",
-    "poster": "https://image.tmdb.org/t/p/w500/8RgGuC7w8JxhykauzTC4bwha1J8.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/nxxCPRGTzxUH8SFMrIsvMmdxHti.jpg",
-    "category": "Película",
-    "genres": [
-      "Comedia",
-      "Fantasía",
-      "Familia"
-    ],
-    "year": "2024",
-    "rating": "6.9",
-    "updated": "2026-12-17 04:01:19",
-    "type": "movie"
-  },
-  {
-    "tmdb": 850888,
-    "title": "Sayen: La cazadora",
-    "plot": "El thriller lleno de acción sigue el viaje de Sayen, una mujer mapuche que descubre una peligrosa conspiración liderada por una corporación internacional que está destruyendo la tierra de su familia y devastando los ecosistemas locales en todo Chile, y se encarga de llevar a estas personas ante la justicia y salvar el legado de su familia.",
-    "poster": "https://image.tmdb.org/t/p/w500/rkvIQqHCEE0pj0yGJqsYC97vjjI.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/AuTfo1lbE8s2Y8RVTmlbJAeLWPK.jpg",
-    "category": "Película",
-    "genres": [
-      "Acción",
-      "Suspense"
-    ],
-    "year": "2024",
-    "rating": "5.9",
-    "updated": "2026-12-17 02:01:16",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1001028,
-    "title": "Cuestión de principios",
-    "plot": "2012, John Dalli, Comisario Europeo de Salud, es acusado de corrupción y tráfico de influencias en relación con la industria tabacalera. El eurodiputado francés José Bové, político inconformista y figura destacada del partido ecologista, sospecha de una trampa del fabricante de tabaco Swedish Match en la que podría estar implicado el presidente de la Comisión Europea, José Barroso. Solo contra todo pronóstico, decide investigar y desentrañar esta historia que sacudió los cimientos de todas las instituciones europeas.",
-    "poster": "https://image.tmdb.org/t/p/w500/mRAiHcDDhxyLeeZBTzwdJUQOkiM.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/8VNHTuy6iChImOZM6pQtqDSFeo.jpg",
-    "category": "Película",
-    "genres": [
-      "Suspense",
-      "Drama"
-    ],
-    "year": "2024",
-    "rating": "6.5",
-    "updated": "2026-12-17 02:01:16",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1084736,
-    "title": "El Conde de Montecristo",
-    "plot": "Todos los sueños del joven Edmundo Dantés están a punto de hacerse realidad. Traicionado por sus rivales, es encarcelado sin juicio en el Castillo de If sin esperanza de escapar. Tras catorce años de encierro, Dantés consigue escapar y hacerse con el legendario tesoro escondido en la isla de Montecristo. Ahora, con una enorme fortuna, urde un plan extraordinario para vengarse.",
-    "poster": "https://image.tmdb.org/t/p/w500/r2PGzaGA7bgcuy6PX7nx0BfDYsK.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/bxT8jFcWNuWK5LmVo1oGhAm4dnZ.jpg",
-    "category": "Película",
-    "genres": [
-      "Aventura",
-      "Acción",
-      "Drama"
-    ],
-    "year": "2024",
-    "rating": "7.8",
-    "updated": "2026-12-17 02:01:16",
-    "type": "movie"
-  },
-  {
-    "tmdb": 31439,
-    "title": "¡Vivir!",
-    "plot": "Después de verse obligado a abandonar su casa y su familia por deudas de juego, un hombre rehace su vida como titiritero hasta que se ve envuelto en la revolución maoísta. Cuando consigue volver con su mujer y sus hijos, ya nada es como antes.",
-    "poster": "https://image.tmdb.org/t/p/w500/mIx0Mk2XkYS7TjLZsMcLiWv0SHy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/s7xVB5OPWw6GO40VBeEJcX9EwNt.jpg",
-    "category": "Película",
-    "genres": [
-      "Drama",
-      "Romance",
-      "Bélica"
-    ],
-    "year": "1994",
-    "rating": "8.2",
-    "updated": "2026-12-17 02:01:16",
-    "type": "movie"
-  },
-  {
-    "tmdb": 914215,
-    "title": "Humano",
-    "plot": "A raíz de un colapso ambiental que está obligando a la humanidad a deshacerse del 20 % de su población, una cena familiar estalla en caos cuando un padre anuncia su plan de de enrolarse en el nuevo programa de eutanasia del gobierno.",
-    "poster": "https://image.tmdb.org/t/p/w500/ffUU2c3qLtggje1kqwG1o45uFdM.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/mwI1OarF7BVWwn5O1Ng73UhyctP.jpg",
-    "category": "Película",
-    "genres": [
-      "Terror",
-      "Ciencia ficción",
-      "Suspense"
-    ],
-    "year": "2024",
-    "rating": "5.4",
-    "updated": "2026-12-17 02:01:16",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1155605,
-    "title": "Fiesta en la madriguera",
-    "plot": "En esta comedia de humor negro, la vida de un niño criado entre opulencia y cultura, contrasta con las sombras suscitadas por las actividades delictivas de su padre.",
-    "poster": "https://image.tmdb.org/t/p/w500/bMJWHovJJLBRnWX75sO6zRgfOO3.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/vmLiR6z8Jtd75hzI0W7aYoNsBjd.jpg",
-    "category": "Película",
-    "genres": [
-      "Comedia",
-      "Drama"
-    ],
-    "year": "2024",
-    "rating": "6.8",
-    "updated": "2026-12-17 02:01:16",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1229955,
-    "title": "Mamífera",
-    "plot": "Lola (40) disfruta de una vida feliz con su pareja, Bruno, hasta que un embarazo inesperado revoluciona todos sus planes. Ella tiene claro que no quiere ser madre, y se enfrenta a las expectativas sociales y los temores internos sobre las repercusiones de esta decisión. De forma inesperada, Bruno duda sobre su deseo de ser padre, y esto hace trastornar la búsqueda de claridad de Lola sobre su futuro.",
-    "poster": "https://image.tmdb.org/t/p/w500/27U9LS1zA5IocsyMYzktOjJfgSu.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/lDZ0PmPvS5ZgqnRzhqsnjjAvWTp.jpg",
-    "category": "Película",
-    "genres": [
-      "Comedia",
-      "Drama"
-    ],
-    "year": "2024",
-    "rating": "6.1",
-    "updated": "2026-12-17 02:01:16",
     "type": "movie"
   }
 ]
