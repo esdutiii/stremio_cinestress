@@ -1,18 +1,214 @@
 [
   {
-    "tmdb": 1087388,
-    "title": "Sting. Araña asesina",
-    "plot": "Charlotte, una rebelde niña de 12 años, adopta a una pequeña araña como mascota que encuentra en su ruinoso edificio. Esta empieza a adquirir un tamaño gigantesco y su apetito es cada vez más insaciable. Es entonces cuando Charlotte y su familia se ven atrapados y obligados a luchar por su supervivencia.",
-    "poster": "https://image.tmdb.org/t/p/w500/udHL7wQ1EQtiL5FqGMq9IWIyy9z.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/nxWLeBDkzW9py6vBAkvQ7o68ZHM.jpg",
+    "tmdb": 203737,
+    "title": "Oshi no Ko",
+    "plot": "Un médico de pueblo se ve arrastrado al implacable mundo del entretenimiento cuando se cruza con una estrella juvenil que esconde un secreto.",
+    "poster": "https://image.tmdb.org/t/p/w500/wXNebTabVlyeRh77uozHWBqbMao.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/s76eYQi6hcAcOVYpVd9hofdyt11.jpg",
+    "category": "Anime",
+    "genres": [
+      "Animación",
+      "Drama"
+    ],
+    "year": "2023",
+    "rating": "8.3",
+    "updated": "2026-12-17 08:01:28",
+    "type": "series"
+  },
+  {
+    "tmdb": 210879,
+    "title": "Rurouni Kenshin",
+    "plot": "Readaptación de la serie manga principal.\n\nHace ciento cuarenta años en Kioto, con la llegada de los \"Barcos Negros\" estadounidenses, surgió un guerrero que, derribando hombres con su espada ensangrentada, se ganó el nombre de Hitokiri, ¡asesino! Su espada asesina ayudó a cerrar la turbulenta era de Bakumatsu y abrió la era progresiva conocida como Meiji. Luego desapareció y, con el correr de los años, se convirtió en leyenda.",
+    "poster": "https://image.tmdb.org/t/p/w500/mCafSOuO3PqgoxaweNCo45KpctE.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/xV0Xro8G20SgxYfGrXun26k7eVp.jpg",
+    "category": "Anime",
+    "genres": [
+      "Animación",
+      "Action & Adventure"
+    ],
+    "year": "2023",
+    "rating": "8.3",
+    "updated": "2026-12-17 08:01:28",
+    "type": "series"
+  },
+  {
+    "tmdb": 942251,
+    "title": "El Regreso De Manson",
+    "plot": "Una joven pareja alquila un piso en el desierto como telón de fondo perfecto para grabar una audición de una prometedora película sobre Charles Manson. Todo cambia cuando los oscuros eventos del material de la película se empiezan a hacer realidad. Poco a poco, se encuentran entrelazados en una trama oculta y siniestra dirigida por un líder oculto.",
+    "poster": "https://image.tmdb.org/t/p/w500/jdkQCHDsPhPH28MDOsJDaSDgg81.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/taVJC6JJntROwsXm9zfveCcti2J.jpg",
     "category": "Película",
     "genres": [
       "Terror",
       "Suspense"
     ],
+    "year": "2023",
+    "rating": "4.1",
+    "updated": "2026-12-17 08:01:28",
+    "type": "movie"
+  },
+  {
+    "tmdb": 347754,
+    "title": "Curve (La curva de la muerte)",
+    "plot": "Una joven a punto de casarse estrella su coche deliberadamente en una carretera desierta, tratando de huir de un autoestopista encantador que resulta ser un verdadero depredador. Cuando su plan sale mal y queda atrapada en su vehículo volcado, se defiende como puede contra el terrorífico psicópata... hasta que descubre la estremecedora verdad que aviva hasta límites increíbles su instinto por sobrevivir.",
+    "poster": "https://image.tmdb.org/t/p/w500/p4pxriQZrKgppwH5azOXdsUiI8r.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/54WscT5majJBU3MbeHLc2BOywdZ.jpg",
+    "category": "Película",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "year": "2015",
+    "rating": "5.7",
+    "updated": "2026-12-17 08:01:28",
+    "type": "movie"
+  },
+  {
+    "tmdb": 594692,
+    "title": "Madre",
+    "plot": "Elena perdió a su hijo Iván, de seis años, en una playa de Francia. Ahora Elena vive en esa playa y está empezando a salir de ese oscuro túnel donde ha permanecido anclada todo este tiempo.",
+    "poster": "https://image.tmdb.org/t/p/w500/eO5rhMM2SftbAUWDGclVuaBVL5W.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/eZGfcExvsCHX0Vv7p1fRwpKlXoW.jpg",
+    "category": "Película",
+    "genres": [
+      "Drama",
+      "Suspense"
+    ],
+    "year": "2019",
+    "rating": "6.7",
+    "updated": "2026-12-17 08:01:28",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1272068,
+    "title": "Mary Beard: emperadores romanos",
+    "plot": "Los emperadores romanos alcanzaron niveles extraordinarios de poder, pero a menudo vivían bajo la constante amenaza de ser asesinados. Tras su muerte, su legado podía ser ensalzado o destruido por escritores que buscaban el favor de los nuevos gobernantes. Este documental, guiado por la historiadora Mary Beard, desvela las exageradas historias de emperadores como Nerón y Calígula y ofrece una mirada a la vida de los personajes menos visibles de la corte imperial, desde cocineros hasta esclavos sexuales y guardaespaldas. A través de sus epitafios, Beard nos acerca a la realidad de figuras como Augusto, Adriano y Marco Aurelio, y también a emperadores temidos como Domiciano.",
+    "poster": "https://image.tmdb.org/t/p/w500/bp4IcgdLCzPOWLX2v1ZdwPdazHs.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ziKEWgertp4RSpiBmZqlhFsg6Bw.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental",
+      "Historia"
+    ],
     "year": "2024",
-    "rating": "6.1",
-    "updated": "2026-12-17 07:01:25",
+    "rating": "8.1",
+    "updated": "2026-12-17 08:01:28",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1111873,
+    "title": "Abigail",
+    "plot": "A una banda de delincuentes se les ha encargado secuestrar a Abigail, una bailarina de doce años hija de una poderosa figura del inframundo. Su misión requiere también vigilarla durante la noche para poder cobrar un rescate de 50 millones de dólares. En una mansión aislada, los captores comienzan a desaparecer, uno por uno, y descubren, para su creciente horror, que la pequeña niña con la que están encerrados no es normal y está mostrando su verdadera naturaleza.",
+    "poster": "https://image.tmdb.org/t/p/w500/1wIp3yBijtgEpQrHZLqoX5laGLJ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2TPoqmatGDfBOiRxqNoL11ncCJe.jpg",
+    "category": "Película",
+    "genres": [
+      "Terror",
+      "Suspense",
+      "Comedia"
+    ],
+    "year": "2024",
+    "rating": "6.6",
+    "updated": "2026-12-17 08:01:28",
+    "type": "movie"
+  },
+  {
+    "tmdb": 882059,
+    "title": "Kill Boy",
+    "plot": "Boy (Bill Skarsgård) es un joven que deberá enfrentarse a la desquiciada matriarca de una corrupta dinastía postapocalíptica que lo dejó huérfano, sordo y sin voz. Tras vivir una trágica infancia, un enigmático chamán (Yayan Ruhian) le convertirá en un instrumento de venganza y lo soltará en su lejana distopía en vísperas de la matanza anual de disidentes. Intentando encontrar su lugar, Boy se unirá a un grupo de resistencia a la vez que mantendrá intensas discusiones con el fantasma de su rebelde hermana pequeña.",
+    "poster": "https://image.tmdb.org/t/p/w500/3Nc4gK8naRXUy9c8u74I89zWqLg.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/1LOT0yesrW1l98qYzMbzx6vCRbi.jpg",
+    "category": "Película",
+    "genres": [
+      "Crimen",
+      "Suspense",
+      "Acción"
+    ],
+    "year": "2024",
+    "rating": "6.6",
+    "updated": "2026-12-17 08:01:28",
+    "type": "movie"
+  },
+  {
+    "tmdb": 964877,
+    "title": "Nosotros, Los Leroy",
+    "plot": "Sandrine Leroy le anuncia a su marido Christophe que se quiere divorciar. Los hijos ya tienen casi edad para irse de casa. En un intento de darse una última oportunidad, tan atrevido como imposible, Christophe organiza un fin de semana para salvar su matrimonio: un viaje pasando por los lugares claves de la historia de su familia. Un viaje que no será para nada lo esperado...",
+    "poster": "https://image.tmdb.org/t/p/w500/f8hj5saFxYx6CBNgENkpl1qYbr7.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/6g0eMfWQvYWqzaZpvPukmvGZ6Ix.jpg",
+    "category": "Película",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "year": "2024",
+    "rating": "6.2",
+    "updated": "2026-12-17 08:01:28",
+    "type": "movie"
+  },
+  {
+    "tmdb": 210865,
+    "title": "Una nueva vida",
+    "plot": "Halis Korhan, desesperado por enderezar el rumbo de su nieto Ferit, decide casarlo para poner fin a su comportamiento irresponsable. Sin embargo, los planes toman un giro inesperado cuando Ferit se enamora de Seyran. Este romance no solo altera el destino de la pareja, sino también el de toda la familia, desatando conflictos y secretos ocultos.",
+    "poster": "https://image.tmdb.org/t/p/w500/9eAwXKhkNUgz1HceyYITi0uREGU.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/vDqCoaMU5FUAuUs0EvL4OAUCxJk.jpg",
+    "category": "Serie",
+    "genres": [
+      "Familia",
+      "Drama"
+    ],
+    "year": "2022",
+    "rating": "8.3",
+    "updated": "2026-12-17 08:01:28",
+    "type": "series"
+  },
+  {
+    "tmdb": 1920,
+    "title": "Twin Peaks",
+    "plot": "El excéntrico agente del FBI Dale Cooper llega a Twin Peaks, una pequeña población montañosa, para investigar el brutal asesinato de la joven y bella Laura Palmer, la chica más popular del instituto de la localidad. Con la ayuda del sheriff del pueblo, el amable Harry S. Truman, el agente Cooper comienza a interrogar a los habitantes del pueblo y va descubriendo poco a poco que muchos de ellos esconden oscuros y misteriosos secretos.",
+    "poster": "https://image.tmdb.org/t/p/w500/lA9CNSdo50iQPZ8A2fyVpMvJZAf.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/j5w04XEuFv85N3RIovXBJIHxjSb.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama",
+      "Misterio"
+    ],
+    "year": "1990",
+    "rating": "8.3",
+    "updated": "2026-12-17 08:01:28",
+    "type": "series"
+  },
+  {
+    "tmdb": 115223,
+    "title": "Pokémon Negro: Victini y Reshiram",
+    "plot": "Un héroe debe elegir: ¿el poder de los ideales... o el valor de la verdad? Cuando Ash y sus amigos toman parte en un torneo en el Pueblo Eindoak, encuentran al Pokémon singular Victini, que acabará por convertirse en su nuevo amigo. Sin embargo, ¡el desastre no tarda en llegar cuando Damon, un desacertado trotamundos, se apodera de Victini, al que pretende utilizar para sus propios fifi nes! ¿Podrá Ash demostrar su madera de héroe y conseguir la ayuda del legendario Reshiram (o de Zekrom) para rescatar a Victini y salvar al Pueblo Eindoak? Dos leyendas... ¡y dos versiones de la historia! Conoce ambas en las películas Negro: Victini y Reshiram y Blanco: Victini y Zekrom. ¡El doble de aventuras Pokémon!",
+    "poster": "https://image.tmdb.org/t/p/w500/aoxL0o7EISponMR0GWOLMGC6aBu.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2cpTYNwiC7RH5pLsZs7HIL6dBWB.jpg",
+    "category": "Anime",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Aventura",
+      "Drama",
+      "Fantasía"
+    ],
+    "year": "2011",
+    "rating": "6.5",
+    "updated": "2026-12-17 08:01:28",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1257687,
+    "title": "Reír, cantar, tal vez llorar",
+    "plot": "Un remake de Todos nos llamamos Alí de Fassbinder, esta vez protagonizado por una mujer trans.",
+    "poster": "https://image.tmdb.org/t/p/w500/r1LLsRYsjWABiijLShnKkdCePUt.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/m5WiYhSPLzlcZD97rvS2RYpnZs6.jpg",
+    "category": "Película",
+    "genres": [
+      "Drama"
+    ],
+    "year": "2024",
+    "rating": "0",
+    "updated": "2026-12-17 08:01:28",
     "type": "movie"
   },
   {
@@ -28,7 +224,125 @@
     ],
     "year": "2022",
     "rating": "7.9",
-    "updated": "2026-12-17 07:01:25",
+    "updated": "2026-12-17 08:01:28",
+    "type": "series"
+  },
+  {
+    "tmdb": 208336,
+    "title": "La venganza de los otros",
+    "plot": "Un chico cae y muere en el instituto, pero Ok Chanmi no cree que su hermano mellizo Park Wonseok se suicidase. Chanmi se traslada al instituto de su hermano, el instituto Yongtan, y conoce a Ji Sooheon, testigo de la muerte de su hermano. Un \"héroe\" que venga a alumnas víctimas de abusos aparece en el instituto Yongtan. Chanmi especula que puede esatr relacionado con su hermano y empieza a buscar al héroe.",
+    "poster": "https://image.tmdb.org/t/p/w500/9CO3b2aISmyH9ZYRdOyVmb0wHaj.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/zbzldNycqQy1O9gP5vwJf9HECwk.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama",
+      "Misterio"
+    ],
+    "year": "2022",
+    "rating": "8.2",
+    "updated": "2026-12-17 08:01:28",
+    "type": "series"
+  },
+  {
+    "tmdb": 211051,
+    "title": "Mi daimon",
+    "plot": "Para salvar a su madre, un niño con un corazón de oro y su diminuta amiga diabla recorren un Japón postapocalíptico acechados por fuerzas muy oscuras.",
+    "poster": "https://image.tmdb.org/t/p/w500/xN3i6kH84Z0100AWWmitvmnFqCH.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/mlU4e4NwPz28jSTq5Yzb6AuHqcN.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Sci-Fi & Fantasy",
+      "Action & Adventure",
+      "Drama"
+    ],
+    "year": "2023",
+    "rating": "8",
+    "updated": "2026-12-17 08:01:28",
+    "type": "series"
+  },
+  {
+    "tmdb": 213402,
+    "title": "Campfire Cooking in Another World with My Absurd Skill",
+    "plot": "Tsuyoshi Mukoda es un oficinista cualquiera al que de repente transportan a otro mundo. La habilidad única que obtiene al llegar a este nuevo mundo es una que parece un tanto inútil, “Supermercado Online”. Al inicio Mukoda está muy deprimido, ¡pero resulta que toda la comida moderna que puede proporcionar a este nuevo mundo con su nueva habilidad tiene algunos efectos increíbles!",
+    "poster": "https://image.tmdb.org/t/p/w500/6IZkTbgZEkzeVPKqfe644mSxbfF.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/47cdJm6WGJqCsdE6QvPh6fLKwuo.jpg",
+    "category": "Anime",
+    "genres": [
+      "Animación",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy",
+      "Comedia"
+    ],
+    "year": "2023",
+    "rating": "8.2",
+    "updated": "2026-12-17 08:01:28",
+    "type": "series"
+  },
+  {
+    "tmdb": 8414,
+    "title": "Interview",
+    "plot": "Basado en el film homónimo del malogrado director holandés Theo Van Gogh. Pierre Peders (Steve Buscemi), un prestigioso corresponsal de guerra que atraviesa un momento crítico, se ha endurecido presenciando las inimaginables atrocidades cometidas por las tropas. Un día su editor lo obliga a entrevistar a Katya (Sienna Miller), la actriz de telenovelas más famosa del mundo. Aunque ofendido y humillado, Pierre se pone en contacto con Katya, convencido de que la entrevista será absurda e irrelevante; sin embargo, su encuentro con la mujer le deparará más de una sorpresa; descubre que bajo el glamour y el lujo que la rodean, hay una mujer inteligente, de ingenio afilado, con sus cicatrices y recovecos. Ambos comienzan a tejer entonces una entrevista llena de afiladas críticas, tensión sexual y lúcidas reflexiones sobre todo y sobre todos.",
+    "poster": "https://image.tmdb.org/t/p/w500/vhKWmycfJt2Hn0d3gkcB6VaMxOx.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/u7joMKgr6olZ4A8nGgztYJR1YDG.jpg",
+    "category": "Película",
+    "genres": [
+      "Drama"
+    ],
+    "year": "2007",
+    "rating": "6.3",
+    "updated": "2026-12-17 08:01:28",
+    "type": "movie"
+  },
+  {
+    "tmdb": 9825,
+    "title": "Mandíbulas",
+    "plot": "Cuando un hombre es comido vivo por una criatura desconocida, el guardián local se une con una paleontóloga de Nueva York para encontrar a la bestia.  Añade a la mezcla un filántropo excéntrico con una inclinación por los cocodrilos y...ya lo tenemos!.  Este lago remoto y tranquilo es de repente el foco de una intensa búsqueda de un cocodrilo con un gusto por los animales vivos....y las personas!",
+    "poster": "https://image.tmdb.org/t/p/w500/99VBWFq4ekkP2kjIkYaUH8YSbyx.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/pbASW9fGXms2u3Y6LyYUQPqaSlU.jpg",
+    "category": "Película",
+    "genres": [
+      "Terror",
+      "Comedia",
+      "Acción",
+      "Ciencia ficción",
+      "Suspense"
+    ],
+    "year": "1999",
+    "rating": "5.9",
+    "updated": "2026-12-17 08:01:28",
+    "type": "movie"
+  },
+  {
+    "tmdb": 136273,
+    "title": "Vulnerables",
+    "plot": "Una mujer, Carla (Paula Echevarría), acaba de ser madre. Sin embargo, el parto se ha adelantado a las previsiones, y el niño ha nacido prematuro. La madre inexperta adquiere un sentimiento de protección obsesivo frente a su bebé. La vulnerabilidad del pequeño la sobrecoge, y piensa que cualquier cosa mala le puede ocurrir.  La joven decidirá trasladarse a vivir a un antigua casa familiar en la Mancha, apartada de todo y de todos. Necesita paz y tranquilidad y estar con su niño pero, el regreso a los espacios del pasado le convocará una serie de recuerdos que creía totalmente olvidados. El choque entre la realidad y el mundo paralelo de su memoria comenzarán a traicionarla. ¿Qué esconde Carla? ¿Qué le atormenta?",
+    "poster": "https://image.tmdb.org/t/p/w500/bB9HTFFFsfuF8h6t2uysTMMdQbn.jpg",
+    "backdrop": "",
+    "category": "Película",
+    "genres": [
+      "Drama"
+    ],
+    "year": "2012",
+    "rating": "5.5",
+    "updated": "2026-12-17 08:01:28",
+    "type": "movie"
+  },
+  {
+    "tmdb": 211684,
+    "title": "The Walking Dead: Daryl Dixon",
+    "plot": "Daryl (Reedus) desembarca en Francia y trata de averiguar cómo ha llegado hasta allí y por qué. La serie sigue su viaje a través de una Francia rota pero resiliente mientras espera encontrar el camino de vuelta a casa. Sin embargo, a medida que avanza en su viaje, las conexiones que establece por el camino complican su plan final.",
+    "poster": "https://image.tmdb.org/t/p/w500/1e6y2MiGL7KCTJfpqa3cNHLDpF3.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/hXRAKps7stKEcRZzub7YPHFTJkK.jpg",
+    "category": "Serie",
+    "genres": [
+      "Sci-Fi & Fantasy",
+      "Action & Adventure",
+      "Drama"
+    ],
+    "year": "2023",
+    "rating": "7.9",
+    "updated": "2026-12-17 08:01:28",
     "type": "series"
   },
   {
@@ -47,40 +361,6 @@
     "rating": "6.9",
     "updated": "2026-12-17 07:01:25",
     "type": "movie"
-  },
-  {
-    "tmdb": 1920,
-    "title": "Twin Peaks",
-    "plot": "El excéntrico agente del FBI Dale Cooper llega a Twin Peaks, una pequeña población montañosa, para investigar el brutal asesinato de la joven y bella Laura Palmer, la chica más popular del instituto de la localidad. Con la ayuda del sheriff del pueblo, el amable Harry S. Truman, el agente Cooper comienza a interrogar a los habitantes del pueblo y va descubriendo poco a poco que muchos de ellos esconden oscuros y misteriosos secretos.",
-    "poster": "https://image.tmdb.org/t/p/w500/lA9CNSdo50iQPZ8A2fyVpMvJZAf.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/j5w04XEuFv85N3RIovXBJIHxjSb.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama",
-      "Misterio"
-    ],
-    "year": "1990",
-    "rating": "8.3",
-    "updated": "2026-12-17 07:01:25",
-    "type": "series"
-  },
-  {
-    "tmdb": 19239,
-    "title": "Conan, el niño del futuro",
-    "plot": "La acción trascurre 20 años después de la tercera guerra mundial. La raza humana y la tecnología han sido prácticamente borradas de la faz de la tierra por los terremotos y tsunamis provocados por el uso de armas magnéticas. Conan y su abuelo habitan en un tranquilo atolón, la Isla Perdida, creyéndose solos en el mundo, hasta que una muchacha llamada Lana aparece desvanecida en la playa, perseguida por unos soldados que intentarán llevársela por la fuerza. Esto cambiará drásticamente la vida de Conan y le llevará a correr las más increíbles aventuras para tratar de rescatar a su nueva amiga de las garras de los egoístas y peligrosos hombres de la Ciudad de Industria, que ansían hacerse con el secreto de la energía solar y así poder controlar lo que queda de la civilización humana... Es la primera serie dirigida por el prestigioso Hayao Miyazaki.",
-    "poster": "https://image.tmdb.org/t/p/w500/2H14yE1oY6qh8PtR4Aib7a8g6Sd.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/rcFkixO3vY2oyBM7NQsL3SPcXas.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "Action & Adventure",
-      "Sci-Fi & Fantasy",
-      "Familia"
-    ],
-    "year": "1978",
-    "rating": "8.3",
-    "updated": "2026-12-17 07:01:25",
-    "type": "series"
   },
   {
     "tmdb": 198049,
@@ -114,6 +394,24 @@
     "type": "series"
   },
   {
+    "tmdb": 19239,
+    "title": "Conan, el niño del futuro",
+    "plot": "La acción trascurre 20 años después de la tercera guerra mundial. La raza humana y la tecnología han sido prácticamente borradas de la faz de la tierra por los terremotos y tsunamis provocados por el uso de armas magnéticas. Conan y su abuelo habitan en un tranquilo atolón, la Isla Perdida, creyéndose solos en el mundo, hasta que una muchacha llamada Lana aparece desvanecida en la playa, perseguida por unos soldados que intentarán llevársela por la fuerza. Esto cambiará drásticamente la vida de Conan y le llevará a correr las más increíbles aventuras para tratar de rescatar a su nueva amiga de las garras de los egoístas y peligrosos hombres de la Ciudad de Industria, que ansían hacerse con el secreto de la energía solar y así poder controlar lo que queda de la civilización humana... Es la primera serie dirigida por el prestigioso Hayao Miyazaki.",
+    "poster": "https://image.tmdb.org/t/p/w500/2H14yE1oY6qh8PtR4Aib7a8g6Sd.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/rcFkixO3vY2oyBM7NQsL3SPcXas.jpg",
+    "category": "Anime",
+    "genres": [
+      "Animación",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy",
+      "Familia"
+    ],
+    "year": "1978",
+    "rating": "8.3",
+    "updated": "2026-12-17 07:01:25",
+    "type": "series"
+  },
+  {
     "tmdb": 1025596,
     "title": "Muerte en la nieve",
     "plot": "Cliff, un vendedor ambulante que se ahoga bajo el peso de mantener a su familia, termina en un camino peligroso después de reencontrarse con Ricky, un viejo colega.",
@@ -131,21 +429,83 @@
     "type": "movie"
   },
   {
-    "tmdb": 923667,
-    "title": "La ciudad de los guerreros",
-    "plot": "En los años ochenta, el único lugar de Hong Kong donde no se aplicaba la ley británica era la temida Ciudad Amurallada de Kowloon, un enclave entregado a las bandas y al tráfico de todo tipo. Huyendo del poderoso jefe de las tríadas Mr. Big, el emigrante ilegal Chan Lok-kwun se refugia en Kowloon City, donde es acogido bajo la protección de Ciclón, líder de la Ciudadela. Junto a los demás marginados de su clan, tendrán que hacer frente a la invasión de la banda de Mr. Big y proteger el refugio en que se ha convertido para ellos la ciudad fortificada.",
-    "poster": "https://image.tmdb.org/t/p/w500/5gwxDPkp091c8rMp4W8RT8aeEnz.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/80Mr5HAYkBnpXLp7cWBkr7TZq6K.jpg",
+    "tmdb": 1087388,
+    "title": "Sting. Araña asesina",
+    "plot": "Charlotte, una rebelde niña de 12 años, adopta a una pequeña araña como mascota que encuentra en su ruinoso edificio. Esta empieza a adquirir un tamaño gigantesco y su apetito es cada vez más insaciable. Es entonces cuando Charlotte y su familia se ven atrapados y obligados a luchar por su supervivencia.",
+    "poster": "https://image.tmdb.org/t/p/w500/udHL7wQ1EQtiL5FqGMq9IWIyy9z.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/nxWLeBDkzW9py6vBAkvQ7o68ZHM.jpg",
     "category": "Película",
     "genres": [
-      "Acción",
-      "Crimen",
+      "Terror",
       "Suspense"
     ],
     "year": "2024",
-    "rating": "7.0",
+    "rating": "6.1",
+    "updated": "2026-12-17 07:01:25",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1317603,
+    "title": "Perdidos en el Amazonas",
+    "plot": "“Perdidos en el Amazonas” narra la misión de búsqueda de cuatro niños indígenas que estuvieron perdidos durante 40 días en la selva del Amazonas en 2023. El documental, es el relato épico de un milagro que conmocionó al mundo.  La película emociona gracias al testimonio de los principales protagonistas de lo ocurrido, al tiempo que narra la tensión de una carrera a contra reloj por encontrar con vida a Lesly de 13 años y a sus tres hermanos, incluido un bebé de 11 meses. Todo ello, bajo el paraguas de la llamada Operación Esperanza, que por primera vez aunó con un mismo objetivo al ejército y a la guardia indígena, históricamente enfrentados.",
+    "poster": "https://image.tmdb.org/t/p/w500/1tzqaq8FPUSPOo4yRNROK3YZVHH.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/kU5TPiuGYJLIkgmVPfkN4oblq7f.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2024",
+    "rating": "0",
     "updated": "2026-12-17 06:01:29",
     "type": "movie"
+  },
+  {
+    "tmdb": 1274935,
+    "title": "La Casa",
+    "plot": "En un mundo hostil, Lucas vive sin futuro entre las ruinas y el barro. Con las manos manchadas por su pasado, huye de todo lo que conoce y rechaza un mundo del que se esconde con la esperanza de encontrar paz dentro y fuera de sí.",
+    "poster": "https://image.tmdb.org/t/p/w500/40QAQ8V6dWTANaDjO2S3p2hp673.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/23VfiaswLteNAHKHTiiWuyg9901.jpg",
+    "category": "Película",
+    "genres": [
+      "Drama",
+      "Ciencia ficción"
+    ],
+    "year": "2024",
+    "rating": "0",
+    "updated": "2026-12-17 06:01:29",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1911,
+    "title": "Bones",
+    "plot": "Una antropóloga forense y un engreído agente del FBI forman equipo para investigar las causas de los homicidios que investigan.",
+    "poster": "https://image.tmdb.org/t/p/w500/eyTu5c8LniVciRZIOSHTvvkkgJa.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/aSye04zKzWtUP3U6Cl4bOXc5Ih9.jpg",
+    "category": "Serie",
+    "genres": [
+      "Crimen",
+      "Drama"
+    ],
+    "year": "2005",
+    "rating": "8.1",
+    "updated": "2026-12-17 06:01:29",
+    "type": "series"
+  },
+  {
+    "tmdb": 1891,
+    "title": "Roma",
+    "plot": "Cuatro siglos después de la fundación de la República (509 a.C.), Roma es la ciudad más poderosa del mundo, una metrópoli cosmopolita de un millón de personas, el epicentro de un imperio en expansión. La República se basó en la separación de poderes y creó los mecanismos necesarios para evitar que un solo hombre acumulara demasiado poder. Sin embargo, con el paso del tiempo, la corrupción, el lujo y los excesos fueron carcomiendo esos principios.\n\nLa serie es una historia sobre la vida tanto de romanos ilustres como ordinarios, situada en los últimos días de la República Romana.",
+    "poster": "https://image.tmdb.org/t/p/w500/pfe8tcOhjseH2OBz2NKk9HQ4WdK.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/b2fhZk0xB2TgMsDXT6goR28PoHX.jpg",
+    "category": "Serie",
+    "genres": [
+      "Action & Adventure",
+      "Drama"
+    ],
+    "year": "2005",
+    "rating": "8.2",
+    "updated": "2026-12-17 06:01:29",
+    "type": "series"
   },
   {
     "tmdb": 1362098,
@@ -159,6 +519,51 @@
     ],
     "year": "2024",
     "rating": "0",
+    "updated": "2026-12-17 06:01:29",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1175075,
+    "title": "Menudas piezas",
+    "plot": "Tras un traumático divorcio, Candela pierde su trabajo en un colegio de élite. Tiene que volver al barrio que abandonó y pedir ayuda a su hermana y a su padre, y dar clases en su antiguo instituto a alumnos con problemas de integración.",
+    "poster": "https://image.tmdb.org/t/p/w500/epxMmvLaQmInLeRNOIMfRaJrhSZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2UYUojn45G06tk2gTbQc20DQGCm.jpg",
+    "category": "Película",
+    "genres": [
+      "Comedia"
+    ],
+    "year": "2024",
+    "rating": "7",
+    "updated": "2026-12-17 06:01:29",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1416345,
+    "title": "Un año en órbita",
+    "plot": "El documental sigue las historias más importantes de 2024 a través de imágenes satelitales tomadas desde el espacio que aportan información única sobre la belleza y la vulnerabilidad de nuestro planeta y la humanidad. Y revela verdades ocultas detrás de los titulares del año.",
+    "poster": "https://image.tmdb.org/t/p/w500/4gEwV6DelyoFQsEpGwkR7AS4cpf.jpg",
+    "backdrop": "",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2024",
+    "rating": "6",
+    "updated": "2026-12-17 06:01:29",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1009679,
+    "title": "Kilómetros duros",
+    "plot": "Un trabajador social de una prisión juvenil reúne a un equipo ciclista de adolescentes convictos y los lleva a un viaje transformador de 1.000 millas. Inspirada en la vida de Greg Townsend y el equipo ciclista de la Academia Ridgeview. Esta es la historia de cómo estos jóvenes con problemas encontraron otra marcha.",
+    "poster": "https://image.tmdb.org/t/p/w500/XTlcSch4PLFirv5bTJ6KqhhIV6.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/6oM1Im24YnH6RTmziatTIcxRRG5.jpg",
+    "category": "Película",
+    "genres": [
+      "Drama"
+    ],
+    "year": "2024",
+    "rating": "6.8",
     "updated": "2026-12-17 06:01:29",
     "type": "movie"
   },
@@ -180,20 +585,68 @@
     "type": "movie"
   },
   {
-    "tmdb": 1911,
-    "title": "Bones",
-    "plot": "Una antropóloga forense y un engreído agente del FBI forman equipo para investigar las causas de los homicidios que investigan.",
-    "poster": "https://image.tmdb.org/t/p/w500/eyTu5c8LniVciRZIOSHTvvkkgJa.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/aSye04zKzWtUP3U6Cl4bOXc5Ih9.jpg",
-    "category": "Serie",
+    "tmdb": 1204883,
+    "title": "Un Día Cualquiera",
+    "plot": "Un grupo de amigos van a pasar un fin de semana a una casa rural. Un lugar lejano y aparentemente tranquilo, donde nada es lo que parece, ni siquiera la amistad.",
+    "poster": "https://image.tmdb.org/t/p/w500/mJSyDRmxwdpwBu2o1G2VdHv8fDZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/u5wqJnlcE4BIUSLXFmHRfZHoYFB.jpg",
+    "category": "Película",
     "genres": [
-      "Crimen",
-      "Drama"
+      "Suspense",
+      "Terror"
     ],
-    "year": "2005",
-    "rating": "8.1",
+    "year": "2024",
+    "rating": "5.1",
     "updated": "2026-12-17 06:01:29",
-    "type": "series"
+    "type": "movie"
+  },
+  {
+    "tmdb": 923667,
+    "title": "La ciudad de los guerreros",
+    "plot": "En los años ochenta, el único lugar de Hong Kong donde no se aplicaba la ley británica era la temida Ciudad Amurallada de Kowloon, un enclave entregado a las bandas y al tráfico de todo tipo. Huyendo del poderoso jefe de las tríadas Mr. Big, el emigrante ilegal Chan Lok-kwun se refugia en Kowloon City, donde es acogido bajo la protección de Ciclón, líder de la Ciudadela. Junto a los demás marginados de su clan, tendrán que hacer frente a la invasión de la banda de Mr. Big y proteger el refugio en que se ha convertido para ellos la ciudad fortificada.",
+    "poster": "https://image.tmdb.org/t/p/w500/5gwxDPkp091c8rMp4W8RT8aeEnz.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/80Mr5HAYkBnpXLp7cWBkr7TZq6K.jpg",
+    "category": "Película",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Suspense"
+    ],
+    "year": "2024",
+    "rating": "7.0",
+    "updated": "2026-12-17 06:01:29",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1281421,
+    "title": "Joaquín Sabina: Contra todo pronóstico",
+    "plot": "Último concierto de la gira que el cantante Joaquín Sabina realizó durante año 2023 con 56 conciertos en 13 países y con una asistencia superior a los 555.000 espectadores.",
+    "poster": "https://image.tmdb.org/t/p/w500/4eGFFe3BPKmCl6k3Y2CAv0QAbjV.jpg",
+    "backdrop": "",
+    "category": "Documental",
+    "genres": [
+      "Documental",
+      "Música"
+    ],
+    "year": "2024",
+    "rating": "6",
+    "updated": "2026-12-17 06:01:29",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1594134,
+    "title": "Voces en el hielo",
+    "plot": "En esta edición del Reto Pelayo Vida, cinco mujeres que han padecido cáncer, se aventuran en los campos helados de la Patagonia argentina. Un duelo contra las condiciones extremas de la naturaleza que les rodea, y que tendrán que superar para llegar a la cima de Gorra Blanca.",
+    "poster": "https://image.tmdb.org/t/p/w500/9kezc3NXWnLd8dtFlrORjfVG13.jpg",
+    "backdrop": "",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2024",
+    "rating": "0",
+    "updated": "2026-12-17 06:01:29",
+    "type": "movie"
   },
   {
     "tmdb": 1026880,
@@ -213,33 +666,32 @@
     "type": "movie"
   },
   {
-    "tmdb": 1416345,
-    "title": "Un año en órbita",
-    "plot": "El documental sigue las historias más importantes de 2024 a través de imágenes satelitales tomadas desde el espacio que aportan información única sobre la belleza y la vulnerabilidad de nuestro planeta y la humanidad. Y revela verdades ocultas detrás de los titulares del año.",
-    "poster": "https://image.tmdb.org/t/p/w500/4gEwV6DelyoFQsEpGwkR7AS4cpf.jpg",
+    "tmdb": 1251687,
+    "title": "No le digas a mamá que la niñera ha muerto",
+    "plot": "Tanya, de 17 años, se hace pasar por adulta y consigue un trabajo en una compañía de moda para mantener a sus hermanos durante el verano luego de que muriera la niñera racista y malhumorada que su madre había dejado a cargo.",
+    "poster": "https://image.tmdb.org/t/p/w500/qoK4U8sjUpXw0Ex5ouHqpon1VAm.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/xAAYm7bUC5LnAj2Hs2hePOMHh2z.jpg",
+    "category": "Película",
+    "genres": [
+      "Comedia"
+    ],
+    "year": "2024",
+    "rating": "5.5",
+    "updated": "2026-12-17 06:01:29",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1487307,
+    "title": "Kylie Minogue: Pop Icon",
+    "plot": "Narra la extraordinaria vida y carrera de Kylie Minogue, desde sus comienzos en la telenovela australiana \"Neighbours\" hasta su ascenso en el panorama musical.",
+    "poster": "https://image.tmdb.org/t/p/w500/jQxxpCzoh1Kb1NRrrgcUS5ytNjT.jpg",
     "backdrop": "",
     "category": "Documental",
     "genres": [
       "Documental"
     ],
     "year": "2024",
-    "rating": "6",
-    "updated": "2026-12-17 06:01:29",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1204883,
-    "title": "Un Día Cualquiera",
-    "plot": "Un grupo de amigos van a pasar un fin de semana a una casa rural. Un lugar lejano y aparentemente tranquilo, donde nada es lo que parece, ni siquiera la amistad.",
-    "poster": "https://image.tmdb.org/t/p/w500/mJSyDRmxwdpwBu2o1G2VdHv8fDZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/u5wqJnlcE4BIUSLXFmHRfZHoYFB.jpg",
-    "category": "Película",
-    "genres": [
-      "Suspense",
-      "Terror"
-    ],
-    "year": "2024",
-    "rating": "5.1",
+    "rating": "7",
     "updated": "2026-12-17 06:01:29",
     "type": "movie"
   },
@@ -263,92 +715,19 @@
     "type": "series"
   },
   {
-    "tmdb": 1009679,
-    "title": "Kilómetros duros",
-    "plot": "Un trabajador social de una prisión juvenil reúne a un equipo ciclista de adolescentes convictos y los lleva a un viaje transformador de 1.000 millas. Inspirada en la vida de Greg Townsend y el equipo ciclista de la Academia Ridgeview. Esta es la historia de cómo estos jóvenes con problemas encontraron otra marcha.",
-    "poster": "https://image.tmdb.org/t/p/w500/XTlcSch4PLFirv5bTJ6KqhhIV6.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/6oM1Im24YnH6RTmziatTIcxRRG5.jpg",
+    "tmdb": 1019317,
+    "title": "Robo",
+    "plot": "Narra la lucha de una mujer joven por defender su herencia indígena en un mundo donde la xenofobia va en aumento, el cambio climático amenaza la cría de renos y los jóvenes optan por el suicidio ante la desesperación colectiva.",
+    "poster": "https://image.tmdb.org/t/p/w500/cYrTM8yaHJJ5rKG5u3BpHI5Q80L.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ptjodfJgt3CSdryZI4zP9HsAWGS.jpg",
     "category": "Película",
     "genres": [
-      "Drama"
+      "Drama",
+      "Crimen",
+      "Suspense"
     ],
     "year": "2024",
-    "rating": "6.8",
-    "updated": "2026-12-17 06:01:29",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1487307,
-    "title": "Kylie Minogue: Pop Icon",
-    "plot": "Narra la extraordinaria vida y carrera de Kylie Minogue, desde sus comienzos en la telenovela australiana \"Neighbours\" hasta su ascenso en el panorama musical.",
-    "poster": "https://image.tmdb.org/t/p/w500/jQxxpCzoh1Kb1NRrrgcUS5ytNjT.jpg",
-    "backdrop": "",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2024",
-    "rating": "7",
-    "updated": "2026-12-17 06:01:29",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1175075,
-    "title": "Menudas piezas",
-    "plot": "Tras un traumático divorcio, Candela pierde su trabajo en un colegio de élite. Tiene que volver al barrio que abandonó y pedir ayuda a su hermana y a su padre, y dar clases en su antiguo instituto a alumnos con problemas de integración.",
-    "poster": "https://image.tmdb.org/t/p/w500/epxMmvLaQmInLeRNOIMfRaJrhSZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/2UYUojn45G06tk2gTbQc20DQGCm.jpg",
-    "category": "Película",
-    "genres": [
-      "Comedia"
-    ],
-    "year": "2024",
-    "rating": "7",
-    "updated": "2026-12-17 06:01:29",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1317603,
-    "title": "Perdidos en el Amazonas",
-    "plot": "“Perdidos en el Amazonas” narra la misión de búsqueda de cuatro niños indígenas que estuvieron perdidos durante 40 días en la selva del Amazonas en 2023. El documental, es el relato épico de un milagro que conmocionó al mundo.  La película emociona gracias al testimonio de los principales protagonistas de lo ocurrido, al tiempo que narra la tensión de una carrera a contra reloj por encontrar con vida a Lesly de 13 años y a sus tres hermanos, incluido un bebé de 11 meses. Todo ello, bajo el paraguas de la llamada Operación Esperanza, que por primera vez aunó con un mismo objetivo al ejército y a la guardia indígena, históricamente enfrentados.",
-    "poster": "https://image.tmdb.org/t/p/w500/1tzqaq8FPUSPOo4yRNROK3YZVHH.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/kU5TPiuGYJLIkgmVPfkN4oblq7f.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2024",
-    "rating": "0",
-    "updated": "2026-12-17 06:01:29",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1594134,
-    "title": "Voces en el hielo",
-    "plot": "En esta edición del Reto Pelayo Vida, cinco mujeres que han padecido cáncer, se aventuran en los campos helados de la Patagonia argentina. Un duelo contra las condiciones extremas de la naturaleza que les rodea, y que tendrán que superar para llegar a la cima de Gorra Blanca.",
-    "poster": "https://image.tmdb.org/t/p/w500/9kezc3NXWnLd8dtFlrORjfVG13.jpg",
-    "backdrop": "",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2024",
-    "rating": "0",
-    "updated": "2026-12-17 06:01:29",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1251687,
-    "title": "No le digas a mamá que la niñera ha muerto",
-    "plot": "Tanya, de 17 años, se hace pasar por adulta y consigue un trabajo en una compañía de moda para mantener a sus hermanos durante el verano luego de que muriera la niñera racista y malhumorada que su madre había dejado a cargo.",
-    "poster": "https://image.tmdb.org/t/p/w500/qoK4U8sjUpXw0Ex5ouHqpon1VAm.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/xAAYm7bUC5LnAj2Hs2hePOMHh2z.jpg",
-    "category": "Película",
-    "genres": [
-      "Comedia"
-    ],
-    "year": "2024",
-    "rating": "5.5",
+    "rating": "6.2",
     "updated": "2026-12-17 06:01:29",
     "type": "movie"
   },
@@ -368,146 +747,34 @@
     "type": "movie"
   },
   {
-    "tmdb": 1891,
-    "title": "Roma",
-    "plot": "Cuatro siglos después de la fundación de la República (509 a.C.), Roma es la ciudad más poderosa del mundo, una metrópoli cosmopolita de un millón de personas, el epicentro de un imperio en expansión. La República se basó en la separación de poderes y creó los mecanismos necesarios para evitar que un solo hombre acumulara demasiado poder. Sin embargo, con el paso del tiempo, la corrupción, el lujo y los excesos fueron carcomiendo esos principios.\n\nLa serie es una historia sobre la vida tanto de romanos ilustres como ordinarios, situada en los últimos días de la República Romana.",
-    "poster": "https://image.tmdb.org/t/p/w500/pfe8tcOhjseH2OBz2NKk9HQ4WdK.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/b2fhZk0xB2TgMsDXT6goR28PoHX.jpg",
-    "category": "Serie",
+    "tmdb": 1263371,
+    "title": "Un atentado americano: el camino hacial el 19 de abril",
+    "plot": "Este documental analiza el aumento de la violencia política a través de la historia del atentado de Oklahoma City en 1995, mostrando las raíces del sentimiento antigubernamental y sus repercusiones en la actualidad, junto con las advertencias cargadas de emoción de quienes sufrieron pérdidas trágicas en el ataque local más mortífero de la historia. Historia de estados unidos.",
+    "poster": "https://image.tmdb.org/t/p/w500/mmLZH3hP8ms4ZcTbFvFQholCRKp.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/p5528pZ15rKKKnDm0HLuueWe2ZN.jpg",
+    "category": "Documental",
     "genres": [
-      "Action & Adventure",
-      "Drama"
+      "Documental"
     ],
-    "year": "2005",
-    "rating": "8.2",
-    "updated": "2026-12-17 06:01:29",
-    "type": "series"
+    "year": "2024",
+    "rating": "6.3",
+    "updated": "2026-12-17 05:01:20",
+    "type": "movie"
   },
   {
-    "tmdb": 1274935,
-    "title": "La Casa",
-    "plot": "En un mundo hostil, Lucas vive sin futuro entre las ruinas y el barro. Con las manos manchadas por su pasado, huye de todo lo que conoce y rechaza un mundo del que se esconde con la esperanza de encontrar paz dentro y fuera de sí.",
-    "poster": "https://image.tmdb.org/t/p/w500/40QAQ8V6dWTANaDjO2S3p2hp673.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/23VfiaswLteNAHKHTiiWuyg9901.jpg",
-    "category": "Película",
+    "tmdb": 1115009,
+    "title": "Un héroe anónimo",
+    "plot": "La familia de David Smallbone se traslada de Australia a Estados Unidos en busca de un futuro mejor tras la quiebra de su exitosa compañía musical. Con nada más que sus siete hijos, maletas y su amor por la música, David y su esposa Helen, embarazada, se disponen a reconstruir sus vidas. La fe de Helen resiste contra viento y marea e inspira a su marido e hijos a aferrarse a la suya. Con sus propios sueños en suspenso, David y Helen empiezan a darse cuenta de la destreza musical de sus hijos, que llegarán a convertirse en dos de los artistas de más éxito en la historia de la música inspiradora: los artistas de KING + COUNTRY y Rebecca St. James, ganadores de cinco premios GRAMMY®.",
+    "poster": "https://image.tmdb.org/t/p/w500/80ARSA2k0sTgbRF9Z4oIj6gfdeh.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/73X7Yj9JmAKynrkPyo4iOaDXlz9.jpg",
+    "category": "Música",
     "genres": [
       "Drama",
-      "Ciencia ficción"
+      "Música",
+      "Familia"
     ],
     "year": "2024",
-    "rating": "0",
-    "updated": "2026-12-17 06:01:29",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1281421,
-    "title": "Joaquín Sabina: Contra todo pronóstico",
-    "plot": "Último concierto de la gira que el cantante Joaquín Sabina realizó durante año 2023 con 56 conciertos en 13 países y con una asistencia superior a los 555.000 espectadores.",
-    "poster": "https://image.tmdb.org/t/p/w500/4eGFFe3BPKmCl6k3Y2CAv0QAbjV.jpg",
-    "backdrop": "",
-    "category": "Documental",
-    "genres": [
-      "Documental",
-      "Música"
-    ],
-    "year": "2024",
-    "rating": "6",
-    "updated": "2026-12-17 06:01:29",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1019317,
-    "title": "Robo",
-    "plot": "Narra la lucha de una mujer joven por defender su herencia indígena en un mundo donde la xenofobia va en aumento, el cambio climático amenaza la cría de renos y los jóvenes optan por el suicidio ante la desesperación colectiva.",
-    "poster": "https://image.tmdb.org/t/p/w500/cYrTM8yaHJJ5rKG5u3BpHI5Q80L.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ptjodfJgt3CSdryZI4zP9HsAWGS.jpg",
-    "category": "Película",
-    "genres": [
-      "Drama",
-      "Crimen",
-      "Suspense"
-    ],
-    "year": "2024",
-    "rating": "6.2",
-    "updated": "2026-12-17 06:01:29",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1270943,
-    "title": "Que se sepa",
-    "plot": "Cuarenta años después de que ETA secuestrase a su familia y el Estado torturase y asesinase a su padre, Tamara Muruetagoiena se lanza a la infatigable búsqueda de la verdad y de la justicia, al tiempo que nos relata en primera persona su tragedia familiar: el impuesto revolucionario, el hecho de que ETA la mantuviera 17 días secuestrada, la desestructuración de su familia, el acoso del Estado y la presión política que padecieron, el juicio, la detención de su padre y su madre, las torturas sufridas, el asesinato…, pero también su propio camino, el de saber la verdad, reconocerla, así como el uso del diálogo como principal medio de resolución de los conflictos.",
-    "poster": "https://image.tmdb.org/t/p/w500/vnfrEqXJvvTHNR6ZvZsvbraeqU4.jpg",
-    "backdrop": "",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2024",
-    "rating": "5",
-    "updated": "2026-12-17 05:01:20",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1387291,
-    "title": "Una Maternidad Diferente",
-    "plot": "Heni es una mujer húngara de 36 años que vive en Barcelona. Siempre ha querido una familia grande y tradicional, pero a mediados de los treinta, a pesar de que tiene éxito, sigue soltera y sola. Decide tener un bebé y pronto elige a Andrey para que sea su co-padre, un expatriado ruso y gay que vive en la misma ciudad. Hay muchos desafíos por venir, pero su determinación nunca se desvanece. La película presenta un retrato íntimo de los nuevos padres y su inusual modelo familiar.",
-    "poster": "https://image.tmdb.org/t/p/w500/tDgqkgyK8X2H28BjwC3bNAD4Ln9.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/2mlmGjCBDyhNJXLsFfKibt4M6Dr.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2024",
-    "rating": "0",
-    "updated": "2026-12-17 05:01:20",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1429881,
-    "title": "Noah",
-    "plot": "Noah, una joven activista de 26 años, ha convertido su lucha contra siete enfermedades raras e incurables en un poderoso mensaje de resiliencia y esperanza. Desde su primera ecografía cuando tan solo contaba con un año, su vida ha estado marcada por pruebas, ingresos hospitalarios y operaciones arriesgadas, enfrentándose al dolor crónico y a la fragilidad de su salud. Sin embargo, esta no es solo una historia de sufrimiento; es el relato inspirador de una joven que ha encontrado la fuerza para sonreír y buscar la felicidad en medio de las adversidades. A través de su viaje, Noah demuestra que rendirse no es una opción, resurgiendo una y otra vez con la firme convicción de que “nada es imposible”. Una conmovedora exploración de la lucha por la vida y el poder del amor incondicional.",
-    "poster": "https://image.tmdb.org/t/p/w500/urcB4IYZMgidkhqdEDFZMZmwbXs.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/r0N6OqHml4OU1Cm4UmJVcD3Wilj.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2024",
-    "rating": "2",
-    "updated": "2026-12-17 05:01:20",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1116490,
-    "title": "Ladrones con clase",
-    "plot": "El ladrón profesional Mason pretende cometer su mayor atraco junto a su hermano: asaltar un banco. Cuando sale mal, se ven atrapados dentro rodeados por las fuerzas del orden. La tensión aumenta cuando Mason negocia con su examante, la negociadora principal. Cada atraco tiene su precio.",
-    "poster": "https://image.tmdb.org/t/p/w500/4SddrMgc4lEagsJOCHZ60bjohSD.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/6VoxDupaW2VXfLtJyeOoGCgXSjD.jpg",
-    "category": "Película",
-    "genres": [
-      "Acción",
-      "Suspense",
-      "Película de TV"
-    ],
-    "year": "2024",
-    "rating": "6.2",
-    "updated": "2026-12-17 05:01:20",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1159477,
-    "title": "Con la marea",
-    "plot": "Tras una terrible tormenta, los habitantes de una comunidad descubren a una niña con la capacidad de curarse a sí misma en un barco volcado en el puerto. Diez años después, este don inexplicable comenzará a causar destrucción, envidias y conflictos, cuando su protección cause más daño que el que puede sanar. Este relato moral explora las dinámicas de poder en una comunidad completamente aislada, la lucha entre el bien y el mal, y la imposición del individualismo sobre el bienestar colectivo.",
-    "poster": "https://image.tmdb.org/t/p/w500/ew4MFhQR6NiTdJiiFFGHo8z1qiT.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ms3xr7VJMuNJmI2sKn0UI2VygpD.jpg",
-    "category": "Película",
-    "genres": [
-      "Misterio",
-      "Fantasía",
-      "Suspense"
-    ],
-    "year": "2024",
-    "rating": "6.8",
+    "rating": "7.0",
     "updated": "2026-12-17 05:01:20",
     "type": "movie"
   },
@@ -546,19 +813,79 @@
     "type": "movie"
   },
   {
-    "tmdb": 1115009,
-    "title": "Un héroe anónimo",
-    "plot": "La familia de David Smallbone se traslada de Australia a Estados Unidos en busca de un futuro mejor tras la quiebra de su exitosa compañía musical. Con nada más que sus siete hijos, maletas y su amor por la música, David y su esposa Helen, embarazada, se disponen a reconstruir sus vidas. La fe de Helen resiste contra viento y marea e inspira a su marido e hijos a aferrarse a la suya. Con sus propios sueños en suspenso, David y Helen empiezan a darse cuenta de la destreza musical de sus hijos, que llegarán a convertirse en dos de los artistas de más éxito en la historia de la música inspiradora: los artistas de KING + COUNTRY y Rebecca St. James, ganadores de cinco premios GRAMMY®.",
-    "poster": "https://image.tmdb.org/t/p/w500/80ARSA2k0sTgbRF9Z4oIj6gfdeh.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/73X7Yj9JmAKynrkPyo4iOaDXlz9.jpg",
-    "category": "Música",
+    "tmdb": 1276527,
+    "title": "Pet Shop Boys: ayer y hoy",
+    "plot": "Neil Tennant y Chris Lowe, conocidos como Pet Shop Boys, son el dúo más exitoso del pop británico. Con más de 50 millones de discos vendidos y cuatro números uno en el Reino Unido, han mantenido un aura de privacidad durante décadas. Este documental de la BBC ofrece un acceso exclusivo a su gira \"Dreamworld\", desde los ensayos en Londres hasta el backstage en Helsinki. Además, el dúo reflexiona sobre la creación de su último disco, lanzado en 2024, y su evolución creativa a lo largo de cuarenta años.",
+    "poster": "https://image.tmdb.org/t/p/w500/7JG8MfpCOYqHVcTN9SfWdbqCjo3.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/aubClA7fQkMJFVaxQ8W9i94AbVC.jpg",
+    "category": "Documental",
     "genres": [
-      "Drama",
-      "Música",
-      "Familia"
+      "Documental",
+      "Música"
     ],
     "year": "2024",
-    "rating": "7.0",
+    "rating": "8.3",
+    "updated": "2026-12-17 05:01:20",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1115623,
+    "title": "Su último combate",
+    "plot": "Michael Rivers es un experto en artes marciales que se ve obligado a luchar en un torneo de lucha ilegal para salvar a su hija. A lo largo de su viaje, descubre que otros luchadores también se han visto obligados a luchar para salvar a sus seres queridos.",
+    "poster": "https://image.tmdb.org/t/p/w500/kql7GXTCeCoCZGYAwz1Hs7lAcv5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/g5Ha2DhXIuxsUl4gaDnbw3jOAlo.jpg",
+    "category": "Película",
+    "genres": [
+      "Acción",
+      "Suspense"
+    ],
+    "year": "2024",
+    "rating": "6.6",
+    "updated": "2026-12-17 05:01:20",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1387291,
+    "title": "Una Maternidad Diferente",
+    "plot": "Heni es una mujer húngara de 36 años que vive en Barcelona. Siempre ha querido una familia grande y tradicional, pero a mediados de los treinta, a pesar de que tiene éxito, sigue soltera y sola. Decide tener un bebé y pronto elige a Andrey para que sea su co-padre, un expatriado ruso y gay que vive en la misma ciudad. Hay muchos desafíos por venir, pero su determinación nunca se desvanece. La película presenta un retrato íntimo de los nuevos padres y su inusual modelo familiar.",
+    "poster": "https://image.tmdb.org/t/p/w500/tDgqkgyK8X2H28BjwC3bNAD4Ln9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2mlmGjCBDyhNJXLsFfKibt4M6Dr.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2024",
+    "rating": "0",
+    "updated": "2026-12-17 05:01:20",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1270943,
+    "title": "Que se sepa",
+    "plot": "Cuarenta años después de que ETA secuestrase a su familia y el Estado torturase y asesinase a su padre, Tamara Muruetagoiena se lanza a la infatigable búsqueda de la verdad y de la justicia, al tiempo que nos relata en primera persona su tragedia familiar: el impuesto revolucionario, el hecho de que ETA la mantuviera 17 días secuestrada, la desestructuración de su familia, el acoso del Estado y la presión política que padecieron, el juicio, la detención de su padre y su madre, las torturas sufridas, el asesinato…, pero también su propio camino, el de saber la verdad, reconocerla, así como el uso del diálogo como principal medio de resolución de los conflictos.",
+    "poster": "https://image.tmdb.org/t/p/w500/vnfrEqXJvvTHNR6ZvZsvbraeqU4.jpg",
+    "backdrop": "",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2024",
+    "rating": "5",
+    "updated": "2026-12-17 05:01:20",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1429881,
+    "title": "Noah",
+    "plot": "Noah, una joven activista de 26 años, ha convertido su lucha contra siete enfermedades raras e incurables en un poderoso mensaje de resiliencia y esperanza. Desde su primera ecografía cuando tan solo contaba con un año, su vida ha estado marcada por pruebas, ingresos hospitalarios y operaciones arriesgadas, enfrentándose al dolor crónico y a la fragilidad de su salud. Sin embargo, esta no es solo una historia de sufrimiento; es el relato inspirador de una joven que ha encontrado la fuerza para sonreír y buscar la felicidad en medio de las adversidades. A través de su viaje, Noah demuestra que rendirse no es una opción, resurgiendo una y otra vez con la firme convicción de que “nada es imposible”. Una conmovedora exploración de la lucha por la vida y el poder del amor incondicional.",
+    "poster": "https://image.tmdb.org/t/p/w500/urcB4IYZMgidkhqdEDFZMZmwbXs.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/r0N6OqHml4OU1Cm4UmJVcD3Wilj.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2024",
+    "rating": "2",
     "updated": "2026-12-17 05:01:20",
     "type": "movie"
   },
@@ -576,22 +903,6 @@
     ],
     "year": "2024",
     "rating": "6.0",
-    "updated": "2026-12-17 05:01:20",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1115623,
-    "title": "Su último combate",
-    "plot": "Michael Rivers es un experto en artes marciales que se ve obligado a luchar en un torneo de lucha ilegal para salvar a su hija. A lo largo de su viaje, descubre que otros luchadores también se han visto obligados a luchar para salvar a sus seres queridos.",
-    "poster": "https://image.tmdb.org/t/p/w500/kql7GXTCeCoCZGYAwz1Hs7lAcv5.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/g5Ha2DhXIuxsUl4gaDnbw3jOAlo.jpg",
-    "category": "Película",
-    "genres": [
-      "Acción",
-      "Suspense"
-    ],
-    "year": "2024",
-    "rating": "6.6",
     "updated": "2026-12-17 05:01:20",
     "type": "movie"
   },
@@ -626,18 +937,51 @@
     "type": "movie"
   },
   {
-    "tmdb": 1276527,
-    "title": "Pet Shop Boys: ayer y hoy",
-    "plot": "Neil Tennant y Chris Lowe, conocidos como Pet Shop Boys, son el dúo más exitoso del pop británico. Con más de 50 millones de discos vendidos y cuatro números uno en el Reino Unido, han mantenido un aura de privacidad durante décadas. Este documental de la BBC ofrece un acceso exclusivo a su gira \"Dreamworld\", desde los ensayos en Londres hasta el backstage en Helsinki. Además, el dúo reflexiona sobre la creación de su último disco, lanzado en 2024, y su evolución creativa a lo largo de cuarenta años.",
-    "poster": "https://image.tmdb.org/t/p/w500/7JG8MfpCOYqHVcTN9SfWdbqCjo3.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/aubClA7fQkMJFVaxQ8W9i94AbVC.jpg",
-    "category": "Documental",
+    "tmdb": 1159477,
+    "title": "Con la marea",
+    "plot": "Tras una terrible tormenta, los habitantes de una comunidad descubren a una niña con la capacidad de curarse a sí misma en un barco volcado en el puerto. Diez años después, este don inexplicable comenzará a causar destrucción, envidias y conflictos, cuando su protección cause más daño que el que puede sanar. Este relato moral explora las dinámicas de poder en una comunidad completamente aislada, la lucha entre el bien y el mal, y la imposición del individualismo sobre el bienestar colectivo.",
+    "poster": "https://image.tmdb.org/t/p/w500/ew4MFhQR6NiTdJiiFFGHo8z1qiT.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ms3xr7VJMuNJmI2sKn0UI2VygpD.jpg",
+    "category": "Película",
     "genres": [
-      "Documental",
-      "Música"
+      "Misterio",
+      "Fantasía",
+      "Suspense"
     ],
     "year": "2024",
-    "rating": "8.3",
+    "rating": "6.8",
+    "updated": "2026-12-17 05:01:20",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1163186,
+    "title": "Creciendo juntos",
+    "plot": "Malik y Eric son dos jóvenes mejores amigos que descubren las alegrías y las dificultades de crecer en el extenso complejo de viviendas públicas Cabrini-Green en el Chicago de 1992.",
+    "poster": "https://image.tmdb.org/t/p/w500/vwtCWNLUJpxe5GTvH4CNpNX0zLH.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/85aNuihDRCkx8GFwUd71HQ7nBUs.jpg",
+    "category": "Película",
+    "genres": [
+      "Drama"
+    ],
+    "year": "2024",
+    "rating": "6.4",
+    "updated": "2026-12-17 05:01:20",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1116490,
+    "title": "Ladrones con clase",
+    "plot": "El ladrón profesional Mason pretende cometer su mayor atraco junto a su hermano: asaltar un banco. Cuando sale mal, se ven atrapados dentro rodeados por las fuerzas del orden. La tensión aumenta cuando Mason negocia con su examante, la negociadora principal. Cada atraco tiene su precio.",
+    "poster": "https://image.tmdb.org/t/p/w500/4SddrMgc4lEagsJOCHZ60bjohSD.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/6VoxDupaW2VXfLtJyeOoGCgXSjD.jpg",
+    "category": "Película",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Película de TV"
+    ],
+    "year": "2024",
+    "rating": "6.2",
     "updated": "2026-12-17 05:01:20",
     "type": "movie"
   },
@@ -658,47 +1002,34 @@
     "type": "series"
   },
   {
-    "tmdb": 1263371,
-    "title": "Un atentado americano: el camino hacial el 19 de abril",
-    "plot": "Este documental analiza el aumento de la violencia política a través de la historia del atentado de Oklahoma City en 1995, mostrando las raíces del sentimiento antigubernamental y sus repercusiones en la actualidad, junto con las advertencias cargadas de emoción de quienes sufrieron pérdidas trágicas en el ataque local más mortífero de la historia. Historia de estados unidos.",
-    "poster": "https://image.tmdb.org/t/p/w500/mmLZH3hP8ms4ZcTbFvFQholCRKp.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/p5528pZ15rKKKnDm0HLuueWe2ZN.jpg",
+    "tmdb": 16946,
+    "title": "Life",
+    "plot": "El legendario equipo de la BBC de David Attenborough explica y muestra la vida silvestre en todo el planeta Tierra en 10 episodios. El primero es una descripción de los desafíos que enfrenta la vida, los otros están dedicados a la caza, el mar profundo y varios grupos evolutivos principales de criaturas: plantas, primates y otras secciones de otros vertebrados e invertebrados.",
+    "poster": "https://image.tmdb.org/t/p/w500/9dVHGMYfI6T6p07UHfYVUk1Wzit.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/oyOyZFU1NBvOxh35bTYJTaT3QgO.jpg",
     "category": "Documental",
     "genres": [
       "Documental"
     ],
-    "year": "2024",
-    "rating": "6.3",
-    "updated": "2026-12-17 05:01:20",
-    "type": "movie"
+    "year": "2009",
+    "rating": "8.4",
+    "updated": "2026-12-17 04:01:19",
+    "type": "series"
   },
   {
-    "tmdb": 1163186,
-    "title": "Creciendo juntos",
-    "plot": "Malik y Eric son dos jóvenes mejores amigos que descubren las alegrías y las dificultades de crecer en el extenso complejo de viviendas públicas Cabrini-Green en el Chicago de 1992.",
-    "poster": "https://image.tmdb.org/t/p/w500/vwtCWNLUJpxe5GTvH4CNpNX0zLH.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/85aNuihDRCkx8GFwUd71HQ7nBUs.jpg",
-    "category": "Película",
+    "tmdb": 1208491,
+    "title": "Zak y Wowo, la leyenda de los Lendarys",
+    "plot": "En un mundo lleno de magia, habitado por criaturas fantásticas y monstruos, se desarrolla una épica aventura protagonizada por Zak, quien busca desesperadamente a Kyle, su hermano gemelo que ha desaparecido misteriosamente; Zak no está solo en su búsqueda, lo acompaña Wowo, una adorable, chiflada y diminuta bola de pelo con un gran carácter y listo para ayudarlo a dominar el poder de la piedra mágica de jade y completar su temeraria misión antes de que sea demasiado tarde.",
+    "poster": "https://image.tmdb.org/t/p/w500/1RsaJ9gtNJy103kiBcU1uNyq5TH.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/6PAkwvDjaSS9vN6RXTAcCbUoDxA.jpg",
+    "category": "Dibujos",
     "genres": [
-      "Drama"
+      "Animación",
+      "Aventura",
+      "Fantasía"
     ],
     "year": "2024",
-    "rating": "6.4",
-    "updated": "2026-12-17 05:01:20",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1357886,
-    "title": "Django imbatible",
-    "plot": "Decidido a exigir justicia, Django se enfrenta a peligrosos desafíos y sangrientos enfrentamientos para restaurar el orden en un territorio dominado por la anarquía y la injusticia.",
-    "poster": "https://image.tmdb.org/t/p/w500/l33smCkbpVFvNxGLILrx1PEyxyw.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/nvdLEfAWcfTNn45SpwBnLGBmOR1.jpg",
-    "category": "Película",
-    "genres": [
-      "Western"
-    ],
-    "year": "2024",
-    "rating": "6.8",
+    "rating": "5.6",
     "updated": "2026-12-17 04:01:19",
     "type": "movie"
   },
@@ -714,6 +1045,38 @@
     ],
     "year": "2024",
     "rating": "6.6",
+    "updated": "2026-12-17 04:01:19",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1010600,
+    "title": "Strangers: Capítulo 1",
+    "plot": "Tras sufrir una avería en su coche en un pequeño e inquietante pueblecito de Oregón, una joven pareja (Madelaine Petsch y Froy Gutiérrez) se ve obligada a pasar la noche en una aislada cabaña en medio del bosque. El pánico se apodera de ellos cuando son aterrorizados por tres extraños enmascarados que les atacan sin piedad ni motivo alguno.",
+    "poster": "https://image.tmdb.org/t/p/w500/rTIRrFSbTB7ei6dYSo8XrWeQi4s.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/59AJ2w9tKRSbBpnxKfB5UyIg6Jf.jpg",
+    "category": "Película",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "year": "2024",
+    "rating": "5.6",
+    "updated": "2026-12-17 04:01:19",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1061990,
+    "title": "City Hunter",
+    "plot": "Ryo Saeba, detective privado de puntería extraordinaria y mujeriego redomado, se alía a regañadientes con la hermana de su difunto compañero para investigar su muerte.",
+    "poster": "https://image.tmdb.org/t/p/w500/fDvLdchCAhBNaTFs7CFwxtl7qWl.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/fKjC37jKT1Ks1WAFzdX9Eu2DOWS.jpg",
+    "category": "Película",
+    "genres": [
+      "Acción",
+      "Comedia"
+    ],
+    "year": "2024",
+    "rating": "6.5",
     "updated": "2026-12-17 04:01:19",
     "type": "movie"
   },
@@ -769,17 +1132,34 @@
     "type": "movie"
   },
   {
-    "tmdb": 1248528,
-    "title": "+Cuñados",
-    "plot": "Esta nueva aventura de los cuñados arranca con la aparición de un cadáver justo en el medio del puente internacional de Tui. Este hecho viene de lo ocurrido hace unos días… Llega el Carnaval y la familia Ribeiro se prepara para disfrutar de las fiestas favoritas de todo buen ourensano. Han pasado dos años desde la detención de Alicia Zamora y su socio portugués. Los cuñados han montado un puesto de pulpo en Ourense, la manera perfecta para blanquear el dinero del motín que les cayó del cielo (literalmente). Entre una cosa y otra, Modesto se ha convertido en un cuñado más de la familia. La aparición en Ourense de Andreia Nunes (la pareja del portugués detenido) en busca de venganza, complicará las cosas para los cuñados, metiéndolos en un nuevo enredo que convertirá este Carnaval en un auténtico baile de máscaras.",
-    "poster": "https://image.tmdb.org/t/p/w500/8CEpW3AOKjaDhrsHKWyDfItSN5.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/woSjdf8f35LmyyCNXIfcFDMzwen.jpg",
+    "tmdb": 1226578,
+    "title": "Longlegs",
+    "plot": "Lee Harker, una nueva y talentosa agente del FBI, ha sido asignada a un caso sin resolver de un asesino en serie. A medida que la investigación se complica y se descubren pruebas ocultistas, Harker se da cuenta de que existe un vínculo personal con el despiadado asesino y debe actuar con rapidez para evitar otro asesinato familiar.",
+    "poster": "https://image.tmdb.org/t/p/w500/tMdOL2d6bTv2ZhRbbUuNBrRAZ1G.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/6ToGkmqn0KG0UGGGUAC1Ww0e5CM.jpg",
     "category": "Película",
     "genres": [
-      "Comedia"
+      "Crimen",
+      "Terror",
+      "Misterio"
     ],
     "year": "2024",
-    "rating": "5.3",
+    "rating": "6.5",
+    "updated": "2026-12-17 04:01:19",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1357886,
+    "title": "Django imbatible",
+    "plot": "Decidido a exigir justicia, Django se enfrenta a peligrosos desafíos y sangrientos enfrentamientos para restaurar el orden en un territorio dominado por la anarquía y la injusticia.",
+    "poster": "https://image.tmdb.org/t/p/w500/l33smCkbpVFvNxGLILrx1PEyxyw.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/nvdLEfAWcfTNn45SpwBnLGBmOR1.jpg",
+    "category": "Película",
+    "genres": [
+      "Western"
+    ],
+    "year": "2024",
+    "rating": "6.8",
     "updated": "2026-12-17 04:01:19",
     "type": "movie"
   },
@@ -801,6 +1181,23 @@
     "type": "series"
   },
   {
+    "tmdb": 12971,
+    "title": "Dragon Ball Z",
+    "plot": "Tras cinco años de paz, Raditz, uno de los últimos supervivientes de la raza guerrera de los saiyans, llega a la Tierra con la misión de reclutar a su hermano Kakarot –más conocido entre nosotros como Son Goku– para la conquista del planeta. Obligado a librar la batalla de su vida con el destino de la especie humana en juego, Goku se embarca en una aventura épica en la que se verá forzado a unir fuerzas con su peor enemigo, Piccolo, entrenar a las órdenes del inefable Kaio en el Más Allá y hacer frente a los oscuros secretos de su pasado.",
+    "poster": "https://image.tmdb.org/t/p/w500/ogH4r9HsimigseBNLzHn4uVNOxh.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ydf1CeiBLfdxiyNTpskM0802TKl.jpg",
+    "category": "Anime",
+    "genres": [
+      "Animación",
+      "Sci-Fi & Fantasy",
+      "Action & Adventure"
+    ],
+    "year": "1989",
+    "rating": "8.3",
+    "updated": "2026-12-17 04:01:19",
+    "type": "series"
+  },
+  {
     "tmdb": 136315,
     "title": "The Bear",
     "plot": "Un joven chef lucha por transformar una tienda de bocadillos junto a un equipo de cocineros novatos.",
@@ -813,6 +1210,23 @@
     ],
     "year": "2022",
     "rating": "8.1",
+    "updated": "2026-12-17 04:01:19",
+    "type": "series"
+  },
+  {
+    "tmdb": 1622,
+    "title": "Supernatural",
+    "plot": "Cuando eran niños, Sam y Dean Winchester, perdieron a su madre debido a una misteriosa y demoníaca fuerza supernatural. Posteriormente, su padre los crió para que fueran soldados. Él les enseño sobre el mal que vive en los rincones obscuros y en las carreteras secundarias de América... y también les enseñó como matarlo. Ahora los hermanos Winchester recorren el país en su Chevy Impala del '67, luchando contra todo tipo de amenaza sobrenatural que encuentran en el camino.",
+    "poster": "https://image.tmdb.org/t/p/w500/a1pVeSMcb0KKvBjwuuLbd5fKZvC.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/lirPqYLTtd6XZqGn4cS1wiesTq0.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama",
+      "Misterio",
+      "Sci-Fi & Fantasy"
+    ],
+    "year": "2005",
+    "rating": "8.3",
     "updated": "2026-12-17 04:01:19",
     "type": "series"
   },
@@ -849,21 +1263,35 @@
     "type": "movie"
   },
   {
-    "tmdb": 1622,
-    "title": "Supernatural",
-    "plot": "Cuando eran niños, Sam y Dean Winchester, perdieron a su madre debido a una misteriosa y demoníaca fuerza supernatural. Posteriormente, su padre los crió para que fueran soldados. Él les enseño sobre el mal que vive en los rincones obscuros y en las carreteras secundarias de América... y también les enseñó como matarlo. Ahora los hermanos Winchester recorren el país en su Chevy Impala del '67, luchando contra todo tipo de amenaza sobrenatural que encuentran en el camino.",
-    "poster": "https://image.tmdb.org/t/p/w500/a1pVeSMcb0KKvBjwuuLbd5fKZvC.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/lirPqYLTtd6XZqGn4cS1wiesTq0.jpg",
-    "category": "Serie",
+    "tmdb": 1248528,
+    "title": "+Cuñados",
+    "plot": "Esta nueva aventura de los cuñados arranca con la aparición de un cadáver justo en el medio del puente internacional de Tui. Este hecho viene de lo ocurrido hace unos días… Llega el Carnaval y la familia Ribeiro se prepara para disfrutar de las fiestas favoritas de todo buen ourensano. Han pasado dos años desde la detención de Alicia Zamora y su socio portugués. Los cuñados han montado un puesto de pulpo en Ourense, la manera perfecta para blanquear el dinero del motín que les cayó del cielo (literalmente). Entre una cosa y otra, Modesto se ha convertido en un cuñado más de la familia. La aparición en Ourense de Andreia Nunes (la pareja del portugués detenido) en busca de venganza, complicará las cosas para los cuñados, metiéndolos en un nuevo enredo que convertirá este Carnaval en un auténtico baile de máscaras.",
+    "poster": "https://image.tmdb.org/t/p/w500/8CEpW3AOKjaDhrsHKWyDfItSN5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/woSjdf8f35LmyyCNXIfcFDMzwen.jpg",
+    "category": "Película",
     "genres": [
-      "Drama",
-      "Misterio",
-      "Sci-Fi & Fantasy"
+      "Comedia"
     ],
-    "year": "2005",
-    "rating": "8.3",
+    "year": "2024",
+    "rating": "5.3",
     "updated": "2026-12-17 04:01:19",
-    "type": "series"
+    "type": "movie"
+  },
+  {
+    "tmdb": 969926,
+    "title": "Asalto a la comisaría",
+    "plot": "Un thriller de asedio tenso y lleno de acción, con referencias a “Asalto a la comisaría del distrito 13” y “Río Bravo”. La historia sigue a la agente Tabby, quien, herida y sola, debe defender una remota oficina del sheriff de un grupo de invasores armados. Con recursos limitados, Tabby cuenta solo con una pistola defectuosa y una radio para pedir ayuda.",
+    "poster": "https://image.tmdb.org/t/p/w500/AsOJbUiulx9Qzl9IWUwVYlQFT4X.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/h6COxpZ6M69UNfdfcXMD0Mcj3kR.jpg",
+    "category": "Película",
+    "genres": [
+      "Acción",
+      "Suspense"
+    ],
+    "year": "2024",
+    "rating": "6.2",
+    "updated": "2026-12-17 04:01:19",
+    "type": "movie"
   },
   {
     "tmdb": 1266381,
@@ -883,19 +1311,84 @@
     "type": "movie"
   },
   {
-    "tmdb": 1208491,
-    "title": "Zak y Wowo, la leyenda de los Lendarys",
-    "plot": "En un mundo lleno de magia, habitado por criaturas fantásticas y monstruos, se desarrolla una épica aventura protagonizada por Zak, quien busca desesperadamente a Kyle, su hermano gemelo que ha desaparecido misteriosamente; Zak no está solo en su búsqueda, lo acompaña Wowo, una adorable, chiflada y diminuta bola de pelo con un gran carácter y listo para ayudarlo a dominar el poder de la piedra mágica de jade y completar su temeraria misión antes de que sea demasiado tarde.",
-    "poster": "https://image.tmdb.org/t/p/w500/1RsaJ9gtNJy103kiBcU1uNyq5TH.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/6PAkwvDjaSS9vN6RXTAcCbUoDxA.jpg",
-    "category": "Dibujos",
+    "tmdb": 639720,
+    "title": "Amigos imaginarios",
+    "plot": "Una niña pasa por una experiencia difícil y entonces empieza a ver a los amigos imaginarios de todo el mundo que se han ido quedando atrás a medida que sus amigos de la vida real han ido creciendo.",
+    "poster": "https://image.tmdb.org/t/p/w500/8RgGuC7w8JxhykauzTC4bwha1J8.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/nxxCPRGTzxUH8SFMrIsvMmdxHti.jpg",
+    "category": "Película",
     "genres": [
-      "Animación",
-      "Aventura",
-      "Fantasía"
+      "Comedia",
+      "Fantasía",
+      "Familia"
     ],
     "year": "2024",
-    "rating": "5.6",
+    "rating": "6.9",
+    "updated": "2026-12-17 04:01:19",
+    "type": "movie"
+  },
+  {
+    "tmdb": 153312,
+    "title": "Tulsa King",
+    "plot": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta.",
+    "poster": "https://image.tmdb.org/t/p/w500/6ryay9RQfT5jrY9i1dveUUGryAO.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
+    "category": "Serie",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Comedia"
+    ],
+    "year": "2022",
+    "rating": "8.3",
+    "updated": "2026-12-17 04:01:19",
+    "type": "series"
+  },
+  {
+    "tmdb": 1475730,
+    "title": "El Vendedor",
+    "plot": "Arturo, un talentoso vendedor, se queda inesperadamente viudo con dos hijos y siente que toda su magia y talento se desvanecieron con su esposa. Sacudido y casi en bancarrota, hará lo que sea necesario para mantener a sus hijos, sin importar las consecuencias.",
+    "poster": "https://image.tmdb.org/t/p/w500/2bKgWyktppondM1ndUvxoAVXjoB.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/tlQsaGQKKipSyQRRmxnXSwa5qm1.jpg",
+    "category": "Película",
+    "genres": [
+      "Comedia"
+    ],
+    "year": "2024",
+    "rating": "4.6",
+    "updated": "2026-12-17 04:01:19",
+    "type": "movie"
+  },
+  {
+    "tmdb": 269579,
+    "title": "Un cuento de circo y una canción de amor",
+    "plot": "Un cuento de circo & a Love Song es la historia de Refugio, un niño nacido en el circo que se embarca en la búsqueda de su primer amor perdido años atrás. Una historia de esperanza, redención y de los azares del destino.",
+    "poster": "https://image.tmdb.org/t/p/w500/tlIlnukPAESeSRu76MDUSWE9cTY.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/20cBkPeLPV4P4BcAXXHosHgpRoW.jpg",
+    "category": "Película",
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "year": "2024",
+    "rating": "6.5",
+    "updated": "2026-12-17 04:01:19",
+    "type": "movie"
+  },
+  {
+    "tmdb": 653346,
+    "title": "El reino del planeta de los simios",
+    "plot": "Ambientada varias generaciones en el futuro tras el reinado de César, en la que los simios son la especie dominante que vive en armonía y los humanos se han visto reducidos a vivir en la sombra. Mientras un nuevo y tiránico líder simio construye su imperio, un joven simio emprende un angustioso viaje que le llevará a cuestionarse todo lo que sabe sobre el pasado y a tomar decisiones que definirán el futuro de simios y humanos por igual.",
+    "poster": "https://image.tmdb.org/t/p/w500/kkFn3KM47Qq4Wjhd8GuFfe3LX27.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/fqv8v6AycXKsivp1T5yKtLbGXce.jpg",
+    "category": "Película",
+    "genres": [
+      "Ciencia ficción",
+      "Aventura",
+      "Acción"
+    ],
+    "year": "2024",
+    "rating": "7.0",
     "updated": "2026-12-17 04:01:19",
     "type": "movie"
   },
@@ -915,22 +1408,6 @@
     "rating": "8.5",
     "updated": "2026-12-17 04:01:19",
     "type": "series"
-  },
-  {
-    "tmdb": 1061990,
-    "title": "City Hunter",
-    "plot": "Ryo Saeba, detective privado de puntería extraordinaria y mujeriego redomado, se alía a regañadientes con la hermana de su difunto compañero para investigar su muerte.",
-    "poster": "https://image.tmdb.org/t/p/w500/fDvLdchCAhBNaTFs7CFwxtl7qWl.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/fKjC37jKT1Ks1WAFzdX9Eu2DOWS.jpg",
-    "category": "Película",
-    "genres": [
-      "Acción",
-      "Comedia"
-    ],
-    "year": "2024",
-    "rating": "6.5",
-    "updated": "2026-12-17 04:01:19",
-    "type": "movie"
   },
   {
     "tmdb": 1777,
@@ -966,116 +1443,50 @@
     "type": "series"
   },
   {
-    "tmdb": 1010600,
-    "title": "Strangers: Capítulo 1",
-    "plot": "Tras sufrir una avería en su coche en un pequeño e inquietante pueblecito de Oregón, una joven pareja (Madelaine Petsch y Froy Gutiérrez) se ve obligada a pasar la noche en una aislada cabaña en medio del bosque. El pánico se apodera de ellos cuando son aterrorizados por tres extraños enmascarados que les atacan sin piedad ni motivo alguno.",
-    "poster": "https://image.tmdb.org/t/p/w500/rTIRrFSbTB7ei6dYSo8XrWeQi4s.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/59AJ2w9tKRSbBpnxKfB5UyIg6Jf.jpg",
-    "category": "Película",
-    "genres": [
-      "Terror",
-      "Suspense"
-    ],
-    "year": "2024",
-    "rating": "5.6",
-    "updated": "2026-12-17 04:01:19",
-    "type": "movie"
-  },
-  {
-    "tmdb": 16946,
-    "title": "Life",
-    "plot": "El legendario equipo de la BBC de David Attenborough explica y muestra la vida silvestre en todo el planeta Tierra en 10 episodios. El primero es una descripción de los desafíos que enfrenta la vida, los otros están dedicados a la caza, el mar profundo y varios grupos evolutivos principales de criaturas: plantas, primates y otras secciones de otros vertebrados e invertebrados.",
-    "poster": "https://image.tmdb.org/t/p/w500/9dVHGMYfI6T6p07UHfYVUk1Wzit.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/oyOyZFU1NBvOxh35bTYJTaT3QgO.jpg",
+    "tmdb": 157199,
+    "title": "Los secretos de los elefantes",
+    "plot": "Son poderosos, cariñosos y sabios, pero hasta ahora no habíamos empezado a descubrir los secretos más profundos de los elefantes. Su pensamiento estratégico, sus emociones complejas y su lenguaje sofisticado han creado una cultura única y dinámica, lo que los hace más parecidos a nosotros de lo que nunca imaginamos. Esta serie cambiará para siempre todo lo que creías saber sobre los elefantes.",
+    "poster": "https://image.tmdb.org/t/p/w500/w1fYSCX6b1ygfVqaOi8XLT2Mz1B.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/zaEsVSrzHqFw3umnLHSS59fb2X2.jpg",
     "category": "Documental",
     "genres": [
       "Documental"
     ],
-    "year": "2009",
-    "rating": "8.4",
-    "updated": "2026-12-17 04:01:19",
-    "type": "series"
-  },
-  {
-    "tmdb": 1475730,
-    "title": "El Vendedor",
-    "plot": "Arturo, un talentoso vendedor, se queda inesperadamente viudo con dos hijos y siente que toda su magia y talento se desvanecieron con su esposa. Sacudido y casi en bancarrota, hará lo que sea necesario para mantener a sus hijos, sin importar las consecuencias.",
-    "poster": "https://image.tmdb.org/t/p/w500/2bKgWyktppondM1ndUvxoAVXjoB.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/tlQsaGQKKipSyQRRmxnXSwa5qm1.jpg",
-    "category": "Película",
-    "genres": [
-      "Comedia"
-    ],
-    "year": "2024",
-    "rating": "4.6",
-    "updated": "2026-12-17 04:01:19",
-    "type": "movie"
-  },
-  {
-    "tmdb": 12609,
-    "title": "Dragon Ball",
-    "plot": "En su búsqueda de las legendarias bolas de dragón, la atractiva y sofisticada Bulma se topa con Son Goku, un ingenuo muchacho dotado de una fuerza extraordinaria, y juntos se embarcan en la mayor aventura de todos los tiempos. En su camino encuentran amigos inolvidables como el genial Tortuga Duende o el bandido Yamcha y peligrosos enemigos como el Emperador Pilaf, dispuesto a todo para arrebatarles las esferas mágicas y convertirse en amo del mundo.",
-    "poster": "https://image.tmdb.org/t/p/w500/28eMOQ6BY1JP7FT1ERzkcfIGrYM.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/30L49n4Dhn7dzuGG50GV3ybMhC3.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "Action & Adventure",
-      "Sci-Fi & Fantasy"
-    ],
-    "year": "1986",
-    "rating": "8.2",
-    "updated": "2026-12-17 04:01:19",
-    "type": "series"
-  },
-  {
-    "tmdb": 153312,
-    "title": "Tulsa King",
-    "plot": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta.",
-    "poster": "https://image.tmdb.org/t/p/w500/6ryay9RQfT5jrY9i1dveUUGryAO.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
-    "category": "Serie",
-    "genres": [
-      "Crimen",
-      "Drama",
-      "Comedia"
-    ],
-    "year": "2022",
+    "year": "2023",
     "rating": "8.3",
     "updated": "2026-12-17 04:01:19",
     "type": "series"
   },
   {
-    "tmdb": 969926,
-    "title": "Asalto a la comisaría",
-    "plot": "Un thriller de asedio tenso y lleno de acción, con referencias a “Asalto a la comisaría del distrito 13” y “Río Bravo”. La historia sigue a la agente Tabby, quien, herida y sola, debe defender una remota oficina del sheriff de un grupo de invasores armados. Con recursos limitados, Tabby cuenta solo con una pistola defectuosa y una radio para pedir ayuda.",
-    "poster": "https://image.tmdb.org/t/p/w500/AsOJbUiulx9Qzl9IWUwVYlQFT4X.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/h6COxpZ6M69UNfdfcXMD0Mcj3kR.jpg",
+    "tmdb": 1192195,
+    "title": "Niégalo siempre",
+    "plot": "François Marsault, antiguo oficial superior de la marina, está ferozmente apegado a la tradición. Para un hombre de principios como él, cuando se entera de que su mujer le engañó 40 años antes, sólo hay una solución: el divorcio. Pero a sus 73 años y después de 50 de matrimonio, no es tan sencillo...",
+    "poster": "https://image.tmdb.org/t/p/w500/u2BiUdrGx4SFODn8Ug6b5c81cMG.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/swwpwEcexMbLgpMBaw1W0GkVcyj.jpg",
     "category": "Película",
     "genres": [
-      "Acción",
-      "Suspense"
+      "Comedia"
     ],
     "year": "2024",
-    "rating": "6.2",
+    "rating": "5.9",
     "updated": "2026-12-17 04:01:19",
     "type": "movie"
   },
   {
-    "tmdb": 269579,
-    "title": "Un cuento de circo y una canción de amor",
-    "plot": "Un cuento de circo & a Love Song es la historia de Refugio, un niño nacido en el circo que se embarca en la búsqueda de su primer amor perdido años atrás. Una historia de esperanza, redención y de los azares del destino.",
-    "poster": "https://image.tmdb.org/t/p/w500/tlIlnukPAESeSRu76MDUSWE9cTY.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/20cBkPeLPV4P4BcAXXHosHgpRoW.jpg",
-    "category": "Película",
+    "tmdb": 128329,
+    "title": "Pancho Villa: El centauro del norte",
+    "plot": "Serie que narra la historia de uno de los hombres más contradictorios de la revolución mexicana: Doroteo Arango, mejor conocido como Panch Villa, para unos, bandido, para otros, un mito.",
+    "poster": "https://image.tmdb.org/t/p/w500/79GHPsQqcHMaOckLa18Wbk30F69.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/vhG7ki8Mf3uPQ6XESZKBZbbquBm.jpg",
+    "category": "Serie",
     "genres": [
-      "Romance",
-      "Drama"
+      "Drama",
+      "Action & Adventure"
     ],
-    "year": "2024",
-    "rating": "6.5",
+    "year": "2023",
+    "rating": "8.4",
     "updated": "2026-12-17 04:01:19",
-    "type": "movie"
+    "type": "series"
   },
   {
     "tmdb": 1061785,
@@ -1093,40 +1504,6 @@
     "rating": "6.3",
     "updated": "2026-12-17 04:01:19",
     "type": "movie"
-  },
-  {
-    "tmdb": 639720,
-    "title": "Amigos imaginarios",
-    "plot": "Una niña pasa por una experiencia difícil y entonces empieza a ver a los amigos imaginarios de todo el mundo que se han ido quedando atrás a medida que sus amigos de la vida real han ido creciendo.",
-    "poster": "https://image.tmdb.org/t/p/w500/8RgGuC7w8JxhykauzTC4bwha1J8.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/nxxCPRGTzxUH8SFMrIsvMmdxHti.jpg",
-    "category": "Película",
-    "genres": [
-      "Comedia",
-      "Fantasía",
-      "Familia"
-    ],
-    "year": "2024",
-    "rating": "6.9",
-    "updated": "2026-12-17 04:01:19",
-    "type": "movie"
-  },
-  {
-    "tmdb": 12971,
-    "title": "Dragon Ball Z",
-    "plot": "Tras cinco años de paz, Raditz, uno de los últimos supervivientes de la raza guerrera de los saiyans, llega a la Tierra con la misión de reclutar a su hermano Kakarot –más conocido entre nosotros como Son Goku– para la conquista del planeta. Obligado a librar la batalla de su vida con el destino de la especie humana en juego, Goku se embarca en una aventura épica en la que se verá forzado a unir fuerzas con su peor enemigo, Piccolo, entrenar a las órdenes del inefable Kaio en el Más Allá y hacer frente a los oscuros secretos de su pasado.",
-    "poster": "https://image.tmdb.org/t/p/w500/ogH4r9HsimigseBNLzHn4uVNOxh.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ydf1CeiBLfdxiyNTpskM0802TKl.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "Sci-Fi & Fantasy",
-      "Action & Adventure"
-    ],
-    "year": "1989",
-    "rating": "8.3",
-    "updated": "2026-12-17 04:01:19",
-    "type": "series"
   },
   {
     "tmdb": 157221,
@@ -1148,84 +1525,21 @@
     "type": "series"
   },
   {
-    "tmdb": 128329,
-    "title": "Pancho Villa: El centauro del norte",
-    "plot": "Serie que narra la historia de uno de los hombres más contradictorios de la revolución mexicana: Doroteo Arango, mejor conocido como Panch Villa, para unos, bandido, para otros, un mito.",
-    "poster": "https://image.tmdb.org/t/p/w500/79GHPsQqcHMaOckLa18Wbk30F69.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/vhG7ki8Mf3uPQ6XESZKBZbbquBm.jpg",
-    "category": "Serie",
+    "tmdb": 12609,
+    "title": "Dragon Ball",
+    "plot": "En su búsqueda de las legendarias bolas de dragón, la atractiva y sofisticada Bulma se topa con Son Goku, un ingenuo muchacho dotado de una fuerza extraordinaria, y juntos se embarcan en la mayor aventura de todos los tiempos. En su camino encuentran amigos inolvidables como el genial Tortuga Duende o el bandido Yamcha y peligrosos enemigos como el Emperador Pilaf, dispuesto a todo para arrebatarles las esferas mágicas y convertirse en amo del mundo.",
+    "poster": "https://image.tmdb.org/t/p/w500/28eMOQ6BY1JP7FT1ERzkcfIGrYM.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/30L49n4Dhn7dzuGG50GV3ybMhC3.jpg",
+    "category": "Anime",
     "genres": [
-      "Drama",
-      "Action & Adventure"
+      "Animación",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
     ],
-    "year": "2023",
-    "rating": "8.4",
+    "year": "1986",
+    "rating": "8.2",
     "updated": "2026-12-17 04:01:19",
     "type": "series"
-  },
-  {
-    "tmdb": 1192195,
-    "title": "Niégalo siempre",
-    "plot": "François Marsault, antiguo oficial superior de la marina, está ferozmente apegado a la tradición. Para un hombre de principios como él, cuando se entera de que su mujer le engañó 40 años antes, sólo hay una solución: el divorcio. Pero a sus 73 años y después de 50 de matrimonio, no es tan sencillo...",
-    "poster": "https://image.tmdb.org/t/p/w500/u2BiUdrGx4SFODn8Ug6b5c81cMG.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/swwpwEcexMbLgpMBaw1W0GkVcyj.jpg",
-    "category": "Película",
-    "genres": [
-      "Comedia"
-    ],
-    "year": "2024",
-    "rating": "5.9",
-    "updated": "2026-12-17 04:01:19",
-    "type": "movie"
-  },
-  {
-    "tmdb": 157199,
-    "title": "Los secretos de los elefantes",
-    "plot": "Son poderosos, cariñosos y sabios, pero hasta ahora no habíamos empezado a descubrir los secretos más profundos de los elefantes. Su pensamiento estratégico, sus emociones complejas y su lenguaje sofisticado han creado una cultura única y dinámica, lo que los hace más parecidos a nosotros de lo que nunca imaginamos. Esta serie cambiará para siempre todo lo que creías saber sobre los elefantes.",
-    "poster": "https://image.tmdb.org/t/p/w500/w1fYSCX6b1ygfVqaOi8XLT2Mz1B.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/zaEsVSrzHqFw3umnLHSS59fb2X2.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2023",
-    "rating": "8.3",
-    "updated": "2026-12-17 04:01:19",
-    "type": "series"
-  },
-  {
-    "tmdb": 1226578,
-    "title": "Longlegs",
-    "plot": "Lee Harker, una nueva y talentosa agente del FBI, ha sido asignada a un caso sin resolver de un asesino en serie. A medida que la investigación se complica y se descubren pruebas ocultistas, Harker se da cuenta de que existe un vínculo personal con el despiadado asesino y debe actuar con rapidez para evitar otro asesinato familiar.",
-    "poster": "https://image.tmdb.org/t/p/w500/tMdOL2d6bTv2ZhRbbUuNBrRAZ1G.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/6ToGkmqn0KG0UGGGUAC1Ww0e5CM.jpg",
-    "category": "Película",
-    "genres": [
-      "Crimen",
-      "Terror",
-      "Misterio"
-    ],
-    "year": "2024",
-    "rating": "6.5",
-    "updated": "2026-12-17 04:01:19",
-    "type": "movie"
-  },
-  {
-    "tmdb": 653346,
-    "title": "El reino del planeta de los simios",
-    "plot": "Ambientada varias generaciones en el futuro tras el reinado de César, en la que los simios son la especie dominante que vive en armonía y los humanos se han visto reducidos a vivir en la sombra. Mientras un nuevo y tiránico líder simio construye su imperio, un joven simio emprende un angustioso viaje que le llevará a cuestionarse todo lo que sabe sobre el pasado y a tomar decisiones que definirán el futuro de simios y humanos por igual.",
-    "poster": "https://image.tmdb.org/t/p/w500/kkFn3KM47Qq4Wjhd8GuFfe3LX27.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/fqv8v6AycXKsivp1T5yKtLbGXce.jpg",
-    "category": "Película",
-    "genres": [
-      "Ciencia ficción",
-      "Aventura",
-      "Acción"
-    ],
-    "year": "2024",
-    "rating": "7.0",
-    "updated": "2026-12-17 04:01:19",
-    "type": "movie"
   },
   {
     "tmdb": 914215,
@@ -1258,6 +1572,54 @@
     ],
     "year": "1994",
     "rating": "8.2",
+    "updated": "2026-12-17 02:01:16",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1084736,
+    "title": "El Conde de Montecristo",
+    "plot": "Todos los sueños del joven Edmundo Dantés están a punto de hacerse realidad. Traicionado por sus rivales, es encarcelado sin juicio en el Castillo de If sin esperanza de escapar. Tras catorce años de encierro, Dantés consigue escapar y hacerse con el legendario tesoro escondido en la isla de Montecristo. Ahora, con una enorme fortuna, urde un plan extraordinario para vengarse.",
+    "poster": "https://image.tmdb.org/t/p/w500/r2PGzaGA7bgcuy6PX7nx0BfDYsK.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/bxT8jFcWNuWK5LmVo1oGhAm4dnZ.jpg",
+    "category": "Película",
+    "genres": [
+      "Aventura",
+      "Acción",
+      "Drama"
+    ],
+    "year": "2024",
+    "rating": "7.8",
+    "updated": "2026-12-17 02:01:16",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1155605,
+    "title": "Fiesta en la madriguera",
+    "plot": "En esta comedia de humor negro, la vida de un niño criado entre opulencia y cultura, contrasta con las sombras suscitadas por las actividades delictivas de su padre.",
+    "poster": "https://image.tmdb.org/t/p/w500/bMJWHovJJLBRnWX75sO6zRgfOO3.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/vmLiR6z8Jtd75hzI0W7aYoNsBjd.jpg",
+    "category": "Película",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "year": "2024",
+    "rating": "6.8",
+    "updated": "2026-12-17 02:01:16",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1266701,
+    "title": "Descifra tu salud: Los secretos del intestino",
+    "plot": "Las complejidades del sistema digestivo y su papel fundamental en el mantenimiento de la salud y el bienestar en general.",
+    "poster": "https://image.tmdb.org/t/p/w500/3ZgBS1GXhGiFFUMOyw0yX9em87Z.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/cKD0aevBKDZUGe1f1JIR4MZOztD.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2024",
+    "rating": "6.7",
     "updated": "2026-12-17 02:01:16",
     "type": "movie"
   },
@@ -1326,39 +1688,6 @@
     "type": "movie"
   },
   {
-    "tmdb": 1084736,
-    "title": "El Conde de Montecristo",
-    "plot": "Todos los sueños del joven Edmundo Dantés están a punto de hacerse realidad. Traicionado por sus rivales, es encarcelado sin juicio en el Castillo de If sin esperanza de escapar. Tras catorce años de encierro, Dantés consigue escapar y hacerse con el legendario tesoro escondido en la isla de Montecristo. Ahora, con una enorme fortuna, urde un plan extraordinario para vengarse.",
-    "poster": "https://image.tmdb.org/t/p/w500/r2PGzaGA7bgcuy6PX7nx0BfDYsK.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/bxT8jFcWNuWK5LmVo1oGhAm4dnZ.jpg",
-    "category": "Película",
-    "genres": [
-      "Aventura",
-      "Acción",
-      "Drama"
-    ],
-    "year": "2024",
-    "rating": "7.8",
-    "updated": "2026-12-17 02:01:16",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1155605,
-    "title": "Fiesta en la madriguera",
-    "plot": "En esta comedia de humor negro, la vida de un niño criado entre opulencia y cultura, contrasta con las sombras suscitadas por las actividades delictivas de su padre.",
-    "poster": "https://image.tmdb.org/t/p/w500/bMJWHovJJLBRnWX75sO6zRgfOO3.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/vmLiR6z8Jtd75hzI0W7aYoNsBjd.jpg",
-    "category": "Película",
-    "genres": [
-      "Comedia",
-      "Drama"
-    ],
-    "year": "2024",
-    "rating": "6.8",
-    "updated": "2026-12-17 02:01:16",
-    "type": "movie"
-  },
-  {
     "tmdb": 94997,
     "title": "La casa del dragón",
     "plot": "Basada en el libro 'Fuego y Sangre' de George R.R. Martin. La serie se centra en la casa Targaryen, trescientos años antes de los eventos vistos en 'Juego de Tronos'.",
@@ -1390,21 +1719,6 @@
     "rating": "8.0",
     "updated": "2026-12-17 02:01:16",
     "type": "series"
-  },
-  {
-    "tmdb": 1266701,
-    "title": "Descifra tu salud: Los secretos del intestino",
-    "plot": "Las complejidades del sistema digestivo y su papel fundamental en el mantenimiento de la salud y el bienestar en general.",
-    "poster": "https://image.tmdb.org/t/p/w500/3ZgBS1GXhGiFFUMOyw0yX9em87Z.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/cKD0aevBKDZUGe1f1JIR4MZOztD.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2024",
-    "rating": "6.7",
-    "updated": "2026-12-17 02:01:16",
-    "type": "movie"
   },
   {
     "tmdb": 1380381,
@@ -2124,313 +2438,5 @@
     "rating": "4.4",
     "updated": "2026-12-16 23:02:04",
     "type": "movie"
-  },
-  {
-    "tmdb": 529649,
-    "title": "The Row: La Hermandad",
-    "plot": "Cuando Riley llega a la universidad, decide unirse a una hermandad de mujeres sin saber que es la misma a la que pertenecio su madre. Su padre Jonathan, es un detective de homicidios que ha visto demasiado para sentirse comodo dejando a su hija fuera de su control.Pronto empiezan a aparecer chicas de la universidad asesinadas y Riley intenta establecer una conexion con los asesinatos pero su padre esta convencido de que existe una conexion entre estos crimenes y el pasado universitario de la madre de Riley",
-    "poster": "https://image.tmdb.org/t/p/w500/9xYyQW5dwQjNCJ5yYLIyiwxgHHV.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/alr9Gy4FWdgAXpzu0dZz2uegNIc.jpg",
-    "category": "Película",
-    "genres": [
-      "Suspense",
-      "Terror",
-      "Comedia",
-      "Misterio"
-    ],
-    "year": "2018",
-    "rating": "4.4",
-    "updated": "2026-12-16 23:02:04",
-    "type": "movie"
-  },
-  {
-    "tmdb": 551808,
-    "title": "Navidad sangrienta",
-    "plot": "Un grupo de estudiantes es perseguido por un extraño durante sus vacaciones de navidad. Remake de la película homónima aparecida en 1974.",
-    "poster": "https://image.tmdb.org/t/p/w500/1CQBfLyWRFdTa3uryLI05N6TtXI.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/sljpNfrfQtYvDOjGGIH18BMTwhG.jpg",
-    "category": "Película",
-    "genres": [
-      "Terror",
-      "Misterio"
-    ],
-    "year": "2019",
-    "rating": "4.5",
-    "updated": "2026-12-16 23:02:04",
-    "type": "movie"
-  },
-  {
-    "tmdb": 568344,
-    "title": "The Take Down",
-    "plot": "Cuando Jack, un sicario de Londres, recupera su vida y la oportunidad de salvar a su hija, se convierte en una carrera contra el tiempo matar o ser asesinado",
-    "poster": "https://image.tmdb.org/t/p/w500/rIcTuIeN6DgBPpoNH5WCU3LtjIN.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/7CBswjh5xAgdt5xvl4BMSTE2sL6.jpg",
-    "category": "Película",
-    "genres": [
-      "Acción"
-    ],
-    "year": "2019",
-    "rating": "4.5",
-    "updated": "2026-12-16 23:02:04",
-    "type": "movie"
-  },
-  {
-    "tmdb": 335970,
-    "title": "Joe Guarro ¡Vaya pringado!",
-    "plot": "Joe Dirt es un feliz hombre de familia que cuando se encuentra transportado al pasado, comienza un épico viaje para intentar volver con sus seres queridos al presente.",
-    "poster": "https://image.tmdb.org/t/p/w500/vL4rcQvqClmbTXHJ0zWeAtOF9jh.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/8xpVDoRy0fZzhMSUBG8nksctu9i.jpg",
-    "category": "Película",
-    "genres": [
-      "Comedia"
-    ],
-    "year": "2015",
-    "rating": "4.9",
-    "updated": "2026-12-16 23:02:04",
-    "type": "movie"
-  },
-  {
-    "tmdb": 513360,
-    "title": "Las Aventuras de Matti y Sami",
-    "plot": "Un niño germano-finlandés de 10 años intenta arreglar la vida de su familia",
-    "poster": "https://image.tmdb.org/t/p/w500/4iFEvdKrFxQ48fcrpDirj1Vyw8x.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/aFsg79lcGc4qAao8HBsFllayIRq.jpg",
-    "category": "Película",
-    "genres": [
-      "Aventura",
-      "Familia"
-    ],
-    "year": "2018",
-    "rating": "4.8",
-    "updated": "2026-12-16 23:02:04",
-    "type": "movie"
-  },
-  {
-    "tmdb": 250463,
-    "title": "La jugada ganadora",
-    "plot": "Una ex estrella de rugby caído en desgracia regresa como entrenador al equipo de su escuela secundaria, donde se reúne con su ex novia y ayuda al decidido capitán a llevar al equipo a la redención.",
-    "poster": "https://image.tmdb.org/t/p/w500/yMDDc1x2CqlnH97BFxPIrnWkmbY.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/c7hvVM7wky5XdsnWSdAOGrQbaaC.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama",
-      "Comedia"
-    ],
-    "year": "2025",
-    "rating": "8.6",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 613368,
-    "title": "Forte",
-    "plot": "Lo importante es ser uno mismo. Pero para Nour, con 20 kilos de más y un corte de pelo escondido debajo de una gorra, es complicado. Así, no puede gustarle a ningún chico... Decidida a finalmente seducir, encuentra la solución: el baile de barra. Con la ayuda de una maestra bastante especial y de sus dos mejores amigas que están tan perdidas como ella, Nour intentará sobre todo aprender a aceptarse a sí misma.",
-    "poster": "https://image.tmdb.org/t/p/w500/ow6wuveiqHIsSUoj3hgkxUZs9FL.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/rxX1ahiENShUJTUmUQRkXGYer2n.jpg",
-    "category": "Película",
-    "genres": [
-      "Comedia"
-    ],
-    "year": "2020",
-    "rating": "5.2",
-    "updated": "2026-12-16 23:02:04",
-    "type": "movie"
-  },
-  {
-    "tmdb": 675319,
-    "title": "Zona 414",
-    "plot": "En un futuro cercano, en una colonia de robots de última generación, el creador de la colonia contrata a un investigador privado para llevar a casa a su hija desaparecida.",
-    "poster": "https://image.tmdb.org/t/p/w500/tTuduA578eoIwwztWsLJJYZr6E5.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/gxr3YtExqUPCJCj9GL1FXNcX9Fl.jpg",
-    "category": "Película",
-    "genres": [
-      "Ciencia ficción",
-      "Suspense",
-      "Misterio"
-    ],
-    "year": "2021",
-    "rating": "5.3",
-    "updated": "2026-12-16 23:02:04",
-    "type": "movie"
-  },
-  {
-    "tmdb": 88803,
-    "title": "Vinland Saga",
-    "plot": "Cuando Thors, un gran guerrero viking muere asesinado en batalla a manos de Askeladd, un mercenario, su hijo, Thorfinn, jura vengarse. Para ello tendrá que demostrar su valía antes de ganarse el derecho a retar a un duelo al asesino de su padre.",
-    "poster": "https://image.tmdb.org/t/p/w500/ySPYLN1sHmgRdqdfLOE092JlNTp.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/sPN7Ylc7swmyukJeQBNcRAl9usS.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "War & Politics",
-      "Action & Adventure",
-      "Drama"
-    ],
-    "year": "2019",
-    "rating": "8.5",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 1551025,
-    "title": "Guardaespaldas por navidad",
-    "plot": "Una estricta guardaespaldas viaja a un rancho de Montana con el famoso actor al que protege. Pero al fingir ser pareja por Navidad surge un amor real.",
-    "poster": "https://image.tmdb.org/t/p/w500/2tDOfRHNNlQWLWlvgIgIzviHE95.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg",
-    "category": "Película",
-    "genres": [
-      "Romance",
-      "Comedia"
-    ],
-    "year": "2026",
-    "rating": "6.7",
-    "updated": "2026-12-16 23:02:04",
-    "type": "movie"
-  },
-  {
-    "tmdb": 881460,
-    "title": "Exoplaneta Dune en Peligro",
-    "plot": "Una tripulación de rescate se embarca en una misión para rescatar una base abandonada en un planeta desértico. Pero la misión se pone en peligro cuando la tripulación se ve perseguida y atacada por los depredadores del planeta: gusanos de arena gigantes.",
-    "poster": "https://image.tmdb.org/t/p/w500/6U3JjInVibVMThVp5YSrufAdSVX.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/3BBwgGaZmM8KqEdCqovoTwLQHBY.jpg",
-    "category": "Película",
-    "genres": [
-      "Ciencia ficción",
-      "Terror",
-      "Aventura"
-    ],
-    "year": "2021",
-    "rating": "5.0",
-    "updated": "2026-12-16 23:02:04",
-    "type": "movie"
-  },
-  {
-    "tmdb": 873791,
-    "title": "Aztarnak - Huellas",
-    "plot": "Los primeros años de nuestra vida, aquellos que no recordamos, nos dejan una profunda huella. Pero, ¿esta huella es para siempre? ¿o acaso evoluciona?",
-    "poster": "https://image.tmdb.org/t/p/w500/5slUwTk26DXS7sP6qPSF1FWp9gO.jpg",
-    "backdrop": "",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2021",
-    "rating": "5",
-    "updated": "2026-12-16 23:02:04",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1408,
-    "title": "House",
-    "plot": "House M. D. es un drama médico Estadounidense que se emitió originalmente por la cadena Fox durante ocho temporadas, desde el 16 de noviembre de 2004 al 21 de mayo de 2012. El protagonista de la serie es el Dr. Gregory House, un médico nada convencional, genio, misántropo y adicto a las drogas que dirige un equipo de diagnósticos en el \"Princeton-Plainsboro Teaching Hospital\" (nombre ficticio) en Nueva Jersey.",
-    "poster": "https://image.tmdb.org/t/p/w500/8yG2CZwRfZAkIGVLhy8aW1VXTJX.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/r0Q6eeN9L1ORL9QsV0Sg8ZV3vnv.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama"
-    ],
-    "year": "2004",
-    "rating": "8.5",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 250307,
-    "title": "The Pitt",
-    "plot": "The Pitt ofrece una visión realista de los retos a los que se enfrenta el personal sanitario en los Estados Unidos de hoy, visto a través de la lente de los héroes de primera línea que trabajan en un hospital de la actualidad en Pittsburgh, Pensilvania.",
-    "poster": "https://image.tmdb.org/t/p/w500/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/7Sgo1XdCrIpJpiNsTPMi9vwKSuC.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama"
-    ],
-    "year": "2025",
-    "rating": "8.7",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 42573,
-    "title": "Slam Dunk",
-    "plot": "Slam Dunk trata sobre la vida de Hanamichi Sakuragi, un pandillero que se convierte en un gran jugador de baloncesto, sólo para tratar de ligar con una chica de su escuela.",
-    "poster": "https://image.tmdb.org/t/p/w500/jabve6ukmlej2TQu2Q7DOm01DUk.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/eklM8HZeGKB5KMKRqkuff0yW0Oq.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "Comedia"
-    ],
-    "year": "1993",
-    "rating": "8.6",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 127532,
-    "title": "Solo Leveling",
-    "plot": "Lo que no te mata te hace más fuerte, pero en el caso de Sung Jinwoo, lo que lo mató lo hizo más fuerte. Después de ser brutalmente asesinado por monstruos en una mazmorra de alto rango, Jinwoo regresó con el Sistema, un programa que solo él puede ver y que eleva su nivel en todos los sentidos. Ahora, está decidido a descubrir los secretos detrás de sus poderes y la mazmorra que los engendró.",
-    "poster": "https://image.tmdb.org/t/p/w500/eCD7WS9h4lCT8N4Xavc9u8R1IGk.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/xMNH87maNLt9n2bMDYeI6db5VFm.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "Action & Adventure",
-      "Sci-Fi & Fantasy"
-    ],
-    "year": "2024",
-    "rating": "8.6",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 503346,
-    "title": "Ocupación",
-    "plot": "El film se centra en un grupo de civiles que ven como su pequeño pueblo en Australia es aniquilado por un abrumador ataque aéreo. El grupo se encuentra ahora entre los últimos supervivientes de una invasión extraterrestre a escala global. A medida que la humanidad cae bajo el ataque, formarán un pequeño ejército local para luchar contra las muy superiores fuerzas enemigas. En la vanguardia de la batalla por la Tierra, son nuestra última esperanza.",
-    "poster": "https://image.tmdb.org/t/p/w500/iZAKMXiWAMusygBQYIFBW9hEb3u.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/13Ih5lmFmJrsMbAgmfS6aABfCf7.jpg",
-    "category": "Película",
-    "genres": [
-      "Acción",
-      "Ciencia ficción",
-      "Drama"
-    ],
-    "year": "2018",
-    "rating": "4.7",
-    "updated": "2026-12-16 23:02:04",
-    "type": "movie"
-  },
-  {
-    "tmdb": 97186,
-    "title": "Con amor, Victor",
-    "plot": "Basada en la novela para jóvenes de Becky Albertalli 'Simon vs. the Homo Sapiens Agenda', que inspiró el largometraje 'Love, Simon'. 'Love, Victor' sigue a Victor, un nuevo estudiante de Creekwood High School en su autodescubrimiento, enfrentándose a problemas en casa, adaptándose a una nueva ciudad y descubriendo su orientación sexual. Cuando todo se le está haciendo difícil, se acerca a Simon para que le ayude a lidiar con los altibajos de su vida.",
-    "poster": "https://image.tmdb.org/t/p/w500/etrxb0Jfut11ExIWMQBtmQZnY1V.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/kCwltJmhhXkFoTr0XNnmOREVcBj.jpg",
-    "category": "Serie",
-    "genres": [
-      "Comedia",
-      "Drama"
-    ],
-    "year": "2020",
-    "rating": "8.5",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 105009,
-    "title": "Tokyo Revengers",
-    "plot": "Takemichi Hanagaki es un trabajador que ha tocado fondo en la vida. Entonces descubre que la única novia que tuvo jamás, en sus años de secundaria, la joven Hinata Tachibana, ha muerto a manos de la pandilla Tokyo Manji. El día que descubre la noticia de su muerte, está en la estación de tren cuando alguien lo empuja a las vías. Cierra los ojos pensando que está a punto de morir, pero cuando los abre, sin saber cómo, ha retrocedido 12 años en el tiempo. Ahora podrá revivir aquellos días que él consideraba los mejores de su vida y Takemichi intentará vengarse de su vida.",
-    "poster": "https://image.tmdb.org/t/p/w500/kzDHRAkFjeed0lJpjE1eKJDcowS.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/zYIFOocMfsKAEysBjhZ8akfXFdB.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "Action & Adventure",
-      "Crimen",
-      "Drama"
-    ],
-    "year": "2021",
-    "rating": "8.4",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
   }
 ]
