@@ -1,5 +1,37 @@
 [
   {
+    "tmdb": 1911,
+    "title": "Bones",
+    "plot": "Una antropóloga forense y un engreído agente del FBI forman equipo para investigar las causas de los homicidios que investigan.",
+    "poster": "https://image.tmdb.org/t/p/w500/eyTu5c8LniVciRZIOSHTvvkkgJa.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/aSye04zKzWtUP3U6Cl4bOXc5Ih9.jpg",
+    "category": "Serie",
+    "genres": [
+      "Crimen",
+      "Drama"
+    ],
+    "year": "2005",
+    "rating": "8.1",
+    "updated": "2026-12-17 06:01:29",
+    "type": "series"
+  },
+  {
+    "tmdb": 1920,
+    "title": "Twin Peaks",
+    "plot": "El excéntrico agente del FBI Dale Cooper llega a Twin Peaks, una pequeña población montañosa, para investigar el brutal asesinato de la joven y bella Laura Palmer, la chica más popular del instituto de la localidad. Con la ayuda del sheriff del pueblo, el amable Harry S. Truman, el agente Cooper comienza a interrogar a los habitantes del pueblo y va descubriendo poco a poco que muchos de ellos esconden oscuros y misteriosos secretos.",
+    "poster": "https://image.tmdb.org/t/p/w500/lA9CNSdo50iQPZ8A2fyVpMvJZAf.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/j5w04XEuFv85N3RIovXBJIHxjSb.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama",
+      "Misterio"
+    ],
+    "year": "1990",
+    "rating": "8.3",
+    "updated": "2026-12-17 06:01:29",
+    "type": "series"
+  },
+  {
     "tmdb": 1891,
     "title": "Roma",
     "plot": "Cuatro siglos después de la fundación de la República (509 a.C.), Roma es la ciudad más poderosa del mundo, una metrópoli cosmopolita de un millón de personas, el epicentro de un imperio en expansión. La República se basó en la separación de poderes y creó los mecanismos necesarios para evitar que un solo hombre acumulara demasiado poder. Sin embargo, con el paso del tiempo, la corrupción, el lujo y los excesos fueron carcomiendo esos principios.\n\nLa serie es una historia sobre la vida tanto de romanos ilustres como ordinarios, situada en los últimos días de la República Romana.",
@@ -12,7 +44,7 @@
     ],
     "year": "2005",
     "rating": "8.2",
-    "updated": "2026-12-17 05:01:20",
+    "updated": "2026-12-17 06:01:29",
     "type": "series"
   },
   {
@@ -29,23 +61,6 @@
     "year": "2009",
     "rating": "8.2",
     "updated": "2026-12-17 05:01:20",
-    "type": "series"
-  },
-  {
-    "tmdb": 1622,
-    "title": "Supernatural",
-    "plot": "Cuando eran niños, Sam y Dean Winchester, perdieron a su madre debido a una misteriosa y demoníaca fuerza supernatural. Posteriormente, su padre los crió para que fueran soldados. Él les enseño sobre el mal que vive en los rincones obscuros y en las carreteras secundarias de América... y también les enseñó como matarlo. Ahora los hermanos Winchester recorren el país en su Chevy Impala del '67, luchando contra todo tipo de amenaza sobrenatural que encuentran en el camino.",
-    "poster": "https://image.tmdb.org/t/p/w500/a1pVeSMcb0KKvBjwuuLbd5fKZvC.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/lirPqYLTtd6XZqGn4cS1wiesTq0.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama",
-      "Misterio",
-      "Sci-Fi & Fantasy"
-    ],
-    "year": "2005",
-    "rating": "8.3",
-    "updated": "2026-12-17 04:01:19",
     "type": "series"
   },
   {
@@ -66,6 +81,23 @@
     "type": "series"
   },
   {
+    "tmdb": 1777,
+    "title": "Yo y el mundo",
+    "plot": "Es una comedia de situación estadounidense protagonizada por Ben Savage. Fue estrenada el 24 de septiembre de 1993 en la cadena ABC y finalizó el 5 de mayo de 2000. En total cuenta con 158 episodios repartidos en siete temporadas.",
+    "poster": "https://image.tmdb.org/t/p/w500/Q8tR8IKppQGlrdIsq7acApKdbp.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/7mgf8w8xPyLnIln0kFo6qH2OEGh.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama",
+      "Comedia",
+      "Familia"
+    ],
+    "year": "1993",
+    "rating": "8.3",
+    "updated": "2026-12-17 04:01:19",
+    "type": "series"
+  },
+  {
     "tmdb": 127529,
     "title": "Perros de caza",
     "plot": "Dos jóvenes boxeadores se alían con un prestamista benévolo para acabar con un despiadado usurero que se aprovecha de los más endeudados... y desesperados.",
@@ -79,22 +111,6 @@
     ],
     "year": "2023",
     "rating": "8.5",
-    "updated": "2026-12-17 04:01:19",
-    "type": "series"
-  },
-  {
-    "tmdb": 136315,
-    "title": "The Bear",
-    "plot": "Un joven chef lucha por transformar una tienda de bocadillos junto a un equipo de cocineros novatos.",
-    "poster": "https://image.tmdb.org/t/p/w500/gQydLmgBPe0it7kKAIkIUjU4vCc.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/aJtG4txtmiRHwAAqENQHZvBs6kY.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama",
-      "Comedia"
-    ],
-    "year": "2022",
-    "rating": "8.1",
     "updated": "2026-12-17 04:01:19",
     "type": "series"
   },
@@ -130,39 +146,6 @@
     "type": "series"
   },
   {
-    "tmdb": 1777,
-    "title": "Yo y el mundo",
-    "plot": "Es una comedia de situación estadounidense protagonizada por Ben Savage. Fue estrenada el 24 de septiembre de 1993 en la cadena ABC y finalizó el 5 de mayo de 2000. En total cuenta con 158 episodios repartidos en siete temporadas.",
-    "poster": "https://image.tmdb.org/t/p/w500/Q8tR8IKppQGlrdIsq7acApKdbp.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/7mgf8w8xPyLnIln0kFo6qH2OEGh.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama",
-      "Comedia",
-      "Familia"
-    ],
-    "year": "1993",
-    "rating": "8.3",
-    "updated": "2026-12-17 04:01:19",
-    "type": "series"
-  },
-  {
-    "tmdb": 1649,
-    "title": "Salto al infinito",
-    "plot": "Quinn, un joven estudiante de Física, descubre la manera de viajar a mundos paralelos. Acompañado por su profesor, Maximillian Arturo, por una compañera de trabajo y por Rembrandt, un cantante que se les une por accidente, comienzan a deslizarse a universos alternos, donde pueden ver lo que sería nuestro mundo si la historia fuera diferente o si ellos hubieran hecho elecciones diferentes en sus vidas.",
-    "poster": "https://image.tmdb.org/t/p/w500/9cBXIPl83fE2yQusoEt6vMpSjIJ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/qgbJ0AySKABiTXHrxOyOhkXQImz.jpg",
-    "category": "Serie",
-    "genres": [
-      "Action & Adventure",
-      "Sci-Fi & Fantasy"
-    ],
-    "year": "1995",
-    "rating": "7.6",
-    "updated": "2026-12-17 04:01:19",
-    "type": "series"
-  },
-  {
     "tmdb": 153312,
     "title": "Tulsa King",
     "plot": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta.",
@@ -186,6 +169,55 @@
     ],
     "extra_sources_checked": true,
     "extra_sources_checked_at": "2026-11-20 12:53:41"
+  },
+  {
+    "tmdb": 1622,
+    "title": "Supernatural",
+    "plot": "Cuando eran niños, Sam y Dean Winchester, perdieron a su madre debido a una misteriosa y demoníaca fuerza supernatural. Posteriormente, su padre los crió para que fueran soldados. Él les enseño sobre el mal que vive en los rincones obscuros y en las carreteras secundarias de América... y también les enseñó como matarlo. Ahora los hermanos Winchester recorren el país en su Chevy Impala del '67, luchando contra todo tipo de amenaza sobrenatural que encuentran en el camino.",
+    "poster": "https://image.tmdb.org/t/p/w500/a1pVeSMcb0KKvBjwuuLbd5fKZvC.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/lirPqYLTtd6XZqGn4cS1wiesTq0.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama",
+      "Misterio",
+      "Sci-Fi & Fantasy"
+    ],
+    "year": "2005",
+    "rating": "8.3",
+    "updated": "2026-12-17 04:01:19",
+    "type": "series"
+  },
+  {
+    "tmdb": 1649,
+    "title": "Salto al infinito",
+    "plot": "Quinn, un joven estudiante de Física, descubre la manera de viajar a mundos paralelos. Acompañado por su profesor, Maximillian Arturo, por una compañera de trabajo y por Rembrandt, un cantante que se les une por accidente, comienzan a deslizarse a universos alternos, donde pueden ver lo que sería nuestro mundo si la historia fuera diferente o si ellos hubieran hecho elecciones diferentes en sus vidas.",
+    "poster": "https://image.tmdb.org/t/p/w500/9cBXIPl83fE2yQusoEt6vMpSjIJ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/qgbJ0AySKABiTXHrxOyOhkXQImz.jpg",
+    "category": "Serie",
+    "genres": [
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "year": "1995",
+    "rating": "7.6",
+    "updated": "2026-12-17 04:01:19",
+    "type": "series"
+  },
+  {
+    "tmdb": 136315,
+    "title": "The Bear",
+    "plot": "Un joven chef lucha por transformar una tienda de bocadillos junto a un equipo de cocineros novatos.",
+    "poster": "https://image.tmdb.org/t/p/w500/gQydLmgBPe0it7kKAIkIUjU4vCc.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/aJtG4txtmiRHwAAqENQHZvBs6kY.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama",
+      "Comedia"
+    ],
+    "year": "2022",
+    "rating": "8.1",
+    "updated": "2026-12-17 04:01:19",
+    "type": "series"
   },
   {
     "tmdb": 124394,
@@ -269,21 +301,6 @@
     "type": "series"
   },
   {
-    "tmdb": 127588,
-    "title": "Amor Lógica Venganza",
-    "plot": "Esra y Ozan tienen un pasado en común. Para huir de una vida sin futuro, ella decidió proponerle matrimonio al joven ingeniero nada más licenciarse, pero su relación terminó en divorcio. Años después, el destino ha querido reunirles, pero sus vidas han cambiado mucho desde entonces. Esra no tiene trabajo y Ozan se ha convertido en el millonario CEO de una gran empresa... y entre ellos aún hay muchas cosas pendientes.",
-    "poster": "https://image.tmdb.org/t/p/w500/kQef0LAjxeWF710M05EHCLXz1Fh.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/kWLUwqkkq3nrmNSBZqdmylZl731.jpg",
-    "category": "Serie",
-    "genres": [
-      "Comedia"
-    ],
-    "year": "2021",
-    "rating": "8.8",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
     "tmdb": 332,
     "title": "Los simuladores",
     "plot": "Un grupo de cuatro socios mediante operativos de simulacro sofisticados resuelven los problemas de gente común.",
@@ -301,19 +318,33 @@
     "type": "series"
   },
   {
-    "tmdb": 77169,
-    "title": "Cobra Kai",
-    "plot": "Enemigos acérrimos. Dojos rivales. Sangre fresca. En esta secuela de las películas de ‘Karate Kid’, Daniel y Johnny reavivan viejas rencillas en el West Valley.",
-    "poster": "https://image.tmdb.org/t/p/w500/wbFSslyJrJV0nn3lv0KZb2bEfs1.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/5NrSIzfcBOFI9HRGV4nRYgMGhDU.jpg",
+    "tmdb": 253391,
+    "title": "Sheriff Country",
+    "plot": "Mickey Fox investiga actividades criminales y patrulla las calles de la pequeña ciudad de Edgewater mientras lidia con su padre ex-convicto y un misterioso incidente que involucra a su caprichosa hija.",
+    "poster": "https://image.tmdb.org/t/p/w500/hBrbAYp4SGMkNYZGPeFhEd0xW7Z.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/mhTIUNa9BI019NuXrUBYYCkZ199.jpg",
     "category": "Serie",
     "genres": [
-      "Action & Adventure",
       "Drama",
+      "Crimen"
+    ],
+    "year": "2025",
+    "rating": "7.3",
+    "updated": "2026-12-16 23:02:04",
+    "type": "series"
+  },
+  {
+    "tmdb": 127588,
+    "title": "Amor Lógica Venganza",
+    "plot": "Esra y Ozan tienen un pasado en común. Para huir de una vida sin futuro, ella decidió proponerle matrimonio al joven ingeniero nada más licenciarse, pero su relación terminó en divorcio. Años después, el destino ha querido reunirles, pero sus vidas han cambiado mucho desde entonces. Esra no tiene trabajo y Ozan se ha convertido en el millonario CEO de una gran empresa... y entre ellos aún hay muchas cosas pendientes.",
+    "poster": "https://image.tmdb.org/t/p/w500/kQef0LAjxeWF710M05EHCLXz1Fh.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/kWLUwqkkq3nrmNSBZqdmylZl731.jpg",
+    "category": "Serie",
+    "genres": [
       "Comedia"
     ],
-    "year": "2018",
-    "rating": "8.1",
+    "year": "2021",
+    "rating": "8.8",
     "updated": "2026-12-16 23:02:04",
     "type": "series"
   },
@@ -350,67 +381,32 @@
     "type": "series"
   },
   {
-    "tmdb": 81358,
-    "title": "Mr. Inbetween",
-    "plot": "Ray Shoesmith es un padre, ex esposo, novio y mejor amigo: papeles difíciles de hacer en la era moderna. Aún más difícil cuando eres un criminal de alquiler.",
-    "poster": "https://image.tmdb.org/t/p/w500/1FkONly4j7hxi6Pz5CmuhRN1Ops.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/2INMEKxee4z0mVYpHCS4AdPxgOb.jpg",
+    "tmdb": 250307,
+    "title": "The Pitt",
+    "plot": "The Pitt ofrece una visión realista de los retos a los que se enfrenta el personal sanitario en los Estados Unidos de hoy, visto a través de la lente de los héroes de primera línea que trabajan en un hospital de la actualidad en Pittsburgh, Pensilvania.",
+    "poster": "https://image.tmdb.org/t/p/w500/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/7Sgo1XdCrIpJpiNsTPMi9vwKSuC.jpg",
     "category": "Serie",
     "genres": [
-      "Crimen",
       "Drama"
     ],
-    "year": "2018",
-    "rating": "8.2",
+    "year": "2025",
+    "rating": "8.7",
     "updated": "2026-12-16 23:02:04",
     "type": "series"
   },
   {
-    "tmdb": 61859,
-    "title": "El infiltrado",
-    "plot": "El exsoldado británico Jonathan Pine es reclutado por la agente Burr, de los servicios de inteligencia, para infiltrarse en la red de un traficante de armas internacional liderada por Richard Onslow Roper.",
-    "poster": "https://image.tmdb.org/t/p/w500/mpegR0goWmr1uBZ5DaPGIQDvMHg.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/2vAOdruqvx9GojXxKi3xVsZZvKU.jpg",
+    "tmdb": 271938,
+    "title": "Riot Women",
+    "plot": "Un grupo de mujeres de mediana edad forman una banda de punk-rock para participar en un concurso de talentos.",
+    "poster": "https://image.tmdb.org/t/p/w500/6fy35XZoMEBBjw8Nl1fgPpfVe5e.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/xN7mu9YB74dyB4z4vyROkffDuVo.jpg",
     "category": "Serie",
     "genres": [
-      "Drama",
-      "Misterio",
-      "Crimen"
-    ],
-    "year": "2016",
-    "rating": "7.6",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 89393,
-    "title": "9-1-1: Lone Star",
-    "plot": "Owen Strand, un sofisticado bombero de Nueva York se muda a Austin, Texas, con su hijo. En esta nueva vida tiene que encontrar el equilibrio entre salvar a los más vulnerables o resolver sus propios problemas personales.",
-    "poster": "https://image.tmdb.org/t/p/w500/BOTITv548LYGB4xRD3rHfbwkqm.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/bBziqQXj6ELvVCpPfxGM9OWJpWa.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama",
-      "Action & Adventure",
-      "Crimen"
-    ],
-    "year": "2020",
-    "rating": "8.0",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 288586,
-    "title": "Doce citas antes de Navidad",
-    "plot": "Sigue a la diseñadora Kate, que vive en el pintoresco pueblo de Blexford, Inglaterra, con su padre Mac, quien está divorciado desde hace tiempo. Cuando no está en el trabajo, Kate cuida a Mac, que se está recuperando de un accidente. Su mejor amiga, Laura, la inscribe en un programa de búsqueda de pareja con temática navideña que se lleva a cabo en los días previos a las vacaciones y que presenta experiencias de citas navideñas cuidadosamente seleccionadas, en un intento de sacar a Kate de su rutina.",
-    "poster": "https://image.tmdb.org/t/p/w500/xJuETlbfd0tj2TgbpRMif7Xc1W1.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/lqTEW5ZKq1txggmQ501y8JZI2nK.jpg",
-    "category": "Serie",
-    "genres": [
-      "Comedia"
+      "Drama"
     ],
     "year": "2025",
-    "rating": "7.5",
+    "rating": "7.4",
     "updated": "2026-12-16 23:02:04",
     "type": "series"
   },
@@ -427,6 +423,23 @@
     ],
     "year": "2022",
     "rating": "8.1",
+    "updated": "2026-12-16 23:02:04",
+    "type": "series"
+  },
+  {
+    "tmdb": 32519,
+    "title": "Eternidad",
+    "plot": "Ömer, un joven que regresa del servicio militar, es creado por sus amigos y su prometido y termina en prisión durante diez años. Finge su propia muerte y logra escapar. Se recrea a sí mismo como \"Ezel\", un jugador de alto nivel que aparentemente es un hombre exitoso, pero internamente impulsado por una cosa: su determinación de comprender por qué las personas que ama lo traicionaron y vengarse.",
+    "poster": "https://image.tmdb.org/t/p/w500/pHSjh4MINU2JnK7qQvjogQaX3wr.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/3IJPtnlFoY8bjllHxnEw21qlK2p.jpg",
+    "category": "Serie",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Action & Adventure"
+    ],
+    "year": "2009",
+    "rating": "8.3",
     "updated": "2026-12-16 23:02:04",
     "type": "series"
   },
@@ -448,6 +461,22 @@
     "type": "series"
   },
   {
+    "tmdb": 76700,
+    "title": "Los crímenes de Cassandre",
+    "plot": "Una mujer policía brillante tiene que sacrificar su carrera en París por el bien de su hijo. Para estar cerca de él, asume nuevas funciones en una estación de policía de una pequeña ciudad, donde nada es tan eficiente y sencillo como lo fue en la sede de París. Inmediatamente tiene que adaptarse a un nuevo equipo que no la esperaba, y a un mundo rural donde los vecinos se conocen desde hace generaciones y donde las noches son terriblemente silenciosas. Pero pronto, los crímenes sangrientos en Annecy y su área, hasta la frontera suiza, resultarán mucho más intrigantes y complejos de lo que ella pensaba. Florence Cassandre es una prestigiosa comisaria de policía de París que solicita su traslado para estar más cerca de su conflictivo hijo adolescente. Allí comenzará una nueva etapa en una comisaría formado por un grupo muy unido y con personajes de mucho carácter.",
+    "poster": "https://image.tmdb.org/t/p/w500/6XkC6FxrzB7FlSvlhx7B9TsDu87.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/aYtsLWHq899Cb8Hn2XQELQfXe4c.jpg",
+    "category": "Serie",
+    "genres": [
+      "Crimen",
+      "Drama"
+    ],
+    "year": "2015",
+    "rating": "6.8",
+    "updated": "2026-12-16 23:02:04",
+    "type": "series"
+  },
+  {
     "tmdb": 257994,
     "title": "Half Man",
     "plot": "Ruben se presenta en la boda de su hermano, que está separado, y actúa como catalizador para el renacimiento de los últimos 40 años de su relación.",
@@ -463,93 +492,17 @@
     "type": "series"
   },
   {
-    "tmdb": 113098,
-    "title": "Santiago de los mares",
-    "plot": "Las aventuras de Santiago Montes, un espadachín pirata de 8 años valiente y generoso, en el maravilloso territorio del Caribe.",
-    "poster": "https://image.tmdb.org/t/p/w500/tXXb3nSXSNGHb630KqtePZoswAT.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/j3Qq5lkGhQ78cSJZY1riLZcwgB3.jpg",
+    "tmdb": 274315,
+    "title": "Humor amarillo",
+    "plot": "Hilarante concurso en el que un grupo de japoneses sufre indecibles torturas por un buen puñado de yenes.",
+    "poster": "https://image.tmdb.org/t/p/w500/i1tsSIe2OotzCgLtyOGpqaJXlnu.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/9o1KDEVkgV4PoG0EEZZO31dpI4u.jpg",
     "category": "Serie",
     "genres": [
-      "Kids",
-      "Action & Adventure"
+      "Comedia"
     ],
-    "year": "2020",
-    "rating": "8.6",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 259709,
-    "title": "Wyatt Earp y la guerra de los cowboys",
-    "plot": "La legendaria rivalidad entre Wyatt Earp y Ike Clanton cobra vida mediante recreaciones vívidas en este descarnado docudrama sobre el tiroteo que definió toda una era.",
-    "poster": "https://image.tmdb.org/t/p/w500/7O08ep9q7YnIBFGvs15gTERsxZE.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/iA75UKKUxVzg6wiVYPMsl8bJebN.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama"
-    ],
-    "year": "2024",
-    "rating": "6.9",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 310239,
-    "title": "El Museo de la Inocencia",
-    "plot": "En la Estambul de los años 70, el amor prohibido de un hombre por una dependienta se convierte en una espiral de obsesión y anhelo. Basada en la famosa novela de Orhan Pamuk.",
-    "poster": "https://image.tmdb.org/t/p/w500/6VsG0NxlS4GKus408c91dO0f7EE.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/kpEjZVusnBo9JcSTnfZtQlgbxu3.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama"
-    ],
-    "year": "2026",
-    "rating": "7.9",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 1408,
-    "title": "House",
-    "plot": "House M. D. es un drama médico Estadounidense que se emitió originalmente por la cadena Fox durante ocho temporadas, desde el 16 de noviembre de 2004 al 21 de mayo de 2012. El protagonista de la serie es el Dr. Gregory House, un médico nada convencional, genio, misántropo y adicto a las drogas que dirige un equipo de diagnósticos en el \"Princeton-Plainsboro Teaching Hospital\" (nombre ficticio) en Nueva Jersey.",
-    "poster": "https://image.tmdb.org/t/p/w500/8yG2CZwRfZAkIGVLhy8aW1VXTJX.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/r0Q6eeN9L1ORL9QsV0Sg8ZV3vnv.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama"
-    ],
-    "year": "2004",
-    "rating": "8.5",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 100088,
-    "title": "The Last of Us",
-    "plot": "Año 2023, veinte años después del comienzo de una plaga mundial que infectó a población con un hongo mutado transformando a las personas en unas criaturas caníbales, el contrabandista Joel tiene la misión de escoltar a la adolescente Ellie por un mundo postapocalíptico en el nada va a ser fácil para los viajeros.  Joel todavía vive atormentado por el recuerdo de su única hija. Ellie es portadora de algo que podría cambiar el destino de la humanidad ¿Conseguirán sobrevivir los dos?",
-    "poster": "https://image.tmdb.org/t/p/w500/tNQWO6cNzQYCyvw36mUcAQQyf5F.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/lY2DhbA7Hy44fAKddr06UrXWWaQ.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama"
-    ],
-    "year": "2023",
-    "rating": "8.3",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 282696,
-    "title": "Ravalear",
-    "plot": "En el barrio barcelonés del Raval, un restaurante centenario, Can Moscas, está a punto de caer a manos de un fondo de inversión.",
-    "poster": "https://image.tmdb.org/t/p/w500/xjsyBzXvR4b53yCodADzcLLAprs.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/wddfitFEskYIdbtN3bPss2ZFd2C.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama"
-    ],
-    "year": "2026",
-    "rating": "8.8",
+    "year": "2006",
+    "rating": "8",
     "updated": "2026-12-16 23:02:04",
     "type": "series"
   },
@@ -571,6 +524,87 @@
     "type": "series"
   },
   {
+    "tmdb": 74412,
+    "title": "Bang",
+    "plot": "Sin sinopsis disponible.",
+    "poster": "https://image.tmdb.org/t/p/w500/O1Gp6QYjxbcqgjJ4COnTd9kpqq.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/1l7cmV7UyxgbQYexx8HIOtlc0Vn.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama",
+      "Crimen"
+    ],
+    "year": "2017",
+    "rating": "7.9",
+    "updated": "2026-12-16 23:02:04",
+    "type": "series"
+  },
+  {
+    "tmdb": 1438,
+    "title": "Bajo escucha",
+    "plot": "The Wire (Bajo escucha) es una aclamada serie de televisión creada por David Simon que retrata de forma realista y cruda el narcotráfico, la policía y la sociedad de la ciudad de Baltimore.",
+    "poster": "https://image.tmdb.org/t/p/w500/v5m7os416ER2a9dTE0M017KqRmZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/aQTtua5pG490fMfeKgtYg5B853e.jpg",
+    "category": "Serie",
+    "genres": [
+      "Crimen",
+      "Drama"
+    ],
+    "year": "2002",
+    "rating": "8.6",
+    "updated": "2026-12-16 23:02:04",
+    "type": "series"
+  },
+  {
+    "tmdb": 1408,
+    "title": "House",
+    "plot": "House M. D. es un drama médico Estadounidense que se emitió originalmente por la cadena Fox durante ocho temporadas, desde el 16 de noviembre de 2004 al 21 de mayo de 2012. El protagonista de la serie es el Dr. Gregory House, un médico nada convencional, genio, misántropo y adicto a las drogas que dirige un equipo de diagnósticos en el \"Princeton-Plainsboro Teaching Hospital\" (nombre ficticio) en Nueva Jersey.",
+    "poster": "https://image.tmdb.org/t/p/w500/8yG2CZwRfZAkIGVLhy8aW1VXTJX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/r0Q6eeN9L1ORL9QsV0Sg8ZV3vnv.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama"
+    ],
+    "year": "2004",
+    "rating": "8.5",
+    "updated": "2026-12-16 23:02:04",
+    "type": "series"
+  },
+  {
+    "tmdb": 89393,
+    "title": "9-1-1: Lone Star",
+    "plot": "Owen Strand, un sofisticado bombero de Nueva York se muda a Austin, Texas, con su hijo. En esta nueva vida tiene que encontrar el equilibrio entre salvar a los más vulnerables o resolver sus propios problemas personales.",
+    "poster": "https://image.tmdb.org/t/p/w500/BOTITv548LYGB4xRD3rHfbwkqm.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/bBziqQXj6ELvVCpPfxGM9OWJpWa.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama",
+      "Action & Adventure",
+      "Crimen"
+    ],
+    "year": "2020",
+    "rating": "8.0",
+    "updated": "2026-12-16 23:02:04",
+    "type": "series"
+  },
+  {
+    "tmdb": 95,
+    "title": "Buffy, cazavampiros",
+    "plot": "Buffy y su madre se mudan desde Los Ángeles a Sunnydale. En el subsuelo del pueblo habita el Maestro, el más antiguo y poderoso vampiro que existe. El Maestro está atrapado en el punto místico llamado La Boca del Infierno, que él trato de abrir cuando, por causa de un terremoto, quedó atrapado, hace décadas. En Sunnydale, Buffy conoce a Willow y Xander, que se convierten en sus amigos y que, sin querer, la tendrán que ayudar en su lucha contra el Maestro. Además esta Giles, el bibliotecario de la escuela, que es un Vigilante u Observador, que desde siempre se han dedicado a entrenar y guiar a las Cazadoras, pero sin intervenir directamente en la lucha contra los vampiros. Además Buffy conoce un misterioso aliado, de nombre Angel, del que se enamora. Pero es un amor imposible, pues Angel es un vampiro, aunque por una maldición gitana recobró su alma y ahora lucha contra ellos.",
+    "poster": "https://image.tmdb.org/t/p/w500/prtfjCpoIvKZ7IMFzjfQM6I04mk.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/lBmlLro9ZfY815ZXE5NKhYNxPRQ.jpg",
+    "category": "Serie",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Sci-Fi & Fantasy"
+    ],
+    "year": "1997",
+    "rating": "8.0",
+    "updated": "2026-12-16 23:02:04",
+    "type": "series"
+  },
+  {
     "tmdb": 91545,
     "title": "El joven Wallander",
     "plot": "En esta historia sobre los orígenes del popular personaje, el policía novato Kurt Wallander presencia un crimen muy extraño y debe colaborar en su investigación.",
@@ -584,6 +618,37 @@
     ],
     "year": "2020",
     "rating": "7.0",
+    "updated": "2026-12-16 23:02:04",
+    "type": "series"
+  },
+  {
+    "tmdb": 106841,
+    "title": "Blossoms Shanghai",
+    "plot": "Con el telón de fondo del crecimiento económico masivo de la década de 1990, la historia sigue a A Bao, un millonario hecho a sí mismo y su viaje desde ser un joven oportunista con un pasado turbulento hasta acumular una riqueza deslumbrante en la ciudad de Shanghai.  También sigue su enredo con cuatro mujeres que representan los objetivos de su vida: aventura, honor, amor e inocencia.",
+    "poster": "https://image.tmdb.org/t/p/w500/jURofNhzDyVfbxaXZwgznv9DSuR.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/3J8HmgR16MKX2iT71mB4EIDdV2x.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama"
+    ],
+    "year": "2023",
+    "rating": "8",
+    "updated": "2026-12-16 23:02:04",
+    "type": "series"
+  },
+  {
+    "tmdb": 97186,
+    "title": "Con amor, Victor",
+    "plot": "Basada en la novela para jóvenes de Becky Albertalli 'Simon vs. the Homo Sapiens Agenda', que inspiró el largometraje 'Love, Simon'. 'Love, Victor' sigue a Victor, un nuevo estudiante de Creekwood High School en su autodescubrimiento, enfrentándose a problemas en casa, adaptándose a una nueva ciudad y descubriendo su orientación sexual. Cuando todo se le está haciendo difícil, se acerca a Simon para que le ayude a lidiar con los altibajos de su vida.",
+    "poster": "https://image.tmdb.org/t/p/w500/etrxb0Jfut11ExIWMQBtmQZnY1V.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/kCwltJmhhXkFoTr0XNnmOREVcBj.jpg",
+    "category": "Serie",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "year": "2020",
+    "rating": "8.5",
     "updated": "2026-12-16 23:02:04",
     "type": "series"
   },
@@ -605,50 +670,33 @@
     "type": "series"
   },
   {
-    "tmdb": 270444,
-    "title": "Niños de plomo",
-    "plot": "Una joven doctora descubre que los niños que viven cerca de una fundición sufren de envenenamiento por plomo, y se juega la carrera y la vida para salvarlos.",
-    "poster": "https://image.tmdb.org/t/p/w500/ous8IYSqDHNd8gOJDDQBL3kNqqW.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ra12F3J3uVe112FEqBGmQapW2Bu.jpg",
+    "tmdb": 100088,
+    "title": "The Last of Us",
+    "plot": "Año 2023, veinte años después del comienzo de una plaga mundial que infectó a población con un hongo mutado transformando a las personas en unas criaturas caníbales, el contrabandista Joel tiene la misión de escoltar a la adolescente Ellie por un mundo postapocalíptico en el nada va a ser fácil para los viajeros.  Joel todavía vive atormentado por el recuerdo de su única hija. Ellie es portadora de algo que podría cambiar el destino de la humanidad ¿Conseguirán sobrevivir los dos?",
+    "poster": "https://image.tmdb.org/t/p/w500/tNQWO6cNzQYCyvw36mUcAQQyf5F.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/lY2DhbA7Hy44fAKddr06UrXWWaQ.jpg",
     "category": "Serie",
     "genres": [
-      "Drama",
-      "War & Politics"
-    ],
-    "year": "2026",
-    "rating": "7.7",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 231462,
-    "title": "Submundo",
-    "plot": "En 1977, mientras el pueblo coreano trataba de sobrevivir, empezó a correr el rumor de que se había encontrado un barco del imperio Chino hundido en la costa de Corea. Con la esperanza de darle un giro a sus vidas, Gwanseok y Heedong decidieron partir en busca del tesoro oculto en lo más profundo del mar.",
-    "poster": "https://image.tmdb.org/t/p/w500/MHx7VaeclEFLlV3OL0zV0la5oZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/zDWTCC9uCDHPijLBqyzsplmg1Ch.jpg",
-    "category": "Serie",
-    "genres": [
-      "Crimen",
       "Drama"
     ],
-    "year": "2025",
-    "rating": "7",
+    "year": "2023",
+    "rating": "8.3",
     "updated": "2026-12-16 23:02:04",
     "type": "series"
   },
   {
-    "tmdb": 108291,
-    "title": "Snowdrop",
-    "plot": "Im Soo-ho, un estudiante de posgrado de una prestigiosa universidad coreana, aparece en un dormitorio femenino cubierto de sangre. Eun Young-cho, una alegre y adorable estudiante, se ocupa de sus heridas y le ayuda a esconderse.",
-    "poster": "https://image.tmdb.org/t/p/w500/eJkd9O0VNzPFtjmkb9vEdPwxW23.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/dyBkTBcRIw5BC78zCauyrRm5EhJ.jpg",
+    "tmdb": 79460,
+    "title": "Legacies",
+    "plot": "En un lugar donde jóvenes brujas, vampiros y hombres lobo son educados para ser lo mejor de sí mismos a pesar de sus peores impulsos, la hija de Klaus Mikaelson, Hope Mikaelson de 17 años, las gemelas de Alaric Saltzman, Lizzie y Josie Saltzman, entre otros de edad en héroes y villanos en la Escuela Salvatore para Jóvenes y Dotados.",
+    "poster": "https://image.tmdb.org/t/p/w500/7elyIoYCrHjGSqLqHjJ0cL5a2HB.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/fRYwdeNjMqC30EhofPx5PlDpdun.jpg",
     "category": "Serie",
     "genres": [
-      "Drama",
-      "War & Politics"
+      "Sci-Fi & Fantasy",
+      "Drama"
     ],
-    "year": "2021",
-    "rating": "8.4",
+    "year": "2018",
+    "rating": "8.3",
     "updated": "2026-12-16 23:02:04",
     "type": "series"
   },
@@ -665,21 +713,6 @@
     ],
     "year": "2025",
     "rating": "8.5",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 219246,
-    "title": "Si la vida te da mandarinas...",
-    "plot": "En la isla de Jeju, una chica llena de vida y un joven decidido viven una historia repleta de desafíos y triunfos que demuestra que el amor puede trascender el tiempo.",
-    "poster": "https://image.tmdb.org/t/p/w500/h3Sv1qMAc6ADS6xWoIrUAzdXarf.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/a9qlroMOHewiDsUR93PYMVfpbF5.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama"
-    ],
-    "year": "2025",
-    "rating": "8.8",
     "updated": "2026-12-16 23:02:04",
     "type": "series"
   },
@@ -717,6 +750,23 @@
     "type": "series"
   },
   {
+    "tmdb": 206010,
+    "title": "Kleo",
+    "plot": "Tras la caída del Muro de Berlín, una antigua espía de Alemania Oriental decide averiguar quiénes la traicionaron y por qué... y usa sus destrezas letales para vengarse.",
+    "poster": "https://image.tmdb.org/t/p/w500/2ahFUJPV6eBah5YqB0eNx5XTHei.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/qFI0A4aAV2uXIlKVzlMDjN0nweE.jpg",
+    "category": "Serie",
+    "genres": [
+      "Action & Adventure",
+      "Drama",
+      "Crimen"
+    ],
+    "year": "2022",
+    "rating": "7.0",
+    "updated": "2026-12-16 23:02:04",
+    "type": "series"
+  },
+  {
     "tmdb": 274556,
     "title": "En Tierra Lejana",
     "plot": "Una doctora que vive en Canadá cuya vida da un giro inesperado tras la repentina muerte de su esposo. Cuando regresa con su pequeño hijo al pueblo natal de su marido, Mardin, Turquía, para lo que pensaba sería una breve despedida, se ve arrastrada a un mundo gobernado por poderosas tradiciones, secretos enterrados y despiadadas rivalidades familiares.",
@@ -734,65 +784,49 @@
     "type": "series"
   },
   {
-    "tmdb": 1438,
-    "title": "Bajo escucha",
-    "plot": "The Wire (Bajo escucha) es una aclamada serie de televisión creada por David Simon que retrata de forma realista y cruda el narcotráfico, la policía y la sociedad de la ciudad de Baltimore.",
-    "poster": "https://image.tmdb.org/t/p/w500/v5m7os416ER2a9dTE0M017KqRmZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/aQTtua5pG490fMfeKgtYg5B853e.jpg",
+    "tmdb": 250670,
+    "title": "Maxton Hall: Un mundo entre nosotros",
+    "plot": "Ruby Bell, una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort, un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos.",
+    "poster": "https://image.tmdb.org/t/p/w500/zFiAQUrWfD0xdQzyMLDEqsKIHVQ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
     "category": "Serie",
     "genres": [
-      "Crimen",
       "Drama"
     ],
-    "year": "2002",
-    "rating": "8.6",
+    "year": "2024",
+    "rating": "8.3",
     "updated": "2026-12-16 23:02:04",
     "type": "series"
   },
   {
-    "tmdb": 122194,
-    "title": "CSI: Vegas",
-    "plot": "Una nueva amenaza ha envuelto las calles de neón de Sin City, y se necesitarán algunas caras conocidas para acabar con ella. William Petersen y Jorja Fox vuelven a los papeles que les hicieron famosos y al drama criminal que hizo historia en CBS, en CSI: Vegas. Podrán juntos evitar que el perpetrador derribe todo el laboratorio de criminalística de CSI? Viejos amigos se encuentran con nuevos enemigos y las últimas técnicas forenses en CSI: Vegas.",
-    "poster": "https://image.tmdb.org/t/p/w500/8DtOnaOQPiptM9umpV0Xntwv9t3.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/aP0V3qTB1iy3JW90EKVpLPNhMia.jpg",
+    "tmdb": 254544,
+    "title": "Aguas turbias",
+    "plot": "Una importante familia de pescadores de Carolina del Norte se mete en aguas turbulentas para mantener a flote su decadente imperio empresarial.",
+    "poster": "https://image.tmdb.org/t/p/w500/iWHgyx59RVdRz4YXiWU6eZcR8wG.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/kootCU91JSYiQZwkJgHgyb4tz9m.jpg",
     "category": "Serie",
     "genres": [
-      "Crimen",
       "Drama",
-      "Misterio"
+      "Crimen"
     ],
-    "year": "2021",
-    "rating": "7.6",
+    "year": "2025",
+    "rating": "7.1",
     "updated": "2026-12-16 23:02:04",
     "type": "series"
   },
   {
-    "tmdb": 250307,
-    "title": "The Pitt",
-    "plot": "The Pitt ofrece una visión realista de los retos a los que se enfrenta el personal sanitario en los Estados Unidos de hoy, visto a través de la lente de los héroes de primera línea que trabajan en un hospital de la actualidad en Pittsburgh, Pensilvania.",
-    "poster": "https://image.tmdb.org/t/p/w500/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/7Sgo1XdCrIpJpiNsTPMi9vwKSuC.jpg",
+    "tmdb": 270444,
+    "title": "Niños de plomo",
+    "plot": "Una joven doctora descubre que los niños que viven cerca de una fundición sufren de envenenamiento por plomo, y se juega la carrera y la vida para salvarlos.",
+    "poster": "https://image.tmdb.org/t/p/w500/ous8IYSqDHNd8gOJDDQBL3kNqqW.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ra12F3J3uVe112FEqBGmQapW2Bu.jpg",
     "category": "Serie",
     "genres": [
-      "Drama"
+      "Drama",
+      "War & Politics"
     ],
-    "year": "2025",
-    "rating": "8.7",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 271938,
-    "title": "Riot Women",
-    "plot": "Un grupo de mujeres de mediana edad forman una banda de punk-rock para participar en un concurso de talentos.",
-    "poster": "https://image.tmdb.org/t/p/w500/6fy35XZoMEBBjw8Nl1fgPpfVe5e.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/xN7mu9YB74dyB4z4vyROkffDuVo.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama"
-    ],
-    "year": "2025",
-    "rating": "7.4",
+    "year": "2026",
+    "rating": "7.7",
     "updated": "2026-12-16 23:02:04",
     "type": "series"
   },
@@ -814,17 +848,17 @@
     "type": "series"
   },
   {
-    "tmdb": 87739,
-    "title": "Gambito de dama",
-    "plot": "Kentucky, años 50. En el orfanato, una chica descubre que posee un talento extraordinario para el ajedrez mientras intenta superar una adicción.",
-    "poster": "https://image.tmdb.org/t/p/w500/3Skm8boxLsoQZK9xq2chf0rQHfF.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ktZaQ4FEmKpRgetiBooZETYQbmQ.jpg",
+    "tmdb": 288586,
+    "title": "Doce citas antes de Navidad",
+    "plot": "Sigue a la diseñadora Kate, que vive en el pintoresco pueblo de Blexford, Inglaterra, con su padre Mac, quien está divorciado desde hace tiempo. Cuando no está en el trabajo, Kate cuida a Mac, que se está recuperando de un accidente. Su mejor amiga, Laura, la inscribe en un programa de búsqueda de pareja con temática navideña que se lleva a cabo en los días previos a las vacaciones y que presenta experiencias de citas navideñas cuidadosamente seleccionadas, en un intento de sacar a Kate de su rutina.",
+    "poster": "https://image.tmdb.org/t/p/w500/xJuETlbfd0tj2TgbpRMif7Xc1W1.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/lqTEW5ZKq1txggmQ501y8JZI2nK.jpg",
     "category": "Serie",
     "genres": [
-      "Drama"
+      "Comedia"
     ],
-    "year": "2020",
-    "rating": "8.4",
+    "year": "2025",
+    "rating": "7.5",
     "updated": "2026-12-16 23:02:04",
     "type": "series"
   },
@@ -844,290 +878,17 @@
     "type": "series"
   },
   {
-    "tmdb": 253391,
-    "title": "Sheriff Country",
-    "plot": "Mickey Fox investiga actividades criminales y patrulla las calles de la pequeña ciudad de Edgewater mientras lidia con su padre ex-convicto y un misterioso incidente que involucra a su caprichosa hija.",
-    "poster": "https://image.tmdb.org/t/p/w500/hBrbAYp4SGMkNYZGPeFhEd0xW7Z.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/mhTIUNa9BI019NuXrUBYYCkZ199.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama",
-      "Crimen"
-    ],
-    "year": "2025",
-    "rating": "7.3",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 32519,
-    "title": "Eternidad",
-    "plot": "Ömer, un joven que regresa del servicio militar, es creado por sus amigos y su prometido y termina en prisión durante diez años. Finge su propia muerte y logra escapar. Se recrea a sí mismo como \"Ezel\", un jugador de alto nivel que aparentemente es un hombre exitoso, pero internamente impulsado por una cosa: su determinación de comprender por qué las personas que ama lo traicionaron y vengarse.",
-    "poster": "https://image.tmdb.org/t/p/w500/pHSjh4MINU2JnK7qQvjogQaX3wr.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/3IJPtnlFoY8bjllHxnEw21qlK2p.jpg",
-    "category": "Serie",
-    "genres": [
-      "Crimen",
-      "Drama",
-      "Action & Adventure"
-    ],
-    "year": "2009",
-    "rating": "8.3",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 97186,
-    "title": "Con amor, Victor",
-    "plot": "Basada en la novela para jóvenes de Becky Albertalli 'Simon vs. the Homo Sapiens Agenda', que inspiró el largometraje 'Love, Simon'. 'Love, Victor' sigue a Victor, un nuevo estudiante de Creekwood High School en su autodescubrimiento, enfrentándose a problemas en casa, adaptándose a una nueva ciudad y descubriendo su orientación sexual. Cuando todo se le está haciendo difícil, se acerca a Simon para que le ayude a lidiar con los altibajos de su vida.",
-    "poster": "https://image.tmdb.org/t/p/w500/etrxb0Jfut11ExIWMQBtmQZnY1V.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/kCwltJmhhXkFoTr0XNnmOREVcBj.jpg",
-    "category": "Serie",
-    "genres": [
-      "Comedia",
-      "Drama"
-    ],
-    "year": "2020",
-    "rating": "8.5",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 308014,
-    "title": "Berlín y la dama del armiño",
-    "plot": "Ansioso por dar un nuevo golpe, Berlín reúne a su banda en Sevilla y convierte a un ambicioso duque en víctima de su propio plan: robar una obra de arte de Leonardo da Vinci.",
-    "poster": "https://image.tmdb.org/t/p/w500/3uhJ3AHKxSsEWe1BUG9pV0bpqna.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ntPgSYKwPg9xKO4VvLJYfInSyZa.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama",
-      "Crimen",
-      "Action & Adventure"
-    ],
-    "year": "2026",
-    "rating": "8",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 76700,
-    "title": "Los crímenes de Cassandre",
-    "plot": "Una mujer policía brillante tiene que sacrificar su carrera en París por el bien de su hijo. Para estar cerca de él, asume nuevas funciones en una estación de policía de una pequeña ciudad, donde nada es tan eficiente y sencillo como lo fue en la sede de París. Inmediatamente tiene que adaptarse a un nuevo equipo que no la esperaba, y a un mundo rural donde los vecinos se conocen desde hace generaciones y donde las noches son terriblemente silenciosas. Pero pronto, los crímenes sangrientos en Annecy y su área, hasta la frontera suiza, resultarán mucho más intrigantes y complejos de lo que ella pensaba. Florence Cassandre es una prestigiosa comisaria de policía de París que solicita su traslado para estar más cerca de su conflictivo hijo adolescente. Allí comenzará una nueva etapa en una comisaría formado por un grupo muy unido y con personajes de mucho carácter.",
-    "poster": "https://image.tmdb.org/t/p/w500/6XkC6FxrzB7FlSvlhx7B9TsDu87.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/aYtsLWHq899Cb8Hn2XQELQfXe4c.jpg",
-    "category": "Serie",
-    "genres": [
-      "Crimen",
-      "Drama"
-    ],
-    "year": "2015",
-    "rating": "6.8",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 81723,
-    "title": "La edad dorada",
-    "plot": "La Edad Dorada comienza en 1882 con la mudanza de la joven Marian Brook de la zona rural de Pensilvania a la ciudad de Nueva York después de la muerte de su padre para vivir con sus tías adineradas Agnes van Rhijn y Ada Brook. Acompañada por Peggy Scott, una aspirante a escritora que busca un nuevo comienzo, Marian se ve envuelta de forma inesperada en una guerra social entre una de sus tías, hija de la vieja riqueza, y sus vecinos tremendamente ricos, un magnate ferroviario despiadado y su ambiciosa esposa, George y Bertha Russell. Expuesta a un mundo al borde de la Edad moderna, ¿Marian seguirá las reglas ya establecidas por la sociedad o forjará su propio camino?",
-    "poster": "https://image.tmdb.org/t/p/w500/o6F0N46WsVc43h6LVJtnvQiky0s.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/afUVsProh46h31w2EvL7qyHXrqj.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama"
-    ],
-    "year": "2022",
-    "rating": "7.7",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 274315,
-    "title": "Humor amarillo",
-    "plot": "Hilarante concurso en el que un grupo de japoneses sufre indecibles torturas por un buen puñado de yenes.",
-    "poster": "https://image.tmdb.org/t/p/w500/i1tsSIe2OotzCgLtyOGpqaJXlnu.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/9o1KDEVkgV4PoG0EEZZO31dpI4u.jpg",
-    "category": "Serie",
-    "genres": [
-      "Comedia"
-    ],
-    "year": "2006",
-    "rating": "8",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 333884,
-    "title": "El Peligro de Quererte",
-    "plot": "Un amor prohibido en el Valparaíso de los años 50 está a punto de comenzar. Alba (Fernanda Finsterbusch), una de las primeras mujeres en estudiar Medicina en Chile, y Zahira (Carmen Zabala), heredera de una familia vinculada al narcotráfico y dueña del burdel La Joya, pertenecen a mundos completamente opuestos.",
-    "poster": "https://image.tmdb.org/t/p/w500/r0KqnTDYQ1uQv3xFIGpEQbxlerw.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/sV9f3PUF5Mkg65PJwZwaTui7QDB.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama",
-      "Soap",
-      "Crimen"
-    ],
-    "year": "2026",
-    "rating": "7",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 255055,
-    "title": "Doc (EEUU)",
-    "plot": "La doctora Amy Elias, que pierde la memoria durante un accidente de coche. Debe volver a ser interna y reconstruir de algún modo su vida a partir de los pedazos que le quedan.",
-    "poster": "https://image.tmdb.org/t/p/w500/sZeGoeE4pfPClCLEZHuC8ocReOw.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/iTt37Rl8AidvU5aQf5M4odroCuF.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama"
-    ],
-    "year": "2025",
-    "rating": "7.3",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 62630,
-    "title": "Amor a segunda vista",
-    "plot": "Zeynep Taşkın y Fatih Şekercizade, dos jóvenes de diferentes orígenes se cruzan en un vuelo de regreso a sus casas en Turquía. Ambos deben retomar sus vidas allí, pero antes de hacerlo, deciden fingir un matrimonio para librarse de sus familias.  Fatih es un joven millonario que no quiere que le obliguen a casarse, mientras que Zeynep necesita tiempo para poder explicarles que fue abandonada por su novio y se convirtió en madre soltera.",
-    "poster": "https://image.tmdb.org/t/p/w500/YdTJtEhgMmOtcI9sISzl8iDXJv.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/u3ldSVCLYSCqnBJtlX0lpARnTWl.jpg",
-    "category": "Serie",
-    "genres": [
-      "Comedia",
-      "Drama"
-    ],
-    "year": "2015",
-    "rating": "8.3",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 303630,
-    "title": "Cupertino",
-    "plot": "Un abogado luchador se enfrenta a un poderoso gigante tecnológico en una batalla legal de alto riesgo, navegando por el despiadado mundo de Silicon Valley mientras lucha por la justicia y los derechos de los más desfavorecidos.",
-    "poster": "https://image.tmdb.org/t/p/w500/70AhJpOqU2oKyQF2paJA764CSje.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/f9BMWxAWzFqXtqayrAyNbDFg9cK.jpg",
+    "tmdb": 282696,
+    "title": "Ravalear",
+    "plot": "En el barrio barcelonés del Raval, un restaurante centenario, Can Moscas, está a punto de caer a manos de un fondo de inversión.",
+    "poster": "https://image.tmdb.org/t/p/w500/xjsyBzXvR4b53yCodADzcLLAprs.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/wddfitFEskYIdbtN3bPss2ZFd2C.jpg",
     "category": "Serie",
     "genres": [
       "Drama"
     ],
     "year": "2026",
-    "rating": "5.8",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 211779,
-    "title": "Una verdadera casa de locos",
-    "plot": "The Really Loud House es una serie de televisión de comedia juvenil estadounidense desarrollada por Tim Hobert, que se estrenó en Nickelodeon el 3 de noviembre de 2022",
-    "poster": "https://image.tmdb.org/t/p/w500/5EmAxvBikpypErZgDauwjxoZ5TL.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/drq6G92EyHIZ29RU8jGDw9gMhJF.jpg",
-    "category": "Serie",
-    "genres": [
-      "Comedia",
-      "Kids"
-    ],
-    "year": "2022",
-    "rating": "7.5",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 1398,
-    "title": "Los Soprano",
-    "plot": "Los Soprano (The Sopranos) es una serie de televisión estadounidense creada y producida por David Chase. La serie se estrenó en Estados Unidos el 10 de enero de 1999 por el canal de televisión por cable HBO, que la emitió ininterrumpidamente hasta su desenlace, el 10 de junio de 2007. La trama de la serie gira en torno al mafioso de Nueva Jersey Tony Soprano (James Gandolfini) y las dificultades que enfrenta tanto en su hogar como en la organización criminal que dirige. A su vez, la serie también se centra en la historia de los personajes cercanos a Tony, especialmente su esposa Carmela (Edie Falco) y su sobrino y protegido Christopher Moltisanti (Michael Imperioli).",
-    "poster": "https://image.tmdb.org/t/p/w500/p7XPjx5jTFl32TGbbIW8exdY8QW.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/lNpkvX2s8LGB0mjGODMT4o6Up7j.jpg",
-    "category": "Serie",
-    "genres": [
-      "Crimen",
-      "Drama"
-    ],
-    "year": "1999",
-    "rating": "8.6",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 95,
-    "title": "Buffy, cazavampiros",
-    "plot": "Buffy y su madre se mudan desde Los Ángeles a Sunnydale. En el subsuelo del pueblo habita el Maestro, el más antiguo y poderoso vampiro que existe. El Maestro está atrapado en el punto místico llamado La Boca del Infierno, que él trato de abrir cuando, por causa de un terremoto, quedó atrapado, hace décadas. En Sunnydale, Buffy conoce a Willow y Xander, que se convierten en sus amigos y que, sin querer, la tendrán que ayudar en su lucha contra el Maestro. Además esta Giles, el bibliotecario de la escuela, que es un Vigilante u Observador, que desde siempre se han dedicado a entrenar y guiar a las Cazadoras, pero sin intervenir directamente en la lucha contra los vampiros. Además Buffy conoce un misterioso aliado, de nombre Angel, del que se enamora. Pero es un amor imposible, pues Angel es un vampiro, aunque por una maldición gitana recobró su alma y ahora lucha contra ellos.",
-    "poster": "https://image.tmdb.org/t/p/w500/prtfjCpoIvKZ7IMFzjfQM6I04mk.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/lBmlLro9ZfY815ZXE5NKhYNxPRQ.jpg",
-    "category": "Serie",
-    "genres": [
-      "Comedia",
-      "Drama",
-      "Sci-Fi & Fantasy"
-    ],
-    "year": "1997",
-    "rating": "8.0",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 305487,
-    "title": "El laberinto de las mariposas",
-    "plot": "Un agente secreto con un historial impecable es traicionado y se convierte en el hombre más buscado de España. Mientras lucha por limpiar su nombre y desenmascarar a quienes pretenden perpetrar un robo millonario de las arcas del Estado, descubrirá que el amor puede ser su mayor debilidad… o su única salvación.",
-    "poster": "https://image.tmdb.org/t/p/w500/wMYhvYY3T5w1jTLdrPqYjsP7gNL.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/hcJA0mrkWr9ijihv01GadWwBIbM.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama"
-    ],
-    "year": "2026",
-    "rating": "8.2",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 46028,
-    "title": "Riley y el mundo",
-    "plot": "Una década después de la popular serie de los 90 \"Yo y el mundo\", Cory y Topanga están casados y tienen dos hijos. Riley, la menor, aprende las lecciones de la vida, al igual que sus padres, a través de la familia, los amigos y el colegio. La serie es una secuela de la original \"Yo y el mundo\".",
-    "poster": "https://image.tmdb.org/t/p/w500/pupNFtSR5Nh3oN0iQmM5LLJSfG7.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/pJvLprQwTVEOSBPs25y4rM214ch.jpg",
-    "category": "Serie",
-    "genres": [
-      "Comedia",
-      "Familia"
-    ],
-    "year": "2014",
-    "rating": "8.2",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 62914,
-    "title": "Merlí",
-    "plot": "Merlí es un profesor de una materia denostada y apreciada a partes iguales, filosofía. Un tipo contradictorio, y con virtudes y defectos a la par. La producción se centra en la relación del maestro con sus alumnos y, sobre todo, en «los conflictos entre padres e hijos, estudiantes y profesores...»",
-    "poster": "https://image.tmdb.org/t/p/w500/eBzpj7PxyeRFCIYHQjB5kDnhX4a.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/1p7cUZ0X9YXX4FZ4aTdLYLdH64S.jpg",
-    "category": "Serie",
-    "genres": [
-      "Comedia",
-      "Drama"
-    ],
-    "year": "2015",
-    "rating": "8.5",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 4087,
-    "title": "Expediente X",
-    "plot": "Expediente X es una serie de televisión estadounidense de ciencia ficción y misterio, que emitió la cadena FOX y fue creada por Chris Carter, centrada en los casos que investigan dos agentes del FBI, clasificados como \"Expedientes X\": fenómenos paranormales, avistamiento de ovnis, criaturas extrañas, etc.\n\nLa serie ha sido uno de los mayores éxitos de la cadena FOX. Sus personajes y frases se han convertido en iconos de la cultura popular al explotar e inspirar una gran cantidad de teorías sobre conspiraciones y existencia de vida extraterrestre.",
-    "poster": "https://image.tmdb.org/t/p/w500/73FcOklRmfmf76WflkeVTO1MAwJ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/w00lfexrsOeR25dO4hsWhbcUnmD.jpg",
-    "category": "Serie",
-    "genres": [
-      "Misterio",
-      "Sci-Fi & Fantasy",
-      "Crimen"
-    ],
-    "year": "1993",
-    "rating": "8.3",
+    "rating": "8.8",
     "updated": "2026-12-16 23:02:04",
     "type": "series"
   },
@@ -1149,23 +910,6 @@
     "type": "series"
   },
   {
-    "tmdb": 212553,
-    "title": "El legado",
-    "plot": "Una mujer se ve involucrada en una serie de asesinatos y secretos oscuros tras heredar un cementerio de un tío que no conocía.",
-    "poster": "https://image.tmdb.org/t/p/w500/aXdHX2veFQagkgSz3gAa7s5yG65.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/kJeXTvZGoxS1XQQStD6uDBdsskY.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama",
-      "Misterio",
-      "Crimen"
-    ],
-    "year": "2024",
-    "rating": "7.0",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
     "tmdb": 93785,
     "title": "Bárbaros",
     "plot": "Dividido entre el poderoso imperio que lo crió y su propio pueblo tribal, las lealtades conflictivas de un oficial romano conducen a un choque histórico épico.",
@@ -1182,19 +926,164 @@
     "type": "series"
   },
   {
-    "tmdb": 2171,
-    "title": "Caso abierto",
-    "plot": "Serie de TV de 156 episodios (2003-2010). De la unidad del FBI denominada \"Cold Cases\" (\"casos fríos\") forman parte los detectives de Philadelphia Lilly Rush (Kathryn Morris) y John Stillman (John Finn). Esta sección se ocupa de volver a investigar casos archivados por falta de pruebas cinco, diez o incluso cincuenta años después.",
-    "poster": "https://image.tmdb.org/t/p/w500/66z2Z9x0iwebUYoIQiwl2G8V8vj.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/oMeCp8jXpSyI41vHsjMkFfIJReh.jpg",
+    "tmdb": 308014,
+    "title": "Berlín y la dama del armiño",
+    "plot": "Ansioso por dar un nuevo golpe, Berlín reúne a su banda en Sevilla y convierte a un ambicioso duque en víctima de su propio plan: robar una obra de arte de Leonardo da Vinci.",
+    "poster": "https://image.tmdb.org/t/p/w500/3uhJ3AHKxSsEWe1BUG9pV0bpqna.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ntPgSYKwPg9xKO4VvLJYfInSyZa.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama",
+      "Crimen",
+      "Action & Adventure"
+    ],
+    "year": "2026",
+    "rating": "8",
+    "updated": "2026-12-16 23:02:04",
+    "type": "series"
+  },
+  {
+    "tmdb": 81358,
+    "title": "Mr. Inbetween",
+    "plot": "Ray Shoesmith es un padre, ex esposo, novio y mejor amigo: papeles difíciles de hacer en la era moderna. Aún más difícil cuando eres un criminal de alquiler.",
+    "poster": "https://image.tmdb.org/t/p/w500/1FkONly4j7hxi6Pz5CmuhRN1Ops.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2INMEKxee4z0mVYpHCS4AdPxgOb.jpg",
     "category": "Serie",
     "genres": [
       "Crimen",
-      "Drama",
-      "Misterio"
+      "Drama"
     ],
-    "year": "2003",
+    "year": "2018",
+    "rating": "8.2",
+    "updated": "2026-12-16 23:02:04",
+    "type": "series"
+  },
+  {
+    "tmdb": 81723,
+    "title": "La edad dorada",
+    "plot": "La Edad Dorada comienza en 1882 con la mudanza de la joven Marian Brook de la zona rural de Pensilvania a la ciudad de Nueva York después de la muerte de su padre para vivir con sus tías adineradas Agnes van Rhijn y Ada Brook. Acompañada por Peggy Scott, una aspirante a escritora que busca un nuevo comienzo, Marian se ve envuelta de forma inesperada en una guerra social entre una de sus tías, hija de la vieja riqueza, y sus vecinos tremendamente ricos, un magnate ferroviario despiadado y su ambiciosa esposa, George y Bertha Russell. Expuesta a un mundo al borde de la Edad moderna, ¿Marian seguirá las reglas ya establecidas por la sociedad o forjará su propio camino?",
+    "poster": "https://image.tmdb.org/t/p/w500/o6F0N46WsVc43h6LVJtnvQiky0s.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/afUVsProh46h31w2EvL7qyHXrqj.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama"
+    ],
+    "year": "2022",
     "rating": "7.7",
+    "updated": "2026-12-16 23:02:04",
+    "type": "series"
+  },
+  {
+    "tmdb": 113098,
+    "title": "Santiago de los mares",
+    "plot": "Las aventuras de Santiago Montes, un espadachín pirata de 8 años valiente y generoso, en el maravilloso territorio del Caribe.",
+    "poster": "https://image.tmdb.org/t/p/w500/tXXb3nSXSNGHb630KqtePZoswAT.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/j3Qq5lkGhQ78cSJZY1riLZcwgB3.jpg",
+    "category": "Serie",
+    "genres": [
+      "Kids",
+      "Action & Adventure"
+    ],
+    "year": "2020",
+    "rating": "8.6",
+    "updated": "2026-12-16 23:02:04",
+    "type": "series"
+  },
+  {
+    "tmdb": 333884,
+    "title": "El Peligro de Quererte",
+    "plot": "Un amor prohibido en el Valparaíso de los años 50 está a punto de comenzar. Alba (Fernanda Finsterbusch), una de las primeras mujeres en estudiar Medicina en Chile, y Zahira (Carmen Zabala), heredera de una familia vinculada al narcotráfico y dueña del burdel La Joya, pertenecen a mundos completamente opuestos.",
+    "poster": "https://image.tmdb.org/t/p/w500/r0KqnTDYQ1uQv3xFIGpEQbxlerw.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/sV9f3PUF5Mkg65PJwZwaTui7QDB.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama",
+      "Soap",
+      "Crimen"
+    ],
+    "year": "2026",
+    "rating": "7",
+    "updated": "2026-12-16 23:02:04",
+    "type": "series"
+  },
+  {
+    "tmdb": 1398,
+    "title": "Los Soprano",
+    "plot": "Los Soprano (The Sopranos) es una serie de televisión estadounidense creada y producida por David Chase. La serie se estrenó en Estados Unidos el 10 de enero de 1999 por el canal de televisión por cable HBO, que la emitió ininterrumpidamente hasta su desenlace, el 10 de junio de 2007. La trama de la serie gira en torno al mafioso de Nueva Jersey Tony Soprano (James Gandolfini) y las dificultades que enfrenta tanto en su hogar como en la organización criminal que dirige. A su vez, la serie también se centra en la historia de los personajes cercanos a Tony, especialmente su esposa Carmela (Edie Falco) y su sobrino y protegido Christopher Moltisanti (Michael Imperioli).",
+    "poster": "https://image.tmdb.org/t/p/w500/p7XPjx5jTFl32TGbbIW8exdY8QW.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/lNpkvX2s8LGB0mjGODMT4o6Up7j.jpg",
+    "category": "Serie",
+    "genres": [
+      "Crimen",
+      "Drama"
+    ],
+    "year": "1999",
+    "rating": "8.6",
+    "updated": "2026-12-16 23:02:04",
+    "type": "series"
+  },
+  {
+    "tmdb": 62914,
+    "title": "Merlí",
+    "plot": "Merlí es un profesor de una materia denostada y apreciada a partes iguales, filosofía. Un tipo contradictorio, y con virtudes y defectos a la par. La producción se centra en la relación del maestro con sus alumnos y, sobre todo, en «los conflictos entre padres e hijos, estudiantes y profesores...»",
+    "poster": "https://image.tmdb.org/t/p/w500/eBzpj7PxyeRFCIYHQjB5kDnhX4a.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/1p7cUZ0X9YXX4FZ4aTdLYLdH64S.jpg",
+    "category": "Serie",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "year": "2015",
+    "rating": "8.5",
+    "updated": "2026-12-16 23:02:04",
+    "type": "series"
+  },
+  {
+    "tmdb": 124834,
+    "title": "Heartstopper",
+    "plot": "Los adolescentes Charlie y Nick descubren que su amistad podría ser mucho más que eso mientras lidian con la escuela y el amor en esta serie sobre convertirse en adulto.",
+    "poster": "https://image.tmdb.org/t/p/w500/fBbhBvFEVgVxWrBbOJDzDjcVXM4.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/8cpXau1LjYMBjiaHUS75JmlgGsU.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama"
+    ],
+    "year": "2022",
+    "rating": "8.5",
+    "updated": "2026-12-16 23:02:04",
+    "type": "series"
+  },
+  {
+    "tmdb": 61859,
+    "title": "El infiltrado",
+    "plot": "El exsoldado británico Jonathan Pine es reclutado por la agente Burr, de los servicios de inteligencia, para infiltrarse en la red de un traficante de armas internacional liderada por Richard Onslow Roper.",
+    "poster": "https://image.tmdb.org/t/p/w500/mpegR0goWmr1uBZ5DaPGIQDvMHg.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2vAOdruqvx9GojXxKi3xVsZZvKU.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama",
+      "Misterio",
+      "Crimen"
+    ],
+    "year": "2016",
+    "rating": "7.6",
+    "updated": "2026-12-16 23:02:04",
+    "type": "series"
+  },
+  {
+    "tmdb": 4087,
+    "title": "Expediente X",
+    "plot": "Expediente X es una serie de televisión estadounidense de ciencia ficción y misterio, que emitió la cadena FOX y fue creada por Chris Carter, centrada en los casos que investigan dos agentes del FBI, clasificados como \"Expedientes X\": fenómenos paranormales, avistamiento de ovnis, criaturas extrañas, etc.\n\nLa serie ha sido uno de los mayores éxitos de la cadena FOX. Sus personajes y frases se han convertido en iconos de la cultura popular al explotar e inspirar una gran cantidad de teorías sobre conspiraciones y existencia de vida extraterrestre.",
+    "poster": "https://image.tmdb.org/t/p/w500/73FcOklRmfmf76WflkeVTO1MAwJ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/w00lfexrsOeR25dO4hsWhbcUnmD.jpg",
+    "category": "Serie",
+    "genres": [
+      "Misterio",
+      "Sci-Fi & Fantasy",
+      "Crimen"
+    ],
+    "year": "1993",
+    "rating": "8.3",
     "updated": "2026-12-16 23:02:04",
     "type": "series"
   },
@@ -1215,82 +1104,18 @@
     "type": "series"
   },
   {
-    "tmdb": 47450,
-    "title": "Into the Badlands",
-    "plot": "En una tierra controlada por siete barones feudales, cuenta la historia de Sunny, un gran guerrero entrenado en las artes marciales, y M.K., su joven aprendiz, que se embarcan en un viaje espiritual cruzando una tierra peligrosa para encontrar la iluminación.",
-    "poster": "https://image.tmdb.org/t/p/w500/jtceMKMxHSriLFUGAUfqHsW7uCo.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/1p9FUL7MKKOW0ZhsXkbpD3DVTy1.jpg",
+    "tmdb": 16286,
+    "title": "Yo soy Betty, la fea",
+    "plot": "Beatriz Pinzón Solano es una brillante economista con maestría en finanzas; solo tiene un defecto: es fea. Todo cambia cuando comienza a trabajar en Ecomoda, una de las empresas más grandes del país, donde conoce y se enamora de Armando Mendoza. Esta vez la vida le dará una segunda oportunidad para demostrar que puede convertirse en la mujer más deseada y amada del mundo.",
+    "poster": "https://image.tmdb.org/t/p/w500/iEBOiXiDGaxVR6w8aKgG5MEusuO.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/mQx26Ah233JDp2iEfIzRfcb4nuo.jpg",
     "category": "Serie",
     "genres": [
-      "Action & Adventure",
-      "Drama",
-      "Sci-Fi & Fantasy"
-    ],
-    "year": "2015",
-    "rating": "7.6",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 106841,
-    "title": "Blossoms Shanghai",
-    "plot": "Con el telón de fondo del crecimiento económico masivo de la década de 1990, la historia sigue a A Bao, un millonario hecho a sí mismo y su viaje desde ser un joven oportunista con un pasado turbulento hasta acumular una riqueza deslumbrante en la ciudad de Shanghai.  También sigue su enredo con cuatro mujeres que representan los objetivos de su vida: aventura, honor, amor e inocencia.",
-    "poster": "https://image.tmdb.org/t/p/w500/jURofNhzDyVfbxaXZwgznv9DSuR.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/3J8HmgR16MKX2iT71mB4EIDdV2x.jpg",
-    "category": "Serie",
-    "genres": [
+      "Soap",
+      "Comedia",
       "Drama"
     ],
-    "year": "2023",
-    "rating": "8",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 90702,
-    "title": "Coyote",
-    "plot": "Después de 32 años como agente de la patrulla fronteriza, Ben Clemens se ve obligado a trabajar para las mismas personas que pasó su carrera tratando de mantener fuera de Estados Unidos. Ahora expuesto a la vida al otro lado del muro, Ben comienza a cuestionar sus puntos de vista en blanco y negro del mundo, desafiando su ideología y su lealtad.",
-    "poster": "https://image.tmdb.org/t/p/w500/dzAwoFc87V2zku5FqYoijKfCOvh.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/4J713WSLvfKFp7ZiZQopB7vXtNN.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama",
-      "Crimen"
-    ],
-    "year": "2021",
-    "rating": "7.7",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 158793,
-    "title": "Harina",
-    "plot": "El Teniente y Ramírez se enfrentan con un \"serial killer\", cuyo objetivo es terminar con los \"influencers\". Buscarán atrapar al criminal batallando al mismo tiempo con el sistema judicial mexicano.",
-    "poster": "https://image.tmdb.org/t/p/w500/aqW5UWQ2M13lQWVrGNrUzs3hn2x.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/zCmzFn7T2IWfs7Gb80YYYJSxsyD.jpg",
-    "category": "Serie",
-    "genres": [
-      "Comedia",
-      "Action & Adventure",
-      "Crimen"
-    ],
-    "year": "2022",
-    "rating": "8.3",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 63314,
-    "title": "Club de Cuervos",
-    "plot": "El patriarca de una importante familia murió y sus herederos pelean para decidir quién asumirá el control de su adorado equipo de fútbol: Los cuervos de Nuevo Toledo. Egos, temperamentos y balones salen disparados en esta entrega del director, los productores y la estrella de “Nosotros los Nobles”, reunidos para darle vida a esta, aún más, absurda familia.",
-    "poster": "https://image.tmdb.org/t/p/w500/fctsQt5NjZg5VxFVr9amJpHCjzo.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/jbma4txWhasB1REKDUH8OLzPg6j.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama",
-      "Comedia"
-    ],
-    "year": "2015",
+    "year": "1999",
     "rating": "8.3",
     "updated": "2026-12-16 23:02:04",
     "type": "series"
@@ -1313,19 +1138,66 @@
     "type": "series"
   },
   {
-    "tmdb": 69050,
-    "title": "Riverdale",
-    "plot": "Archie y sus amigos de Riverdale se verán envueltos en un siniestro misterio al tiempo que lidian con las complicaciones del sexo, el amor, los estudios y la familia.",
-    "poster": "https://image.tmdb.org/t/p/w500/mlk5jA1ewWUxle6LY9bEi7aiI97.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/kb9XvtEnDhBVVit4eeKygqll4EA.jpg",
+    "tmdb": 46028,
+    "title": "Riley y el mundo",
+    "plot": "Una década después de la popular serie de los 90 \"Yo y el mundo\", Cory y Topanga están casados y tienen dos hijos. Riley, la menor, aprende las lecciones de la vida, al igual que sus padres, a través de la familia, los amigos y el colegio. La serie es una secuela de la original \"Yo y el mundo\".",
+    "poster": "https://image.tmdb.org/t/p/w500/pupNFtSR5Nh3oN0iQmM5LLJSfG7.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/pJvLprQwTVEOSBPs25y4rM214ch.jpg",
     "category": "Serie",
     "genres": [
-      "Crimen",
-      "Drama",
-      "Misterio"
+      "Comedia",
+      "Familia"
     ],
-    "year": "2017",
-    "rating": "8.3",
+    "year": "2014",
+    "rating": "8.2",
+    "updated": "2026-12-16 23:02:04",
+    "type": "series"
+  },
+  {
+    "tmdb": 305487,
+    "title": "El laberinto de las mariposas",
+    "plot": "Un agente secreto con un historial impecable es traicionado y se convierte en el hombre más buscado de España. Mientras lucha por limpiar su nombre y desenmascarar a quienes pretenden perpetrar un robo millonario de las arcas del Estado, descubrirá que el amor puede ser su mayor debilidad… o su única salvación.",
+    "poster": "https://image.tmdb.org/t/p/w500/wMYhvYY3T5w1jTLdrPqYjsP7gNL.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/hcJA0mrkWr9ijihv01GadWwBIbM.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama"
+    ],
+    "year": "2026",
+    "rating": "8.2",
+    "updated": "2026-12-16 23:02:04",
+    "type": "series"
+  },
+  {
+    "tmdb": 211779,
+    "title": "Una verdadera casa de locos",
+    "plot": "The Really Loud House es una serie de televisión de comedia juvenil estadounidense desarrollada por Tim Hobert, que se estrenó en Nickelodeon el 3 de noviembre de 2022",
+    "poster": "https://image.tmdb.org/t/p/w500/5EmAxvBikpypErZgDauwjxoZ5TL.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/drq6G92EyHIZ29RU8jGDw9gMhJF.jpg",
+    "category": "Serie",
+    "genres": [
+      "Comedia",
+      "Kids"
+    ],
+    "year": "2022",
+    "rating": "7.5",
+    "updated": "2026-12-16 23:02:04",
+    "type": "series"
+  },
+  {
+    "tmdb": 212553,
+    "title": "El legado",
+    "plot": "Una mujer se ve involucrada en una serie de asesinatos y secretos oscuros tras heredar un cementerio de un tío que no conocía.",
+    "poster": "https://image.tmdb.org/t/p/w500/aXdHX2veFQagkgSz3gAa7s5yG65.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/kJeXTvZGoxS1XQQStD6uDBdsskY.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama",
+      "Misterio",
+      "Crimen"
+    ],
+    "year": "2024",
+    "rating": "7.0",
     "updated": "2026-12-16 23:02:04",
     "type": "series"
   },
@@ -1346,49 +1218,84 @@
     "type": "series"
   },
   {
-    "tmdb": 60574,
-    "title": "Peaky Blinders",
-    "plot": "Una familia de pandilleros asentada en Birmingham, Reino Unido, tras la Primera Guerra Mundial (1914-1918), dirige un local de apuestas hípicas. Las actividades del ambicioso jefe de la banda llaman la atención del Inspector jefe Chester Campbell, un detective de la Real Policía Irlandesa que es enviado desde Belfast para limpiar la ciudad y acabar con la banda.",
-    "poster": "https://image.tmdb.org/t/p/w500/zUqNyXRfYkFAFXsqJJjKMZpjYus.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/dzq83RHwQcnP6WGJ6YkenIqeaa5.jpg",
+    "tmdb": 2171,
+    "title": "Caso abierto",
+    "plot": "Serie de TV de 156 episodios (2003-2010). De la unidad del FBI denominada \"Cold Cases\" (\"casos fríos\") forman parte los detectives de Philadelphia Lilly Rush (Kathryn Morris) y John Stillman (John Finn). Esta sección se ocupa de volver a investigar casos archivados por falta de pruebas cinco, diez o incluso cincuenta años después.",
+    "poster": "https://image.tmdb.org/t/p/w500/66z2Z9x0iwebUYoIQiwl2G8V8vj.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/oMeCp8jXpSyI41vHsjMkFfIJReh.jpg",
     "category": "Serie",
     "genres": [
+      "Crimen",
       "Drama",
-      "Crimen"
+      "Misterio"
     ],
-    "year": "2013",
-    "rating": "8.5",
+    "year": "2003",
+    "rating": "7.7",
     "updated": "2026-12-16 23:02:04",
     "type": "series"
   },
   {
-    "tmdb": 79460,
-    "title": "Legacies",
-    "plot": "En un lugar donde jóvenes brujas, vampiros y hombres lobo son educados para ser lo mejor de sí mismos a pesar de sus peores impulsos, la hija de Klaus Mikaelson, Hope Mikaelson de 17 años, las gemelas de Alaric Saltzman, Lizzie y Josie Saltzman, entre otros de edad en héroes y villanos en la Escuela Salvatore para Jóvenes y Dotados.",
-    "poster": "https://image.tmdb.org/t/p/w500/7elyIoYCrHjGSqLqHjJ0cL5a2HB.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/fRYwdeNjMqC30EhofPx5PlDpdun.jpg",
-    "category": "Serie",
-    "genres": [
-      "Sci-Fi & Fantasy",
-      "Drama"
-    ],
-    "year": "2018",
-    "rating": "8.3",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 288672,
-    "title": "Orgullo y prejuicio",
-    "plot": "En esta adaptación fiel pero original de la novela clásica, las primeras impresiones precipitadas dan paso a algo más profundo entre Elizabeth Bennet y el Sr. Darcy.",
-    "poster": "https://image.tmdb.org/t/p/w500/8rOqMbsa2ks1ycDtDxTPIMyTpsA.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
+    "tmdb": 303630,
+    "title": "Cupertino",
+    "plot": "Un abogado luchador se enfrenta a un poderoso gigante tecnológico en una batalla legal de alto riesgo, navegando por el despiadado mundo de Silicon Valley mientras lucha por la justicia y los derechos de los más desfavorecidos.",
+    "poster": "https://image.tmdb.org/t/p/w500/70AhJpOqU2oKyQF2paJA764CSje.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/f9BMWxAWzFqXtqayrAyNbDFg9cK.jpg",
     "category": "Serie",
     "genres": [
       "Drama"
     ],
     "year": "2026",
     "rating": "5.8",
+    "updated": "2026-12-16 23:02:04",
+    "type": "series"
+  },
+  {
+    "tmdb": 47450,
+    "title": "Into the Badlands",
+    "plot": "En una tierra controlada por siete barones feudales, cuenta la historia de Sunny, un gran guerrero entrenado en las artes marciales, y M.K., su joven aprendiz, que se embarcan en un viaje espiritual cruzando una tierra peligrosa para encontrar la iluminación.",
+    "poster": "https://image.tmdb.org/t/p/w500/jtceMKMxHSriLFUGAUfqHsW7uCo.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/1p9FUL7MKKOW0ZhsXkbpD3DVTy1.jpg",
+    "category": "Serie",
+    "genres": [
+      "Action & Adventure",
+      "Drama",
+      "Sci-Fi & Fantasy"
+    ],
+    "year": "2015",
+    "rating": "7.6",
+    "updated": "2026-12-16 23:02:04",
+    "type": "series"
+  },
+  {
+    "tmdb": 158793,
+    "title": "Harina",
+    "plot": "El Teniente y Ramírez se enfrentan con un \"serial killer\", cuyo objetivo es terminar con los \"influencers\". Buscarán atrapar al criminal batallando al mismo tiempo con el sistema judicial mexicano.",
+    "poster": "https://image.tmdb.org/t/p/w500/aqW5UWQ2M13lQWVrGNrUzs3hn2x.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/zCmzFn7T2IWfs7Gb80YYYJSxsyD.jpg",
+    "category": "Serie",
+    "genres": [
+      "Comedia",
+      "Action & Adventure",
+      "Crimen"
+    ],
+    "year": "2022",
+    "rating": "8.3",
+    "updated": "2026-12-16 23:02:04",
+    "type": "series"
+  },
+  {
+    "tmdb": 90702,
+    "title": "Coyote",
+    "plot": "Después de 32 años como agente de la patrulla fronteriza, Ben Clemens se ve obligado a trabajar para las mismas personas que pasó su carrera tratando de mantener fuera de Estados Unidos. Ahora expuesto a la vida al otro lado del muro, Ben comienza a cuestionar sus puntos de vista en blanco y negro del mundo, desafiando su ideología y su lealtad.",
+    "poster": "https://image.tmdb.org/t/p/w500/dzAwoFc87V2zku5FqYoijKfCOvh.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/4J713WSLvfKFp7ZiZQopB7vXtNN.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama",
+      "Crimen"
+    ],
+    "year": "2021",
+    "rating": "7.7",
     "updated": "2026-12-16 23:02:04",
     "type": "series"
   },
@@ -1409,6 +1316,117 @@
     "type": "series"
   },
   {
+    "tmdb": 63314,
+    "title": "Club de Cuervos",
+    "plot": "El patriarca de una importante familia murió y sus herederos pelean para decidir quién asumirá el control de su adorado equipo de fútbol: Los cuervos de Nuevo Toledo. Egos, temperamentos y balones salen disparados en esta entrega del director, los productores y la estrella de “Nosotros los Nobles”, reunidos para darle vida a esta, aún más, absurda familia.",
+    "poster": "https://image.tmdb.org/t/p/w500/fctsQt5NjZg5VxFVr9amJpHCjzo.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/jbma4txWhasB1REKDUH8OLzPg6j.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama",
+      "Comedia"
+    ],
+    "year": "2015",
+    "rating": "8.3",
+    "updated": "2026-12-16 23:02:04",
+    "type": "series"
+  },
+  {
+    "tmdb": 92901,
+    "title": "The Wall",
+    "plot": "Fermont es un pequeño pueblo minero situado en el noreste de Quebec donde se encuentra el cadáver de una joven bailarina. La policía de Quebec envía a la detective Céline, una de sus profesionales más experimentadas, para investigar el caso. La colonia está aislada del exterior por una estructura rodeada de un enorme muro que hace la vida absolutamente claustrofóbica. Allí Céline se encontrará fortuitamente con una persona de su pasado a la que deberá enfrentarse mientras se hace cargo de la investigación. En un paisaje completamente nevado dónde las cosas no hacen nada más que complicarse descubrirá que todos en el muro tenían algo que ver con la víctima.",
+    "poster": "https://image.tmdb.org/t/p/w500/284lmdTK5KRJAITfMQNSJtAuriJ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/fiNCAm95taGvWmWXGj5n4H7SPUP.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama",
+      "Crimen"
+    ],
+    "year": "2019",
+    "rating": "6.8",
+    "updated": "2026-12-16 23:02:04",
+    "type": "series"
+  },
+  {
+    "tmdb": 69050,
+    "title": "Riverdale",
+    "plot": "Archie y sus amigos de Riverdale se verán envueltos en un siniestro misterio al tiempo que lidian con las complicaciones del sexo, el amor, los estudios y la familia.",
+    "poster": "https://image.tmdb.org/t/p/w500/mlk5jA1ewWUxle6LY9bEi7aiI97.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/kb9XvtEnDhBVVit4eeKygqll4EA.jpg",
+    "category": "Serie",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Misterio"
+    ],
+    "year": "2017",
+    "rating": "8.3",
+    "updated": "2026-12-16 23:02:04",
+    "type": "series"
+  },
+  {
+    "tmdb": 108291,
+    "title": "Snowdrop",
+    "plot": "Im Soo-ho, un estudiante de posgrado de una prestigiosa universidad coreana, aparece en un dormitorio femenino cubierto de sangre. Eun Young-cho, una alegre y adorable estudiante, se ocupa de sus heridas y le ayuda a esconderse.",
+    "poster": "https://image.tmdb.org/t/p/w500/eJkd9O0VNzPFtjmkb9vEdPwxW23.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/dyBkTBcRIw5BC78zCauyrRm5EhJ.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama",
+      "War & Politics"
+    ],
+    "year": "2021",
+    "rating": "8.4",
+    "updated": "2026-12-16 23:02:04",
+    "type": "series"
+  },
+  {
+    "tmdb": 60574,
+    "title": "Peaky Blinders",
+    "plot": "Una familia de pandilleros asentada en Birmingham, Reino Unido, tras la Primera Guerra Mundial (1914-1918), dirige un local de apuestas hípicas. Las actividades del ambicioso jefe de la banda llaman la atención del Inspector jefe Chester Campbell, un detective de la Real Policía Irlandesa que es enviado desde Belfast para limpiar la ciudad y acabar con la banda.",
+    "poster": "https://image.tmdb.org/t/p/w500/zUqNyXRfYkFAFXsqJJjKMZpjYus.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/dzq83RHwQcnP6WGJ6YkenIqeaa5.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama",
+      "Crimen"
+    ],
+    "year": "2013",
+    "rating": "8.5",
+    "updated": "2026-12-16 23:02:04",
+    "type": "series"
+  },
+  {
+    "tmdb": 255055,
+    "title": "Doc (EEUU)",
+    "plot": "La doctora Amy Elias, que pierde la memoria durante un accidente de coche. Debe volver a ser interna y reconstruir de algún modo su vida a partir de los pedazos que le quedan.",
+    "poster": "https://image.tmdb.org/t/p/w500/sZeGoeE4pfPClCLEZHuC8ocReOw.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/iTt37Rl8AidvU5aQf5M4odroCuF.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama"
+    ],
+    "year": "2025",
+    "rating": "7.3",
+    "updated": "2026-12-16 23:02:04",
+    "type": "series"
+  },
+  {
+    "tmdb": 288672,
+    "title": "Orgullo y prejuicio",
+    "plot": "En esta adaptación fiel pero original de la novela clásica, las primeras impresiones precipitadas dan paso a algo más profundo entre Elizabeth Bennet y el Sr. Darcy.",
+    "poster": "https://image.tmdb.org/t/p/w500/8rOqMbsa2ks1ycDtDxTPIMyTpsA.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama"
+    ],
+    "year": "2026",
+    "rating": "5.8",
+    "updated": "2026-12-16 23:02:04",
+    "type": "series"
+  },
+  {
     "tmdb": 1431,
     "title": "CSI: Las Vegas",
     "plot": "CSI: Crime Scene Investigation es una serie de televisión de ficción estadounidense transmitida por primera vez en los Estados Unidos por la cadena CBS. La serie se centra en torno a un grupo de científicos forenses y criminologos que trabajan en la ciudad estadounidense de Las Vegas (Nevada), investigando los crímenes que en ella suceden. La original fórmula de la serie y su éxito suscitó dos secuelas, CSI: Miami (2002-2012) y CSI: Nueva York (2004-2013), en torno a los equipos de científicos forenses de dichas ciudades, pero además influye en varias series posteriores relacionadas con la investigación criminal, como Bones o NCIS entre otras.",
@@ -1422,6 +1440,21 @@
     ],
     "year": "2000",
     "rating": "7.5",
+    "updated": "2026-12-16 23:02:04",
+    "type": "series"
+  },
+  {
+    "tmdb": 219246,
+    "title": "Si la vida te da mandarinas...",
+    "plot": "En la isla de Jeju, una chica llena de vida y un joven decidido viven una historia repleta de desafíos y triunfos que demuestra que el amor puede trascender el tiempo.",
+    "poster": "https://image.tmdb.org/t/p/w500/h3Sv1qMAc6ADS6xWoIrUAzdXarf.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/a9qlroMOHewiDsUR93PYMVfpbF5.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama"
+    ],
+    "year": "2025",
+    "rating": "8.8",
     "updated": "2026-12-16 23:02:04",
     "type": "series"
   },
@@ -1489,19 +1522,18 @@
     "type": "series"
   },
   {
-    "tmdb": 206010,
-    "title": "Kleo",
-    "plot": "Tras la caída del Muro de Berlín, una antigua espía de Alemania Oriental decide averiguar quiénes la traicionaron y por qué... y usa sus destrezas letales para vengarse.",
-    "poster": "https://image.tmdb.org/t/p/w500/2ahFUJPV6eBah5YqB0eNx5XTHei.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/qFI0A4aAV2uXIlKVzlMDjN0nweE.jpg",
+    "tmdb": 62630,
+    "title": "Amor a segunda vista",
+    "plot": "Zeynep Taşkın y Fatih Şekercizade, dos jóvenes de diferentes orígenes se cruzan en un vuelo de regreso a sus casas en Turquía. Ambos deben retomar sus vidas allí, pero antes de hacerlo, deciden fingir un matrimonio para librarse de sus familias.  Fatih es un joven millonario que no quiere que le obliguen a casarse, mientras que Zeynep necesita tiempo para poder explicarles que fue abandonada por su novio y se convirtió en madre soltera.",
+    "poster": "https://image.tmdb.org/t/p/w500/YdTJtEhgMmOtcI9sISzl8iDXJv.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/u3ldSVCLYSCqnBJtlX0lpARnTWl.jpg",
     "category": "Serie",
     "genres": [
-      "Action & Adventure",
-      "Drama",
-      "Crimen"
+      "Comedia",
+      "Drama"
     ],
-    "year": "2022",
-    "rating": "7.0",
+    "year": "2015",
+    "rating": "8.3",
     "updated": "2026-12-16 23:02:04",
     "type": "series"
   },
@@ -1523,18 +1555,19 @@
     "type": "series"
   },
   {
-    "tmdb": 92901,
-    "title": "The Wall",
-    "plot": "Fermont es un pequeño pueblo minero situado en el noreste de Quebec donde se encuentra el cadáver de una joven bailarina. La policía de Quebec envía a la detective Céline, una de sus profesionales más experimentadas, para investigar el caso. La colonia está aislada del exterior por una estructura rodeada de un enorme muro que hace la vida absolutamente claustrofóbica. Allí Céline se encontrará fortuitamente con una persona de su pasado a la que deberá enfrentarse mientras se hace cargo de la investigación. En un paisaje completamente nevado dónde las cosas no hacen nada más que complicarse descubrirá que todos en el muro tenían algo que ver con la víctima.",
-    "poster": "https://image.tmdb.org/t/p/w500/284lmdTK5KRJAITfMQNSJtAuriJ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/fiNCAm95taGvWmWXGj5n4H7SPUP.jpg",
+    "tmdb": 122194,
+    "title": "CSI: Vegas",
+    "plot": "Una nueva amenaza ha envuelto las calles de neón de Sin City, y se necesitarán algunas caras conocidas para acabar con ella. William Petersen y Jorja Fox vuelven a los papeles que les hicieron famosos y al drama criminal que hizo historia en CBS, en CSI: Vegas. Podrán juntos evitar que el perpetrador derribe todo el laboratorio de criminalística de CSI? Viejos amigos se encuentran con nuevos enemigos y las últimas técnicas forenses en CSI: Vegas.",
+    "poster": "https://image.tmdb.org/t/p/w500/8DtOnaOQPiptM9umpV0Xntwv9t3.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/aP0V3qTB1iy3JW90EKVpLPNhMia.jpg",
     "category": "Serie",
     "genres": [
+      "Crimen",
       "Drama",
-      "Crimen"
+      "Misterio"
     ],
-    "year": "2019",
-    "rating": "6.8",
+    "year": "2021",
+    "rating": "7.6",
     "updated": "2026-12-16 23:02:04",
     "type": "series"
   },
@@ -1554,65 +1587,80 @@
     "type": "series"
   },
   {
-    "tmdb": 254544,
-    "title": "Aguas turbias",
-    "plot": "Una importante familia de pescadores de Carolina del Norte se mete en aguas turbulentas para mantener a flote su decadente imperio empresarial.",
-    "poster": "https://image.tmdb.org/t/p/w500/iWHgyx59RVdRz4YXiWU6eZcR8wG.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/kootCU91JSYiQZwkJgHgyb4tz9m.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama",
-      "Crimen"
-    ],
-    "year": "2025",
-    "rating": "7.1",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 250670,
-    "title": "Maxton Hall: Un mundo entre nosotros",
-    "plot": "Ruby Bell, una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort, un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos.",
-    "poster": "https://image.tmdb.org/t/p/w500/zFiAQUrWfD0xdQzyMLDEqsKIHVQ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
+    "tmdb": 259709,
+    "title": "Wyatt Earp y la guerra de los cowboys",
+    "plot": "La legendaria rivalidad entre Wyatt Earp y Ike Clanton cobra vida mediante recreaciones vívidas en este descarnado docudrama sobre el tiroteo que definió toda una era.",
+    "poster": "https://image.tmdb.org/t/p/w500/7O08ep9q7YnIBFGvs15gTERsxZE.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/iA75UKKUxVzg6wiVYPMsl8bJebN.jpg",
     "category": "Serie",
     "genres": [
       "Drama"
     ],
     "year": "2024",
-    "rating": "8.3",
+    "rating": "6.9",
     "updated": "2026-12-16 23:02:04",
     "type": "series"
   },
   {
-    "tmdb": 16286,
-    "title": "Yo soy Betty, la fea",
-    "plot": "Beatriz Pinzón Solano es una brillante economista con maestría en finanzas; solo tiene un defecto: es fea. Todo cambia cuando comienza a trabajar en Ecomoda, una de las empresas más grandes del país, donde conoce y se enamora de Armando Mendoza. Esta vez la vida le dará una segunda oportunidad para demostrar que puede convertirse en la mujer más deseada y amada del mundo.",
-    "poster": "https://image.tmdb.org/t/p/w500/iEBOiXiDGaxVR6w8aKgG5MEusuO.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/mQx26Ah233JDp2iEfIzRfcb4nuo.jpg",
+    "tmdb": 87739,
+    "title": "Gambito de dama",
+    "plot": "Kentucky, años 50. En el orfanato, una chica descubre que posee un talento extraordinario para el ajedrez mientras intenta superar una adicción.",
+    "poster": "https://image.tmdb.org/t/p/w500/3Skm8boxLsoQZK9xq2chf0rQHfF.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ktZaQ4FEmKpRgetiBooZETYQbmQ.jpg",
     "category": "Serie",
     "genres": [
-      "Soap",
-      "Comedia",
       "Drama"
     ],
-    "year": "1999",
-    "rating": "8.3",
+    "year": "2020",
+    "rating": "8.4",
     "updated": "2026-12-16 23:02:04",
     "type": "series"
   },
   {
-    "tmdb": 124834,
-    "title": "Heartstopper",
-    "plot": "Los adolescentes Charlie y Nick descubren que su amistad podría ser mucho más que eso mientras lidian con la escuela y el amor en esta serie sobre convertirse en adulto.",
-    "poster": "https://image.tmdb.org/t/p/w500/fBbhBvFEVgVxWrBbOJDzDjcVXM4.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/8cpXau1LjYMBjiaHUS75JmlgGsU.jpg",
+    "tmdb": 77169,
+    "title": "Cobra Kai",
+    "plot": "Enemigos acérrimos. Dojos rivales. Sangre fresca. En esta secuela de las películas de ‘Karate Kid’, Daniel y Johnny reavivan viejas rencillas en el West Valley.",
+    "poster": "https://image.tmdb.org/t/p/w500/wbFSslyJrJV0nn3lv0KZb2bEfs1.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/5NrSIzfcBOFI9HRGV4nRYgMGhDU.jpg",
+    "category": "Serie",
+    "genres": [
+      "Action & Adventure",
+      "Drama",
+      "Comedia"
+    ],
+    "year": "2018",
+    "rating": "8.1",
+    "updated": "2026-12-16 23:02:04",
+    "type": "series"
+  },
+  {
+    "tmdb": 310239,
+    "title": "El Museo de la Inocencia",
+    "plot": "En la Estambul de los años 70, el amor prohibido de un hombre por una dependienta se convierte en una espiral de obsesión y anhelo. Basada en la famosa novela de Orhan Pamuk.",
+    "poster": "https://image.tmdb.org/t/p/w500/6VsG0NxlS4GKus408c91dO0f7EE.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/kpEjZVusnBo9JcSTnfZtQlgbxu3.jpg",
     "category": "Serie",
     "genres": [
       "Drama"
     ],
-    "year": "2022",
-    "rating": "8.5",
+    "year": "2026",
+    "rating": "7.9",
+    "updated": "2026-12-16 23:02:04",
+    "type": "series"
+  },
+  {
+    "tmdb": 231462,
+    "title": "Submundo",
+    "plot": "En 1977, mientras el pueblo coreano trataba de sobrevivir, empezó a correr el rumor de que se había encontrado un barco del imperio Chino hundido en la costa de Corea. Con la esperanza de darle un giro a sus vidas, Gwanseok y Heedong decidieron partir en busca del tesoro oculto en lo más profundo del mar.",
+    "poster": "https://image.tmdb.org/t/p/w500/MHx7VaeclEFLlV3OL0zV0la5oZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/zDWTCC9uCDHPijLBqyzsplmg1Ch.jpg",
+    "category": "Serie",
+    "genres": [
+      "Crimen",
+      "Drama"
+    ],
+    "year": "2025",
+    "rating": "7",
     "updated": "2026-12-16 23:02:04",
     "type": "series"
   },
@@ -1645,22 +1693,6 @@
     ],
     "year": "2026",
     "rating": "7.5",
-    "updated": "2026-12-16 23:02:04",
-    "type": "series"
-  },
-  {
-    "tmdb": 74412,
-    "title": "Bang",
-    "plot": "Sin sinopsis disponible.",
-    "poster": "https://image.tmdb.org/t/p/w500/O1Gp6QYjxbcqgjJ4COnTd9kpqq.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/1l7cmV7UyxgbQYexx8HIOtlc0Vn.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama",
-      "Crimen"
-    ],
-    "year": "2017",
-    "rating": "7.9",
     "updated": "2026-12-16 23:02:04",
     "type": "series"
   },
@@ -3177,48 +3209,6 @@
     ],
     "year": "2024",
     "rating": "6.6",
-    "updated": "2026-12-15 23:01:58",
-    "type": "series"
-  },
-  {
-    "tmdb": 84773,
-    "title": "El Señor de los Anillos: Los Anillos de Poder",
-    "plot": "Un reparto coral de personajes —unos conocidos y otros nuevos— debe afrontar la reaparición del mal en la Tierra Media. Desde las profundidades más oscuras de las Montañas Nubladas hasta los majestuosos bosques de Lindon, desde el reino insular de Númenor hasta los extremos más remotos del mapa, estos parajes y personajes forjarán los legados que perdurarán más allá de su desaparición.",
-    "poster": "https://image.tmdb.org/t/p/w500/xdsgZ60TBFiuAIvGPtxRsjDt4NV.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
-    "category": "Serie",
-    "genres": [
-      "Action & Adventure",
-      "Sci-Fi & Fantasy"
-    ],
-    "year": "2022",
-    "rating": "7.2",
-    "updated": "2026-12-15 23:01:58",
-    "type": "series",
-    "has_extra_sources": true,
-    "extra_sources_count": 6,
-    "extra_sources": [
-      "Peerflix",
-      "Torrentio"
-    ],
-    "extra_sources_checked": true,
-    "extra_sources_checked_at": "2026-11-20 12:53:41"
-  },
-  {
-    "tmdb": 5835,
-    "title": "Pesadillas",
-    "plot": "Las criaturas fantásticas emergen de los objetos más familiares y cotidianos. Máscaras de halloween que se adueñan de la personalidad de su portador, terroríficos espantapájaros que cobran vida, artilugios inquietantes, cementerios, brujería y conjuros. Nadie está a salvo en el colegio, en el hogar o en el vecindario. En cada rincón puede esconderse algo o alguien que provoque el horror en tu vida, despertando tus peores pesadillas.",
-    "poster": "https://image.tmdb.org/t/p/w500/dIgridP6LYaDZG6VusnTiiCJy88.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/gN3gG8m1QfdKiQ5crRO5a0J7ObL.jpg",
-    "category": "Serie",
-    "genres": [
-      "Sci-Fi & Fantasy",
-      "Misterio",
-      "Kids",
-      "Comedia"
-    ],
-    "year": "1995",
-    "rating": "7.9",
     "updated": "2026-12-15 23:01:58",
     "type": "series"
   }
