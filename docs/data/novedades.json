@@ -1,49 +1,419 @@
 [
   {
-    "tmdb": 637860,
-    "title": "Los fuertes",
-    "plot": "Lucas viaja a visitar a su hermana, a un pueblo remoto al sur de Chile. Frente al océano y la niebla, conoce a Antonio, contramaestre de un barco de pesca local. Cuando un intenso romance surge entre ambos, su fuerza, su independencia y su adultez se vuelven inamovibles ante la marea.",
-    "poster": "https://image.tmdb.org/t/p/w500/n6aKwOKeV1hgZ1UBkY2GiDzOW5q.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/nIXiHzPjrV6GKzNcXXynKndZ9OT.jpg",
+    "tmdb": 9675,
+    "title": "Entre copas",
+    "plot": "Miles, un profesor de instituto divorciado y escritor frustrado, y su amigo Jack, un ex-actor famoso a punto de casarse, se embarcan un buen día en un viaje a través de la ruta vinícola de California. Durante el viaje conocerán a dos mujeres y se preguntarán acerca del rumbo que tienen sus vidas, acerca de la felicidad y de sus relaciones pasadas, presentes y futuras.",
+    "poster": "https://image.tmdb.org/t/p/w500/ae4kP6wQsBEmDUO8pZ1UVk9WCA7.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/zmuRxro8AxPDjACjXTIIDCUNwDl.jpg",
     "category": "Película",
     "genres": [
+      "Comedia",
       "Drama",
       "Romance"
+    ],
+    "year": "2004",
+    "rating": "7.0",
+    "updated": "2026-12-18 11:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 101048,
+    "title": "DOC (IT)",
+    "plot": "El Dr. Andrea Fanti es uno de los más brillantes especialistas de medicina interna, aunque todos le reconozcan como frío, distante y con escasa empatía por sus pacientes. Tras un terrible incidente, Andrea pierde todos los recuerdos de sus últimos 12 años, consecuencia de una gravísima lesión en la cabeza. Por primera vez se encuentra en el otro lado, en el del paciente. Despojado de años de recuerdos, se sentirá a la deriva en un mundo desconocido, en el que hijos, amigos o colegas del hospital, le resultan ajenos y extraños. Sin embargo, en un intento por mantener la cordura, toma la decisión de permanecer en su lugar de trabajo. Aunque eso suponga tener que encontrar un nuevo modo de ser lo que era, lo que siempre quiso ser, el mejor de los doctores.",
+    "poster": "https://image.tmdb.org/t/p/w500/vahtlPVDrbczfcEc993BFTXafqC.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/tOydUcBWP6aV28bCqcafKYxfJH4.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama",
+      "Action & Adventure"
     ],
     "year": "2020",
-    "rating": "7.5",
-    "updated": "2026-12-18 10:01:24",
+    "rating": "8.1",
+    "updated": "2026-12-18 11:01:23",
+    "type": "series"
+  },
+  {
+    "tmdb": 169934,
+    "title": "Iron Man: La rebelión del technivoro",
+    "plot": "Dirigido por Hiroshi Hamasaki y con una historia de Brandon Auman, esta película explora la confrontación entre Iron Man y el villano Ezekiel Stane, quien desarrolla nueva biotecnología que, al parecer, sobrepasa la de la armadura de Iron Man. Así, Stane lanzará un ataque terrorista y hará parecer culpable a Iron Man, tras lo cual, el propio Stark tendrá que evadir a los cazadores de S.H.I.E.L.D. y encontrar la manera de limpiar su nombre.",
+    "poster": "https://image.tmdb.org/t/p/w500/4CLH3eYDCIEQlTaOinRSVO6RQFM.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/dC69G4jSq3TkgPIrfgRqZDOxlh4.jpg",
+    "category": "Anime",
+    "genres": [
+      "Ciencia ficción",
+      "Animación",
+      "Acción"
+    ],
+    "year": "2013",
+    "rating": "6.1",
+    "updated": "2026-12-18 11:01:23",
     "type": "movie"
   },
   {
-    "tmdb": 1440,
-    "title": "Juegos secretos",
-    "plot": "Varias personas se cruzan de forma azarosa e incluso peligrosa en los parques, piscinas y calles de su barrio. Una madre aburrida  se hace amiga de Brad, un padre que se hace cargo de la casa mientras su mujer  trabaja. Larry, un amigo de Brad, empieza a inquietarse por la presencia en las calles de un pedófilo recién salido de la cárcel.",
-    "poster": "https://image.tmdb.org/t/p/w500/sjDvCHIVie0E6NGgWM9Ol1MoKJI.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/uDDgaNppSCJm6kWDLl7vMeu8xcl.jpg",
+    "tmdb": 233592,
+    "title": "Entre tierras",
+    "plot": "María, una mujer andaluza dedicada a cuidar de su familia desde que murió su padre, decide sacrificarse por los suyos y acepta casarse con un terrateniente manchego que viene a su pueblo buscando esposa, a cambio de asegurarse el bienestar y el futuro de su madre y hermanos.",
+    "poster": "https://image.tmdb.org/t/p/w500/9CoArNRTXUxiaGvR8CUX59jRB6k.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/hw3B0x3oNybeaJKZoJdlgELQFsW.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama"
+    ],
+    "year": "2023",
+    "rating": "7.1",
+    "updated": "2026-12-18 11:01:23",
+    "type": "series"
+  },
+  {
+    "tmdb": 26971,
+    "title": "Dieta mediterránea",
+    "plot": "Todo comienza con el nacimiento de Sofía (Olivia Molina), que nace prematuramente en una barbería ante los otros dos protagonistas. Durante 16 años crece entre los fogones y las mesas de la casa de comidas de sus padres, hasta que se convierte en una prestigiosa cocinera, detrás de la que hay dos hombres muy importantes en su vida: Toni (Paco León), hombre ideal con el que se casa y tiene tres hijos, y Frank (Alfonso Bassave), que se convertirá en su amante.",
+    "poster": "https://image.tmdb.org/t/p/w500/jJ7O4pQqQ1zN3GhvcTjdwBNSBrD.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/8LtpsVPP80jEsOX4sDk4PD7pvJ8.jpg",
     "category": "Película",
     "genres": [
-      "Drama",
-      "Romance"
+      "Comedia"
     ],
-    "year": "2006",
+    "year": "2009",
+    "rating": "5.3",
+    "updated": "2026-12-18 11:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 32343,
+    "title": "Cult. El amuleto maldito",
+    "plot": "Un grupo de jóvenes se embarcan en el estudio de una secta local que 20 años atrás se vió involucrada en una sangrienta masacre. A medida que se adentran en la investigación de la logia, algunos de ellos y de sus compañeros empiezan a sufrir los mismos destinos fatales que aquellos que murieron en el pasado, unas muertes relacionadas con un antiguo amuleto de oscuros poderes. Mindy, obsesionada con el misterio, arrastrará a sus amigos en una búsqueda mortal para descubrir lo que realmente ocurrió.",
+    "poster": "https://image.tmdb.org/t/p/w500/fVrSpAsV3D7QV5FpDaJ0hyBG4K9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2DXhyYYqx9igZdAepKzcKsP3AUf.jpg",
+    "category": "Película",
+    "genres": [
+      "Terror"
+    ],
+    "year": "2007",
+    "rating": "3.9",
+    "updated": "2026-12-18 11:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 618354,
+    "title": "Superman: El hombre del mañana",
+    "plot": "Es el comienzo de una nueva era de héroes, y Metropolis acaba de conocer a la primera. Pero mientras el pasante del Daily Planet Clark Kent, que trabaja junto a la reportera Lois Lane, ejerce en secreto sus poderes alienígenas de vuelo, superfuerza y visión de rayos X en la batalla por el bien, hay problemas aún mayores en el horizonte.",
+    "poster": "https://image.tmdb.org/t/p/w500/eJqzdZ4CBmPz4pkp8IyRJ4EIn2k.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/bazlsLkNuhy3IuhviepqvlMm2hV.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "year": "2020",
     "rating": "7.0",
+    "updated": "2026-12-18 11:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 286927,
+    "title": "Marusía: Vientos de Honor",
+    "plot": "El nuevo curso comienza en la Escuela Naval Militar de Marín marcado por la muerte de una alumna en el curso anterior. Teresa Ibarra, la recién nombrada comandante directora de la Escuela, no solo se enfrenta a las consecuencias del suceso, sino que, además, debe investigar sus causas. En paralelo, Carmela, Jahzara y Renata, tres jóvenes procedentes de diferentes entornos sociales y con distintas motivaciones, ingresan en la Escuela dispuestas a labrarse un futuro en la Defensa Naval. A ello se suman los conflictos derivados de sus complejas historias personales y sus fuertes personalidades.",
+    "poster": "https://image.tmdb.org/t/p/w500/ylsorX45Eo3hl2LYjegg8nQweBb.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/gbSoQeqCAoSxFY2skyshzTIex.jpg",
+    "category": "Serie",
+    "genres": [],
+    "year": "2026",
+    "rating": "1",
+    "updated": "2026-12-18 11:01:23",
+    "type": "series"
+  },
+  {
+    "tmdb": 101972,
+    "title": "Kimi to Boku no Saigo no Senjou, Aruiwa Sekai ga Hajimaru Seisen",
+    "plot": "Durante años se libró una gran guerra entre el Imperio científicamente avanzado y Nebulis, el reino de las chicas mágicas, hasta que el caballero más joven en recibir el título del más fuerte del Imperio llamado Iska se encuentra con la princesa de la nación rival conocida como Aliceliese.\n\nAunque son enemigos jurados, el caballero es tomado por su belleza y dignidad, y la princesa se conmueve por su fuerza y forma de vida. ¿Se permitirá que la lucha entre ellos termine algún día?",
+    "poster": "https://image.tmdb.org/t/p/w500/wCL3MkW9QNnBKpeFC9O3i0mpiIb.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/gjUkdl62eBtxAl4L4Xurm5UBZ0x.jpg",
+    "category": "Anime",
+    "genres": [
+      "Animación",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy",
+      "War & Politics"
+    ],
+    "year": "2020",
+    "rating": "8.1",
+    "updated": "2026-12-18 11:01:23",
+    "type": "series"
+  },
+  {
+    "tmdb": 375343,
+    "title": "Muerte Súbita",
+    "plot": "Una guerra de pandillas viciosas por el dominio de las drogas atrae a un veterano de las fuerzas especiales John Bradley. Tratando de adaptarse a la vida normal y atormentado por demonios internos de un pasado violento, la retribución del hampa en su última conexión con la humanidad, una hija y un nieto conduce a un descenso de furia y violencia que ni siquiera la brutalidad del gangland está preparada.",
+    "poster": "https://image.tmdb.org/t/p/w500/ySFB70nBLozBe960RiccyBcJ4b8.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/mExTixDLxMcXgCk1lOh9MFyKU3Y.jpg",
+    "category": "Película",
+    "genres": [
+      "Acción",
+      "Crimen"
+    ],
+    "year": "2017",
+    "rating": "5.5",
+    "updated": "2026-12-18 11:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 83,
+    "title": "Open Water",
+    "plot": "Basada en hechos reales, narra una historia ocurrida en Las Bahamas. Una pareja adicta al trabajo había decidido tomarse un tiempo de relax y pasar unos días buceando. La lancha que los lleva, debido a un descuido de la tripulación, los abandona en medio de un mar, a la deriva y lejos de la costa, en unas aguas infestadas de tiburones... Según la crítica americana, la película de terror más impactante exhibida en el Festival de Sundance desde \"The Blair Witch Project\", en 1999.",
+    "poster": "https://image.tmdb.org/t/p/w500/6Abgbs6nhblPymcyxC97BtTmzyt.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/r606F3IIsWa2uHb1peFJkD5ZcfV.jpg",
+    "category": "Película",
+    "genres": [
+      "Terror",
+      "Suspense",
+      "Aventura"
+    ],
+    "year": "2004",
+    "rating": "5.5",
+    "updated": "2026-12-18 11:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 59436,
+    "title": "Midnight in Paris",
+    "plot": "Un escritor norteamericano algo bohemio llega con su prometida Inez y los padres de ésta a París. Mientras vaga por las calles soñando con los felices años 20, cae bajo una especie de hechizo que hace que, a medianoche, en algún lugar del barrio Latino, se vea transportado a otro universo donde va a conocer a personajes que jamás imaginaría iba a conocer...",
+    "poster": "https://image.tmdb.org/t/p/w500/paDvLnSZyrDoUVRrUZPjB19zJQZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/b5bcKhvN6VP82U5ztNdPfOLiolD.jpg",
+    "category": "Película",
+    "genres": [
+      "Fantasía",
+      "Comedia",
+      "Romance"
+    ],
+    "year": "2011",
+    "rating": "7.5",
+    "updated": "2026-12-18 11:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 238106,
+    "title": "Los años nuevos",
+    "plot": "Óscar cumple treinta años el día de Nochevieja con la vida casi resuelta. Ana cumple treinta años el día de Año Nuevo con la vida aún por resolver. Se conocen, se enamoran, y comienzan una relación que durará diez años.",
+    "poster": "https://image.tmdb.org/t/p/w500/i5C8WaWBSImmQ3LgMcgbvdoL3iz.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/zxprUqcYanTstDcxuvZOMuOoJ1e.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama"
+    ],
+    "year": "2024",
+    "rating": "7.9",
+    "updated": "2026-12-18 11:01:23",
+    "type": "series"
+  },
+  {
+    "tmdb": 47959,
+    "title": "Callas Forever",
+    "plot": "La cinta hace una invención de los últimos meses de la Gran Diva de la ópera,... retirada en su apartamento de Paris, hasta que un representante musical: Larry Nelly (Jeremy Irons) con el que antaño había trabajado, le propone una nueva aparición estelar. Franco Zeffirelli recrea un ambiente en el que Fanny Ardant demuestra su calidad interpretativa, rodeada de jóvenes como Jay Rodan y el modelo Gabriel Garko muy del estilo Pasolini.",
+    "poster": "https://image.tmdb.org/t/p/w500/kXOMMFZhauEvAY0kVT3WWsCrcR9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/miF9RKGC0pqsNq0oiwKGMge8K1Z.jpg",
+    "category": "Película",
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "year": "2002",
+    "rating": "6.5",
+    "updated": "2026-12-18 11:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 323436,
+    "title": "4000 Euros",
+    "plot": "Cuando el hermanastro de Sara llega a su puerta con el rostro ensangrentado, comienza el día más largo de su vida. Si Sara no consigue reunir 4000 euros antes de que termine el día para saldar una deuda, lo matarán.",
+    "poster": "https://image.tmdb.org/t/p/w500/wMxWmnyMRtDVUK1RsbzFTrLT1R1.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/5Q35Yc11ugnmpnH4oAX3STfitSK.jpg",
+    "category": "Película",
+    "genres": [
+      "Película de TV"
+    ],
+    "year": "2008",
+    "rating": "5",
+    "updated": "2026-12-18 11:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 99966,
+    "title": "Estamos muertos",
+    "plot": "Un grupo de estudiantes se da cuenta de que tienen que enfrentarse con las pocas existencias que tienen a una situación de crisis extrema. Estos quedan atrapados en el instituto donde estudian mientras que un virus zombie se propaga por todo el mundo.\n\nLa escuela está llena de infectados, pero nadie puede salir de allí. El gupo de amigos deberá hacer todo lo posible para sobrevivir y salir del colegio sanos y salvos cuando el apocalipsis zombie termine.",
+    "poster": "https://image.tmdb.org/t/p/w500/8jClvC5U756Uhd8zDYek50ihO49.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/jZAtLKNZbQZZLm9OLcY9rdZZV5F.jpg",
+    "category": "Serie",
+    "genres": [
+      "Action & Adventure",
+      "Drama",
+      "Sci-Fi & Fantasy"
+    ],
+    "year": "2022",
+    "rating": "8.2",
+    "updated": "2026-12-18 11:01:23",
+    "type": "series"
+  },
+  {
+    "tmdb": 570132,
+    "title": "Lucha de clases",
+    "plot": "Sofía y Paul se mudan a una pequeña casa a las afueras. Ella es una brillante abogada de origen magrebí que creció en una ciudad cercana. Él es batería de punk rock y anarquista de corazón. Como todos los padres, quieren lo mejor para su hijo Corentin, un alumno de Jean Jaurès, la escuela primaria local. Pero cuando todos sus amigos abandonan la escuela pública por la institución católica San Benito, Corentin se siente solo. En la encrucijada entre sus valores y sus ansiedades paternales, Sofía y Paul verán su pareja sometida a prueba por la \"lucha de clases\"",
+    "poster": "https://image.tmdb.org/t/p/w500/mNjRUxyxoY8e7csof9bENqru0sD.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/yKVbRjnusjEs3jGBPBwgNH38Q1j.jpg",
+    "category": "Película",
+    "genres": [
+      "Comedia"
+    ],
+    "year": "2019",
+    "rating": "5.8",
+    "updated": "2026-12-18 11:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 945937,
+    "title": "Fast Charlie",
+    "plot": "Charlie Swift (Pierce Brosnan), ha trabajado para el veterano jefe de la mafia Stan (James Caan) durante veinte años, operando hábilmente como un implacable profesional y eficiente asesino a sueldo. Cuando un jefe rival elimina a Stan y a todo su equipo, siendo Charlie el único superviviente, este decide vengar a su amigo sin detenerse ante nada.",
+    "poster": "https://image.tmdb.org/t/p/w500/28a0rOdCNzxxTkOPDypVlvdHt8V.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/pd0TVx0nI5P2ARu4VdbK0wmOH0k.jpg",
+    "category": "Película",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Drama"
+    ],
+    "year": "2023",
+    "rating": "6.3",
+    "updated": "2026-12-18 11:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 737157,
+    "title": "Besa la tierra: Agricultura regenerativa",
+    "plot": "Expertos científicos y celebridades activistas revelan las formas en que el suelo terrestre puede ser la clave para combatir el cambio climático y preservar el planeta.",
+    "poster": "https://image.tmdb.org/t/p/w500/a1fUwIQpJPOYNcDeFzX1o7Gd6J9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/qcPvoQOTekrKgXdBIYvuxtFWebC.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2020",
+    "rating": "7.6",
+    "updated": "2026-12-18 11:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 372449,
+    "title": "El Trineo Roto De Bob",
+    "plot": "Esta película navideña es sobre un joven y entusiasta elfo sin magia llamado Bob, que tras mejorar el trineo de Santa termina chocando en un lugar desconocido después de ser emboscado por el malvado fraile Fishface. Varado en medio de un bosque mágico, depende de él y de los amigos que haga en el camino llevar el trineo a casa a tiempo para Navidad, ¡si los frailecillos no lo consiguen primero!",
+    "poster": "https://image.tmdb.org/t/p/w500/ubnEMvcTHfJ79ZSbvPZyfrsuGZ3.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/r10q7l1a1PyJbTP4fBTNJ3CPXWG.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación"
+    ],
+    "year": "2015",
+    "rating": "4.9",
+    "updated": "2026-12-18 11:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1832,
+    "title": "Dogma",
+    "plot": "Dos ángeles caídos, condenados a un exilio perpetuo en Wisconsin, han encontrado la manera de regresar al paraíso, aunque ello suponga la destrucción del universo. Bethany, una trabajadora de una clínica abortista con una seria crisis de fe, será la encargada de impedírselo.",
+    "poster": "https://image.tmdb.org/t/p/w500/lwmlpqGlgz51gAwBlbbSH5cPeA.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/nljRWpjfmqh5qYxcblFoazU5eYY.jpg",
+    "category": "Película",
+    "genres": [
+      "Fantasía",
+      "Comedia",
+      "Aventura"
+    ],
+    "year": "1999",
+    "rating": "6.9",
+    "updated": "2026-12-18 11:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 458302,
+    "title": "Remi: Una aventura extraordinaria",
+    "plot": "Las aventuras del joven Rémi, un huérfano recogido por la dulce Señora Barberin. Con 10 años, es arrebatado de su madre adoptiva y confiado a Vitalis, un misterioso músico itinerante. A su lado, aprenderá la dura vida del acróbata y cantará para ganarse su pan. Acompañado por el fiel perro Capi y el pequeño mono Joli-Coeur, su largo viaje por Francia, lleno de encuentros, amistades y ayuda mutua, lo llevará al secreto de sus orígenes.",
+    "poster": "https://image.tmdb.org/t/p/w500/2c2Bnz8qyiEWp35okvP0MriAGCo.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ufzWHtqmthDV3Vq7LqqDNebq5Cn.jpg",
+    "category": "Película",
+    "genres": [
+      "Aventura",
+      "Familia",
+      "Drama"
+    ],
+    "year": "2018",
+    "rating": "7.8",
+    "updated": "2026-12-18 11:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1005031,
+    "title": "Un viaje al infinito",
+    "plot": "¿Existe el infinito? ¿Podemos experimentar el Infinito? En una película animada (creada por artistas de 10 países), los científicos y matemáticos más avanzados del mundo van en busca del infinito y sus alucinantes implicaciones para el universo. Eminentes matemáticos, físicos de partículas y cosmólogos se sumergen en el infinito y sus alucinantes implicaciones para el universo.",
+    "poster": "https://image.tmdb.org/t/p/w500/hZwDtTEWXCh8DowjBslp0wjuxST.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/6Bgd7xihK37b98ERPTvLOqQO1eu.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2022",
+    "rating": "7.1",
+    "updated": "2026-12-18 11:01:23",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1096400,
+    "title": "Diario de un viaje inesperado",
+    "plot": "Una joven recibe como herencia un diario de su padre, en el que este le dice que debe hacer un viaje a Chiapas, requisito para acceder a todas sus posesiones.",
+    "poster": "https://image.tmdb.org/t/p/w500/Aje3hkAbXisLUiDQfZPXr02AIJO.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/dBJgxqMG6HSEFioxrFm9iZxiE1y.jpg",
+    "category": "Película",
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "year": "2023",
+    "rating": "7",
     "updated": "2026-12-18 10:01:24",
     "type": "movie"
   },
   {
-    "tmdb": 29987,
-    "title": "La ventana de enfrente",
-    "plot": "Giovanna y Filippo llevan nueve años casados. Ella trabaja en una granja de pollos, cocina pasteles para un café local y cuida niños. Todo va bien hasta que deciden llevar a casa a Davide, un anciano desmemoriado que han encontrado en la calle. Giovanna, que le ayuda a reconstruir su pasado, siente pòr él una gran admiración. Por otra parte, cada vez más irritada con la pasividad de su marido, empieza a fijarse en el vecino de la casa de enfrente.",
-    "poster": "https://image.tmdb.org/t/p/w500/dq8EbV566DyYuL9tHTtaLCaaT1r.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/dcJLwvM8sRgnMyYRHF2dyOg19z8.jpg",
+    "tmdb": 50477,
+    "title": "Epicentro",
+    "plot": "Amanda Foster, agente del FBI, se encarga del traslado de Constantine, un preso que fue sorprendido vendiendo altos secretos militares a un peligroso traficante de armas. En el trayecto, un terrible terremoto asola Los Ángeles y lleva a la pareja a una situación límite pero con los papeles cambiados: Amanda deberá confiar en Constantine, pues de él depende salir con vida. (FILMAFFINITY)",
+    "poster": "https://image.tmdb.org/t/p/w500/f38T1yGR5G240THLbczpJd1ZEaI.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/awyufitQnVBfQtYCrPMrWkGXZLf.jpg",
     "category": "Película",
     "genres": [
-      "Drama",
-      "Romance"
+      "Acción",
+      "Aventura",
+      "Crimen"
     ],
-    "year": "2003",
-    "rating": "6.9",
+    "year": "2000",
+    "rating": "3.9",
+    "updated": "2026-12-18 10:01:24",
+    "type": "movie"
+  },
+  {
+    "tmdb": 2332,
+    "title": "Taxi 2",
+    "plot": "El embajador japonés se encuentra de visita en Marsella para informarse de las técnicas policiales anti-terroristas de la ciudad. Sin embargo, durante la visita es secuestrado por un grupo yakuza junto a Petra, agente policial compañera de Émilien, el cual tendrá que recurrir de nuevo a Daniel y a su peculiar taxi para salvar la situación, restaurar el \"honor\" del cuerpo de policía e impedir un conflicto internacional.",
+    "poster": "https://image.tmdb.org/t/p/w500/ykpuFTUtnpqJqIvmEOMCZtTwaeg.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/xSnKDHTk79wu2UJqI0RDm4tiBvj.jpg",
+    "category": "Película",
+    "genres": [
+      "Acción",
+      "Comedia",
+      "Aventura",
+      "Crimen"
+    ],
+    "year": "2000",
+    "rating": "6.2",
     "updated": "2026-12-18 10:01:24",
     "type": "movie"
   },
@@ -64,37 +434,54 @@
     "type": "movie"
   },
   {
-    "tmdb": 97890,
-    "title": "Power Book II: Ghost",
-    "plot": "Retomando solo unos días después del final de \"Power\", esta serie secuela sigue a Tariq navegando en su nueva vida, en la que su deseo de deshacerse del legado de su padre se enfrenta a la creciente presión para salvar a su familia.",
-    "poster": "https://image.tmdb.org/t/p/w500/jAjIzf0hQwWVoBo80rnGUdKccTO.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/wEWHx6ybjGihzx7e9pammt0BUXW.jpg",
-    "category": "Serie",
+    "tmdb": 3518,
+    "title": "Daniel el travieso",
+    "plot": "El día que Daniel, el travieso, no se mete en líos... ¡es un día de fiesta! Nunca en la historia de la animación ha existido un diablillo tan bromista y juguetón. Es verdad que no hay maldad en sus travesuras, pero... ¡en fin, preguntadle al señor Wilson, a ver qué opina! Eso sí, Daniel se lo pasa bomba en compañía de sus amigos y de su perro, Ruff. En total se produjeron 78 episodios de esta serie, divididos en tres temporadas. El éxito fue tal que llegó a rodarse una película de acción real en 1993 protagonizada por Mason Gamble y Walter Matthau.",
+    "poster": "https://image.tmdb.org/t/p/w500/5Qs4gD2tbgBQy0GdAKqUOIPkyXc.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/x22cZj1Y2cGuBNsP5zHaRJAkJMS.jpg",
+    "category": "Dibujos",
     "genres": [
-      "Crimen",
-      "Drama"
+      "Kids",
+      "Animación",
+      "Comedia",
+      "Action & Adventure"
     ],
-    "year": "2020",
-    "rating": "8.2",
+    "year": "1985",
+    "rating": "6.6",
     "updated": "2026-12-18 10:01:24",
     "type": "series"
   },
   {
-    "tmdb": 9533,
-    "title": "El dragón rojo",
-    "plot": "Un investigador del FBI especializado en analizar la mente y el comportamiento de los asesinos en serie se ve obligado a recurrir a Hannibal Lecter, a quien mandó a la cárcel, para que le ayude en el caso de un asesino de familias, cuyo patrón de conducta le resulta imposible desentrañar.",
-    "poster": "https://image.tmdb.org/t/p/w500/y6wmFX2hY3GS1rWpCwh5MnsMzLa.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/kLWavbQnfAPE0s8BKtOhWVcJHvs.jpg",
+    "tmdb": 29987,
+    "title": "La ventana de enfrente",
+    "plot": "Giovanna y Filippo llevan nueve años casados. Ella trabaja en una granja de pollos, cocina pasteles para un café local y cuida niños. Todo va bien hasta que deciden llevar a casa a Davide, un anciano desmemoriado que han encontrado en la calle. Giovanna, que le ayuda a reconstruir su pasado, siente pòr él una gran admiración. Por otra parte, cada vez más irritada con la pasividad de su marido, empieza a fijarse en el vecino de la casa de enfrente.",
+    "poster": "https://image.tmdb.org/t/p/w500/dq8EbV566DyYuL9tHTtaLCaaT1r.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/dcJLwvM8sRgnMyYRHF2dyOg19z8.jpg",
     "category": "Película",
     "genres": [
-      "Crimen",
-      "Suspense",
-      "Terror"
+      "Drama",
+      "Romance"
     ],
-    "year": "2002",
-    "rating": "7.0",
+    "year": "2003",
+    "rating": "6.9",
     "updated": "2026-12-18 10:01:24",
     "type": "movie"
+  },
+  {
+    "tmdb": 113098,
+    "title": "Santiago de los mares",
+    "plot": "Las aventuras de Santiago Montes, un espadachín pirata de 8 años valiente y generoso, en el maravilloso territorio del Caribe.",
+    "poster": "https://image.tmdb.org/t/p/w500/tXXb3nSXSNGHb630KqtePZoswAT.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/j3Qq5lkGhQ78cSJZY1riLZcwgB3.jpg",
+    "category": "Serie",
+    "genres": [
+      "Kids",
+      "Action & Adventure"
+    ],
+    "year": "2020",
+    "rating": "8.6",
+    "updated": "2026-12-18 10:01:24",
+    "type": "series"
   },
   {
     "tmdb": 102391,
@@ -128,51 +515,52 @@
     "type": "movie"
   },
   {
-    "tmdb": 2332,
-    "title": "Taxi 2",
-    "plot": "El embajador japonés se encuentra de visita en Marsella para informarse de las técnicas policiales anti-terroristas de la ciudad. Sin embargo, durante la visita es secuestrado por un grupo yakuza junto a Petra, agente policial compañera de Émilien, el cual tendrá que recurrir de nuevo a Daniel y a su peculiar taxi para salvar la situación, restaurar el \"honor\" del cuerpo de policía e impedir un conflicto internacional.",
-    "poster": "https://image.tmdb.org/t/p/w500/ykpuFTUtnpqJqIvmEOMCZtTwaeg.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/xSnKDHTk79wu2UJqI0RDm4tiBvj.jpg",
+    "tmdb": 9533,
+    "title": "El dragón rojo",
+    "plot": "Un investigador del FBI especializado en analizar la mente y el comportamiento de los asesinos en serie se ve obligado a recurrir a Hannibal Lecter, a quien mandó a la cárcel, para que le ayude en el caso de un asesino de familias, cuyo patrón de conducta le resulta imposible desentrañar.",
+    "poster": "https://image.tmdb.org/t/p/w500/y6wmFX2hY3GS1rWpCwh5MnsMzLa.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/kLWavbQnfAPE0s8BKtOhWVcJHvs.jpg",
     "category": "Película",
     "genres": [
-      "Acción",
-      "Comedia",
-      "Aventura",
-      "Crimen"
+      "Crimen",
+      "Suspense",
+      "Terror"
     ],
-    "year": "2000",
-    "rating": "6.2",
+    "year": "2002",
+    "rating": "7.0",
     "updated": "2026-12-18 10:01:24",
     "type": "movie"
   },
   {
-    "tmdb": 101048,
-    "title": "DOC (IT)",
-    "plot": "El Dr. Andrea Fanti es uno de los más brillantes especialistas de medicina interna, aunque todos le reconozcan como frío, distante y con escasa empatía por sus pacientes. Tras un terrible incidente, Andrea pierde todos los recuerdos de sus últimos 12 años, consecuencia de una gravísima lesión en la cabeza. Por primera vez se encuentra en el otro lado, en el del paciente. Despojado de años de recuerdos, se sentirá a la deriva en un mundo desconocido, en el que hijos, amigos o colegas del hospital, le resultan ajenos y extraños. Sin embargo, en un intento por mantener la cordura, toma la decisión de permanecer en su lugar de trabajo. Aunque eso suponga tener que encontrar un nuevo modo de ser lo que era, lo que siempre quiso ser, el mejor de los doctores.",
-    "poster": "https://image.tmdb.org/t/p/w500/vahtlPVDrbczfcEc993BFTXafqC.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/tOydUcBWP6aV28bCqcafKYxfJH4.jpg",
-    "category": "Serie",
+    "tmdb": 1050040,
+    "title": "Solo amor y mil canciones",
+    "plot": "Con motivo del décimo aniversario del estreno de Violetta, Tini se reúne con sus antiguos compañeros de reparto para celebrar, brindándoles a sus fans un espectáculo íntimo, único e inolvidable. El sofisticado teatro Astor Piazzolla, de Buenos Aires, es el lugar perfecto para que Tini, Jorge Blanco, Candelaria Molfese y Mercedes Lambre se vuelvan a reunir, y para que el público se mueva al ritmo de sus nuevas versiones de cinco canciones de la serie. Un grupo selecto de fans participa de la nostalgia, las anécdotas divertidas y los recuerdos de sus ídolos.",
+    "poster": "https://image.tmdb.org/t/p/w500/luHm4dulxZq8bOY0Xj4mA72VlQE.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/3IH5GDxztSqR7Pi8M7xGXSJcVRz.jpg",
+    "category": "Documental",
     "genres": [
-      "Drama",
-      "Action & Adventure"
+      "Música",
+      "Documental"
     ],
-    "year": "2020",
-    "rating": "8.1",
+    "year": "2022",
+    "rating": "7",
     "updated": "2026-12-18 10:01:24",
-    "type": "series"
+    "type": "movie"
   },
   {
-    "tmdb": 558130,
-    "title": "Cirque du Soleil: KURIOS - Cabinet des curiosités",
-    "plot": "Entra en el gabinete de curiosidades de un inventor ambicioso que desafía las leyes del tiempo, el espacio y la dimensión para reinventar todo lo que le rodea. De repente, lo visible se vuelve invisible, las perspectivas se transforman y el mundo literalmente se pone patas arriba. Sumérgete en una experiencia cinematográfica espectacular a través de ángulos nunca antes vistos. ¡Ir al cine se ha vuelto asombroso!",
-    "poster": "https://image.tmdb.org/t/p/w500/9R3FvGUDAylAjRcVuIpojVhE5xf.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/gKXq32jO8UQZ1Wp5jMhy36n41uw.jpg",
+    "tmdb": 592279,
+    "title": "AK-47",
+    "plot": "El comandante del tanque Kalashnikov está gravemente herido en una batalla en 1941. El accidente lo deja incapacitado e incapaz de regresar al frente. Mientras se recupera en el hospital, comienza a crear los bocetos iniciales de lo que se convertirá en una de las armas más legendarias del mundo. Un inventor autodidacta, Mikhail Kalashnikov, solo tiene 29 años cuando desarrolla el ahora icónico rifle de asalto: el AK-47.",
+    "poster": "https://image.tmdb.org/t/p/w500/sNOvlEsBPHpI3mekQ90ItaNzelu.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/dUasP5TGFk1dhTgtNhk5uLRPRx6.jpg",
     "category": "Película",
     "genres": [
-      "Familia"
+      "Bélica",
+      "Historia",
+      "Drama"
     ],
-    "year": "2018",
-    "rating": "8.1",
+    "year": "2020",
+    "rating": "7.5",
     "updated": "2026-12-18 10:01:24",
     "type": "movie"
   },
@@ -194,6 +582,21 @@
     "type": "movie"
   },
   {
+    "tmdb": 558130,
+    "title": "Cirque du Soleil: KURIOS - Cabinet des curiosités",
+    "plot": "Entra en el gabinete de curiosidades de un inventor ambicioso que desafía las leyes del tiempo, el espacio y la dimensión para reinventar todo lo que le rodea. De repente, lo visible se vuelve invisible, las perspectivas se transforman y el mundo literalmente se pone patas arriba. Sumérgete en una experiencia cinematográfica espectacular a través de ángulos nunca antes vistos. ¡Ir al cine se ha vuelto asombroso!",
+    "poster": "https://image.tmdb.org/t/p/w500/9R3FvGUDAylAjRcVuIpojVhE5xf.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/gKXq32jO8UQZ1Wp5jMhy36n41uw.jpg",
+    "category": "Película",
+    "genres": [
+      "Familia"
+    ],
+    "year": "2018",
+    "rating": "8.1",
+    "updated": "2026-12-18 10:01:24",
+    "type": "movie"
+  },
+  {
     "tmdb": 401544,
     "title": "La carrera de la muerte del año 2050",
     "plot": "En un futuro no muy distante, America está controlada por un poderoso gobierno corporativo que mantiene a las masas aplacadas gracias a un entretenimiento de realidad virtual violento. El evento del año es la Carrera de la Muerte, donde los conductores compiten en una carrera a través del país en la que obtienen puntos atropellando a los peatones y acabando con sus contrincantes. El campeón actual, y el favorito del público, es mitad hombre, mitad máquina. Su nombre es Frankenstein, pero lo que no sabe es que ha tomado como copiloto a una espía rebelde.",
@@ -207,106 +610,6 @@
     ],
     "year": "2017",
     "rating": "4.3",
-    "updated": "2026-12-18 10:01:24",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1112357,
-    "title": "Guardianes en la opera",
-    "plot": "Moscú, principios del siglo XX. El perro callejero Sansón, huyendo de los cazadores de animales, acaba en el Teatro Bolshoy. Allí conocerá al perro de la primera bailarina.",
-    "poster": "https://image.tmdb.org/t/p/w500/rfTSitAmIUKhDDsAJ8I5Y0wAYMb.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/7y5JTDJYEyK9L498yyVz7tbJ8yU.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Aventura",
-      "Familia"
-    ],
-    "year": "2023",
-    "rating": "5.6",
-    "updated": "2026-12-18 10:01:24",
-    "type": "movie"
-  },
-  {
-    "tmdb": 848685,
-    "title": "As bestas",
-    "plot": "Una pareja francesa de mediana edad, Antoine y Olga, llega a vivir a un pueblo gallego en busca de una mayor cercanía con la naturaleza. Su presencia, sin embargo, enciende a dos lugareños, los hermanos Xan y Lorenzo, hasta el punto de una abierta hostilidad y luego una violencia impactante.",
-    "poster": "https://image.tmdb.org/t/p/w500/d5Vv89re9tBtukMUnktyseam0g7.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/vlhzpgLDoiiMCNa3Jxj2VcuRAoD.jpg",
-    "category": "Película",
-    "genres": [
-      "Suspense",
-      "Drama"
-    ],
-    "year": "2022",
-    "rating": "7.4",
-    "updated": "2026-12-18 10:01:24",
-    "type": "movie"
-  },
-  {
-    "tmdb": 99966,
-    "title": "Estamos muertos",
-    "plot": "Un grupo de estudiantes se da cuenta de que tienen que enfrentarse con las pocas existencias que tienen a una situación de crisis extrema. Estos quedan atrapados en el instituto donde estudian mientras que un virus zombie se propaga por todo el mundo.\n\nLa escuela está llena de infectados, pero nadie puede salir de allí. El gupo de amigos deberá hacer todo lo posible para sobrevivir y salir del colegio sanos y salvos cuando el apocalipsis zombie termine.",
-    "poster": "https://image.tmdb.org/t/p/w500/8jClvC5U756Uhd8zDYek50ihO49.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/jZAtLKNZbQZZLm9OLcY9rdZZV5F.jpg",
-    "category": "Serie",
-    "genres": [
-      "Action & Adventure",
-      "Drama",
-      "Sci-Fi & Fantasy"
-    ],
-    "year": "2022",
-    "rating": "8.2",
-    "updated": "2026-12-18 10:01:24",
-    "type": "series"
-  },
-  {
-    "tmdb": 71026,
-    "title": "Super Jett",
-    "plot": "SUPER WINGS™\n\n¿A dónde volamos hoy?  Haz las maletas y prepárate para viajar por el mundo con Super Wings™, los nuevos héroes del transporte. Acompaña a Jett y sus compañeros en sus envíos alrededor del mundo y vive unas increíbles aventuras descubriendo nuevos lugares y aprende nuevas palabras de diferentes idiomas.\n\n¿Estás preparado para volar?\n\nSUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 y co-producida por FunnyFlux Entertainment en Corea del Sur, Qianqi Animation en China, y Little Airplane Productions en los Estados Unidos, con ayudas en la producción de Educational Broadcasting System y CJ E&M en South Korea, ademas de KOCCA.",
-    "poster": "https://image.tmdb.org/t/p/w500/gvHwUZOivDtwCUB48Wdnx5BO2Vp.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/vwgC68MFTgrLaTBaXFnsVAb6y1W.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "Kids"
-    ],
-    "year": "2014",
-    "rating": "6.3",
-    "updated": "2026-12-18 10:01:24",
-    "type": "series"
-  },
-  {
-    "tmdb": 3518,
-    "title": "Daniel el travieso",
-    "plot": "El día que Daniel, el travieso, no se mete en líos... ¡es un día de fiesta! Nunca en la historia de la animación ha existido un diablillo tan bromista y juguetón. Es verdad que no hay maldad en sus travesuras, pero... ¡en fin, preguntadle al señor Wilson, a ver qué opina! Eso sí, Daniel se lo pasa bomba en compañía de sus amigos y de su perro, Ruff. En total se produjeron 78 episodios de esta serie, divididos en tres temporadas. El éxito fue tal que llegó a rodarse una película de acción real en 1993 protagonizada por Mason Gamble y Walter Matthau.",
-    "poster": "https://image.tmdb.org/t/p/w500/5Qs4gD2tbgBQy0GdAKqUOIPkyXc.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/x22cZj1Y2cGuBNsP5zHaRJAkJMS.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Kids",
-      "Animación",
-      "Comedia",
-      "Action & Adventure"
-    ],
-    "year": "1985",
-    "rating": "6.6",
-    "updated": "2026-12-18 10:01:24",
-    "type": "series"
-  },
-  {
-    "tmdb": 1096400,
-    "title": "Diario de un viaje inesperado",
-    "plot": "Una joven recibe como herencia un diario de su padre, en el que este le dice que debe hacer un viaje a Chiapas, requisito para acceder a todas sus posesiones.",
-    "poster": "https://image.tmdb.org/t/p/w500/Aje3hkAbXisLUiDQfZPXr02AIJO.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/dBJgxqMG6HSEFioxrFm9iZxiE1y.jpg",
-    "category": "Película",
-    "genres": [
-      "Romance",
-      "Drama"
-    ],
-    "year": "2023",
-    "rating": "7",
     "updated": "2026-12-18 10:01:24",
     "type": "movie"
   },
@@ -327,33 +630,18 @@
     "type": "series"
   },
   {
-    "tmdb": 1050040,
-    "title": "Solo amor y mil canciones",
-    "plot": "Con motivo del décimo aniversario del estreno de Violetta, Tini se reúne con sus antiguos compañeros de reparto para celebrar, brindándoles a sus fans un espectáculo íntimo, único e inolvidable. El sofisticado teatro Astor Piazzolla, de Buenos Aires, es el lugar perfecto para que Tini, Jorge Blanco, Candelaria Molfese y Mercedes Lambre se vuelvan a reunir, y para que el público se mueva al ritmo de sus nuevas versiones de cinco canciones de la serie. Un grupo selecto de fans participa de la nostalgia, las anécdotas divertidas y los recuerdos de sus ídolos.",
-    "poster": "https://image.tmdb.org/t/p/w500/luHm4dulxZq8bOY0Xj4mA72VlQE.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/3IH5GDxztSqR7Pi8M7xGXSJcVRz.jpg",
-    "category": "Documental",
+    "tmdb": 1440,
+    "title": "Juegos secretos",
+    "plot": "Varias personas se cruzan de forma azarosa e incluso peligrosa en los parques, piscinas y calles de su barrio. Una madre aburrida  se hace amiga de Brad, un padre que se hace cargo de la casa mientras su mujer  trabaja. Larry, un amigo de Brad, empieza a inquietarse por la presencia en las calles de un pedófilo recién salido de la cárcel.",
+    "poster": "https://image.tmdb.org/t/p/w500/sjDvCHIVie0E6NGgWM9Ol1MoKJI.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/uDDgaNppSCJm6kWDLl7vMeu8xcl.jpg",
+    "category": "Película",
     "genres": [
-      "Música",
-      "Documental"
+      "Drama",
+      "Romance"
     ],
-    "year": "2022",
-    "rating": "7",
-    "updated": "2026-12-18 10:01:24",
-    "type": "movie"
-  },
-  {
-    "tmdb": 777193,
-    "title": "Die Helene Fischer Show - Meine schönsten Momente",
-    "plot": "Un montaje de 40 videoclips seleccionados de los diez años de historia tradicional del Helene Fischer Show de la cantante más exitosa de Alemania, Helene Fischer, y sus invitados.",
-    "poster": "https://image.tmdb.org/t/p/w500/3BVOLO2AEtNZWQ4P50w7zJBBuz5.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/s8ozyApj8Xovr9KnQGC2mgHrKsZ.jpg",
-    "category": "Música",
-    "genres": [
-      "Música"
-    ],
-    "year": "2020",
-    "rating": "10",
+    "year": "2006",
+    "rating": "7.0",
     "updated": "2026-12-18 10:01:24",
     "type": "movie"
   },
@@ -373,32 +661,15 @@
     "type": "movie"
   },
   {
-    "tmdb": 113098,
-    "title": "Santiago de los mares",
-    "plot": "Las aventuras de Santiago Montes, un espadachín pirata de 8 años valiente y generoso, en el maravilloso territorio del Caribe.",
-    "poster": "https://image.tmdb.org/t/p/w500/tXXb3nSXSNGHb630KqtePZoswAT.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/j3Qq5lkGhQ78cSJZY1riLZcwgB3.jpg",
-    "category": "Serie",
-    "genres": [
-      "Kids",
-      "Action & Adventure"
-    ],
-    "year": "2020",
-    "rating": "8.6",
-    "updated": "2026-12-18 10:01:24",
-    "type": "series"
-  },
-  {
-    "tmdb": 592279,
-    "title": "AK-47",
-    "plot": "El comandante del tanque Kalashnikov está gravemente herido en una batalla en 1941. El accidente lo deja incapacitado e incapaz de regresar al frente. Mientras se recupera en el hospital, comienza a crear los bocetos iniciales de lo que se convertirá en una de las armas más legendarias del mundo. Un inventor autodidacta, Mikhail Kalashnikov, solo tiene 29 años cuando desarrolla el ahora icónico rifle de asalto: el AK-47.",
-    "poster": "https://image.tmdb.org/t/p/w500/sNOvlEsBPHpI3mekQ90ItaNzelu.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/dUasP5TGFk1dhTgtNhk5uLRPRx6.jpg",
+    "tmdb": 637860,
+    "title": "Los fuertes",
+    "plot": "Lucas viaja a visitar a su hermana, a un pueblo remoto al sur de Chile. Frente al océano y la niebla, conoce a Antonio, contramaestre de un barco de pesca local. Cuando un intenso romance surge entre ambos, su fuerza, su independencia y su adultez se vuelven inamovibles ante la marea.",
+    "poster": "https://image.tmdb.org/t/p/w500/n6aKwOKeV1hgZ1UBkY2GiDzOW5q.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/nIXiHzPjrV6GKzNcXXynKndZ9OT.jpg",
     "category": "Película",
     "genres": [
-      "Bélica",
-      "Historia",
-      "Drama"
+      "Drama",
+      "Romance"
     ],
     "year": "2020",
     "rating": "7.5",
@@ -406,21 +677,84 @@
     "type": "movie"
   },
   {
-    "tmdb": 50477,
-    "title": "Epicentro",
-    "plot": "Amanda Foster, agente del FBI, se encarga del traslado de Constantine, un preso que fue sorprendido vendiendo altos secretos militares a un peligroso traficante de armas. En el trayecto, un terrible terremoto asola Los Ángeles y lleva a la pareja a una situación límite pero con los papeles cambiados: Amanda deberá confiar en Constantine, pues de él depende salir con vida. (FILMAFFINITY)",
-    "poster": "https://image.tmdb.org/t/p/w500/f38T1yGR5G240THLbczpJd1ZEaI.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/awyufitQnVBfQtYCrPMrWkGXZLf.jpg",
-    "category": "Película",
+    "tmdb": 97890,
+    "title": "Power Book II: Ghost",
+    "plot": "Retomando solo unos días después del final de \"Power\", esta serie secuela sigue a Tariq navegando en su nueva vida, en la que su deseo de deshacerse del legado de su padre se enfrenta a la creciente presión para salvar a su familia.",
+    "poster": "https://image.tmdb.org/t/p/w500/jAjIzf0hQwWVoBo80rnGUdKccTO.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/wEWHx6ybjGihzx7e9pammt0BUXW.jpg",
+    "category": "Serie",
     "genres": [
-      "Acción",
-      "Aventura",
-      "Crimen"
+      "Crimen",
+      "Drama"
     ],
-    "year": "2000",
-    "rating": "3.9",
+    "year": "2020",
+    "rating": "8.2",
+    "updated": "2026-12-18 10:01:24",
+    "type": "series"
+  },
+  {
+    "tmdb": 1112357,
+    "title": "Guardianes en la opera",
+    "plot": "Moscú, principios del siglo XX. El perro callejero Sansón, huyendo de los cazadores de animales, acaba en el Teatro Bolshoy. Allí conocerá al perro de la primera bailarina.",
+    "poster": "https://image.tmdb.org/t/p/w500/rfTSitAmIUKhDDsAJ8I5Y0wAYMb.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/7y5JTDJYEyK9L498yyVz7tbJ8yU.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Aventura",
+      "Familia"
+    ],
+    "year": "2023",
+    "rating": "5.6",
     "updated": "2026-12-18 10:01:24",
     "type": "movie"
+  },
+  {
+    "tmdb": 777193,
+    "title": "Die Helene Fischer Show - Meine schönsten Momente",
+    "plot": "Un montaje de 40 videoclips seleccionados de los diez años de historia tradicional del Helene Fischer Show de la cantante más exitosa de Alemania, Helene Fischer, y sus invitados.",
+    "poster": "https://image.tmdb.org/t/p/w500/3BVOLO2AEtNZWQ4P50w7zJBBuz5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/s8ozyApj8Xovr9KnQGC2mgHrKsZ.jpg",
+    "category": "Música",
+    "genres": [
+      "Música"
+    ],
+    "year": "2020",
+    "rating": "10",
+    "updated": "2026-12-18 10:01:24",
+    "type": "movie"
+  },
+  {
+    "tmdb": 848685,
+    "title": "As bestas",
+    "plot": "Una pareja francesa de mediana edad, Antoine y Olga, llega a vivir a un pueblo gallego en busca de una mayor cercanía con la naturaleza. Su presencia, sin embargo, enciende a dos lugareños, los hermanos Xan y Lorenzo, hasta el punto de una abierta hostilidad y luego una violencia impactante.",
+    "poster": "https://image.tmdb.org/t/p/w500/d5Vv89re9tBtukMUnktyseam0g7.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/vlhzpgLDoiiMCNa3Jxj2VcuRAoD.jpg",
+    "category": "Película",
+    "genres": [
+      "Suspense",
+      "Drama"
+    ],
+    "year": "2022",
+    "rating": "7.4",
+    "updated": "2026-12-18 10:01:24",
+    "type": "movie"
+  },
+  {
+    "tmdb": 71026,
+    "title": "Super Jett",
+    "plot": "SUPER WINGS™\n\n¿A dónde volamos hoy?  Haz las maletas y prepárate para viajar por el mundo con Super Wings™, los nuevos héroes del transporte. Acompaña a Jett y sus compañeros en sus envíos alrededor del mundo y vive unas increíbles aventuras descubriendo nuevos lugares y aprende nuevas palabras de diferentes idiomas.\n\n¿Estás preparado para volar?\n\nSUPER WINGS™, Es una serie de dibujos animados de televisión, creada en 2014 y co-producida por FunnyFlux Entertainment en Corea del Sur, Qianqi Animation en China, y Little Airplane Productions en los Estados Unidos, con ayudas en la producción de Educational Broadcasting System y CJ E&M en South Korea, ademas de KOCCA.",
+    "poster": "https://image.tmdb.org/t/p/w500/gvHwUZOivDtwCUB48Wdnx5BO2Vp.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/vwgC68MFTgrLaTBaXFnsVAb6y1W.jpg",
+    "category": "Anime",
+    "genres": [
+      "Animación",
+      "Kids"
+    ],
+    "year": "2014",
+    "rating": "6.3",
+    "updated": "2026-12-18 10:01:24",
+    "type": "series"
   },
   {
     "tmdb": 384737,
@@ -458,38 +792,6 @@
     "type": "series"
   },
   {
-    "tmdb": 567797,
-    "title": "Años de sequía",
-    "plot": "El agente federal Aaron Falk regresa a su ciudad natal afectada por la sequía para asistir al trágico funeral de un amigo de la infancia. Pero su regreso abre una herida de décadas: la muerte sin resolver de una adolescente.",
-    "poster": "https://image.tmdb.org/t/p/w500/kdzomeynhbMqIm8vjYCrLCBMlt2.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/sGIfwDYvfU0h1G7pGWEhdEi9hT2.jpg",
-    "category": "Película",
-    "genres": [
-      "Crimen",
-      "Suspense",
-      "Misterio"
-    ],
-    "year": "2021",
-    "rating": "6.6",
-    "updated": "2026-12-18 09:01:24",
-    "type": "movie"
-  },
-  {
-    "tmdb": 499398,
-    "title": "Fuga de Ensenada",
-    "plot": "Dos estudiantes universitarios del sur de California planean escapar después de ser secuestrados por una red de tráfico de personas durante las vacaciones de primavera en México.",
-    "poster": "https://image.tmdb.org/t/p/w500/13zNLqdzLqMESGbOUPhqmsRD1LO.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ycAcqkJ4aHBXuJfYiu2X23IVP4b.jpg",
-    "category": "Película",
-    "genres": [
-      "Acción"
-    ],
-    "year": "2018",
-    "rating": "3.9",
-    "updated": "2026-12-18 09:01:24",
-    "type": "movie"
-  },
-  {
     "tmdb": 222151,
     "title": "Devin Townsend - The Retinal Circus",
     "plot": "Sin sinopsis disponible.",
@@ -521,36 +823,19 @@
     "type": "series"
   },
   {
-    "tmdb": 820912,
-    "title": "Persuasión",
-    "plot": "Anne Elliot, una mujer que lucha contra las limitaciones de su arrogante familia cuya riqueza está desapareciendo rápidamente, se encuentra teniendo una segunda oportunidad en el amor cuando Frederick Wentworth, el hombre de quien Anne se enamoró hace muchos años, vuelve a su vida.",
-    "poster": "https://image.tmdb.org/t/p/w500/uEVugqgI0MVK3tf8RPLIzbNezO.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/f751LTCXob7HZ2PPKHAgQc2K7SS.jpg",
+    "tmdb": 41505,
+    "title": "La sombra de los otros",
+    "plot": "Cuando una psiquiatra forense (Julianne Moore), especializada en resolver desórdenes de personalidad múltiple, descubre que las personalidades de uno de sus antiguos pacientes corresponden a víctimas de asesinato, tratará de encontrar una explicación lógica a la conducta de ese hombre.",
+    "poster": "https://image.tmdb.org/t/p/w500/rTwZWKjGVIt7a4pH3OUYeLk6lHs.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/fBp0V9RW5MJqq3t9odMZXpPjIoJ.jpg",
     "category": "Película",
     "genres": [
-      "Romance",
-      "Drama",
-      "Comedia"
-    ],
-    "year": "2022",
-    "rating": "6.0",
-    "updated": "2026-12-18 09:01:24",
-    "type": "movie"
-  },
-  {
-    "tmdb": 279968,
-    "title": "Los intrusos",
-    "plot": "Ed y Sarah han sustituido el estresante ritmo de vida londinense por una granja aislada en los campos de Escocia. Cuando cae la noche, el paisaje idílico se vuelve inhóspito, y la pareja empieza a sospechar que no está sola. En White Settlers, las tensiones subterráneas entre el Reino Unido y Escocia emergen y dan forma a un thriller rural y angustioso.",
-    "poster": "https://image.tmdb.org/t/p/w500/5LJhcyOMTjpu7iGLprhksgszPud.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/vpna0mCmq9SUGgrIZdOBDarisFs.jpg",
-    "category": "Película",
-    "genres": [
+      "Terror",
       "Misterio",
-      "Suspense",
-      "Terror"
+      "Suspense"
     ],
-    "year": "2014",
-    "rating": "4.5",
+    "year": "2010",
+    "rating": "5.9",
     "updated": "2026-12-18 09:01:24",
     "type": "movie"
   },
@@ -573,19 +858,86 @@
     "type": "movie"
   },
   {
-    "tmdb": 41505,
-    "title": "La sombra de los otros",
-    "plot": "Cuando una psiquiatra forense (Julianne Moore), especializada en resolver desórdenes de personalidad múltiple, descubre que las personalidades de uno de sus antiguos pacientes corresponden a víctimas de asesinato, tratará de encontrar una explicación lógica a la conducta de ese hombre.",
-    "poster": "https://image.tmdb.org/t/p/w500/rTwZWKjGVIt7a4pH3OUYeLk6lHs.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/fBp0V9RW5MJqq3t9odMZXpPjIoJ.jpg",
+    "tmdb": 279968,
+    "title": "Los intrusos",
+    "plot": "Ed y Sarah han sustituido el estresante ritmo de vida londinense por una granja aislada en los campos de Escocia. Cuando cae la noche, el paisaje idílico se vuelve inhóspito, y la pareja empieza a sospechar que no está sola. En White Settlers, las tensiones subterráneas entre el Reino Unido y Escocia emergen y dan forma a un thriller rural y angustioso.",
+    "poster": "https://image.tmdb.org/t/p/w500/5LJhcyOMTjpu7iGLprhksgszPud.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/vpna0mCmq9SUGgrIZdOBDarisFs.jpg",
     "category": "Película",
     "genres": [
-      "Terror",
       "Misterio",
-      "Suspense"
+      "Suspense",
+      "Terror"
     ],
-    "year": "2010",
-    "rating": "5.9",
+    "year": "2014",
+    "rating": "4.5",
+    "updated": "2026-12-18 09:01:24",
+    "type": "movie"
+  },
+  {
+    "tmdb": 499398,
+    "title": "Fuga de Ensenada",
+    "plot": "Dos estudiantes universitarios del sur de California planean escapar después de ser secuestrados por una red de tráfico de personas durante las vacaciones de primavera en México.",
+    "poster": "https://image.tmdb.org/t/p/w500/13zNLqdzLqMESGbOUPhqmsRD1LO.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ycAcqkJ4aHBXuJfYiu2X23IVP4b.jpg",
+    "category": "Película",
+    "genres": [
+      "Acción"
+    ],
+    "year": "2018",
+    "rating": "3.9",
+    "updated": "2026-12-18 09:01:24",
+    "type": "movie"
+  },
+  {
+    "tmdb": 567797,
+    "title": "Años de sequía",
+    "plot": "El agente federal Aaron Falk regresa a su ciudad natal afectada por la sequía para asistir al trágico funeral de un amigo de la infancia. Pero su regreso abre una herida de décadas: la muerte sin resolver de una adolescente.",
+    "poster": "https://image.tmdb.org/t/p/w500/kdzomeynhbMqIm8vjYCrLCBMlt2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/sGIfwDYvfU0h1G7pGWEhdEi9hT2.jpg",
+    "category": "Película",
+    "genres": [
+      "Crimen",
+      "Suspense",
+      "Misterio"
+    ],
+    "year": "2021",
+    "rating": "6.6",
+    "updated": "2026-12-18 09:01:24",
+    "type": "movie"
+  },
+  {
+    "tmdb": 820912,
+    "title": "Persuasión",
+    "plot": "Anne Elliot, una mujer que lucha contra las limitaciones de su arrogante familia cuya riqueza está desapareciendo rápidamente, se encuentra teniendo una segunda oportunidad en el amor cuando Frederick Wentworth, el hombre de quien Anne se enamoró hace muchos años, vuelve a su vida.",
+    "poster": "https://image.tmdb.org/t/p/w500/uEVugqgI0MVK3tf8RPLIzbNezO.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/f751LTCXob7HZ2PPKHAgQc2K7SS.jpg",
+    "category": "Película",
+    "genres": [
+      "Romance",
+      "Drama",
+      "Comedia"
+    ],
+    "year": "2022",
+    "rating": "6.0",
+    "updated": "2026-12-18 09:01:24",
+    "type": "movie"
+  },
+  {
+    "tmdb": 395990,
+    "title": "El justiciero",
+    "plot": "Paul Kersey (Bruce Willis) es un famoso cirujano que vive con su familia en Nueva York. Un día, su esposa (Elisabeth Shue) y su hija (Camila Morrone) son brutalmente atacadas en su casa. Paul, que siempre había sido un tipo tranquilo, siente cómo la sed de venganza va apoderándose de él. Con la policía sobrecargada de crímenes, decide tomar la justicia por su mano e ir en busca de los agresores de su familia y de paso enfrentarse a todo tipo de criminales de la Gran Manzana. A medida que las víctimas acaparan la atención de los medios, la ciudad se pregunta si este vengador es un ángel guardián... o un simple justiciero.",
+    "poster": "https://image.tmdb.org/t/p/w500/3hkImCSIM8ROpTSA8EF2joYdBNd.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/uQqQvmptJLPTcWDrZXn22p7j7s3.jpg",
+    "category": "Película",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Suspense",
+      "Drama"
+    ],
+    "year": "2018",
+    "rating": "6.2",
     "updated": "2026-12-18 09:01:24",
     "type": "movie"
   },
@@ -608,21 +960,37 @@
     "type": "series"
   },
   {
-    "tmdb": 395990,
-    "title": "El justiciero",
-    "plot": "Paul Kersey (Bruce Willis) es un famoso cirujano que vive con su familia en Nueva York. Un día, su esposa (Elisabeth Shue) y su hija (Camila Morrone) son brutalmente atacadas en su casa. Paul, que siempre había sido un tipo tranquilo, siente cómo la sed de venganza va apoderándose de él. Con la policía sobrecargada de crímenes, decide tomar la justicia por su mano e ir en busca de los agresores de su familia y de paso enfrentarse a todo tipo de criminales de la Gran Manzana. A medida que las víctimas acaparan la atención de los medios, la ciudad se pregunta si este vengador es un ángel guardián... o un simple justiciero.",
-    "poster": "https://image.tmdb.org/t/p/w500/3hkImCSIM8ROpTSA8EF2joYdBNd.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/uQqQvmptJLPTcWDrZXn22p7j7s3.jpg",
+    "tmdb": 758009,
+    "title": "Una boda explosiva",
+    "plot": "Darcy (Jennifer Lopez) y Tom (Josh Duhamel) viajan con sus familias para celebrar su boda, pero cuando todos los invitados son tomados como rehenes, la frase «hasta que la muerte nos separe» adquiere un nuevo significado en esta desternillante aventura cargada de adrenalina en la que Darcy y Tom tendrán que salvar a sus seres queridos, si no se matan entre ellos antes.",
+    "poster": "https://image.tmdb.org/t/p/w500/cIOlazNiPYhOODUiOep9OnIxETx.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/zGoZB4CboMzY1z4G3nU6BWnMDB2.jpg",
     "category": "Película",
     "genres": [
       "Acción",
-      "Crimen",
-      "Suspense",
-      "Drama"
+      "Comedia",
+      "Romance"
     ],
-    "year": "2018",
+    "year": "2022",
     "rating": "6.2",
-    "updated": "2026-12-18 09:01:24",
+    "updated": "2026-12-18 08:01:18",
+    "type": "movie"
+  },
+  {
+    "tmdb": 171274,
+    "title": "Puro vicio",
+    "plot": "La historia está ambientada a finales de los años sesenta en Los Ángeles. Doc Sportello es un detective privado que hace mucho tiempo que no ve a su ex novia Shasta, hasta que un día ésta contrata sus servicios para resolver la desaparición de su nuevo amante. Sportello se verá entonces enredado en una serie de situaciones donde dejará atrás los escrúpulos y donde la resolución del misterio no será finalmente el objetivo principal.",
+    "poster": "https://image.tmdb.org/t/p/w500/nxr2NH6J7umO31pFIxwxQr1Y8S3.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/cwytQHRHSrMnsSEowcY4Z6jIEeb.jpg",
+    "category": "Película",
+    "genres": [
+      "Drama",
+      "Misterio",
+      "Comedia"
+    ],
+    "year": "2014",
+    "rating": "6.5",
+    "updated": "2026-12-18 08:01:18",
     "type": "movie"
   },
   {
@@ -659,17 +1027,19 @@
     "type": "movie"
   },
   {
-    "tmdb": 804095,
-    "title": "Los Fabelman",
-    "plot": "Al crecer en la era de Arizona posterior a la Segunda Guerra Mundial, un niño llamado Sammy Fabelman descubre un secreto familiar devastador y explora cómo el poder de las películas puede ayudarlo a ver la verdad. Película semiautobiográfica sobre la infancia y juventud de Steven Spielberg.",
-    "poster": "https://image.tmdb.org/t/p/w500/wcgPDyvKkgo2agNXcdE1eXLGzmf.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/xQyGkQ8ICa4lgifGr3oZjkm3AJ2.jpg",
+    "tmdb": 948182,
+    "title": "Cerca de tu enemigo",
+    "plot": "RDA, enero de 1990. Tras su derrocamiento y la caída del muro, el dictador Erich Honecker y su esposa Margot se encuentran prácticamente sin hogar. SOlo el pastor protestante Uwe Holmer y su familia, que, como muchos otros, han sufrido bajo su régimen tiránico, les ofrecen refugio.",
+    "poster": "https://image.tmdb.org/t/p/w500/a231o6qlQTr7Fk73OJjWLj8pHn9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2MCB91bkuj5BKhRRj8Uewhk5l5c.jpg",
     "category": "Película",
     "genres": [
-      "Drama"
+      "Drama",
+      "Historia",
+      "Película de TV"
     ],
     "year": "2022",
-    "rating": "7.5",
+    "rating": "6",
     "updated": "2026-12-18 08:01:18",
     "type": "movie"
   },
@@ -685,21 +1055,6 @@
     ],
     "year": "2023",
     "rating": "5",
-    "updated": "2026-12-18 08:01:18",
-    "type": "movie"
-  },
-  {
-    "tmdb": 803688,
-    "title": "Àma Gloria",
-    "plot": "Cléo, de seis años, quiere a su niñera Gloria más que nada en el mundo. Cuando Gloria tiene que volver a Cabo Verde a cuidar de sus propios niños, ambas deben sacar el máximo partido de su último verano juntas.",
-    "poster": "https://image.tmdb.org/t/p/w500/9XxGAUDxlot45nKmry53o3zqugb.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/e7okvDnIRTBrytHmpX7Zk7sUUnJ.jpg",
-    "category": "Película",
-    "genres": [
-      "Drama"
-    ],
-    "year": "2023",
-    "rating": "6.5",
     "updated": "2026-12-18 08:01:18",
     "type": "movie"
   },
@@ -723,23 +1078,6 @@
     "type": "movie"
   },
   {
-    "tmdb": 327,
-    "title": "Brother",
-    "plot": "Yamamoto es un yakuza que viaja a Los Ángeles para encontrarse con su hermano pequeño, Ken, al que protege y financia mediante sus ingresos criminales. Pero al llegar allí, descubre que Ken está realizando unas operaciones de tráfico de drogas sin demasiado futuro. Yamamoto decide ayudarle mostrándole cómo tomar los bajos fondos de Los Ángeles al estilo de la mafia japonesa, es decir, usando matones profesionales que basen sus acciones en un estricto código del honor que chocará con la mentalidad criminal norteamericana.",
-    "poster": "https://image.tmdb.org/t/p/w500/2WrkJWFgV6S2wjY8LzwiC4u3mER.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/cL1VX6WllejQQhGTUGGWHW25yor.jpg",
-    "category": "Película",
-    "genres": [
-      "Crimen",
-      "Drama",
-      "Suspense"
-    ],
-    "year": "2000",
-    "rating": "7.0",
-    "updated": "2026-12-18 08:01:18",
-    "type": "movie"
-  },
-  {
     "tmdb": 25853,
     "title": "Dahmer (El carnicero de Milwaukee)",
     "plot": "Un hombre. 17 cuerpos. 957 años. Su historia por fin es contada. Un carnicero. Un animal. Un monstruo. Jeffrey Dahmer asesinaba a jóvenes homosexuales, los descuartizaba y comía parte de sus cuerpos. En una ocasión confesó que el hecho de consumir carne joven le proporcionaba una erección continua y lo mantenía de buen humor. Estaba fascinado por algunas partes del cuerpo de sus víctimas y le gustaba experimentar con las distintas maneras de conservarlas. Incluso guardaba los genitales en recipientes con formol y hervía los cráneos que posteriormente pintaba de color gris para que pareciesen cuencos. Basada en la historia real de uno de los serial-killers más famosos de la historia, Dahmer se aventura dentro de la mente del monstruo.",
@@ -754,141 +1092,6 @@
     ],
     "year": "2002",
     "rating": "5.1",
-    "updated": "2026-12-18 08:01:18",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1202733,
-    "title": "Beato, el Origen del Xacobeo",
-    "plot": "El Camino de Santiago es junto a Roma, la principal Ruta de Peregrinaje de Europa. Sin embargo se desconoce su Origen. El \"Lignum Crucis\", el trozo más grande conservado de la Cruz donde murió Jesucristo, y uno de sus monjes guardianes, \"Beato de Liébana\", nos darán la Respuesta.",
-    "poster": "https://image.tmdb.org/t/p/w500/ofl5pI4WSCj71i4mEzFZnYHfs1P.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/23o7rmxBObPSkFtkGj0XXSyCGfY.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental",
-      "Historia"
-    ],
-    "year": "2023",
-    "rating": "0",
-    "updated": "2026-12-18 08:01:18",
-    "type": "movie"
-  },
-  {
-    "tmdb": 38142,
-    "title": "5 centímetros por segundo",
-    "plot": "Takaki y Akari son dos compañeros de clase en la escuela primaria. Durante su tiempo juntos se volvieron amigos cercanos. Su relación es puesta a prueba cuando Akari se muda a otra ciudad debido al trabajo de sus padres. Ambos sufren dificultades para mantener su amistad viva, mientras el tiempo y la distancia lentamente los separa. Cuando Takaki se entera que se muda a un lugar más lejano, decide visitar a Akari por última vez.",
-    "poster": "https://image.tmdb.org/t/p/w500/oOPGejRIiqmaUiXihEF6ubzOpXY.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/kTdmdPxl1gVPObxsffaOex6n3Vt.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "Romance",
-      "Drama"
-    ],
-    "year": "2007",
-    "rating": "7.3",
-    "updated": "2026-12-18 08:01:18",
-    "type": "movie"
-  },
-  {
-    "tmdb": 299438,
-    "title": "Jenifer (Masters of Horror Series) (TV)",
-    "plot": "Un oficial de policía (Steven Webber) salva a una joven deforme (Carrie Fleming) de ser asesinada, pero esto lo conducirá a la autodestrucción.",
-    "poster": "https://image.tmdb.org/t/p/w500/pEzQunfH6Ekfnd6ENAfARbSLFah.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/58CS5UgbawVQQrtOoW6xbSxOw7K.jpg",
-    "category": "Película",
-    "genres": [
-      "Terror",
-      "Película de TV"
-    ],
-    "year": "2005",
-    "rating": "6",
-    "updated": "2026-12-18 08:01:18",
-    "type": "movie"
-  },
-  {
-    "tmdb": 772436,
-    "title": "Matando Cabos 2: La Máscara del Máscara",
-    "plot": "Ante la inesperada muerte de su padre separado -El Máscara- y el posterior robo de su preciosa máscara, Rubén -Mascarita- se verá confrontado con su pasado. Junto a su invencible guardaespaldas Tony \"El Caníbal\" y, un aliado inesperado, sólo tendrá un día para recuperarlo y hacer las paces con la memoria de su padre.",
-    "poster": "https://image.tmdb.org/t/p/w500/jxdKa1467pktAILLbfw6kZyQlbW.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/5UmoOvOmnCHiJj3TAKVn7uNAKAW.jpg",
-    "category": "Película",
-    "genres": [
-      "Acción",
-      "Comedia",
-      "Aventura"
-    ],
-    "year": "2021",
-    "rating": "7.6",
-    "updated": "2026-12-18 08:01:18",
-    "type": "movie"
-  },
-  {
-    "tmdb": 505418,
-    "title": "La fuga del prisionero 614",
-    "plot": "Dos sheriffs ineptos capturan a un prisionero que se ha escapado y que creían que fue condenado por error.",
-    "poster": "https://image.tmdb.org/t/p/w500/lclX3iTmrsvV5Ks36UqsLzQfxAn.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/3NakFhxnB4gwKBSdtJFVjJCpOy6.jpg",
-    "category": "Película",
-    "genres": [
-      "Aventura",
-      "Comedia",
-      "Crimen",
-      "Western"
-    ],
-    "year": "2018",
-    "rating": "4.9",
-    "updated": "2026-12-18 08:01:18",
-    "type": "movie"
-  },
-  {
-    "tmdb": 543033,
-    "title": "Ruben Brandt, coleccionista",
-    "plot": "El psicoterapeuta Ruben Brandt sufre pesadillas violentas inspiradas en 13 obras de arte famosas, incluidas \"Retrato del cartero Joseph Roulin\" de Van Gogh, la \"Venus of Urbino\" de Tiziano y \"Mujer con libro\" de Picasso. Cuatro de sus pacientes, que son ladrones expertos, se ofrecen para robar las obras, ya que creen que una vez que las posea desaparecerán las pesadillas. Él acepta el plan y ellos se cuelan en museos y galerías de arte de todo el mundo. Brandt se convierte en \"El colector”, uno de los criminales más buscados. Gangsters y cazarrecompensas le buscan para ganar los 100 millones de dólares que se pagan por su captura. Un grupo de compañías de seguros contrata a Mike Kowalski, un detective privado y experto en robos de arte, para resolver el caso.",
-    "poster": "https://image.tmdb.org/t/p/w500/m8IEkAXTMRxNGp8ZJau9KPLHS56.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/A3XTaySQAI6p18XSKCEgRbitBwB.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Acción",
-      "Suspense",
-      "Crimen"
-    ],
-    "year": "2018",
-    "rating": "7.1",
-    "updated": "2026-12-18 08:01:18",
-    "type": "movie"
-  },
-  {
-    "tmdb": 4291,
-    "title": "El verano de Kikujiro",
-    "plot": "Masao es un niño de nueve años al que le toca pasar las vacaciones de verano con su abuela; así que se acabaron los partidos de fútbol, ya que todos sus amigos se han marchado a la playa. El aburrimiento de Masao es tal que se le ocurre la idea de buscar a su madre, a la que nunca ha visto. Con muy poco dinero y con una fotografía y una dirección como únicas referencias, el plan parece condenado al fracaso. Una amiga de su abuela propone que su marido acompañe a Masao. El problema es que Kikujiro, un antiguo yakuza, no parece la compañía más recomendable para un niño.",
-    "poster": "https://image.tmdb.org/t/p/w500/eEHIrhKDqDmxW2UE1057gtmuyjn.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/maxp4hu52uhfNuJmumD5NpZyrRo.jpg",
-    "category": "Película",
-    "genres": [
-      "Comedia",
-      "Drama"
-    ],
-    "year": "1999",
-    "rating": "7.5",
-    "updated": "2026-12-18 08:01:18",
-    "type": "movie"
-  },
-  {
-    "tmdb": 948182,
-    "title": "Cerca de tu enemigo",
-    "plot": "RDA, enero de 1990. Tras su derrocamiento y la caída del muro, el dictador Erich Honecker y su esposa Margot se encuentran prácticamente sin hogar. SOlo el pastor protestante Uwe Holmer y su familia, que, como muchos otros, han sufrido bajo su régimen tiránico, les ofrecen refugio.",
-    "poster": "https://image.tmdb.org/t/p/w500/a231o6qlQTr7Fk73OJjWLj8pHn9.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/2MCB91bkuj5BKhRRj8Uewhk5l5c.jpg",
-    "category": "Película",
-    "genres": [
-      "Drama",
-      "Historia",
-      "Película de TV"
-    ],
-    "year": "2022",
-    "rating": "6",
     "updated": "2026-12-18 08:01:18",
     "type": "movie"
   },
@@ -911,55 +1114,116 @@
     "type": "movie"
   },
   {
-    "tmdb": 94348,
-    "title": "En la mente del asesino",
-    "plot": "Basado en el best seller de James Patterson. En esta ocasión el detective Alex Cross se enfrentará a un criminal que asesina por dinero, pero también por placer. Alex, es un psicólogo y detective del FBI que se encuentra inmerso en su nueva misión. Varios componentes de una banda criminal están siendo brutalmente asesinados, hecho que aparentemente parace ser un ajuste de cuentas de una banda rival, pero tras realizar diversas investigaciones, va descubriendo que hay extrañas relaciones entre estas muertes y otras ocurridas en el pasado. Esto hace que el detective se tema lo peor, ya que esas muertes están vinculadas a un sanguinario asesino en serie llamado Michael Sullivan, que disfruta matando.  La peligrosidad del caso va aumentando cuando Alex es descubierto por Sullivan.",
-    "poster": "https://image.tmdb.org/t/p/w500/ctkJlk5m95DSHzliP0ij8CU7tFq.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/rjQPQx8FvdYxPHMBBsQ8J4eD51N.jpg",
-    "category": "Película",
+    "tmdb": 38142,
+    "title": "5 centímetros por segundo",
+    "plot": "Takaki y Akari son dos compañeros de clase en la escuela primaria. Durante su tiempo juntos se volvieron amigos cercanos. Su relación es puesta a prueba cuando Akari se muda a otra ciudad debido al trabajo de sus padres. Ambos sufren dificultades para mantener su amistad viva, mientras el tiempo y la distancia lentamente los separa. Cuando Takaki se entera que se muda a un lugar más lejano, decide visitar a Akari por última vez.",
+    "poster": "https://image.tmdb.org/t/p/w500/oOPGejRIiqmaUiXihEF6ubzOpXY.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/kTdmdPxl1gVPObxsffaOex6n3Vt.jpg",
+    "category": "Anime",
     "genres": [
-      "Acción",
-      "Suspense",
-      "Crimen",
-      "Misterio"
+      "Animación",
+      "Romance",
+      "Drama"
     ],
-    "year": "2012",
-    "rating": "5.1",
+    "year": "2007",
+    "rating": "7.3",
     "updated": "2026-12-18 08:01:18",
     "type": "movie"
   },
   {
-    "tmdb": 301372,
-    "title": "Voces ocultas",
-    "plot": "Una enfermera es contratada para cuidar de un niño que no habla desde que murió su madre, y que vive con su padre en un antiguo caserón italiano.",
-    "poster": "https://image.tmdb.org/t/p/w500/vFnuaLiYIVirrJGaKfuuq0DCCvw.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/3vuPHwoIZBajv8YKJQZcJihiC3B.jpg",
+    "tmdb": 78403,
+    "title": "Nacido del mal",
+    "plot": "Un joven mentiroso y perverso consigue engañar a Brooke, una adolescente que se acaba de mudar al barrio. Ella y toda la familia cae en su poder de seducción, solo la madrastra ve algo oscuro en él.",
+    "poster": "https://image.tmdb.org/t/p/w500/zqJDrx1FojuZZLGCiZUzs5FYxcU.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/XdvvxeDiVqe2FnxRaSXjgbIjY8.jpg",
     "category": "Película",
     "genres": [
-      "Misterio",
       "Suspense",
+      "Drama"
+    ],
+    "year": "2011",
+    "rating": "4.6",
+    "updated": "2026-12-18 08:01:18",
+    "type": "movie"
+  },
+  {
+    "tmdb": 299438,
+    "title": "Jenifer (Masters of Horror Series) (TV)",
+    "plot": "Un oficial de policía (Steven Webber) salva a una joven deforme (Carrie Fleming) de ser asesinada, pero esto lo conducirá a la autodestrucción.",
+    "poster": "https://image.tmdb.org/t/p/w500/pEzQunfH6Ekfnd6ENAfARbSLFah.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/58CS5UgbawVQQrtOoW6xbSxOw7K.jpg",
+    "category": "Película",
+    "genres": [
+      "Terror",
+      "Película de TV"
+    ],
+    "year": "2005",
+    "rating": "6",
+    "updated": "2026-12-18 08:01:18",
+    "type": "movie"
+  },
+  {
+    "tmdb": 543033,
+    "title": "Ruben Brandt, coleccionista",
+    "plot": "El psicoterapeuta Ruben Brandt sufre pesadillas violentas inspiradas en 13 obras de arte famosas, incluidas \"Retrato del cartero Joseph Roulin\" de Van Gogh, la \"Venus of Urbino\" de Tiziano y \"Mujer con libro\" de Picasso. Cuatro de sus pacientes, que son ladrones expertos, se ofrecen para robar las obras, ya que creen que una vez que las posea desaparecerán las pesadillas. Él acepta el plan y ellos se cuelan en museos y galerías de arte de todo el mundo. Brandt se convierte en \"El colector”, uno de los criminales más buscados. Gangsters y cazarrecompensas le buscan para ganar los 100 millones de dólares que se pagan por su captura. Un grupo de compañías de seguros contrata a Mike Kowalski, un detective privado y experto en robos de arte, para resolver el caso.",
+    "poster": "https://image.tmdb.org/t/p/w500/m8IEkAXTMRxNGp8ZJau9KPLHS56.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/A3XTaySQAI6p18XSKCEgRbitBwB.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Acción",
+      "Suspense",
+      "Crimen"
+    ],
+    "year": "2018",
+    "rating": "7.1",
+    "updated": "2026-12-18 08:01:18",
+    "type": "movie"
+  },
+  {
+    "tmdb": 116696,
+    "title": "Tiempos de Azúcar",
+    "plot": "Dos grandes pasiones han marcado la vida de Miguel desde niño: la dedicación a su profesión y el profundo amor por Ángela. Cuando sólo tenía 7 años empezó a ayudar a su madre con el negocio familiar -la pastelería- y convirtió su oficio en algo más que hacer pasteles. Siempre puso mimo y cuidado en su trabajo y con el paso del tiempo consiguió hacer del pequeño obrador un negocio próspero y rentable. En el amor por Ángela, tuvo menos éxito. Él nunca se atrevió a confesarle sus sentimientos por temor a cortar sus sueños de libertad, su deseo de triunfo y su necesidad de trasladarse a una gran ciudad llena de maravillosas posibilidades. Miguel calló por amor y ella hizo su vida al lado de otro...",
+    "poster": "https://image.tmdb.org/t/p/w500/hGmOJArjYFbmRwQdELMddDODDjX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/7slrwpAF8ce8ScYSeP2YcaiikW9.jpg",
+    "category": "Película",
+    "genres": [
       "Drama",
       "Romance"
     ],
-    "year": "2017",
-    "rating": "5.5",
+    "year": "2001",
+    "rating": "7.3",
     "updated": "2026-12-18 08:01:18",
     "type": "movie"
   },
   {
-    "tmdb": 606566,
-    "title": "Nuestros mejores años",
-    "plot": "La historia de cuatro amigos Giulio, Gemma, Paolo, Riccardo, contada durante cuarenta años, desde 1980 hasta la actualidad, desde la adolescencia hasta la edad adulta. Sus esperanzas, sus decepciones, sus aciertos y fracasos son el entrelazamiento de una gran historia de amistad y amor a través de la cual también se cuentan Italia y los italianos. Un gran fresco que dice quiénes somos, de dónde venimos y también a dónde irán y quiénes serán nuestros hijos. Es el gran círculo de la vida que se repite con la misma dinámica a pesar de que en el fondo pasan años e incluso períodos diferentes.",
-    "poster": "https://image.tmdb.org/t/p/w500/3KV8fxbJVS1xoidqsPZvGEQBiTn.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/hsAZKgLMhReTakzdBxCAJsTinea.jpg",
+    "tmdb": 4291,
+    "title": "El verano de Kikujiro",
+    "plot": "Masao es un niño de nueve años al que le toca pasar las vacaciones de verano con su abuela; así que se acabaron los partidos de fútbol, ya que todos sus amigos se han marchado a la playa. El aburrimiento de Masao es tal que se le ocurre la idea de buscar a su madre, a la que nunca ha visto. Con muy poco dinero y con una fotografía y una dirección como únicas referencias, el plan parece condenado al fracaso. Una amiga de su abuela propone que su marido acompañe a Masao. El problema es que Kikujiro, un antiguo yakuza, no parece la compañía más recomendable para un niño.",
+    "poster": "https://image.tmdb.org/t/p/w500/eEHIrhKDqDmxW2UE1057gtmuyjn.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/maxp4hu52uhfNuJmumD5NpZyrRo.jpg",
     "category": "Película",
     "genres": [
-      "Romance",
-      "Drama",
-      "Comedia"
+      "Comedia",
+      "Drama"
     ],
-    "year": "2020",
-    "rating": "6.8",
+    "year": "1999",
+    "rating": "7.5",
+    "updated": "2026-12-18 08:01:18",
+    "type": "movie"
+  },
+  {
+    "tmdb": 611977,
+    "title": "Mario y los perros",
+    "plot": "Un relato de la infancia y juventud del escritor peruano Mario Vargas Llosa, Premio Nobel de Literatura en 2010, y de cómo las duras experiencias vividas durante estos años formativos le llevaron a escribir y publicar su primera gran obra cuando solo contaba veintiséis años.",
+    "poster": "https://image.tmdb.org/t/p/w500/x6gMNeTdsC2sJ5znMMNwhO6BKT7.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/4TUFCrNNKYa2v1PeRvbzlbkfkFg.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2019",
+    "rating": "7",
     "updated": "2026-12-18 08:01:18",
     "type": "movie"
   },
@@ -983,49 +1247,52 @@
     "type": "movie"
   },
   {
-    "tmdb": 602624,
-    "title": "Home Videos",
-    "plot": "Jerrod Carmichael explora aspectos de la experiencia negra a través de entrevistas con su familia. En este especial, Carmichael se centra en las mujeres negras fuertes de su vida y regresa a su hogar en Carolina del Norte para mantener conversaciones íntimas e informales con su familia y amigos, quienes hablan con franqueza sobre temas como el sexo, la confianza, los estándares de belleza y el feminismo.",
-    "poster": "https://image.tmdb.org/t/p/w500/eAWYFdMRNAWxuZuHukjIZo8SByj.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/gqYPXeSIKDppyZZ74kuu3sWSBQD.jpg",
-    "category": "Documental",
+    "tmdb": 10555,
+    "title": "El espantatiburones",
+    "plot": "Oscar es un pececito de verbo rápido que sueña con ser un pez gordo. Pero sus sueños le meten en agua estancada cuando una gran mentira le convierte en un improbable héroe. Al principio los demás peces se tragan el anzuelo de Oscar y le llueve la fama y la fortuna. Todo va con la marea a favor hasta que empieza a quedar claro que la historia que ha propagado Oscar de que es el gran defensor del atolón hace agua por todas partes. El pececito descubre que ser un héroe significa que su vida está de rebajas: su mentira le va a convertir en la pesca del día. Oscar debe aprender a navegar entre dos aguas para volver a encontrar la corriente a su favor.",
+    "poster": "https://image.tmdb.org/t/p/w500/3vI17Q3mfkIEpvwItomxMy5w1gw.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/7ZmZxar3bYORcl0TPA4oceyxcaE.jpg",
+    "category": "Dibujos",
     "genres": [
-      "Documental"
+      "Animación",
+      "Acción",
+      "Comedia",
+      "Familia"
     ],
-    "year": "2019",
-    "rating": "5.8",
+    "year": "2004",
+    "rating": "6.0",
     "updated": "2026-12-18 08:01:18",
     "type": "movie"
   },
   {
-    "tmdb": 78403,
-    "title": "Nacido del mal",
-    "plot": "Un joven mentiroso y perverso consigue engañar a Brooke, una adolescente que se acaba de mudar al barrio. Ella y toda la familia cae en su poder de seducción, solo la madrastra ve algo oscuro en él.",
-    "poster": "https://image.tmdb.org/t/p/w500/zqJDrx1FojuZZLGCiZUzs5FYxcU.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/XdvvxeDiVqe2FnxRaSXjgbIjY8.jpg",
+    "tmdb": 606566,
+    "title": "Nuestros mejores años",
+    "plot": "La historia de cuatro amigos Giulio, Gemma, Paolo, Riccardo, contada durante cuarenta años, desde 1980 hasta la actualidad, desde la adolescencia hasta la edad adulta. Sus esperanzas, sus decepciones, sus aciertos y fracasos son el entrelazamiento de una gran historia de amistad y amor a través de la cual también se cuentan Italia y los italianos. Un gran fresco que dice quiénes somos, de dónde venimos y también a dónde irán y quiénes serán nuestros hijos. Es el gran círculo de la vida que se repite con la misma dinámica a pesar de que en el fondo pasan años e incluso períodos diferentes.",
+    "poster": "https://image.tmdb.org/t/p/w500/3KV8fxbJVS1xoidqsPZvGEQBiTn.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/hsAZKgLMhReTakzdBxCAJsTinea.jpg",
     "category": "Película",
     "genres": [
-      "Suspense",
+      "Romance",
+      "Drama",
+      "Comedia"
+    ],
+    "year": "2020",
+    "rating": "6.8",
+    "updated": "2026-12-18 08:01:18",
+    "type": "movie"
+  },
+  {
+    "tmdb": 803688,
+    "title": "Àma Gloria",
+    "plot": "Cléo, de seis años, quiere a su niñera Gloria más que nada en el mundo. Cuando Gloria tiene que volver a Cabo Verde a cuidar de sus propios niños, ambas deben sacar el máximo partido de su último verano juntas.",
+    "poster": "https://image.tmdb.org/t/p/w500/9XxGAUDxlot45nKmry53o3zqugb.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/e7okvDnIRTBrytHmpX7Zk7sUUnJ.jpg",
+    "category": "Película",
+    "genres": [
       "Drama"
     ],
-    "year": "2011",
-    "rating": "4.6",
-    "updated": "2026-12-18 08:01:18",
-    "type": "movie"
-  },
-  {
-    "tmdb": 116696,
-    "title": "Tiempos de Azúcar",
-    "plot": "Dos grandes pasiones han marcado la vida de Miguel desde niño: la dedicación a su profesión y el profundo amor por Ángela. Cuando sólo tenía 7 años empezó a ayudar a su madre con el negocio familiar -la pastelería- y convirtió su oficio en algo más que hacer pasteles. Siempre puso mimo y cuidado en su trabajo y con el paso del tiempo consiguió hacer del pequeño obrador un negocio próspero y rentable. En el amor por Ángela, tuvo menos éxito. Él nunca se atrevió a confesarle sus sentimientos por temor a cortar sus sueños de libertad, su deseo de triunfo y su necesidad de trasladarse a una gran ciudad llena de maravillosas posibilidades. Miguel calló por amor y ella hizo su vida al lado de otro...",
-    "poster": "https://image.tmdb.org/t/p/w500/hGmOJArjYFbmRwQdELMddDODDjX.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/7slrwpAF8ce8ScYSeP2YcaiikW9.jpg",
-    "category": "Película",
-    "genres": [
-      "Drama",
-      "Romance"
-    ],
-    "year": "2001",
-    "rating": "7.3",
+    "year": "2023",
+    "rating": "6.5",
     "updated": "2026-12-18 08:01:18",
     "type": "movie"
   },
@@ -1047,19 +1314,18 @@
     "type": "movie"
   },
   {
-    "tmdb": 758009,
-    "title": "Una boda explosiva",
-    "plot": "Darcy (Jennifer Lopez) y Tom (Josh Duhamel) viajan con sus familias para celebrar su boda, pero cuando todos los invitados son tomados como rehenes, la frase «hasta que la muerte nos separe» adquiere un nuevo significado en esta desternillante aventura cargada de adrenalina en la que Darcy y Tom tendrán que salvar a sus seres queridos, si no se matan entre ellos antes.",
-    "poster": "https://image.tmdb.org/t/p/w500/cIOlazNiPYhOODUiOep9OnIxETx.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/zGoZB4CboMzY1z4G3nU6BWnMDB2.jpg",
-    "category": "Película",
+    "tmdb": 1202733,
+    "title": "Beato, el Origen del Xacobeo",
+    "plot": "El Camino de Santiago es junto a Roma, la principal Ruta de Peregrinaje de Europa. Sin embargo se desconoce su Origen. El \"Lignum Crucis\", el trozo más grande conservado de la Cruz donde murió Jesucristo, y uno de sus monjes guardianes, \"Beato de Liébana\", nos darán la Respuesta.",
+    "poster": "https://image.tmdb.org/t/p/w500/ofl5pI4WSCj71i4mEzFZnYHfs1P.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/23o7rmxBObPSkFtkGj0XXSyCGfY.jpg",
+    "category": "Documental",
     "genres": [
-      "Acción",
-      "Comedia",
-      "Romance"
+      "Documental",
+      "Historia"
     ],
-    "year": "2022",
-    "rating": "6.2",
+    "year": "2023",
+    "rating": "0",
     "updated": "2026-12-18 08:01:18",
     "type": "movie"
   },
@@ -1082,37 +1348,38 @@
     "type": "movie"
   },
   {
-    "tmdb": 10555,
-    "title": "El espantatiburones",
-    "plot": "Oscar es un pececito de verbo rápido que sueña con ser un pez gordo. Pero sus sueños le meten en agua estancada cuando una gran mentira le convierte en un improbable héroe. Al principio los demás peces se tragan el anzuelo de Oscar y le llueve la fama y la fortuna. Todo va con la marea a favor hasta que empieza a quedar claro que la historia que ha propagado Oscar de que es el gran defensor del atolón hace agua por todas partes. El pececito descubre que ser un héroe significa que su vida está de rebajas: su mentira le va a convertir en la pesca del día. Oscar debe aprender a navegar entre dos aguas para volver a encontrar la corriente a su favor.",
-    "poster": "https://image.tmdb.org/t/p/w500/3vI17Q3mfkIEpvwItomxMy5w1gw.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/7ZmZxar3bYORcl0TPA4oceyxcaE.jpg",
-    "category": "Dibujos",
+    "tmdb": 301372,
+    "title": "Voces ocultas",
+    "plot": "Una enfermera es contratada para cuidar de un niño que no habla desde que murió su madre, y que vive con su padre en un antiguo caserón italiano.",
+    "poster": "https://image.tmdb.org/t/p/w500/vFnuaLiYIVirrJGaKfuuq0DCCvw.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/3vuPHwoIZBajv8YKJQZcJihiC3B.jpg",
+    "category": "Película",
     "genres": [
-      "Animación",
-      "Acción",
-      "Comedia",
-      "Familia"
+      "Misterio",
+      "Suspense",
+      "Drama",
+      "Romance"
     ],
-    "year": "2004",
-    "rating": "6.0",
+    "year": "2017",
+    "rating": "5.5",
     "updated": "2026-12-18 08:01:18",
     "type": "movie"
   },
   {
-    "tmdb": 171274,
-    "title": "Puro vicio",
-    "plot": "La historia está ambientada a finales de los años sesenta en Los Ángeles. Doc Sportello es un detective privado que hace mucho tiempo que no ve a su ex novia Shasta, hasta que un día ésta contrata sus servicios para resolver la desaparición de su nuevo amante. Sportello se verá entonces enredado en una serie de situaciones donde dejará atrás los escrúpulos y donde la resolución del misterio no será finalmente el objetivo principal.",
-    "poster": "https://image.tmdb.org/t/p/w500/nxr2NH6J7umO31pFIxwxQr1Y8S3.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/cwytQHRHSrMnsSEowcY4Z6jIEeb.jpg",
+    "tmdb": 94348,
+    "title": "En la mente del asesino",
+    "plot": "Basado en el best seller de James Patterson. En esta ocasión el detective Alex Cross se enfrentará a un criminal que asesina por dinero, pero también por placer. Alex, es un psicólogo y detective del FBI que se encuentra inmerso en su nueva misión. Varios componentes de una banda criminal están siendo brutalmente asesinados, hecho que aparentemente parace ser un ajuste de cuentas de una banda rival, pero tras realizar diversas investigaciones, va descubriendo que hay extrañas relaciones entre estas muertes y otras ocurridas en el pasado. Esto hace que el detective se tema lo peor, ya que esas muertes están vinculadas a un sanguinario asesino en serie llamado Michael Sullivan, que disfruta matando.  La peligrosidad del caso va aumentando cuando Alex es descubierto por Sullivan.",
+    "poster": "https://image.tmdb.org/t/p/w500/ctkJlk5m95DSHzliP0ij8CU7tFq.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/rjQPQx8FvdYxPHMBBsQ8J4eD51N.jpg",
     "category": "Película",
     "genres": [
-      "Drama",
-      "Misterio",
-      "Comedia"
+      "Acción",
+      "Suspense",
+      "Crimen",
+      "Misterio"
     ],
-    "year": "2014",
-    "rating": "6.5",
+    "year": "2012",
+    "rating": "5.1",
     "updated": "2026-12-18 08:01:18",
     "type": "movie"
   },
@@ -1132,34 +1399,135 @@
     "type": "movie"
   },
   {
-    "tmdb": 611977,
-    "title": "Mario y los perros",
-    "plot": "Un relato de la infancia y juventud del escritor peruano Mario Vargas Llosa, Premio Nobel de Literatura en 2010, y de cómo las duras experiencias vividas durante estos años formativos le llevaron a escribir y publicar su primera gran obra cuando solo contaba veintiséis años.",
-    "poster": "https://image.tmdb.org/t/p/w500/x6gMNeTdsC2sJ5znMMNwhO6BKT7.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/4TUFCrNNKYa2v1PeRvbzlbkfkFg.jpg",
+    "tmdb": 327,
+    "title": "Brother",
+    "plot": "Yamamoto es un yakuza que viaja a Los Ángeles para encontrarse con su hermano pequeño, Ken, al que protege y financia mediante sus ingresos criminales. Pero al llegar allí, descubre que Ken está realizando unas operaciones de tráfico de drogas sin demasiado futuro. Yamamoto decide ayudarle mostrándole cómo tomar los bajos fondos de Los Ángeles al estilo de la mafia japonesa, es decir, usando matones profesionales que basen sus acciones en un estricto código del honor que chocará con la mentalidad criminal norteamericana.",
+    "poster": "https://image.tmdb.org/t/p/w500/2WrkJWFgV6S2wjY8LzwiC4u3mER.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/cL1VX6WllejQQhGTUGGWHW25yor.jpg",
+    "category": "Película",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Suspense"
+    ],
+    "year": "2000",
+    "rating": "7.0",
+    "updated": "2026-12-18 08:01:18",
+    "type": "movie"
+  },
+  {
+    "tmdb": 804095,
+    "title": "Los Fabelman",
+    "plot": "Al crecer en la era de Arizona posterior a la Segunda Guerra Mundial, un niño llamado Sammy Fabelman descubre un secreto familiar devastador y explora cómo el poder de las películas puede ayudarlo a ver la verdad. Película semiautobiográfica sobre la infancia y juventud de Steven Spielberg.",
+    "poster": "https://image.tmdb.org/t/p/w500/wcgPDyvKkgo2agNXcdE1eXLGzmf.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/xQyGkQ8ICa4lgifGr3oZjkm3AJ2.jpg",
+    "category": "Película",
+    "genres": [
+      "Drama"
+    ],
+    "year": "2022",
+    "rating": "7.5",
+    "updated": "2026-12-18 08:01:18",
+    "type": "movie"
+  },
+  {
+    "tmdb": 505418,
+    "title": "La fuga del prisionero 614",
+    "plot": "Dos sheriffs ineptos capturan a un prisionero que se ha escapado y que creían que fue condenado por error.",
+    "poster": "https://image.tmdb.org/t/p/w500/lclX3iTmrsvV5Ks36UqsLzQfxAn.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/3NakFhxnB4gwKBSdtJFVjJCpOy6.jpg",
+    "category": "Película",
+    "genres": [
+      "Aventura",
+      "Comedia",
+      "Crimen",
+      "Western"
+    ],
+    "year": "2018",
+    "rating": "4.9",
+    "updated": "2026-12-18 08:01:18",
+    "type": "movie"
+  },
+  {
+    "tmdb": 772436,
+    "title": "Matando Cabos 2: La Máscara del Máscara",
+    "plot": "Ante la inesperada muerte de su padre separado -El Máscara- y el posterior robo de su preciosa máscara, Rubén -Mascarita- se verá confrontado con su pasado. Junto a su invencible guardaespaldas Tony \"El Caníbal\" y, un aliado inesperado, sólo tendrá un día para recuperarlo y hacer las paces con la memoria de su padre.",
+    "poster": "https://image.tmdb.org/t/p/w500/jxdKa1467pktAILLbfw6kZyQlbW.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/5UmoOvOmnCHiJj3TAKVn7uNAKAW.jpg",
+    "category": "Película",
+    "genres": [
+      "Acción",
+      "Comedia",
+      "Aventura"
+    ],
+    "year": "2021",
+    "rating": "7.6",
+    "updated": "2026-12-18 08:01:18",
+    "type": "movie"
+  },
+  {
+    "tmdb": 602624,
+    "title": "Home Videos",
+    "plot": "Jerrod Carmichael explora aspectos de la experiencia negra a través de entrevistas con su familia. En este especial, Carmichael se centra en las mujeres negras fuertes de su vida y regresa a su hogar en Carolina del Norte para mantener conversaciones íntimas e informales con su familia y amigos, quienes hablan con franqueza sobre temas como el sexo, la confianza, los estándares de belleza y el feminismo.",
+    "poster": "https://image.tmdb.org/t/p/w500/eAWYFdMRNAWxuZuHukjIZo8SByj.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/gqYPXeSIKDppyZZ74kuu3sWSBQD.jpg",
     "category": "Documental",
     "genres": [
       "Documental"
     ],
     "year": "2019",
-    "rating": "7",
+    "rating": "5.8",
     "updated": "2026-12-18 08:01:18",
     "type": "movie"
   },
   {
-    "tmdb": 155,
-    "title": "El caballero oscuro",
-    "plot": "Batman/Bruce Wayne regresa para continuar su guerra contra el crimen. Con la ayuda del teniente Jim Gordon y del Fiscal del Distrito Harvey Dent, Batman se propone destruir el crimen organizado en la ciudad de Gotham. El triunvirato demuestra su eficacia, pero, de repente, aparece Joker, un nuevo criminal que desencadena el caos y tiene aterrados a los ciudadanos.",
-    "poster": "https://image.tmdb.org/t/p/w500/8QDQExnfNFOtabLDKqfDQuHDsIg.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg",
+    "tmdb": 84332,
+    "title": "Seguridad no garantizada",
+    "plot": "Un trío de empleados de una revista de investigación descubre un anuncio clasificado donde se busca un socio para viajar en el tiempo. Uno de los empleados desarrolla sentimientos por el paranoico pero atractivo solitario y trata de descubrir lo que realmente está haciendo.",
+    "poster": "https://image.tmdb.org/t/p/w500/p64dU1Z5fQkEoYveYPhQ0HcyzJe.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/qKFqrXK7wJQJh9DNFvZ719r8ZG.jpg",
+    "category": "Película",
+    "genres": [
+      "Comedia",
+      "Romance",
+      "Ciencia ficción"
+    ],
+    "year": "2012",
+    "rating": "6.7",
+    "updated": "2026-12-18 07:01:20",
+    "type": "movie"
+  },
+  {
+    "tmdb": 338766,
+    "title": "Comanchería",
+    "plot": "Un padre divorciado y su hermano, un ex presidiario recién salido de la cárcel, se dirigen al Oeste de Texas con el objetivo realizar una serie de robos en una serie de sucursales bancarias, con el fin de poder conseguir el dinero suficiente como para poder salvar la granja familiar.",
+    "poster": "https://image.tmdb.org/t/p/w500/rGihwoxhAjPrnrjpTPowuIOU3jy.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/rmPx82V79OetmdWDkyw1gyED6OE.jpg",
+    "category": "Película",
+    "genres": [
+      "Western",
+      "Crimen",
+      "Drama"
+    ],
+    "year": "2016",
+    "rating": "7.3",
+    "updated": "2026-12-18 07:01:20",
+    "type": "movie"
+  },
+  {
+    "tmdb": 9945,
+    "title": "Vampiros de John Carpenter",
+    "plot": "Jack Crow es el jefe de una banda de mercenarios cuyo objetivo es liquidar a todos los vampiros de la Tierra, de la cual se están haciendo dueños, y en especial de Jan Valek, un vampiro que lleva más de 660 años haciendo el mal allí donde está. La película nos situa en un desierto de Nuevo México, donde Crow y los suyos se disponen a acabar con un nido de vampiros donde se sospecha que se puede encontrar Valek. Acaban con todos ellos, pero Valek no está allí",
+    "poster": "https://image.tmdb.org/t/p/w500/oa67yugnWstYxJDHvGS0XTN0aSL.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/uzlGbsQkpK6C3ZiqRqKw9CwK0Do.jpg",
     "category": "Película",
     "genres": [
       "Acción",
-      "Suspense",
-      "Crimen"
+      "Fantasía",
+      "Terror"
     ],
-    "year": "2008",
-    "rating": "8.5",
+    "year": "1998",
+    "rating": "6.3",
     "updated": "2026-12-18 07:01:20",
     "type": "movie"
   },
@@ -1214,23 +1582,6 @@
     "type": "series"
   },
   {
-    "tmdb": 84332,
-    "title": "Seguridad no garantizada",
-    "plot": "Un trío de empleados de una revista de investigación descubre un anuncio clasificado donde se busca un socio para viajar en el tiempo. Uno de los empleados desarrolla sentimientos por el paranoico pero atractivo solitario y trata de descubrir lo que realmente está haciendo.",
-    "poster": "https://image.tmdb.org/t/p/w500/p64dU1Z5fQkEoYveYPhQ0HcyzJe.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/qKFqrXK7wJQJh9DNFvZ719r8ZG.jpg",
-    "category": "Película",
-    "genres": [
-      "Comedia",
-      "Romance",
-      "Ciencia ficción"
-    ],
-    "year": "2012",
-    "rating": "6.7",
-    "updated": "2026-12-18 07:01:20",
-    "type": "movie"
-  },
-  {
     "tmdb": 95601,
     "title": "Merlí. Sapere Aude",
     "plot": "Sigue la historia de Pol Rubio, el alumno preferido de Merlín Bergeron, de la serie \"Merlín\". Pol sigue los pasos de su antiguo profesor y comienza la carrera de Filosofía en la Universidad de Barcelona. Pol se encontrará con nuevos amigos, nuevos colegas y nuevos maestros, nuevos conflictos, su complicada familia y su nueva relación con Bruno. En esta nueva etapa será clave el encuentro con María Bolaño, una ácida profesora que verá el gran potencial de Pol y lo marcará de manera definitiva. Bolaño presiona constantemente a Pol, y lo obliga a desprenderse de su actitud pijo y encarar su nueva vida de manera adulta.",
@@ -1247,37 +1598,51 @@
     "type": "series"
   },
   {
-    "tmdb": 9945,
-    "title": "Vampiros de John Carpenter",
-    "plot": "Jack Crow es el jefe de una banda de mercenarios cuyo objetivo es liquidar a todos los vampiros de la Tierra, de la cual se están haciendo dueños, y en especial de Jan Valek, un vampiro que lleva más de 660 años haciendo el mal allí donde está. La película nos situa en un desierto de Nuevo México, donde Crow y los suyos se disponen a acabar con un nido de vampiros donde se sospecha que se puede encontrar Valek. Acaban con todos ellos, pero Valek no está allí",
-    "poster": "https://image.tmdb.org/t/p/w500/oa67yugnWstYxJDHvGS0XTN0aSL.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/uzlGbsQkpK6C3ZiqRqKw9CwK0Do.jpg",
+    "tmdb": 155,
+    "title": "El caballero oscuro",
+    "plot": "Batman/Bruce Wayne regresa para continuar su guerra contra el crimen. Con la ayuda del teniente Jim Gordon y del Fiscal del Distrito Harvey Dent, Batman se propone destruir el crimen organizado en la ciudad de Gotham. El triunvirato demuestra su eficacia, pero, de repente, aparece Joker, un nuevo criminal que desencadena el caos y tiene aterrados a los ciudadanos.",
+    "poster": "https://image.tmdb.org/t/p/w500/8QDQExnfNFOtabLDKqfDQuHDsIg.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg",
     "category": "Película",
     "genres": [
       "Acción",
-      "Fantasía",
-      "Terror"
+      "Suspense",
+      "Crimen"
     ],
-    "year": "1998",
-    "rating": "6.3",
+    "year": "2008",
+    "rating": "8.5",
     "updated": "2026-12-18 07:01:20",
     "type": "movie"
   },
   {
-    "tmdb": 338766,
-    "title": "Comanchería",
-    "plot": "Un padre divorciado y su hermano, un ex presidiario recién salido de la cárcel, se dirigen al Oeste de Texas con el objetivo realizar una serie de robos en una serie de sucursales bancarias, con el fin de poder conseguir el dinero suficiente como para poder salvar la granja familiar.",
-    "poster": "https://image.tmdb.org/t/p/w500/rGihwoxhAjPrnrjpTPowuIOU3jy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/rmPx82V79OetmdWDkyw1gyED6OE.jpg",
+    "tmdb": 835369,
+    "title": "Mein Sohn",
+    "plot": "Sin sinopsis disponible.",
+    "poster": "https://image.tmdb.org/t/p/w500/z0N7k03eLh8rZjCkQGZeGyFIQ4q.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/1PeDQi25dU4S7YKKqacjwpYvkyp.jpg",
     "category": "Película",
     "genres": [
-      "Western",
-      "Crimen",
       "Drama"
     ],
-    "year": "2016",
-    "rating": "7.3",
-    "updated": "2026-12-18 07:01:20",
+    "year": "2021",
+    "rating": "5.8",
+    "updated": "2026-12-18 06:01:18",
+    "type": "movie"
+  },
+  {
+    "tmdb": 937020,
+    "title": "Jailer",
+    "plot": "Muthuvel Pandian vive una vida pacífica con su familia, pero una repentina irrupción de personas no deseadas en la vida de su familia lo obliga a tomar un camino que había dejado atrás hace mucho tiempo.",
+    "poster": "https://image.tmdb.org/t/p/w500/pTmMxAHqX4vsIDE6HPPxOR0Q6TN.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ownDZBS9ecoPbWjW5V5L8jknGF.jpg",
+    "category": "Película",
+    "genres": [
+      "Acción",
+      "Comedia"
+    ],
+    "year": "2023",
+    "rating": "6.5",
+    "updated": "2026-12-18 06:01:18",
     "type": "movie"
   },
   {
@@ -1295,22 +1660,6 @@
     ],
     "year": "2020",
     "rating": "8",
-    "updated": "2026-12-18 06:01:18",
-    "type": "movie"
-  },
-  {
-    "tmdb": 937020,
-    "title": "Jailer",
-    "plot": "Muthuvel Pandian vive una vida pacífica con su familia, pero una repentina irrupción de personas no deseadas en la vida de su familia lo obliga a tomar un camino que había dejado atrás hace mucho tiempo.",
-    "poster": "https://image.tmdb.org/t/p/w500/pTmMxAHqX4vsIDE6HPPxOR0Q6TN.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ownDZBS9ecoPbWjW5V5L8jknGF.jpg",
-    "category": "Película",
-    "genres": [
-      "Acción",
-      "Comedia"
-    ],
-    "year": "2023",
-    "rating": "6.5",
     "updated": "2026-12-18 06:01:18",
     "type": "movie"
   },
@@ -1376,21 +1725,6 @@
     "rating": "8.4",
     "updated": "2026-12-18 06:01:18",
     "type": "series"
-  },
-  {
-    "tmdb": 835369,
-    "title": "Mein Sohn",
-    "plot": "Sin sinopsis disponible.",
-    "poster": "https://image.tmdb.org/t/p/w500/z0N7k03eLh8rZjCkQGZeGyFIQ4q.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/1PeDQi25dU4S7YKKqacjwpYvkyp.jpg",
-    "category": "Película",
-    "genres": [
-      "Drama"
-    ],
-    "year": "2021",
-    "rating": "5.8",
-    "updated": "2026-12-18 06:01:18",
-    "type": "movie"
   },
   {
     "tmdb": 49494,
@@ -2120,349 +2454,5 @@
     "rating": "8.1",
     "updated": "2026-12-18 04:01:17",
     "type": "series"
-  },
-  {
-    "tmdb": 475623,
-    "title": "Diez crímenes",
-    "plot": "Un viaje de fin de semana a una isla sale mal cuando una joven mujer debe correr contra el tiempo para resolver la conexión entre ella y nueve otros pasajeros; ninguno de ellos es tan inocente como parece.",
-    "poster": "https://image.tmdb.org/t/p/w500/oMjKJwYlzIbOjke3a4zqvCeMdjV.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/91tCPNdCwiVQhbFEmpYwdpsCshZ.jpg",
-    "category": "Película",
-    "genres": [
-      "Suspense",
-      "Terror",
-      "Misterio"
-    ],
-    "year": "2017",
-    "rating": "5",
-    "updated": "2026-12-18 04:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 881957,
-    "title": "Capitana Nova",
-    "plot": "Una piloto de combate viaja en el tiempo para salvar al mundo de un futuro desastre ambiental. Pero debido a un efecto secundario, se acaba volviendo joven de nuevo y nadie la tomará en serio.",
-    "poster": "https://image.tmdb.org/t/p/w500/zLZLi15XOaYjn4PVAq350cUD9ne.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/m8SL54nYTgiLeaZrkqeIOk8CLgP.jpg",
-    "category": "Película",
-    "genres": [
-      "Aventura",
-      "Familia",
-      "Ciencia ficción"
-    ],
-    "year": "2021",
-    "rating": "6.0",
-    "updated": "2026-12-18 04:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 82532,
-    "title": "Virtual Hero: La Serie",
-    "plot": "Cuenta las aventuras de Rubius a través de los mundos de juego para liberar a los 100 mejores gamers atrapados en un mundo virtual por Trollmask, el vengativo Master of the Game Worlds, que quiere acabar con todos ellos. En ese viaje no estará solo, la guerrera Sakura, la alocada zombie Zombirella, el espectro ancestral Slimmer y la inteligencia artificial G4t serán sus aliados en la lucha por liberar el mundo virtual del maléfico plan de Trollmask.",
-    "poster": "https://image.tmdb.org/t/p/w500/huDoL86ndIZh0n0aDhoW4e8Px2H.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ga1tBc9eyIcaO6IVUg55aEr6ewq.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Action & Adventure",
-      "Sci-Fi & Fantasy"
-    ],
-    "year": "2018",
-    "rating": "8.2",
-    "updated": "2026-12-18 04:01:17",
-    "type": "series"
-  },
-  {
-    "tmdb": 85552,
-    "title": "Euphoria",
-    "plot": "Una reflexión sobre la adolescencia a través de un grupo de estudiantes de instituto que tienen que hacer frente a temas recurrentes de su edad, como la droga, el sexo y la violencia.",
-    "poster": "https://image.tmdb.org/t/p/w500/6Sdm5XwdCnspdEF8fTFx6UJrl7o.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/aJN0VtMbtYndK0M0XoaoKBoAzPu.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama"
-    ],
-    "year": "2019",
-    "rating": "8.2",
-    "updated": "2026-12-18 04:01:17",
-    "type": "series"
-  },
-  {
-    "tmdb": 868985,
-    "title": "¡Que viva México!",
-    "plot": "Veinte años atrás, Pancho Reyes, un próspero y “aspiracionista” clasemediero, abandonó su pueblo y se olvidó por completo de su numerosa y empobrecida familia. De manera inesperada, un día recibe la noticia de que su abuelo, Don Francisco Reyes, un viejo y rico minero, ha muerto y que él es uno de sus posibles herederos. Motivado por la avaricia y acompañado de su mujer, sus hijos y su sirvienta, Pancho viaja al remoto y ruinoso pueblo de La Prosperidad, para al fin reencontrarse con su muy resentida familia. Pero la presencia de Pancho, que siempre fue el favorito del abuelo, y al que todos sus parientes consideran un arrogante, ingrato y malagradecido “fifí”; y la posibilidad de que sea uno de los herederos, despiertan la envidia, el rencor y el odio guardado por tantos años, ocasionando una batalla campal. Una guerra a muerte por la herencia en la que todo se vale entre Pancho y su esperpéntica y folclórica familia: Los Reyes de La Prosperidad.",
-    "poster": "https://image.tmdb.org/t/p/w500/ieyUpr5ES9QEz1cn4clCnBf9XJl.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/yRz2GuDYxUIkj1atbXpEETKYnV8.jpg",
-    "category": "Película",
-    "genres": [
-      "Drama",
-      "Comedia"
-    ],
-    "year": "2023",
-    "rating": "7.4",
-    "updated": "2026-12-18 04:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 746039,
-    "title": "Una Navidad atemporal",
-    "plot": "Charles Whitley viaja desde 1903 hasta el año 2020, donde conoce a Megan Turner y vive una Navidad del siglo XXI.",
-    "poster": "https://image.tmdb.org/t/p/w500/AmmlMMpdPCL0ZlHH6qgysnoJ8as.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/mDVOXpuQ6ImM0jrmts3VbY511dh.jpg",
-    "category": "Película",
-    "genres": [
-      "Romance",
-      "Película de TV"
-    ],
-    "year": "2020",
-    "rating": "6.3",
-    "updated": "2026-12-18 04:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1037858,
-    "title": "La peli del fútbol",
-    "plot": "Cuatro jóvenes fanáticos del fútbol hacen piña para ayudar a sus ídolos a recuperar sus habilidades cuando un malvado científico les arrebata su talento.",
-    "poster": "https://image.tmdb.org/t/p/w500/sZ7Xgj2xeKP7rJhDtTB0h0MtDyh.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/4kAnLio28ma3wIEbyb5sZQ1vIL.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Familia"
-    ],
-    "year": "2022",
-    "rating": "5.5",
-    "updated": "2026-12-18 04:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 38842,
-    "title": "Middle Men",
-    "plot": "Film que narra el nacimiento de la industria del porno en internet. El pionero fue Jack Harris (Luke Wilson), que creó la primera compañía on-line destinada exclusivamente a adultos. Consiguió amasar una gran fortuna, pero también se vio acosado por mafiosos, estafadores y agentes federales, además de poner en peligro la estabilidad de su familia.",
-    "poster": "https://image.tmdb.org/t/p/w500/l56cv8FczzEk4pe3W8BHiRNCC05.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/wiyGkY94gw6K38hjqdB961GmCuy.jpg",
-    "category": "Película",
-    "genres": [
-      "Drama",
-      "Comedia",
-      "Crimen"
-    ],
-    "year": "2009",
-    "rating": "6.5",
-    "updated": "2026-12-18 04:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 982939,
-    "title": "Desfile de corazones",
-    "plot": "Una mujer que le tiene miedo a los perros viaja a Cracovia para salvar su trabajo. Allí conoce a un encantador viudo, a su hijo... y a su mejor amigo de cuatro patas.",
-    "poster": "https://image.tmdb.org/t/p/w500/zziKunjkD9kUzv0FYqr2Wlty1eJ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/dsGDdoWBiL7VzTAXoH6q3kh1VKW.jpg",
-    "category": "Película",
-    "genres": [
-      "Comedia",
-      "Romance"
-    ],
-    "year": "2022",
-    "rating": "5.8",
-    "updated": "2026-12-18 04:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 611207,
-    "title": "El caballero de la Navidad",
-    "plot": "Un caballero medieval británico es transportado mágicamente al presente, donde se enamora perdidamente de una profesora de ciencias que ha perdido la esperanza en el amor.",
-    "poster": "https://image.tmdb.org/t/p/w500/8waiMa3Ockoi4oY1vvqNnfW35xu.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/YZMpzCAQ8Ljnq2XOWkWOasexsw.jpg",
-    "category": "Película",
-    "genres": [
-      "Comedia",
-      "Romance"
-    ],
-    "year": "2019",
-    "rating": "6.3",
-    "updated": "2026-12-18 04:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 20471,
-    "title": "Los misterios de Pittsburgh",
-    "plot": "Un universitario recién licenciado, hijo de un mafioso, intentará llevar una vida completamente al margen de la de su padre.",
-    "poster": "https://image.tmdb.org/t/p/w500/faS3A45FgI44T137fUC51vPP5Ut.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/cH3CQnfLexAZQXn93eYGqJkyePo.jpg",
-    "category": "Película",
-    "genres": [
-      "Aventura",
-      "Comedia",
-      "Drama"
-    ],
-    "year": "2008",
-    "rating": "4.1",
-    "updated": "2026-12-18 04:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 387801,
-    "title": "La región salvaje",
-    "plot": "Alejandra es una joven madre y ama de casa que cría a sus hijos junto a su marido Ángel en una pequeña ciudad de México. Su hermano Fabián es enfermero en un hospital local. Sus vidas provincianas son alteradas con la llegada de la misteriosa Verónica. El sexo y el amor son frágiles en ciertas regiones donde existen los valores familiares y la hipocresía, la homofobia, y el machismo son fuertes. Verónica les convence de que en el bosque cercano, en una cabaña aislada, existe algo que no es de este mundo pero que es la respuesta a todos sus problemas. Es algo a cuya fuerza no se pueden resistir y con lo que deben hacer paz o sufrir su ira.",
-    "poster": "https://image.tmdb.org/t/p/w500/hh8MiiLxL1mfombmtCQeCQ7JIuS.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/2ZNCgEGtJFQjsyUinhDirqa7AcZ.jpg",
-    "category": "Película",
-    "genres": [
-      "Ciencia ficción",
-      "Drama",
-      "Suspense",
-      "Terror"
-    ],
-    "year": "2016",
-    "rating": "5.9",
-    "updated": "2026-12-18 04:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 457915,
-    "title": "Superlópez",
-    "plot": "Superlópez nació en el planeta Chitón con el nombre de Jo-Con-Él y, después de colarse en un cohete, consiguió llegar hasta la Tierra siendo todavía un bebé. Tras ser encontrado cerca de Lérida, es adoptado por el matrimonio López, que decide llamar al chico Juan López. Juan crece como un humano más, al tiempo que se esfuerza por controlar sus superpoderes y combatir el mal. Ya adulto, comienza a trabajar como contable en una oficina en Barcelona. Sometido a la presión de su jefe y a los antojos de su dominante novia Luisa Lanas, se evade de la rutina diaria ejerciendo de superhéroe bajo el nombre de Superlópez",
-    "poster": "https://image.tmdb.org/t/p/w500/7doCBDNnEITiRg4LPI7wK1jdb4p.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/jjrcLsN19K8vU1wsINu80R1QddJ.jpg",
-    "category": "Película",
-    "genres": [
-      "Comedia"
-    ],
-    "year": "2018",
-    "rating": "5.5",
-    "updated": "2026-12-18 04:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 739291,
-    "title": "Al morir la matinée",
-    "plot": "Montevideo, 1993. Noche tormentosa en el Cine Opera. Durante la proyección de una película de terror italiana, un asesino ingresa a la función. Ana, desde la sala de proyección, advierte algo fuera de lo normal. Sólo ella podrá evitar una masacre sangrienta.",
-    "poster": "https://image.tmdb.org/t/p/w500/qddrNRaIGMzPs4fjsiKBS2MfkWq.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/AjubB3hV3VroFVuPNFPywft1BP5.jpg",
-    "category": "Película",
-    "genres": [
-      "Terror"
-    ],
-    "year": "2020",
-    "rating": "6.0",
-    "updated": "2026-12-18 04:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 930596,
-    "title": "Traición",
-    "plot": "Juliane Verbeck es la comisaria general de policía de París. Es una mujer de gran integridad moral, y de gran fuerza interior. Pero el descubrimiento de la doble vida de su marido la hará perder repentinamente el equilibrio y la llevará a comportamientos y actos de los que nunca se hubiera creído capaz…",
-    "poster": "https://image.tmdb.org/t/p/w500/o0NoGxeenk2PYc65LL0sWLsgZNb.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/2VNO1zn28YGtXRCmYXIZ65s01Ns.jpg",
-    "category": "Película",
-    "genres": [
-      "Drama"
-    ],
-    "year": "2022",
-    "rating": "4.8",
-    "updated": "2026-12-18 04:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 82199,
-    "title": "Búscame en París",
-    "plot": "Una joven bailarina de ballet de 1905 es transportada al siglo XXI con el poder de un collar mágico. Mientras su novio busca la manera de traerla de regreso, ella debe encontrar la manera de encajar y esquivar a los siniestros agentes del tiempo.",
-    "poster": "https://image.tmdb.org/t/p/w500/rqk2FOMl7H2lCU7LAHQQqWoyU50.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/4II1SxAXSCrFqJfyuiOhRozTZqc.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama",
-      "Sci-Fi & Fantasy",
-      "Comedia",
-      "Familia"
-    ],
-    "year": "2018",
-    "rating": "8",
-    "updated": "2026-12-18 04:01:17",
-    "type": "series"
-  },
-  {
-    "tmdb": 997777,
-    "title": "Alma Mahler, la pasión",
-    "plot": "Viena, Austria, 1912. El pintor Oskar Kokoschka, considerado uno de los principales representantes del movimiento expresionista, mantiene una tumultuosa relación, tanto profesional como amorosa, con la compositora Alma Mahler.",
-    "poster": "https://image.tmdb.org/t/p/w500/7s5sLKbgQbIoF2CGB3TlctbGL7e.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/mvAxm6CKIVnzyFw2BWoNBZyCgoE.jpg",
-    "category": "Película",
-    "genres": [
-      "Drama",
-      "Historia",
-      "Romance"
-    ],
-    "year": "2023",
-    "rating": "4.8",
-    "updated": "2026-12-18 04:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 754609,
-    "title": "El viaje a París de la señora Harris",
-    "plot": "En 1957, una limpiadora viuda de Londres se enamora perdidamente de un vestido de Christian Dior y decide que ella debe hacerse con uno.",
-    "poster": "https://image.tmdb.org/t/p/w500/hZhYBbfjtEadc7d3BUwaZIiCuQ3.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/AhkirfgU32n0D1uxpaGYJEKy2Hu.jpg",
-    "category": "Película",
-    "genres": [
-      "Drama",
-      "Comedia",
-      "Historia"
-    ],
-    "year": "2022",
-    "rating": "7.2",
-    "updated": "2026-12-18 04:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 16406,
-    "title": "Aventuras en la Casa Blanca",
-    "plot": "Betsy Jobs y Arlene Lorenzo son dos amigas y estudiantes de instituto viviendo en el Washington D.C. del año 1972. Betsy es guapa y popular, mientras Arlene es inteligente pero un poco torpe. Arlene está obsesionada con el cantante Bobby Sherman. Todo se complicará cuando ella y Betsy se pierdan durante una visita del colegio a la Casa Blanca, y accidentalmente se ven envueltas en la intriga política más famosa de la historia americana: el \"Watergate\".",
-    "poster": "https://image.tmdb.org/t/p/w500/q4xMBfy7Kvy1HQTJ202FCkJox0D.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/5LpDUkULnRcWjhKPE5aFMMdlQmK.jpg",
-    "category": "Película",
-    "genres": [
-      "Comedia",
-      "Aventura"
-    ],
-    "year": "1999",
-    "rating": "5.9",
-    "updated": "2026-12-18 04:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 597208,
-    "title": "El callejón de las almas perdidas",
-    "plot": "Un buscavidas se compincha con una pitonisa para engañar a la gente y conseguir dinero... Remake del film \"El callejón de las almas perdidas\" (Nightmare Alley) de 1947.",
-    "poster": "https://image.tmdb.org/t/p/w500/3eceDLSJQ4GbSdnBj08QkmKoqni.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/g0YNGpmlXsgHfhGnJz3c5uyzZ1B.jpg",
-    "category": "Película",
-    "genres": [
-      "Crimen",
-      "Drama",
-      "Suspense"
-    ],
-    "year": "2021",
-    "rating": "6.9",
-    "updated": "2026-12-18 04:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1424776,
-    "title": "Quien no se considere un buen makinero que abandone la sala",
-    "plot": "Origen, éxito y caída de la música mákina explicada en primera persona por los artífices de un movimiento musical, social y cultural que arrancó en Valencia (con originales mezclas de EBM, acid-house y rock gótico) y se propagó rápidamente por Catalunya, donde se volvería más rápido y agresivo, movilizaría a una legión de chavales de extrarradio y alcanzaría tal potencia comercial que arrasaría en las listas de ventas e incluso viviría un infame incidente con sicarios. Entre el resumen histórico y el análisis musical, este trabajo viaja del “bakalao” a la “makineta” y de las autoediciones a los recopilatorios anunciados en TV.",
-    "poster": "https://image.tmdb.org/t/p/w500/hCoTYT0yhWDm7opMkgr6hU0ir2R.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/zbtZDXM6mwXLUhlU3DW35ifIixa.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2023",
-    "rating": "0",
-    "updated": "2026-12-18 04:01:17",
-    "type": "movie"
   }
 ]
