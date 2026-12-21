@@ -1,5 +1,20 @@
 [
   {
+    "tmdb": 115465,
+    "title": "La fiebre del oro: salvando las minas",
+    "plot": "Freddy Dodge ayuda a los propietarios de minas con problemas a aumentar su botín de oro. Si no lo consigue, no cobrará ni un céntimo.",
+    "poster": "https://image.tmdb.org/t/p/w500/4YShR1hfjNl1Hltjm9PE5UClZSd.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/iROmECE3YzFDrCFoACTOXWyEcDr.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2021",
+    "rating": "8.3",
+    "updated": "2026-12-21 18:01:27",
+    "type": "series"
+  },
+  {
     "tmdb": 104201,
     "title": "Taste the Nation with Padma Lakshmi",
     "plot": "Padma Lakshmi lleva al público en un viaje por Estados Unidos, explorando la rica y diversa cultura alimentaria de varios grupos de inmigrantes, buscando a las personas que han moldeado tan fuertemente lo que es la comida estadounidense en la actualidad.",
@@ -12,21 +27,6 @@
     "year": "2020",
     "rating": "8.1",
     "updated": "2026-12-21 15:01:31",
-    "type": "series"
-  },
-  {
-    "tmdb": 88273,
-    "title": "La fiebre del oro: Minas perdidas",
-    "plot": "Programa en el que Dave Turin intenta recuperar el esplendor de unas minas abandonadas que ahora pueden tener una segunda vida y convertirse en una fuente de riqueza gracias a la intervención de Dave.",
-    "poster": "https://image.tmdb.org/t/p/w500/pwuI6fytScPeDnLpxFPLEZXJYYU.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/aydVMJDWON46Fb1YiaFh8ChQD01.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2019",
-    "rating": "8",
-    "updated": "2026-12-20 23:02:09",
     "type": "series"
   },
   {
@@ -218,6 +218,21 @@
     "extra_sources": [],
     "extra_sources_checked": true,
     "extra_sources_checked_at": "2026-11-20 12:53:41"
+  },
+  {
+    "tmdb": 88273,
+    "title": "La fiebre del oro: Minas perdidas",
+    "plot": "Programa en el que Dave Turin intenta recuperar el esplendor de unas minas abandonadas que ahora pueden tener una segunda vida y convertirse en una fuente de riqueza gracias a la intervención de Dave.",
+    "poster": "https://image.tmdb.org/t/p/w500/pwuI6fytScPeDnLpxFPLEZXJYYU.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/aydVMJDWON46Fb1YiaFh8ChQD01.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2019",
+    "rating": "8",
+    "updated": "2026-12-20 23:02:09",
+    "type": "series"
   },
   {
     "tmdb": 117648,
