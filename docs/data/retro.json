@@ -1,5 +1,45 @@
 [
   {
+    "tmdb": 95676,
+    "title": "La isla de las tentaciones",
+    "plot": "Cinco parejas que viven un momento crítico en su relación buscan la respuesta a la gran pregunta ¿Están hechos el uno para el otro? Los participantes vivirán separados pero no estarán solos. Convivirán con diez solteros y diez solteras que quieren encontrar el amor. Cuando esta experiencia termine, tendrán que decidir cómo quieren volver a casa: con su pareja, solos o con su nuevo amor.",
+    "poster": "https://image.tmdb.org/t/p/w500/bPuWMRmy6AGP1XNks0Vd6VVjjy7.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/22cTK9FuzZE5WHv6ytPksen2ei1.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2020",
+    "rating": "7.1",
+    "updated": "2026-12-22 17:01:34",
+    "type": "series",
+    "has_extra_sources": false,
+    "extra_sources_count": 0,
+    "extra_sources": [],
+    "extra_sources_checked": true,
+    "extra_sources_checked_at": "2026-11-20 12:53:41"
+  },
+  {
+    "tmdb": 124045,
+    "title": "Drag Race España",
+    "plot": "‘Drag Race España’ buscará a la mejor superestrella drag a través de una carrera de desafíos. En cada programa, las concursantes tendrán que superar las distintas pruebas propuestas por el equipo para no ser eliminadas y conseguir así coronarse como la ganadora...",
+    "poster": "https://image.tmdb.org/t/p/w500/d9KWJiUpoaQDoafjxfEIv6kGlvF.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/bHjlnAV7uzCKGUsf02hr0BGRLCX.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2021",
+    "rating": "7.2",
+    "updated": "2026-12-22 17:01:34",
+    "type": "series",
+    "has_extra_sources": false,
+    "extra_sources_count": 0,
+    "extra_sources": [],
+    "extra_sources_checked": true,
+    "extra_sources_checked_at": "2026-11-20 12:53:41"
+  },
+  {
     "tmdb": 112922,
     "title": "LOL: Si te ríes, pierdes",
     "plot": "Un grupo de cómicos compite por ser el último en reírse durante seis horas. El que permanezca serio más tiempo será el ganador y podrá donar 100.000 euros a una organización benéfica de su elección.",
@@ -29,37 +69,6 @@
     "year": "2002",
     "rating": "8.1",
     "updated": "2026-12-22 06:03:12",
-    "type": "series"
-  },
-  {
-    "tmdb": 116928,
-    "title": "Buscadores de Fantasmas: Top 10",
-    "plot": "Zak Bagans cuenta los momentos favoritos de los fanáticos de Ghost Adventures. Vuelve a visitar los clips más aterradores, divertidos y locos de los episodios y presenta algunas de las mejores pruebas paranormales de la tripulación.",
-    "poster": "https://image.tmdb.org/t/p/w500/6luOXgT7lsZNWog4zpP3rGMB61L.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ozcNdEGr2PvNVSbJ4DSE6Uj4GVk.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2021",
-    "rating": "8.1",
-    "updated": "2026-12-21 23:02:03",
-    "type": "series"
-  },
-  {
-    "tmdb": 298698,
-    "title": "크라임씬 제로",
-    "plot": "En este enfrentamiento misterioso, los jugadores participan en escenarios en capas como sospechosos o detectives, cada uno esforzándose por burlar a los demás y descubrir la verdad.",
-    "poster": "https://image.tmdb.org/t/p/w500/nXrnNlGBQMBL43rSzc7XW5yA3tk.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/i0kPV83Py7q0mGWiDBPLdzljeQX.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality",
-      "Crimen"
-    ],
-    "year": "2025",
-    "rating": "8.7",
-    "updated": "2026-12-21 23:02:03",
     "type": "series"
   },
   {
@@ -166,6 +175,37 @@
     ],
     "year": "2019",
     "rating": "8",
+    "updated": "2026-12-21 23:02:03",
+    "type": "series"
+  },
+  {
+    "tmdb": 116928,
+    "title": "Buscadores de Fantasmas: Top 10",
+    "plot": "Zak Bagans cuenta los momentos favoritos de los fanáticos de Ghost Adventures. Vuelve a visitar los clips más aterradores, divertidos y locos de los episodios y presenta algunas de las mejores pruebas paranormales de la tripulación.",
+    "poster": "https://image.tmdb.org/t/p/w500/6luOXgT7lsZNWog4zpP3rGMB61L.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ozcNdEGr2PvNVSbJ4DSE6Uj4GVk.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2021",
+    "rating": "8.1",
+    "updated": "2026-12-21 23:02:03",
+    "type": "series"
+  },
+  {
+    "tmdb": 298698,
+    "title": "크라임씬 제로",
+    "plot": "En este enfrentamiento misterioso, los jugadores participan en escenarios en capas como sospechosos o detectives, cada uno esforzándose por burlar a los demás y descubrir la verdad.",
+    "poster": "https://image.tmdb.org/t/p/w500/nXrnNlGBQMBL43rSzc7XW5yA3tk.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/i0kPV83Py7q0mGWiDBPLdzljeQX.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality",
+      "Crimen"
+    ],
+    "year": "2025",
+    "rating": "8.7",
     "updated": "2026-12-21 23:02:03",
     "type": "series"
   },
@@ -814,26 +854,6 @@
     "extra_sources_checked_at": "2026-11-20 12:53:41"
   },
   {
-    "tmdb": 95676,
-    "title": "La isla de las tentaciones",
-    "plot": "Cinco parejas que viven un momento crítico en su relación buscan la respuesta a la gran pregunta ¿Están hechos el uno para el otro? Los participantes vivirán separados pero no estarán solos. Convivirán con diez solteros y diez solteras que quieren encontrar el amor.",
-    "poster": "https://image.tmdb.org/t/p/w500/3VkKoZSAujFSBD20RUZqYnBnMjl.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ajbZzYy2slD0QC2lkGK0edctm1x.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2020",
-    "rating": "7.3",
-    "updated": "2026-11-12 17:48:53",
-    "type": "series",
-    "has_extra_sources": false,
-    "extra_sources_count": 0,
-    "extra_sources": [],
-    "extra_sources_checked": true,
-    "extra_sources_checked_at": "2026-11-20 12:53:41"
-  },
-  {
     "tmdb": 239526,
     "title": "Sueños de libertad",
     "plot": "Año 1958. Begoña Montes huye a través del bosque junto a la pequeña Julia, su hijastra.",
@@ -937,26 +957,6 @@
     "year": "1963",
     "rating": "7.3",
     "updated": "2026-11-10 18:06:55",
-    "type": "series",
-    "has_extra_sources": false,
-    "extra_sources_count": 0,
-    "extra_sources": [],
-    "extra_sources_checked": true,
-    "extra_sources_checked_at": "2026-11-20 12:53:41"
-  },
-  {
-    "tmdb": 124045,
-    "title": "Drag Race España",
-    "plot": "‘Drag Race España’ buscará a la mejor superestrella drag a través de una carrera de desafíos. En cada programa, las concursantes tendrán que superar las distintas pruebas propuestas por el equipo para no ser eliminadas y conseguir así coronarse como la ganadora.",
-    "poster": "https://image.tmdb.org/t/p/w500/d9KWJiUpoaQDoafjxfEIv6kGlvF.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/s8sBkDqskfwRBCraWuOv7eRMRLA.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2021",
-    "rating": "8.0",
-    "updated": "2026-11-10 18:06:53",
     "type": "series",
     "has_extra_sources": false,
     "extra_sources_count": 0,
