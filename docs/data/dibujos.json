@@ -1,21 +1,75 @@
 [
   {
-    "tmdb": 20760,
-    "title": "Lilo & Stitch 2: El efecto del defecto",
-    "plot": "Un adorable alienígena se adapta a la vida en Hawái, y todo va como la seda hasta que se le \"cruzan los cables\" y todo se vuelve un caos. Ahora todos tienen que ayudar para salvar a su divertido amigo.",
-    "poster": "https://image.tmdb.org/t/p/w500/l71VXcph19ZwJr2ZtEFuZA6ZzK5.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/5blbwmFZekM3ffqxDoveupJck5C.jpg",
+    "tmdb": 851281,
+    "title": "Monster Hunter: Leyendas del gremio",
+    "plot": "En un mundo en el que los humanos y unos temibles monstruos conviven en un tenso equilibrio, el joven cazador Aiden lucha para salvar a su aldea del ataque de un dragón.",
+    "poster": "https://image.tmdb.org/t/p/w500/78FhiPAQCO3MnA3fxFzqTd3vU1U.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/zkPheFJAk0xjGW9IC3rAxjNuDSB.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Aventura",
+      "Acción",
+      "Fantasía"
+    ],
+    "year": "2021",
+    "rating": "5.6",
+    "updated": "2026-12-23 14:01:25",
+    "type": "movie"
+  },
+  {
+    "tmdb": 15512,
+    "title": "Monstruos contra alienígenas",
+    "plot": "Cuando la californiana Susan Murphy es golpeada accidentalmente por un meteorito lleno de mugre espacial en el día de su boda, crece misteriosamente hasta alcanzar más de 15 metros de altura. Los militares entran en acción y Susan es capturada y llevada a unas instalaciones gubernamentales secretas. Allí, la rebautizan como Genórmica y la retienen junto a un variopinto grupo de monstruos: el doctor Cucaracha, brillante pero con cabeza de insecto, el bravucón mitad mono mitad pez, el Eslabón Perdido, el gelatinoso e indestructible B.O.B., y la larva de más de 100 metros llamada Insectosaurio. Sin embargo, su confinamiento se acaba cuando un misterioso robot alienígena aterriza y empieza a arrasarlo todo. En un momento de desesperación, al Presidente le convencen de que reclute al abigarrado grupo de monstruos para luchar contra los alienígenas y salvar al mundo de la destrucción inminente.",
+    "poster": "https://image.tmdb.org/t/p/w500/pNRkYUevzL34QyeKRMe7MjvDj20.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/fbxZeJEcyf76oEQIGmotlclwmiH.jpg",
     "category": "Dibujos",
     "genres": [
       "Animación",
       "Familia",
-      "Comedia",
+      "Aventura",
       "Ciencia ficción"
     ],
-    "year": "2005",
-    "rating": "6.6",
-    "updated": "2026-12-23 13:01:24",
+    "year": "2009",
+    "rating": "6.2",
+    "updated": "2026-12-23 14:01:25",
     "type": "movie"
+  },
+  {
+    "tmdb": 12242,
+    "title": "Mulán 2",
+    "plot": "La leyenda de Mulán continúa en esta nueva aventura. La bella y valiente heroína Mulán, siempre acompañada por su dragón guardián, Mushu y sus nuevos amigos, recibe la noticia más emocionante de su vida cuando el General Shang pide su mano en matrimonio, pero las sorpresas acaban de comenzar... El travieso Mushu intentará separar a la feliz pareja durante el tiempo que sea posible para mantener así su trabajo como dragón guardián. Además Mulan y Shang tendrán que escoltar por toda China a tres princesas que se dirigen a celebrar sus respectivos matrimonios, previamente concertados. Cuando Mulan descubre que ninguna de ellas desea estos matrimonios tomará una decisión que cambiará el curso de la historia.",
+    "poster": "https://image.tmdb.org/t/p/w500/lQbZiWh4ZDSd2co0FMz8U3LGvL7.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2Zv86BI4QqztR19fwFErXyr59h.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Familia",
+      "Aventura"
+    ],
+    "year": "2004",
+    "rating": "6.5",
+    "updated": "2026-12-23 14:01:25",
+    "type": "movie"
+  },
+  {
+    "tmdb": 4625,
+    "title": "Las nuevas aventuras de Batman",
+    "plot": "Serie sucesora de \"Batman: La serie animada\", creada por Bruce W. Timm y considerada la adaptación más fiel del personaje de DC Comics al mundo audiovisual. Las historias de esta nueva serie suelen relacionarse con los personajes secundarios de Batman, que incluyen a Robin, Nightwing y Batgirl, entre otros. Además, la serie presenta como invitados a Supergirl, Etrigan y Creeper, personajes que aparecieron más tarde junto a Batman en Liga de la Justicia y Liga de la Justicia Ilimitada.",
+    "poster": "https://image.tmdb.org/t/p/w500/s40Ji11SBKaEYDgJmDc0ifklM59.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/nHNFi7GE1tQND1Q8QTNSYPkivIQ.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Action & Adventure",
+      "Misterio",
+      "Crimen"
+    ],
+    "year": "1997",
+    "rating": "8.0",
+    "updated": "2026-12-23 14:01:25",
+    "type": "series"
   },
   {
     "tmdb": 456,
@@ -32,6 +86,24 @@
     "rating": "8.0",
     "updated": "2026-12-23 13:01:24",
     "type": "series"
+  },
+  {
+    "tmdb": 20760,
+    "title": "Lilo & Stitch 2: El efecto del defecto",
+    "plot": "Un adorable alienígena se adapta a la vida en Hawái, y todo va como la seda hasta que se le \"cruzan los cables\" y todo se vuelve un caos. Ahora todos tienen que ayudar para salvar a su divertido amigo.",
+    "poster": "https://image.tmdb.org/t/p/w500/l71VXcph19ZwJr2ZtEFuZA6ZzK5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/5blbwmFZekM3ffqxDoveupJck5C.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Comedia",
+      "Ciencia ficción"
+    ],
+    "year": "2005",
+    "rating": "6.6",
+    "updated": "2026-12-23 13:01:24",
+    "type": "movie"
   },
   {
     "tmdb": 10340,
@@ -123,6 +195,24 @@
     "type": "movie"
   },
   {
+    "tmdb": 10530,
+    "title": "Pocahontas",
+    "plot": "Pocahontas, la hija del Jefe Powhatan, vigila la llegada de un gran grupo de colonos ingleses, guiados por el ambicioso gobernador Radcliff y el valiente capitán John Smith. Con su juguetón compañero Meeko, un travieso mapache, y con Flit, un alegre pájaro, Pocahontas entabla una fuerte amistad con el Capitán Smith. Pero cuando empiezan a surgir tensiones entre las dos culturas, Pocahontas recurre a la sabiduría de la Abuela Sauce para encontrar una manera de lograr la paz entre su pueblo y los conquistadores.",
+    "poster": "https://image.tmdb.org/t/p/w500/o8QGvm0zDrJ8aONM8G5dW4BNawG.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/fDZ2DCKW2D7J0ABNr9EICdD2H1s.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Aventura",
+      "Animación",
+      "Familia",
+      "Romance"
+    ],
+    "year": "1995",
+    "rating": "6.9",
+    "updated": "2026-12-23 11:01:31",
+    "type": "movie"
+  },
+  {
     "tmdb": 936108,
     "title": "Pitufos",
     "plot": "Película musical de animación centrada en las icónicas creaciones de Peyo. Cuando Papá Pitufo es secuestrado de forma misteriosa por los malvados brujos Razamel y Gargamel, Pitufina lleva a los Pitufos a una misión al mundo real para salvarle. Con la ayuda de nuevos amigos, los Pitufos deberán descubrir qué define su destino para salvar el universo.",
@@ -140,21 +230,20 @@
     "type": "movie"
   },
   {
-    "tmdb": 10530,
-    "title": "Pocahontas",
-    "plot": "Pocahontas, la hija del Jefe Powhatan, vigila la llegada de un gran grupo de colonos ingleses, guiados por el ambicioso gobernador Radcliff y el valiente capitán John Smith. Con su juguetón compañero Meeko, un travieso mapache, y con Flit, un alegre pájaro, Pocahontas entabla una fuerte amistad con el Capitán Smith. Pero cuando empiezan a surgir tensiones entre las dos culturas, Pocahontas recurre a la sabiduría de la Abuela Sauce para encontrar una manera de lograr la paz entre su pueblo y los conquistadores.",
-    "poster": "https://image.tmdb.org/t/p/w500/o8QGvm0zDrJ8aONM8G5dW4BNawG.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/fDZ2DCKW2D7J0ABNr9EICdD2H1s.jpg",
+    "tmdb": 555604,
+    "title": "Pinocho de Guillermo del Toro",
+    "plot": "Versión musical en animación stop motion del famoso cuento de 'Pinocho', ambientada en la Italia fascista, durante la década de 1930. Guillermo del Toro y Mark Gustafson dirigen esta película, que en la versión original cuenta con un reparto estelar de voces: Ewan McGregor (Pepito Grillo), David Bradley (Geppetto) y el debutante Gregory Mann (Pinocho). También participan Finn Wolfhard, Cate Blanchett, John Turturro, Ron Perlman, Tim Blake Nelson, Burn Gorman, Christoph Waltz y Tilda Swinton.",
+    "poster": "https://image.tmdb.org/t/p/w500/hVa3OCfwqFm6K3Sk6IF68cYr7uk.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/e782pDRAlu4BG0ahd777n8zfPzZ.jpg",
     "category": "Dibujos",
     "genres": [
-      "Aventura",
       "Animación",
-      "Familia",
-      "Romance"
+      "Fantasía",
+      "Aventura"
     ],
-    "year": "1995",
-    "rating": "6.9",
-    "updated": "2026-12-23 11:01:31",
+    "year": "2022",
+    "rating": "7.9",
+    "updated": "2026-12-23 10:01:36",
     "type": "movie"
   },
   {
@@ -193,23 +282,6 @@
     "type": "movie"
   },
   {
-    "tmdb": 555604,
-    "title": "Pinocho de Guillermo del Toro",
-    "plot": "Versión musical en animación stop motion del famoso cuento de 'Pinocho', ambientada en la Italia fascista, durante la década de 1930. Guillermo del Toro y Mark Gustafson dirigen esta película, que en la versión original cuenta con un reparto estelar de voces: Ewan McGregor (Pepito Grillo), David Bradley (Geppetto) y el debutante Gregory Mann (Pinocho). También participan Finn Wolfhard, Cate Blanchett, John Turturro, Ron Perlman, Tim Blake Nelson, Burn Gorman, Christoph Waltz y Tilda Swinton.",
-    "poster": "https://image.tmdb.org/t/p/w500/hVa3OCfwqFm6K3Sk6IF68cYr7uk.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/e782pDRAlu4BG0ahd777n8zfPzZ.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Fantasía",
-      "Aventura"
-    ],
-    "year": "2022",
-    "rating": "7.9",
-    "updated": "2026-12-23 10:01:36",
-    "type": "movie"
-  },
-  {
     "tmdb": 10895,
     "title": "Pinocho",
     "plot": "Un anciano llamado Geppetto fabrica una marioneta de madera a la que llama Pinocho, con la esperanza de que se convierta en un niño de verdad. El Hada Azul hace realidad su deseo y da vida a Pinocho, pero conserva su cuerpo de madera. Pepito Grillo, la conciencia de Pinocho, tendrá que aconsejarlo para que se aleje de las situaciones difíciles o peligrosas hasta conseguir que el muñeco se convierta en un niño de carne y hueso.",
@@ -224,24 +296,6 @@
     "year": "1940",
     "rating": "7.1",
     "updated": "2026-12-23 10:01:36",
-    "type": "movie"
-  },
-  {
-    "tmdb": 664236,
-    "title": "¡Nos hemos extinguido!",
-    "plot": "Op y Ed, dos adorables animales con forma de rosquilla, flummels, viajan accidentalmente en el tiempo desde 1835 hasta la actual Shanghai.  Allí descubren tráfico, grasas trans y, lo peor de todo, que los flummels ya están extintos.  Depende de esta torpe pareja salvarse a sí mismos y a su especie ... y, solo tal vez, cambiar el curso de la historia.",
-    "poster": "https://image.tmdb.org/t/p/w500/w0WmFfLOM2E3D8XK1cv7jVKgx6u.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/yd2xws5wVT2Ss6f0Q0oTkdYtiQE.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Familia",
-      "Aventura"
-    ],
-    "year": "2021",
-    "rating": "6.1",
-    "updated": "2026-12-23 08:01:25",
     "type": "movie"
   },
   {
@@ -260,6 +314,24 @@
     ],
     "year": "2022",
     "rating": "6.2",
+    "updated": "2026-12-23 08:01:25",
+    "type": "movie"
+  },
+  {
+    "tmdb": 664236,
+    "title": "¡Nos hemos extinguido!",
+    "plot": "Op y Ed, dos adorables animales con forma de rosquilla, flummels, viajan accidentalmente en el tiempo desde 1835 hasta la actual Shanghai.  Allí descubren tráfico, grasas trans y, lo peor de todo, que los flummels ya están extintos.  Depende de esta torpe pareja salvarse a sí mismos y a su especie ... y, solo tal vez, cambiar el curso de la historia.",
+    "poster": "https://image.tmdb.org/t/p/w500/w0WmFfLOM2E3D8XK1cv7jVKgx6u.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/yd2xws5wVT2Ss6f0Q0oTkdYtiQE.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Familia",
+      "Aventura"
+    ],
+    "year": "2021",
+    "rating": "6.1",
     "updated": "2026-12-23 08:01:25",
     "type": "movie"
   },
@@ -351,6 +423,25 @@
     "type": "movie"
   },
   {
+    "tmdb": 11135,
+    "title": "Los rescatadores en Cangurolandia",
+    "plot": "Esta vez, nuestros ratoncitos agentes secretos se encuentran en el corazón de la indomable selva australiana cuando tienen que acudir en ayuda de Cody, un jovencito que lucha por salvar un águila de un despiadado cazador furtivo.",
+    "poster": "https://image.tmdb.org/t/p/w500/hyuP9jI0Q6bBDEvvsYD8ka27QD0.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/nOAmKHegzi3uXZ8tkYiiZWBdUl5.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Aventura",
+      "Acción",
+      "Comedia"
+    ],
+    "year": "1990",
+    "rating": "6.6",
+    "updated": "2026-12-23 02:02:16",
+    "type": "movie"
+  },
+  {
     "tmdb": 262375,
     "title": "Long Story Short",
     "plot": "Del creador de ‘BoJack Horseman’ llega esta comedia de animación sobre una familia que narra la trayectoria de unos hermanos desde la infancia a la madurez y revive el pasado.",
@@ -381,25 +472,6 @@
     ],
     "year": "2009",
     "rating": "7.1",
-    "updated": "2026-12-23 02:02:16",
-    "type": "movie"
-  },
-  {
-    "tmdb": 11135,
-    "title": "Los rescatadores en Cangurolandia",
-    "plot": "Esta vez, nuestros ratoncitos agentes secretos se encuentran en el corazón de la indomable selva australiana cuando tienen que acudir en ayuda de Cody, un jovencito que lucha por salvar un águila de un despiadado cazador furtivo.",
-    "poster": "https://image.tmdb.org/t/p/w500/hyuP9jI0Q6bBDEvvsYD8ka27QD0.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/nOAmKHegzi3uXZ8tkYiiZWBdUl5.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Familia",
-      "Aventura",
-      "Acción",
-      "Comedia"
-    ],
-    "year": "1990",
-    "rating": "6.6",
     "updated": "2026-12-23 02:02:16",
     "type": "movie"
   },
@@ -455,52 +527,35 @@
     "type": "series"
   },
   {
-    "tmdb": 606,
-    "title": "Ed, Edd y Eddy",
-    "plot": "Ed, Edd y Eddy (Ed, Edd n Eddy en inglés) es una serie animada cómica producida por Cartoon Network. La serie fue estrenada el 4 de enero de 1999 en Estados Unidos teniendo como país productor a Canadá.  El creador de la serie es el dibujante canadiense Danny Antonucci. La serie trataba de tres chicos que hacen estafas para conseguir caramelos gigantes y harán lo que sea para obtenerlos. ",
-    "poster": "https://image.tmdb.org/t/p/w500/bJfMFOdABPFOmSnJQwrm3LoMLs.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/iRbNLYmqlxbqkfCuAmHaFwZ9ocY.jpg",
+    "tmdb": 20993,
+    "title": "Galactik Football",
+    "plot": "Todos los planetas de la galaxia Zaelion compiten en la Copa de Galactik Football, un torneo que va más allá del deporte para ser el reto del verdadero equilibrio de poder en la galaxia. El nuevo fútbol es mucho más técnico y fantástico, se ha modificado de acuerdo con la tecnología futurista y con nuevos y extraordinarios poderes conocidos con el nombre genérico de flux. El equipo de los Snow Kids, del planeta congelado Akillian, está formado por un grupo de jóvenes jugadores de extraordinarias cualidades: D´Jok un increíble chutador, Rocket, el organizador del juego; Tia, de un espectacular juego acrobático, el rapidísimo Micro Ice, la dura defensa Mei, el disciplinado Thran y el portero Ahito. Todos ellos dirigidos por el entrenador Aarch, deberán afrontar el reto de ganar la Copa, venciendo al resto de equipos, integrados por alienígenas y droides...",
+    "poster": "https://image.tmdb.org/t/p/w500/yTJFpRHpHSGnK7etn8YEhgMcRra.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/fMz59sG9qvQHEJRvnQIDlkS3FWD.jpg",
     "category": "Dibujos",
     "genres": [
       "Animación",
-      "Comedia",
-      "Kids"
-    ],
-    "year": "1999",
-    "rating": "7.8",
-    "updated": "2026-12-22 23:01:59",
-    "type": "series"
-  },
-  {
-    "tmdb": 1546,
-    "title": "La banda del patio",
-    "plot": "Serie de TV (1997-2001). 6 temporadas. 65 episodios. TJ, Vince, Mikey, Spinelli, Gretchen y Gus son un grupo de compañeros de la escuela primaria. Cada día será una aventura nueva en donde convivirán diariamente con decenas de curiosos personajes como la señorita Finster, el Rey Bob, los excavadores, la chica del columpio, el grupo de las \"Ashleys\" o los salvajes de párvulos. En el año 2001, coincidiendo con la última temporada, se hizo una película \"La banda del patio\" dirigida por Chuck Sheetz, el director que más capítulos había realizado de la serie. (FILMAFFINITY)",
-    "poster": "https://image.tmdb.org/t/p/w500/pXuTAVczw33OQlfOwp7s7t5HO6A.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/PJSgscE4Es0TXmgIqp3X6ey8Ux.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Kids",
+      "Sci-Fi & Fantasy",
       "Comedia"
     ],
-    "year": "1997",
+    "year": "2006",
     "rating": "7.7",
     "updated": "2026-12-22 23:01:59",
     "type": "series"
   },
   {
-    "tmdb": 195339,
-    "title": "Pantheon",
-    "plot": "Maddie es una adolescente que sufre acoso escolar que recibe ayuda online de forma misteriosa. El desconocido dice ser su padre David, fallecido recientemente, cuya consciencia ha sido subida a la Nube con un escáner cerebral destructivo. David es el primero de un nuevo tipo de ser: un Uploaded Intelligence, pero no será el último, al desencadenarse una conspiración global que amenaza con una nueva clase de guerra mundial.",
-    "poster": "https://image.tmdb.org/t/p/w500/sV9PKUDYoa4KCX48M7nHK2zxScZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/6MVugklRWUCZGijAaqc6um1Rgff.jpg",
+    "tmdb": 156746,
+    "title": "Pretzel y sus cachorros",
+    "plot": "Conoce a Pretzel, el perro salchicha más largo del mundo y padre juguetón y comprensivo de cinco cachorros vivarachos. Junto con su mujer, Greta, animan a sus cachorros a chocar las patitas para resolver problemas y dejar su huella en el mundo.",
+    "poster": "https://image.tmdb.org/t/p/w500/d7YEW21FT3uF4rHSWgLTaoUNkeJ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ktJED96lvwkcKARgWM1dhxRJVw7.jpg",
     "category": "Dibujos",
     "genres": [
-      "Animación",
-      "Sci-Fi & Fantasy"
+      "Kids",
+      "Animación"
     ],
     "year": "2022",
-    "rating": "8.2",
+    "rating": "8.1",
     "updated": "2026-12-22 23:01:59",
     "type": "series"
   },
@@ -522,36 +577,52 @@
     "type": "series"
   },
   {
-    "tmdb": 6673,
-    "title": "Las maravillosas desventuras de Flapjack",
-    "plot": "Flapjack es un niño criado por una ballena parlante llamada Bubbie, ambos llevan una vida tranquila hasta que deben rescatar a un pirata llamado Capitán Nudillos y él le cuenta a Flapjack sobre la Isla Acaramelada. Inspirados por el pirata, Flapjack y Bubbie se meten en extraños problemas y desventuras en busca de esa isla.",
-    "poster": "https://image.tmdb.org/t/p/w500/awwNiRmntNOguvc86jmrHxMf6RS.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/80KgNNF0bpoDvU5iNXT07Lgb2wL.jpg",
+    "tmdb": 116249,
+    "title": "Kid Cosmic",
+    "plot": "Un chico cumple el sueño de ser superhéroe cuando encuentra cinco poderosas piedras cósmicas. Pero salvar al mundo es más difícil de lo que había pensado. ¡Auxilio!",
+    "poster": "https://image.tmdb.org/t/p/w500/88HdcCMumGqGAt2kR3vVOr8NYiA.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/3twr9PEWUxb6FHVZ8hzOaBpSh8u.jpg",
     "category": "Dibujos",
     "genres": [
       "Animación",
-      "Comedia",
-      "Sci-Fi & Fantasy",
-      "Kids"
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
     ],
-    "year": "2008",
-    "rating": "8",
+    "year": "2021",
+    "rating": "7.8",
     "updated": "2026-12-22 23:01:59",
     "type": "series"
   },
   {
-    "tmdb": 156746,
-    "title": "Pretzel y sus cachorros",
-    "plot": "Conoce a Pretzel, el perro salchicha más largo del mundo y padre juguetón y comprensivo de cinco cachorros vivarachos. Junto con su mujer, Greta, animan a sus cachorros a chocar las patitas para resolver problemas y dejar su huella en el mundo.",
-    "poster": "https://image.tmdb.org/t/p/w500/d7YEW21FT3uF4rHSWgLTaoUNkeJ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ktJED96lvwkcKARgWM1dhxRJVw7.jpg",
+    "tmdb": 195339,
+    "title": "Pantheon",
+    "plot": "Maddie es una adolescente que sufre acoso escolar que recibe ayuda online de forma misteriosa. El desconocido dice ser su padre David, fallecido recientemente, cuya consciencia ha sido subida a la Nube con un escáner cerebral destructivo. David es el primero de un nuevo tipo de ser: un Uploaded Intelligence, pero no será el último, al desencadenarse una conspiración global que amenaza con una nueva clase de guerra mundial.",
+    "poster": "https://image.tmdb.org/t/p/w500/sV9PKUDYoa4KCX48M7nHK2zxScZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/6MVugklRWUCZGijAaqc6um1Rgff.jpg",
     "category": "Dibujos",
     "genres": [
-      "Kids",
-      "Animación"
+      "Animación",
+      "Sci-Fi & Fantasy"
     ],
     "year": "2022",
-    "rating": "8.1",
+    "rating": "8.2",
+    "updated": "2026-12-22 23:01:59",
+    "type": "series"
+  },
+  {
+    "tmdb": 606,
+    "title": "Ed, Edd y Eddy",
+    "plot": "Ed, Edd y Eddy (Ed, Edd n Eddy en inglés) es una serie animada cómica producida por Cartoon Network. La serie fue estrenada el 4 de enero de 1999 en Estados Unidos teniendo como país productor a Canadá.  El creador de la serie es el dibujante canadiense Danny Antonucci. La serie trataba de tres chicos que hacen estafas para conseguir caramelos gigantes y harán lo que sea para obtenerlos. ",
+    "poster": "https://image.tmdb.org/t/p/w500/bJfMFOdABPFOmSnJQwrm3LoMLs.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/iRbNLYmqlxbqkfCuAmHaFwZ9ocY.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Kids"
+    ],
+    "year": "1999",
+    "rating": "7.8",
     "updated": "2026-12-22 23:01:59",
     "type": "series"
   },
@@ -576,37 +647,19 @@
     "type": "series"
   },
   {
-    "tmdb": 234897,
-    "title": "Nexo Paria",
-    "plot": "Un mundo santuario del Imperium situado en el Nexo Paria ha caído en manos de los Necrones. Tras la victoria de los invasores, tan solo unos pocos grupos aislados de supervivientes imperiales continúan ofreciendo resistencia frente a las fuerzas xenos.",
-    "poster": "https://image.tmdb.org/t/p/w500/cP2hSR4oouJMA6dyHAuVVAIifVn.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/iw9vVNvoYA86Y0GFzU2vbaaVBTg.jpg",
+    "tmdb": 219543,
+    "title": "Comando Monster",
+    "plot": "En esta serie de animación de DC, un equipo secreto de monstruos son el último resorte para misiones que son demasiado peligrosas para los humanos.",
+    "poster": "https://image.tmdb.org/t/p/w500/5LJHcVhKbYyNuBMN2d4LAhDsP2P.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/y8T8BhptuHFPR0hCGcUSMyUfUfm.jpg",
     "category": "Dibujos",
     "genres": [
       "Animación",
       "Sci-Fi & Fantasy",
       "Action & Adventure"
     ],
-    "year": "2023",
-    "rating": "8",
-    "updated": "2026-12-22 23:01:59",
-    "type": "series"
-  },
-  {
-    "tmdb": 88393,
-    "title": "Mighty Little Bheem",
-    "plot": "Sin sinopsis disponible.",
-    "poster": "https://image.tmdb.org/t/p/w500/2iw5aWhN5quKEE4j59AKjOlzR6B.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/2HpKgMR7HM1KEyT1BjtcK1LASkG.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Kids",
-      "Comedia",
-      "Familia"
-    ],
-    "year": "2019",
-    "rating": "8.1",
+    "year": "2024",
+    "rating": "7.7",
     "updated": "2026-12-22 23:01:59",
     "type": "series"
   },
@@ -628,19 +681,54 @@
     "type": "series"
   },
   {
-    "tmdb": 116249,
-    "title": "Kid Cosmic",
-    "plot": "Un chico cumple el sueño de ser superhéroe cuando encuentra cinco poderosas piedras cósmicas. Pero salvar al mundo es más difícil de lo que había pensado. ¡Auxilio!",
-    "poster": "https://image.tmdb.org/t/p/w500/88HdcCMumGqGAt2kR3vVOr8NYiA.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/3twr9PEWUxb6FHVZ8hzOaBpSh8u.jpg",
+    "tmdb": 6673,
+    "title": "Las maravillosas desventuras de Flapjack",
+    "plot": "Flapjack es un niño criado por una ballena parlante llamada Bubbie, ambos llevan una vida tranquila hasta que deben rescatar a un pirata llamado Capitán Nudillos y él le cuenta a Flapjack sobre la Isla Acaramelada. Inspirados por el pirata, Flapjack y Bubbie se meten en extraños problemas y desventuras en busca de esa isla.",
+    "poster": "https://image.tmdb.org/t/p/w500/awwNiRmntNOguvc86jmrHxMf6RS.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/80KgNNF0bpoDvU5iNXT07Lgb2wL.jpg",
     "category": "Dibujos",
     "genres": [
       "Animación",
-      "Action & Adventure",
+      "Comedia",
+      "Sci-Fi & Fantasy",
+      "Kids"
+    ],
+    "year": "2008",
+    "rating": "8",
+    "updated": "2026-12-22 23:01:59",
+    "type": "series"
+  },
+  {
+    "tmdb": 92684,
+    "title": "Los últimos frikis del mundo",
+    "plot": "Jack Sullivan es un niño huérfano de 13 años que vive junto a su panda de amigos en una casa asentada en un árbol mientras juegan a videojuegos y luchan contra zombies tras sufrir un apocalipsis mundial.",
+    "poster": "https://image.tmdb.org/t/p/w500/lTpGn2hgB0WGFGp6Q6ArkEWWTsk.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/8mNQpab95fhyR2JF4nJ6dIORwKJ.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia",
       "Sci-Fi & Fantasy"
     ],
-    "year": "2021",
-    "rating": "7.8",
+    "year": "2019",
+    "rating": "8.0",
+    "updated": "2026-12-22 23:01:59",
+    "type": "series"
+  },
+  {
+    "tmdb": 214603,
+    "title": "Este mundo no me hará mala persona",
+    "plot": "Un viejo amigo regresa tras años de ausencia y no reconoce el barrio donde creció. Zerocalcare quiere echarle una mano, ¿pero qué elección es la correcta?",
+    "poster": "https://image.tmdb.org/t/p/w500/gmiBndo9oL9oih5UGMml5ptP2ef.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/wBs20hL8Sr9qHNxfwD3TNhJ3LOd.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Drama"
+    ],
+    "year": "2023",
+    "rating": "8.1",
     "updated": "2026-12-22 23:01:59",
     "type": "series"
   },
@@ -664,23 +752,6 @@
     "type": "series"
   },
   {
-    "tmdb": 20993,
-    "title": "Galactik Football",
-    "plot": "Todos los planetas de la galaxia Zaelion compiten en la Copa de Galactik Football, un torneo que va más allá del deporte para ser el reto del verdadero equilibrio de poder en la galaxia. El nuevo fútbol es mucho más técnico y fantástico, se ha modificado de acuerdo con la tecnología futurista y con nuevos y extraordinarios poderes conocidos con el nombre genérico de flux. El equipo de los Snow Kids, del planeta congelado Akillian, está formado por un grupo de jóvenes jugadores de extraordinarias cualidades: D´Jok un increíble chutador, Rocket, el organizador del juego; Tia, de un espectacular juego acrobático, el rapidísimo Micro Ice, la dura defensa Mei, el disciplinado Thran y el portero Ahito. Todos ellos dirigidos por el entrenador Aarch, deberán afrontar el reto de ganar la Copa, venciendo al resto de equipos, integrados por alienígenas y droides...",
-    "poster": "https://image.tmdb.org/t/p/w500/yTJFpRHpHSGnK7etn8YEhgMcRra.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/fMz59sG9qvQHEJRvnQIDlkS3FWD.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Sci-Fi & Fantasy",
-      "Comedia"
-    ],
-    "year": "2006",
-    "rating": "7.7",
-    "updated": "2026-12-22 23:01:59",
-    "type": "series"
-  },
-  {
     "tmdb": 958,
     "title": "Transformers Beast Wars",
     "plot": "Megatron, un líder nato Predacon, roba junto con varios de sus Predacons el Disco Dorado, un disco con información muy valiosa sobre el pasado y el futuro. Durante su huida, una nave exploradora Maximal comandada por Optimus Primal, recibe el mensaje de que Megatron debe ser detenido y se dispone a perseguirlo. En la persecución, atraviesan una onda Transwarp temporal, que los lleva a quién sabe dónde. Las dos naves se enfrentan cerca de la atmósfera de un planeta, y ambas quedan dañadas, siendo atraídas inevitablemente por la fuerza gravitatoria del planeta, cayendo cada una, en un lugar distinto de aquel lugar inhóspito.",
@@ -698,19 +769,37 @@
     "type": "series"
   },
   {
-    "tmdb": 214603,
-    "title": "Este mundo no me hará mala persona",
-    "plot": "Un viejo amigo regresa tras años de ausencia y no reconoce el barrio donde creció. Zerocalcare quiere echarle una mano, ¿pero qué elección es la correcta?",
-    "poster": "https://image.tmdb.org/t/p/w500/gmiBndo9oL9oih5UGMml5ptP2ef.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/wBs20hL8Sr9qHNxfwD3TNhJ3LOd.jpg",
+    "tmdb": 88393,
+    "title": "Mighty Little Bheem",
+    "plot": "Sin sinopsis disponible.",
+    "poster": "https://image.tmdb.org/t/p/w500/2iw5aWhN5quKEE4j59AKjOlzR6B.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2HpKgMR7HM1KEyT1BjtcK1LASkG.jpg",
     "category": "Dibujos",
     "genres": [
       "Animación",
+      "Kids",
       "Comedia",
-      "Drama"
+      "Familia"
+    ],
+    "year": "2019",
+    "rating": "8.1",
+    "updated": "2026-12-22 23:01:59",
+    "type": "series"
+  },
+  {
+    "tmdb": 234897,
+    "title": "Nexo Paria",
+    "plot": "Un mundo santuario del Imperium situado en el Nexo Paria ha caído en manos de los Necrones. Tras la victoria de los invasores, tan solo unos pocos grupos aislados de supervivientes imperiales continúan ofreciendo resistencia frente a las fuerzas xenos.",
+    "poster": "https://image.tmdb.org/t/p/w500/cP2hSR4oouJMA6dyHAuVVAIifVn.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/iw9vVNvoYA86Y0GFzU2vbaaVBTg.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Sci-Fi & Fantasy",
+      "Action & Adventure"
     ],
     "year": "2023",
-    "rating": "8.1",
+    "rating": "8",
     "updated": "2026-12-22 23:01:59",
     "type": "series"
   },
@@ -734,19 +823,19 @@
     "type": "series"
   },
   {
-    "tmdb": 219543,
-    "title": "Comando Monster",
-    "plot": "En esta serie de animación de DC, un equipo secreto de monstruos son el último resorte para misiones que son demasiado peligrosas para los humanos.",
-    "poster": "https://image.tmdb.org/t/p/w500/5LJHcVhKbYyNuBMN2d4LAhDsP2P.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/y8T8BhptuHFPR0hCGcUSMyUfUfm.jpg",
+    "tmdb": 897,
+    "title": "Las macabras aventuras de Billy y Mandy",
+    "plot": "La serie cuenta la vida de dos niños de 10 años, Billy y Mandy, quienes han obligado a la Muerte, conocido como \"Calavera\", a ser su mejor amigo para siempre, después de ganar una apuesta relacionada con el hámster enfermo de Billy.",
+    "poster": "https://image.tmdb.org/t/p/w500/kbFIKt6NGppNr7OOn288A8gBObs.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/7aWytAE9Gcf6UZXcS6ejJEdEhEb.jpg",
     "category": "Dibujos",
     "genres": [
       "Animación",
-      "Sci-Fi & Fantasy",
-      "Action & Adventure"
+      "Comedia",
+      "Kids"
     ],
-    "year": "2024",
-    "rating": "7.7",
+    "year": "2001",
+    "rating": "8.1",
     "updated": "2026-12-22 23:01:59",
     "type": "series"
   },
@@ -764,23 +853,6 @@
     ],
     "year": "2022",
     "rating": "7.9",
-    "updated": "2026-12-22 23:01:59",
-    "type": "series"
-  },
-  {
-    "tmdb": 92684,
-    "title": "Los últimos frikis del mundo",
-    "plot": "Jack Sullivan es un niño huérfano de 13 años que vive junto a su panda de amigos en una casa asentada en un árbol mientras juegan a videojuegos y luchan contra zombies tras sufrir un apocalipsis mundial.",
-    "poster": "https://image.tmdb.org/t/p/w500/lTpGn2hgB0WGFGp6Q6ArkEWWTsk.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/8mNQpab95fhyR2JF4nJ6dIORwKJ.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Sci-Fi & Fantasy"
-    ],
-    "year": "2019",
-    "rating": "8.0",
     "updated": "2026-12-22 23:01:59",
     "type": "series"
   },
@@ -804,23 +876,6 @@
     "type": "series"
   },
   {
-    "tmdb": 897,
-    "title": "Las macabras aventuras de Billy y Mandy",
-    "plot": "La serie cuenta la vida de dos niños de 10 años, Billy y Mandy, quienes han obligado a la Muerte, conocido como \"Calavera\", a ser su mejor amigo para siempre, después de ganar una apuesta relacionada con el hámster enfermo de Billy.",
-    "poster": "https://image.tmdb.org/t/p/w500/kbFIKt6NGppNr7OOn288A8gBObs.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/7aWytAE9Gcf6UZXcS6ejJEdEhEb.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Kids"
-    ],
-    "year": "2001",
-    "rating": "8.1",
-    "updated": "2026-12-22 23:01:59",
-    "type": "series"
-  },
-  {
     "tmdb": 289892,
     "title": "Helluva Boss",
     "plot": "En el infierno, el diablillo Blitzø (la 'o' es silenciosa) dirige un negocio de asesinos que apunta al mundo de los vivos, utilizando un libro de hechizos prestado de un príncipe del inframundo. Con los empleados Moxxie, Millie y Loona, intentan sobrevivir el uno al otro mientras mantienen el negocio a flote.",
@@ -839,71 +894,71 @@
     "type": "series"
   },
   {
-    "tmdb": 204154,
-    "title": "Planeta de recolectores",
-    "plot": "Cuando un carguero del espacio profundo es dañado por una llamarada solar, su tripulación sobreviviente queda varada en un planeta hermoso e implacable. Comienzan a entender la verdadera naturaleza de este planeta mientras intentan sobrevivir el tiempo suficiente para escapar o ser rescatados.",
-    "poster": "https://image.tmdb.org/t/p/w500/iMGhp7CG8pwt3o5VdeVjUEvhzfT.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/rTViEeltl4rO974PmkUAdhQqW2R.jpg",
+    "tmdb": 1546,
+    "title": "La banda del patio",
+    "plot": "Serie de TV (1997-2001). 6 temporadas. 65 episodios. TJ, Vince, Mikey, Spinelli, Gretchen y Gus son un grupo de compañeros de la escuela primaria. Cada día será una aventura nueva en donde convivirán diariamente con decenas de curiosos personajes como la señorita Finster, el Rey Bob, los excavadores, la chica del columpio, el grupo de las \"Ashleys\" o los salvajes de párvulos. En el año 2001, coincidiendo con la última temporada, se hizo una película \"La banda del patio\" dirigida por Chuck Sheetz, el director que más capítulos había realizado de la serie. (FILMAFFINITY)",
+    "poster": "https://image.tmdb.org/t/p/w500/pXuTAVczw33OQlfOwp7s7t5HO6A.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/PJSgscE4Es0TXmgIqp3X6ey8Ux.jpg",
     "category": "Dibujos",
     "genres": [
-      "Sci-Fi & Fantasy",
-      "Drama",
       "Animación",
-      "Action & Adventure"
+      "Kids",
+      "Comedia"
     ],
-    "year": "2023",
-    "rating": "8.4",
+    "year": "1997",
+    "rating": "7.7",
+    "updated": "2026-12-22 23:01:59",
+    "type": "series"
+  },
+  {
+    "tmdb": 138502,
+    "title": "X-Men '97",
+    "plot": "X-Men '97 vuelve a la icónica época de los años 90, donde los X-Men, un grupo de mutantes que utilizan sus asombrosos poderes para proteger a un mundo que los odia y los teme, se enfrentarán a su mayor desafío y a un nuevo, insospechado y peligroso futuro.",
+    "poster": "https://image.tmdb.org/t/p/w500/oudLzoZ9vqcH7BQAOAeHeC7bcjT.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/jIyEmnBrZtl6SEWyBoMO2hZnzMa.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "year": "2024",
+    "rating": "8.7",
     "updated": "2026-12-22 23:01:57",
     "type": "series"
   },
   {
-    "tmdb": 348746,
-    "title": "Pixies",
-    "plot": "Joe Beck ha perdido el amor de su vida gracias a la Maldición de un Duendecillo y ahora tiene que entender cómo recuperar a su muchacha, aprender más sobre los Duendecillos misteriosos y deshacer un hecho malo que hizo hace mucho",
-    "poster": "https://image.tmdb.org/t/p/w500/hX9TgZ3bnCu3QGwC0ISAowAiNfJ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/vief1bhPXQAnMK6XyYVS238qAyf.jpg",
+    "tmdb": 678287,
+    "title": "Marmaduke",
+    "plot": "Un perro faldero demasiado grande, con una veta irascible y una inclinación por las travesuras, se atempera con un profundo sentido de amor y responsabilidad por su familia.",
+    "poster": "https://image.tmdb.org/t/p/w500/v6DRsmj7PQdV9v6Dou20LukmIys.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/9reeTZvfiRq2uUHyc6HGNBHhQPz.jpg",
     "category": "Dibujos",
     "genres": [
-      "Comedia",
-      "Animación"
-    ],
-    "year": "2015",
-    "rating": "4.6",
-    "updated": "2026-12-22 23:01:57",
-    "type": "movie"
-  },
-  {
-    "tmdb": 314387,
-    "title": "Scooby-Doo! Mecha Mutt Menace",
-    "plot": "Sin sinopsis disponible.",
-    "poster": "https://image.tmdb.org/t/p/w500/sxPz7XeQ6qDYBNHOjOwolFIDb3F.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/iwYCaMuiYbAEsU0qCuClH9tNwMt.jpg",
-    "category": "Dibujos",
-    "genres": [
+      "Animación",
       "Familia",
       "Comedia",
-      "Misterio",
-      "Animación"
+      "Aventura"
     ],
-    "year": "2013",
-    "rating": "8.1",
+    "year": "2022",
+    "rating": "5.0",
     "updated": "2026-12-22 23:01:57",
     "type": "movie"
   },
   {
-    "tmdb": 93241,
-    "title": "Uzumaki",
-    "plot": "La historia de terror sigue a los habitantes de una ciudad en la que ocurren fenómenos extraños relacionados con una figura en forma de espiral.",
-    "poster": "https://image.tmdb.org/t/p/w500/wtQIgqEQEIQnNqLVGTShUf7qLap.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/9VF97vk4WPOAZ9s8nqK3PJYJgnN.jpg",
+    "tmdb": 15260,
+    "title": "Hora de aventuras",
+    "plot": "Un niño de 12 años y su mejor amigo, un sabio perro de 28 años con poderes mágicos, se embarcan en una serie de aventuras surrealistas.",
+    "poster": "https://image.tmdb.org/t/p/w500/vpnV0g2VOounP0kHNi86oBPceMY.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/d8rse1RgMzXwmZvBpDvcG1VUO2Y.jpg",
     "category": "Dibujos",
     "genres": [
-      "Misterio",
-      "Drama",
-      "Animación"
+      "Animación",
+      "Comedia",
+      "Sci-Fi & Fantasy"
     ],
-    "year": "2024",
-    "rating": "7",
+    "year": "2010",
+    "rating": "8.5",
     "updated": "2026-12-22 23:01:57",
     "type": "series"
   },
@@ -925,37 +980,39 @@
     "type": "series"
   },
   {
-    "tmdb": 205783,
-    "title": "Bee and PuppyCat",
-    "plot": "En una encantadora isla mágica, la impulsiva Bee y su peludo amigo viven toda clase de aventuras mientras trabajan para una agencia intergaláctica de empleos temporales.",
-    "poster": "https://image.tmdb.org/t/p/w500/2FVCmGRtGK2D8MdpomEpmJjJral.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/jsBCGPk1z4WJvmGRKfmXono3PtL.jpg",
+    "tmdb": 13354,
+    "title": "Scooby-Doo y el abominable hombre de las nieves",
+    "plot": "Las vacaciones a París son interrumpidas cuando Scooby Doo y Shaggy pierden su conexión y accidentalmente, acaban en medio de una expedición de paracaidismo en el Himalaya. Allí se enfrentarán al espantoso y legendario abominable hombre de las nieves.",
+    "poster": "https://image.tmdb.org/t/p/w500/9HUqPRMjSBE09XTyVrjObFNykKV.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/b3YTgRg33zNzn60Fi44Z1LpwAUO.jpg",
     "category": "Dibujos",
     "genres": [
-      "Animación",
+      "Familia",
       "Comedia",
-      "Sci-Fi & Fantasy"
+      "Animación",
+      "Aventura",
+      "Misterio"
     ],
-    "year": "2022",
-    "rating": "8.5",
+    "year": "2007",
+    "rating": "7.3",
     "updated": "2026-12-22 23:01:57",
-    "type": "series"
+    "type": "movie"
   },
   {
-    "tmdb": 13350,
-    "title": "Scooby-Doo y la escuela de fantasmas",
-    "plot": "El misterio escolar comienza cuando Shaggy se inscribe como maestro de gimnasia en el Colegio para Fantasmas de Miss Grimwood. Pronto, descubrirá que los alumnos son... ¡las hijas de los monstruos más famosos y terroríficos del mundo entero!",
-    "poster": "https://image.tmdb.org/t/p/w500/teAfrJEnsQUVFHSz5V9XsseZugJ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ofM2bez3pE2SJBZAUyoQDdVPkJS.jpg",
+    "tmdb": 17681,
+    "title": "Scooby-Doo y el fantasma de la bruja",
+    "plot": "La pandilla viaja a Nueva Inglaterra al Gran Festival de la Vendimia, invitados por Ben, un famoso escritor de novelas de terror. Todo va bien hasta que descubren que el lugar está embrujado por Sarah, un mujer que perteneció a la familia de Ben en el pasado. Hay que revelar el misterio de si Sarah era una mujer de buen corazón o una bruja...",
+    "poster": "https://image.tmdb.org/t/p/w500/aVS9CqFgfkypqLoljg1VDHSvMmB.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/h84z0EDepDePgaoiW9QSj8RjXED.jpg",
     "category": "Dibujos",
     "genres": [
-      "Animación",
-      "Familia",
-      "Película de TV",
+      "Comedia",
       "Misterio",
-      "Fantasía"
+      "Familia",
+      "Fantasía",
+      "Animación"
     ],
-    "year": "1988",
+    "year": "1999",
     "rating": "7.4",
     "updated": "2026-12-22 23:01:57",
     "type": "movie"
@@ -979,23 +1036,6 @@
     "type": "series"
   },
   {
-    "tmdb": 138502,
-    "title": "X-Men '97",
-    "plot": "X-Men '97 vuelve a la icónica época de los años 90, donde los X-Men, un grupo de mutantes que utilizan sus asombrosos poderes para proteger a un mundo que los odia y los teme, se enfrentarán a su mayor desafío y a un nuevo, insospechado y peligroso futuro.",
-    "poster": "https://image.tmdb.org/t/p/w500/oudLzoZ9vqcH7BQAOAeHeC7bcjT.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/jIyEmnBrZtl6SEWyBoMO2hZnzMa.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Action & Adventure",
-      "Sci-Fi & Fantasy"
-    ],
-    "year": "2024",
-    "rating": "8.7",
-    "updated": "2026-12-22 23:01:57",
-    "type": "series"
-  },
-  {
     "tmdb": 73488,
     "title": "Los cuentos de la calle broca",
     "plot": "Los cuentos de la calle Broca está inspirada la antología de cuentos homónima escrita por Pierre Gripari en 1967.",
@@ -1013,55 +1053,19 @@
     "type": "series"
   },
   {
-    "tmdb": 15260,
-    "title": "Hora de aventuras",
-    "plot": "Un niño de 12 años y su mejor amigo, un sabio perro de 28 años con poderes mágicos, se embarcan en una serie de aventuras surrealistas.",
-    "poster": "https://image.tmdb.org/t/p/w500/vpnV0g2VOounP0kHNi86oBPceMY.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/d8rse1RgMzXwmZvBpDvcG1VUO2Y.jpg",
+    "tmdb": 93241,
+    "title": "Uzumaki",
+    "plot": "La historia de terror sigue a los habitantes de una ciudad en la que ocurren fenómenos extraños relacionados con una figura en forma de espiral.",
+    "poster": "https://image.tmdb.org/t/p/w500/wtQIgqEQEIQnNqLVGTShUf7qLap.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/9VF97vk4WPOAZ9s8nqK3PJYJgnN.jpg",
     "category": "Dibujos",
     "genres": [
-      "Animación",
-      "Comedia",
-      "Sci-Fi & Fantasy"
+      "Misterio",
+      "Drama",
+      "Animación"
     ],
-    "year": "2010",
-    "rating": "8.5",
-    "updated": "2026-12-22 23:01:57",
-    "type": "series"
-  },
-  {
-    "tmdb": 678287,
-    "title": "Marmaduke",
-    "plot": "Un perro faldero demasiado grande, con una veta irascible y una inclinación por las travesuras, se atempera con un profundo sentido de amor y responsabilidad por su familia.",
-    "poster": "https://image.tmdb.org/t/p/w500/v6DRsmj7PQdV9v6Dou20LukmIys.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/9reeTZvfiRq2uUHyc6HGNBHhQPz.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Familia",
-      "Comedia",
-      "Aventura"
-    ],
-    "year": "2022",
-    "rating": "5.0",
-    "updated": "2026-12-22 23:01:57",
-    "type": "movie"
-  },
-  {
-    "tmdb": 31109,
-    "title": "Ben 10: Ultimate Alien",
-    "plot": "El Omnitrix ha sido destruido y Ben ahora debe aprender a dominar los secretos de nuevo Ultimatrix, un dispositivo parecido a un guantelete que no sólo le permite para transformar en una numerosa variedad de super héroes, también le da el poder increíble y la capacidad de activar una nueva version de sus transformaciones alienígenas. Él también puede transformarse en sus antiguos alienígenas de las series anteriores. Además, un admirador jóven llamado Jimmy Jones descubre la identidad secreta de Ben y lo revela poco después de la derrota de Vilgax. Contrapuesto al estrellato recién descubierto, Ben debe manejar a sus admiradores obsesivos y escépticos. Con Gwen, Kevin y Abuelo Max todavía en su lado, Ben sigue combatiendo amenazas alienígenas de la galaxia con un nuevo villano llamado Agreggor.",
-    "poster": "https://image.tmdb.org/t/p/w500/n4KwrlUKO9S4GvOdZzmnz4zOxx7.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/oGEF6kQLGsreSrUtcKg4F2p1Bqz.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Action & Adventure",
-      "Sci-Fi & Fantasy",
-      "Kids"
-    ],
-    "year": "2010",
-    "rating": "8.2",
+    "year": "2024",
+    "rating": "7",
     "updated": "2026-12-22 23:01:57",
     "type": "series"
   },
@@ -1085,6 +1089,23 @@
     "type": "series"
   },
   {
+    "tmdb": 205783,
+    "title": "Bee and PuppyCat",
+    "plot": "En una encantadora isla mágica, la impulsiva Bee y su peludo amigo viven toda clase de aventuras mientras trabajan para una agencia intergaláctica de empleos temporales.",
+    "poster": "https://image.tmdb.org/t/p/w500/2FVCmGRtGK2D8MdpomEpmJjJral.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/jsBCGPk1z4WJvmGRKfmXono3PtL.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Sci-Fi & Fantasy"
+    ],
+    "year": "2022",
+    "rating": "8.5",
+    "updated": "2026-12-22 23:01:57",
+    "type": "series"
+  },
+  {
     "tmdb": 74243,
     "title": "Scream Street",
     "plot": "Scream Street es un espectáculo de animación stop-motion de 52 x 11 minutos, divertido, aterrador y asqueroso. Un espectáculo de comedia de terror y estilo rápido y elegante, basado en la exitosa serie de libros, que sigue a Luke Watson: ¡un adolescente normal aparte del gen del hombre lobo! Cuando el Hogar Gubernamental de Formas de Vida Inusuales (G.H.O.U.L.) se entera del hábito peludo de Luke, lo transfieren a él y a sus padres a Scream Street.",
@@ -1100,18 +1121,18 @@
     "type": "series"
   },
   {
-    "tmdb": 86831,
-    "title": "Love, Death & Robots",
-    "plot": "Seres terroríficos, sorpresas retorcidas y humor negro convergen en esta antología de relatos animados para adultos presentada por Tim Miller y David Fincher.",
-    "poster": "https://image.tmdb.org/t/p/w500/vL5BQvXH96cJzmNK5n7QliQxy90.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/3L8oAMr4B72XNoKAs3FY9EfKcVY.jpg",
+    "tmdb": 117162,
+    "title": "¡Corre, perro, corre!",
+    "plot": "La hábil e ingeniosa perrita Tag y su mejor amigo Chuchi van a la caza de aventuras mientras solucionan problemas y ayudan a los habitantes de Villapata.",
+    "poster": "https://image.tmdb.org/t/p/w500/qHwkhQZ8YpHS3Wz7EWUzwp5WEpR.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/A9ktTOdkwTKOdSaJDCXozLt1YRm.jpg",
     "category": "Dibujos",
     "genres": [
       "Animación",
-      "Sci-Fi & Fantasy"
+      "Kids"
     ],
-    "year": "2019",
-    "rating": "8.1",
+    "year": "2021",
+    "rating": "8.5",
     "updated": "2026-12-22 23:01:57",
     "type": "series"
   },
@@ -1134,138 +1155,183 @@
     "type": "series"
   },
   {
-    "tmdb": 117162,
-    "title": "¡Corre, perro, corre!",
-    "plot": "La hábil e ingeniosa perrita Tag y su mejor amigo Chuchi van a la caza de aventuras mientras solucionan problemas y ayudan a los habitantes de Villapata.",
-    "poster": "https://image.tmdb.org/t/p/w500/qHwkhQZ8YpHS3Wz7EWUzwp5WEpR.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/A9ktTOdkwTKOdSaJDCXozLt1YRm.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Kids"
-    ],
-    "year": "2021",
-    "rating": "8.5",
-    "updated": "2026-12-22 23:01:57",
-    "type": "series"
-  },
-  {
-    "tmdb": 256747,
-    "title": "¡Sí, j*der! Una serie con la que todos nos identificamos",
-    "plot": "La serie sigue a tres amigas viviendo la feminidad en un mundo impredecible y dominado por la tecnología.",
-    "poster": "https://image.tmdb.org/t/p/w500/aBX5oD3W7PqK9qKsfZBvr9UghWj.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/yXK0KSc89P5iTtoaFPXG9kNDoPU.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Comedia",
-      "Animación"
-    ],
-    "year": "2025",
-    "rating": "7.6",
-    "updated": "2026-12-22 23:01:57",
-    "type": "series"
-  },
-  {
-    "tmdb": 17681,
-    "title": "Scooby-Doo y el fantasma de la bruja",
-    "plot": "La pandilla viaja a Nueva Inglaterra al Gran Festival de la Vendimia, invitados por Ben, un famoso escritor de novelas de terror. Todo va bien hasta que descubren que el lugar está embrujado por Sarah, un mujer que perteneció a la familia de Ben en el pasado. Hay que revelar el misterio de si Sarah era una mujer de buen corazón o una bruja...",
-    "poster": "https://image.tmdb.org/t/p/w500/aVS9CqFgfkypqLoljg1VDHSvMmB.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/h84z0EDepDePgaoiW9QSj8RjXED.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Comedia",
-      "Misterio",
-      "Familia",
-      "Fantasía",
-      "Animación"
-    ],
-    "year": "1999",
-    "rating": "7.4",
-    "updated": "2026-12-22 23:01:57",
-    "type": "movie"
-  },
-  {
-    "tmdb": 284908,
-    "title": "Scooby-Doo! Spooky Games",
-    "plot": "Sin sinopsis disponible.",
-    "poster": "https://image.tmdb.org/t/p/w500/AjY5HHXgQEk3kFXRHTvLZpaOeOJ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/rSm57S0jnq6aXEx03NvGkHWWe5p.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Misterio",
-      "Animación",
-      "Familia",
-      "Comedia"
-    ],
-    "year": "2012",
-    "rating": "8.2",
-    "updated": "2026-12-22 23:01:57",
-    "type": "movie"
-  },
-  {
-    "tmdb": 67821,
-    "title": "El pequeño rey Macius - La película",
-    "plot": "La muerte repentina de su padre le tomará a Macius la enorme responsabilidad que conlleva ser rey, a pesar de tener solo nueve años. Después de ser presentado como el nuevo rey, tendrá el poder de cambiar el mundo y las cosas que no le gustan. Aunque su principal enemigo, General, intentará por todos los medios evitar que Macius realice un buen trabajo como soberano, el joven rey tiene buenos amigos para ayudarlo en todo lo que necesita.",
-    "poster": "https://image.tmdb.org/t/p/w500/dp9oxtbOGIcb9pfMboxWRQy3YlX.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/kWbejfQMDI46fGxXB7zQqnKBkJm.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Familia"
-    ],
-    "year": "2007",
-    "rating": "4",
-    "updated": "2026-12-22 23:01:57",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1045636,
-    "title": "La Tropa Acción salva la Navidad",
-    "plot": "Cuando el codicioso Teddy Von Meloquedo idea un plan para robar la alegría navideña a la gente de Hope Springs, la Tropa Acción ayuda a Santa Claus a arreglar las cosas.",
-    "poster": "https://image.tmdb.org/t/p/w500/48UsicWkmpDvYwOyd6XiLirqXZ5.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/cnyQ4hiAKMSLvelXkxzjz4EFgDm.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Familia"
-    ],
-    "year": "2022",
-    "rating": "4.9",
-    "updated": "2026-12-22 23:01:57",
-    "type": "movie"
-  },
-  {
-    "tmdb": 940009,
-    "title": "Ray Gunn",
-    "plot": "Sin sinopsis disponible.",
-    "poster": "https://image.tmdb.org/t/p/w500/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/fIasmgdkIAJVMrDsPtjVQJR8DsT.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Ciencia ficción",
-      "Crimen",
-      "Misterio"
-    ],
-    "year": "2026",
-    "rating": "7.8",
-    "updated": "2026-12-22 23:01:57",
-    "type": "movie"
-  },
-  {
-    "tmdb": 604,
-    "title": "Teen Titans",
-    "plot": "La serie gira en torno a un grupo de superhéroes adolescentes llamado los Teen Titans formado por Robin, Cyborg, Raven, Starfire, Chico Bestia y Terra (se unió al equipo sólo por un breve tiempo). El equipo tiene sus cuarteles generales en la Torre de los Titanes (un edificio con forma de T) y protegen Jump City, una ciudad que tiene un vago parecido con San Francisco y que está en la costa oeste de Estados Unidos.",
-    "poster": "https://image.tmdb.org/t/p/w500/txuXDV4tb4xEkE4C6xeYMU4McT.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ilKbbbCYjerHXQr6NRuKPu9DBsJ.jpg",
+    "tmdb": 31109,
+    "title": "Ben 10: Ultimate Alien",
+    "plot": "El Omnitrix ha sido destruido y Ben ahora debe aprender a dominar los secretos de nuevo Ultimatrix, un dispositivo parecido a un guantelete que no sólo le permite para transformar en una numerosa variedad de super héroes, también le da el poder increíble y la capacidad de activar una nueva version de sus transformaciones alienígenas. Él también puede transformarse en sus antiguos alienígenas de las series anteriores. Además, un admirador jóven llamado Jimmy Jones descubre la identidad secreta de Ben y lo revela poco después de la derrota de Vilgax. Contrapuesto al estrellato recién descubierto, Ben debe manejar a sus admiradores obsesivos y escépticos. Con Gwen, Kevin y Abuelo Max todavía en su lado, Ben sigue combatiendo amenazas alienígenas de la galaxia con un nuevo villano llamado Agreggor.",
+    "poster": "https://image.tmdb.org/t/p/w500/n4KwrlUKO9S4GvOdZzmnz4zOxx7.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/oGEF6kQLGsreSrUtcKg4F2p1Bqz.jpg",
     "category": "Dibujos",
     "genres": [
       "Animación",
       "Action & Adventure",
+      "Sci-Fi & Fantasy",
+      "Kids"
+    ],
+    "year": "2010",
+    "rating": "8.2",
+    "updated": "2026-12-22 23:01:57",
+    "type": "series"
+  },
+  {
+    "tmdb": 86831,
+    "title": "Love, Death & Robots",
+    "plot": "Seres terroríficos, sorpresas retorcidas y humor negro convergen en esta antología de relatos animados para adultos presentada por Tim Miller y David Fincher.",
+    "poster": "https://image.tmdb.org/t/p/w500/vL5BQvXH96cJzmNK5n7QliQxy90.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/3L8oAMr4B72XNoKAs3FY9EfKcVY.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
       "Sci-Fi & Fantasy"
     ],
-    "year": "2003",
+    "year": "2019",
+    "rating": "8.1",
+    "updated": "2026-12-22 23:01:57",
+    "type": "series"
+  },
+  {
+    "tmdb": 204154,
+    "title": "Planeta de recolectores",
+    "plot": "Cuando un carguero del espacio profundo es dañado por una llamarada solar, su tripulación sobreviviente queda varada en un planeta hermoso e implacable. Comienzan a entender la verdadera naturaleza de este planeta mientras intentan sobrevivir el tiempo suficiente para escapar o ser rescatados.",
+    "poster": "https://image.tmdb.org/t/p/w500/iMGhp7CG8pwt3o5VdeVjUEvhzfT.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/rTViEeltl4rO974PmkUAdhQqW2R.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Sci-Fi & Fantasy",
+      "Drama",
+      "Animación",
+      "Action & Adventure"
+    ],
+    "year": "2023",
+    "rating": "8.4",
+    "updated": "2026-12-22 23:01:57",
+    "type": "series"
+  },
+  {
+    "tmdb": 245881,
+    "title": "¡Scooby-Doo!: Navidades siniestras",
+    "plot": "Shaggy, Scooby-Doo y la pandilla participan en desfile de vacaciones en Navidad de una tienda de juguetes donde descubren la torre del reloj embrujada abandonada con un problemático pasado, un siniestro muñeco de nieve acosa a las calles y acompañado de una gran tormenta de nieve, que amenaza con cerrar la tienda de juguetes para siempre y solo Shaggy, Scooby y la Pandilla de Misterios S.A., son capaces de resolver el misterio.",
+    "poster": "https://image.tmdb.org/t/p/w500/rVd898dHDsKMqKYtXhCZXjnrwCA.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/AqhARqCkWCjf22JrmybJZu3GsRQ.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Misterio",
+      "Animación",
+      "Aventura",
+      "Comedia",
+      "Familia"
+    ],
+    "year": "2012",
+    "rating": "8.0",
+    "updated": "2026-12-22 23:01:57",
+    "type": "movie"
+  },
+  {
+    "tmdb": 314387,
+    "title": "Scooby-Doo! Mecha Mutt Menace",
+    "plot": "Sin sinopsis disponible.",
+    "poster": "https://image.tmdb.org/t/p/w500/sxPz7XeQ6qDYBNHOjOwolFIDb3F.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/iwYCaMuiYbAEsU0qCuClH9tNwMt.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Familia",
+      "Comedia",
+      "Misterio",
+      "Animación"
+    ],
+    "year": "2013",
+    "rating": "8.1",
+    "updated": "2026-12-22 23:01:57",
+    "type": "movie"
+  },
+  {
+    "tmdb": 24787,
+    "title": "Scooby-Doo y los hermanos Boo",
+    "plot": "Cuando el tio de Shaggy le deja en su testamento una fortuna en joyas ocultas, Scooby y Scrappy se le unen en su concienzuda búsqueda del tesoro a través de los pasadizos y puertas secretas de la vieja mansión encantada de Beauregard. Aterrorizados pro el fantasma del tio de Shaggy, la banda pide ayuda a los indomables Hermanos Boo, una familia de fantasmas cazadores de espectros.",
+    "poster": "https://image.tmdb.org/t/p/w500/wQ1uDIfUvyHgGj2g5zLDAOx3HXS.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/5p9HiIQdUBOXjfz8ujFqaQRST8K.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Película de TV",
+      "Misterio",
+      "Comedia"
+    ],
+    "year": "1987",
+    "rating": "7.3",
+    "updated": "2026-12-22 23:01:57",
+    "type": "movie"
+  },
+  {
+    "tmdb": 418,
+    "title": "Un cachorro llamado Scooby Doo",
+    "plot": "Spin-Off de la serie original Scooby Doo que nos muestra las divertidas aventuras del joven cachorro Scooby y sus amigos Shaggy, Daphne, Velma y Fred cuando eran pequeños.",
+    "poster": "https://image.tmdb.org/t/p/w500/uk2LWNUuISMgeuuzQM2sSiN6DNM.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/tnGkk8SH68n6DbcFg3J4oVKA5Ml.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Misterio",
+      "Comedia",
+      "Familia",
+      "Kids"
+    ],
+    "year": "1988",
+    "rating": "7.5",
+    "updated": "2026-12-22 23:01:57",
+    "type": "series"
+  },
+  {
+    "tmdb": 235995,
+    "title": "Hot Wheels, ¡a correr!",
+    "plot": "Seis chavales van al campamento del Garaje Definitivo con el objetivo de aprender todo lo necesario para convertirse en la próxima generación de pilotos de Hot Wheels.",
+    "poster": "https://image.tmdb.org/t/p/w500/cAamhOi2YapbDz8ob2GDe1QvaX9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/7HFQqh7084HWqFoDkrStEZ0RE9J.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Kids",
+      "Action & Adventure"
+    ],
+    "year": "2024",
     "rating": "8.3",
+    "updated": "2026-12-22 23:01:57",
+    "type": "series"
+  },
+  {
+    "tmdb": 12902,
+    "title": "Scooby-Doo y el monstruo del lago Ness",
+    "plot": "Scooby-Doo, Shaggy y la pandilla de El Misterio, S.A. viajan a Escocia de vacaciones y se encuentran de pronto haciendo frente a la mayor monstruosidad que se podrían esperar: el monstruo del Lago Ness. ¿Pero existe de verdad? Las primeras evidencias apuntan a un sí.",
+    "poster": "https://image.tmdb.org/t/p/w500/xOfR8r6J5wFhuXPly16CVPWONV2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/mQqfADnMPodCsY6pamofoxKtQwm.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Familia",
+      "Aventura",
+      "Animación",
+      "Comedia",
+      "Fantasía",
+      "Misterio"
+    ],
+    "year": "2004",
+    "rating": "7.2",
+    "updated": "2026-12-22 23:01:57",
+    "type": "movie"
+  },
+  {
+    "tmdb": 6029,
+    "title": "Hot Wheels AcceleRacers - Shorts",
+    "plot": "El espectáculo toma los autos de juguete Hot Wheels de Mattel y los pone en una situación de reinicio, con carreras que recuerdan a Tron. Esta es una serie de secuelas de Hot Wheels World Race. Ambos espectáculos tienen lugar en California. Sony BMG distribuía una banda sonora y los juguetes se vendieron en las tiendas y se regalaron en la comida feliz de McDonald's.",
+    "poster": "https://image.tmdb.org/t/p/w500/bnP13nx6bgJ5fzqZSlknIaztvQd.jpg",
+    "backdrop": "",
+    "category": "Dibujos",
+    "genres": [
+      "Sci-Fi & Fantasy",
+      "Action & Adventure",
+      "Animación"
+    ],
+    "year": "2005",
+    "rating": "9.5",
     "updated": "2026-12-22 23:01:57",
     "type": "series"
   },
@@ -1290,21 +1356,465 @@
     "type": "movie"
   },
   {
-    "tmdb": 24787,
-    "title": "Scooby-Doo y los hermanos Boo",
-    "plot": "Cuando el tio de Shaggy le deja en su testamento una fortuna en joyas ocultas, Scooby y Scrappy se le unen en su concienzuda búsqueda del tesoro a través de los pasadizos y puertas secretas de la vieja mansión encantada de Beauregard. Aterrorizados pro el fantasma del tio de Shaggy, la banda pide ayuda a los indomables Hermanos Boo, una familia de fantasmas cazadores de espectros.",
-    "poster": "https://image.tmdb.org/t/p/w500/wQ1uDIfUvyHgGj2g5zLDAOx3HXS.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/5p9HiIQdUBOXjfz8ujFqaQRST8K.jpg",
+    "tmdb": 67821,
+    "title": "El pequeño rey Macius - La película",
+    "plot": "La muerte repentina de su padre le tomará a Macius la enorme responsabilidad que conlleva ser rey, a pesar de tener solo nueve años. Después de ser presentado como el nuevo rey, tendrá el poder de cambiar el mundo y las cosas que no le gustan. Aunque su principal enemigo, General, intentará por todos los medios evitar que Macius realice un buen trabajo como soberano, el joven rey tiene buenos amigos para ayudarlo en todo lo que necesita.",
+    "poster": "https://image.tmdb.org/t/p/w500/dp9oxtbOGIcb9pfMboxWRQy3YlX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/kWbejfQMDI46fGxXB7zQqnKBkJm.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Familia"
+    ],
+    "year": "2007",
+    "rating": "4",
+    "updated": "2026-12-22 23:01:57",
+    "type": "movie"
+  },
+  {
+    "tmdb": 103407,
+    "title": "Vera: Cuentos fantásticos",
+    "plot": "Gracias a la magia de la peonza de las historias, Vera y sus amigos versionan cuentos de toda la vida como \"Pinocho\" y \"Caperucita Roja\".",
+    "poster": "https://image.tmdb.org/t/p/w500/97zzdYwoQUYJmtk0vz4hnG7Xpzx.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/aBQSIJGC358DXkmffMMIbWO5MY5.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Kids",
+      "Animación"
+    ],
+    "year": "2020",
+    "rating": "8.5",
+    "updated": "2026-12-22 23:01:57",
+    "type": "series"
+  },
+  {
+    "tmdb": 576153,
+    "title": "Flee",
+    "plot": "Sin sinopsis disponible.",
+    "poster": "https://image.tmdb.org/t/p/w500/iYoEelzG4z98eoRGuD8dpVrHX0x.jpg",
+    "backdrop": "",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Ciencia ficción"
+    ],
+    "year": "2012",
+    "rating": "2.2",
+    "updated": "2026-12-22 23:01:57",
+    "type": "movie"
+  },
+  {
+    "tmdb": 31158,
+    "title": "Sandra, detective de cuentos",
+    "plot": "Sandra ha heredado de su abuelo la profesión de detective en el Mundo de los Cuentos, un lugar donde habitan los personajes de los cuentos de siempre. La jovencita cuenta con la ayuda de Fo, un elfo que le ayuda a resolver los misteriosos casos de ese mundo paralelo.",
+    "poster": "https://image.tmdb.org/t/p/w500/drfdWYyp1Tg27y99Rk3dWUI3pYt.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/eh4UaUMVoMVaXzgcYmOn0TXVz6k.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Misterio",
+      "Familia",
+      "Kids"
+    ],
+    "year": "2009",
+    "rating": "7.9",
+    "updated": "2026-12-22 23:01:57",
+    "type": "series"
+  },
+  {
+    "tmdb": 260310,
+    "title": "Space Dogs: Aventura en el espacio",
+    "plot": "Pushok, un atrevido cachorro astronauta, está en una misión para encontrar a su padre, que se encuentra atrapado en la luna. Desafi ando todas las posibilidades, Pushok despega en un cohete para rescatar a su familia, pero rápidamente descubre que no se encuentra solo y se topa en su camino con un mono y con pequeños alienígenas. ¿Podrá Pushok salvar a su familia? ¿Será esta una misión imposible?",
+    "poster": "https://image.tmdb.org/t/p/w500/85JSesbw7AFvmvn5smrxCXdWgM5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/bAmw3veZOgNbJ0XgeGudDIrQjl2.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Aventura",
+      "Animación",
+      "Comedia",
+      "Familia"
+    ],
+    "year": "2014",
+    "rating": "4.5",
+    "updated": "2026-12-22 23:01:57",
+    "type": "movie"
+  },
+  {
+    "tmdb": 32520,
+    "title": "Kika Superbruja",
+    "plot": "Sin sinopsis disponible.",
+    "poster": "https://image.tmdb.org/t/p/w500/zUNimbkO4sPzr77AJlUcNsW4tXf.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/abzY9qIBvvjHte8LhKkQCKxMyNF.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Familia"
+    ],
+    "year": "2004",
+    "rating": "10",
+    "updated": "2026-12-22 23:01:57",
+    "type": "series"
+  },
+  {
+    "tmdb": 131378,
+    "title": "Hora de aventuras: Fionna y Cake",
+    "plot": "Fionna y Cake, con la ayuda del anterior Rey del Hielo, se embarcan en una aventura multiversal y en un viaje de autodescubrimiento.",
+    "poster": "https://image.tmdb.org/t/p/w500/2tgXQ9NU48mNgpsEWfyVzTb2Ho8.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/vRAM2el4bAygzUWfwXdt34E71Ee.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Action & Adventure",
+      "Comedia",
+      "Sci-Fi & Fantasy"
+    ],
+    "year": "2023",
+    "rating": "8.6",
+    "updated": "2026-12-22 23:01:57",
+    "type": "series"
+  },
+  {
+    "tmdb": 81046,
+    "title": "El príncipe dragón",
+    "plot": "Un descubrimiento extraordinario inspira a dos príncipes y a la elfo que iba a matarlos a unir fuerzas para traer la paz entre sus pueblos.",
+    "poster": "https://image.tmdb.org/t/p/w500/z28WEP1zEECKuq5eFzFkEkRraEG.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/sD3OAmfxHRXWmZFROjRRL3HcPXj.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy",
+      "Familia"
+    ],
+    "year": "2018",
+    "rating": "8.1",
+    "updated": "2026-12-22 23:01:57",
+    "type": "series"
+  },
+  {
+    "tmdb": 20542,
+    "title": "Delgo",
+    "plot": "Delgo cuenta una historia situada en un mundo mágico en el que se combina acción, humor y romance; una fantasía con batallas épicas, traidores malignos, monstruos y héroes voladores. Delgo (estrenada el 12 de diciembre de 2008 en EEUU) ostenta el record de ser la película con peor inicio de público en cine, proyectándose en 2.000 salas y habiendo recaudado únicamente 500.000 dólares.",
+    "poster": "https://image.tmdb.org/t/p/w500/wtk430tDLZ0Ql5jCUWCja8qJJQQ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/phlfaINv7hOb7oCon3PHidPUHdF.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Aventura",
+      "Fantasía",
+      "Animación",
+      "Ciencia ficción",
+      "Familia"
+    ],
+    "year": "2008",
+    "rating": "4.5",
+    "updated": "2026-12-22 23:01:57",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1045636,
+    "title": "La Tropa Acción salva la Navidad",
+    "plot": "Cuando el codicioso Teddy Von Meloquedo idea un plan para robar la alegría navideña a la gente de Hope Springs, la Tropa Acción ayuda a Santa Claus a arreglar las cosas.",
+    "poster": "https://image.tmdb.org/t/p/w500/48UsicWkmpDvYwOyd6XiLirqXZ5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/cnyQ4hiAKMSLvelXkxzjz4EFgDm.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Familia"
+    ],
+    "year": "2022",
+    "rating": "4.9",
+    "updated": "2026-12-22 23:01:57",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1061798,
+    "title": "Jim Queen",
+    "plot": "En la escena gay parisina, Jim es el rey de Gym Queens, la comunidad más sexy y codiciada de las redes sociales. Un día, se da cuenta de que ha sido infectado por Heterosis, un extraño virus que diezma la comunidad y convierte a los gays en... ¡heterosexuales! Jim pierde su trono y es abandonado por todo su entorno. Todos menos un seguidor: Lucien, un escuálido joven virgen. Juntos, emprenden un viaje a través del Marais (el pueblo gay parisino), en busca del misterioso doctor Ragoult, que afirma haber encontrado una cura para el virus. Esta cura no sólo podría salvar a Jim, sino también evitar la extinción de la homosexualidad.",
+    "poster": "https://image.tmdb.org/t/p/w500/mpF0hbb9Z0SUuYSxLK2PUYImFjJ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/vQw05sfFEVCVpysDAU5C8NU1gMO.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia"
+    ],
+    "year": "2026",
+    "rating": "7.7",
+    "updated": "2026-12-22 23:01:57",
+    "type": "movie"
+  },
+  {
+    "tmdb": 297102,
+    "title": "Scooby-Doo! El gol tenebroso",
+    "plot": "Sin sinopsis disponible.",
+    "poster": "https://image.tmdb.org/t/p/w500/lgkNF6ZWoJ12O9XpxjVK2zNf5aw.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/vMnQQE7uhmw5ws1wd4osMNLh1Sd.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Familia",
+      "Misterio",
+      "Animación",
+      "Comedia"
+    ],
+    "year": "2014",
+    "rating": "8.1",
+    "updated": "2026-12-22 23:01:57",
+    "type": "movie"
+  },
+  {
+    "tmdb": 68340,
+    "title": "El Chapulín Colorado animado",
+    "plot": "Un héroe usa su carisma para ayudar a los indefensos quienes terminan ayudándolo a él, causando situaciones graciosas y muy divertidas.",
+    "poster": "https://image.tmdb.org/t/p/w500/nO9Ik4eH7RTX9r11qPtUWfMsWJA.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/jAs6nprfPlm9Mh2lCLVoCtq0T5r.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Familia"
+    ],
+    "year": "2015",
+    "rating": "8.5",
+    "updated": "2026-12-22 23:01:57",
+    "type": "series"
+  },
+  {
+    "tmdb": 126506,
+    "title": "Smiling Friends",
+    "plot": "Smiling Friends es una pequeña empresa dedicada a repartir felicidad por el mundo, donde sus trabajadores vivirán locas aventuras.",
+    "poster": "https://image.tmdb.org/t/p/w500/q3CSxl3G06MBc73TpHWwBYYTPxL.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/qjHTkQ3QUlw6sxkIhugqNYsRJnR.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Sci-Fi & Fantasy"
+    ],
+    "year": "2020",
+    "rating": "8.6",
+    "updated": "2026-12-22 23:01:57",
+    "type": "series"
+  },
+  {
+    "tmdb": 604,
+    "title": "Teen Titans",
+    "plot": "La serie gira en torno a un grupo de superhéroes adolescentes llamado los Teen Titans formado por Robin, Cyborg, Raven, Starfire, Chico Bestia y Terra (se unió al equipo sólo por un breve tiempo). El equipo tiene sus cuarteles generales en la Torre de los Titanes (un edificio con forma de T) y protegen Jump City, una ciudad que tiene un vago parecido con San Francisco y que está en la costa oeste de Estados Unidos.",
+    "poster": "https://image.tmdb.org/t/p/w500/txuXDV4tb4xEkE4C6xeYMU4McT.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ilKbbbCYjerHXQr6NRuKPu9DBsJ.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "year": "2003",
+    "rating": "8.3",
+    "updated": "2026-12-22 23:01:57",
+    "type": "series"
+  },
+  {
+    "tmdb": 940009,
+    "title": "Ray Gunn",
+    "plot": "Sin sinopsis disponible.",
+    "poster": "https://image.tmdb.org/t/p/w500/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/fIasmgdkIAJVMrDsPtjVQJR8DsT.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Ciencia ficción",
+      "Crimen",
+      "Misterio"
+    ],
+    "year": "2026",
+    "rating": "7.8",
+    "updated": "2026-12-22 23:01:57",
+    "type": "movie"
+  },
+  {
+    "tmdb": 136994,
+    "title": "Grendel Grendel Grendel",
+    "plot": "Esta es una historia animada que cubre la antigua leyenda de Beowulf, narrada por el propio Grendel, el 'monstruo' de la leyenda. Dirigida más a adultos que a niños, esta versión presenta algunos giros interesantes del cuento tradicional y está basada en una novela del crítico y académico estadounidense John Gardner.",
+    "poster": "https://image.tmdb.org/t/p/w500/dRCY9pCrtQZOeLm6PvWUo5Ox78S.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/vZc5anOYvHHgn3R98wLDO23iaol.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Fantasía"
+    ],
+    "year": "1981",
+    "rating": "4.8",
+    "updated": "2026-12-22 23:01:57",
+    "type": "movie"
+  },
+  {
+    "tmdb": 587070,
+    "title": "Elcano y Magallanes: la primera vuelta al mundo",
+    "plot": "El primer viaje alrededor del mundo comenzó bajo el mando de Fernando de Magallanes y fue concluido por Juan Sebastián Elcano. Cinco barcos salieron de Sevilla el 20 de septiembre de 1519. Tormentas, hambrunas, tribus... Tres años después, solo uno logró regresar. Una increíble aventura alrededor del planeta cuya redondez fue finalmente comprobada.",
+    "poster": "https://image.tmdb.org/t/p/w500/4etn1Mbmkb4DZVKdOwwDAjYS4gR.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/73UaVMT3AlCsyEw1AYvvlzXchFK.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Aventura",
+      "Animación",
+      "Comedia",
+      "Familia",
+      "Historia"
+    ],
+    "year": "2019",
+    "rating": "5.5",
+    "updated": "2026-12-22 23:01:57",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1175959,
+    "title": "La Princesa Cisne: Mucho Más Que Para Siempre",
+    "plot": "Decididos a descubrir la verdad sobre su difunto padre, el rey Derek y la reina Odettese embarcan en una aventura épica. Como nuevos miembros del Concejo de Coronas, Derek y Odette empiezan a averiguar lo que verdaderamente pasó. Pero cuando alguien intenta acabar con sus vidas, deciden hacerse pasar por los Barrymore, unos famosos magos itinerantes.",
+    "poster": "https://image.tmdb.org/t/p/w500/3oKpJtSHtigndM1rsbEY60eer1L.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/eesx37T8UDuTKIRvmdGvGIKKcp3.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Aventura"
+    ],
+    "year": "2023",
+    "rating": "4.9",
+    "updated": "2026-12-22 23:01:57",
+    "type": "movie"
+  },
+  {
+    "tmdb": 45752,
+    "title": "¡Scooby-Doo! Miedo En El Campamento",
+    "plot": "Scooby-Doo y sus amigos se encuentran en un campamento de verano en el que cada vez que alguien cuenta una historia de miedo, la criatura de la que se habla ¡cobra vida!. Pero la pandilla de Misterio a La Orden no se asusta tan fácilmente. Reúnanse alrededor de la fogata para asar algunos chicos malos. Scooby-Doo, Shaggy, Freddy, Daphne y Vilma tratan de obtener pistas para resolver los misterios del Hombre del Bosque, el Pescador y el Espíritu del Cañón Negro. Y, por supuesto, ¡Shaggy y Scooby-Doo siguen muy de cerca el caso Qué hay para cenar!",
+    "poster": "https://image.tmdb.org/t/p/w500/odIvS781cBXRLkzlVis2jpQaxCz.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/oVROUaJkzEBAlNbUKnXQiiKbJRf.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Familia",
+      "Misterio"
+    ],
+    "year": "2010",
+    "rating": "7.7",
+    "updated": "2026-12-22 23:01:57",
+    "type": "movie"
+  },
+  {
+    "tmdb": 57532,
+    "title": "La Patrulla Canina",
+    "plot": "Protagonizada por 6 heroicos cachorros: Chase, Marshall, Rocky, Zuma, Rubble y Skye, que son entrenados y dirigidos por Ryder, un niño de 10 años que los rescató y les enseñó a utilizar sus habilidades para ayudar a los demás, formando la patrulla canina.",
+    "poster": "https://image.tmdb.org/t/p/w500/aTDo8zoo3wOW789rWYfHT83ufJ9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/7OrV2aAH5Yp7hA9zCCvUloLvZtl.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Kids"
+    ],
+    "year": "2013",
+    "rating": "7",
+    "updated": "2026-12-22 23:01:57",
+    "type": "series"
+  },
+  {
+    "tmdb": 344137,
+    "title": "The Scooby-Doo Show",
+    "plot": "Sin sinopsis disponible.",
+    "poster": "https://image.tmdb.org/t/p/w500/slxQKR2LUELKy8UJejaRfne3SRV.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/amV881Eyujpd6x2HvOZn9EHgzcN.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Familia",
+      "Misterio"
+    ],
+    "year": "1976",
+    "rating": "7.5",
+    "updated": "2026-12-22 23:01:57",
+    "type": "series"
+  },
+  {
+    "tmdb": 226684,
+    "title": "¡Despierta, Carlo!",
+    "plot": "Carlo es un niño divertido que adora las galletas y las aventuras. Pero cuando cae en un sueño profundo y mágico, las cosas cambian radicalmente.",
+    "poster": "https://image.tmdb.org/t/p/w500/kNfgnkczmgrp6Bj9D8hoeCh2lJK.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/wcsCFlO6hOScWgd44M3VyFhgJLq.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Action & Adventure",
+      "Animación"
+    ],
+    "year": "2023",
+    "rating": "8.3",
+    "updated": "2026-12-22 23:01:57",
+    "type": "series"
+  },
+  {
+    "tmdb": 348746,
+    "title": "Pixies",
+    "plot": "Joe Beck ha perdido el amor de su vida gracias a la Maldición de un Duendecillo y ahora tiene que entender cómo recuperar a su muchacha, aprender más sobre los Duendecillos misteriosos y deshacer un hecho malo que hizo hace mucho",
+    "poster": "https://image.tmdb.org/t/p/w500/hX9TgZ3bnCu3QGwC0ISAowAiNfJ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/vief1bhPXQAnMK6XyYVS238qAyf.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Comedia",
+      "Animación"
+    ],
+    "year": "2015",
+    "rating": "4.6",
+    "updated": "2026-12-22 23:01:57",
+    "type": "movie"
+  },
+  {
+    "tmdb": 13350,
+    "title": "Scooby-Doo y la escuela de fantasmas",
+    "plot": "El misterio escolar comienza cuando Shaggy se inscribe como maestro de gimnasia en el Colegio para Fantasmas de Miss Grimwood. Pronto, descubrirá que los alumnos son... ¡las hijas de los monstruos más famosos y terroríficos del mundo entero!",
+    "poster": "https://image.tmdb.org/t/p/w500/teAfrJEnsQUVFHSz5V9XsseZugJ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ofM2bez3pE2SJBZAUyoQDdVPkJS.jpg",
     "category": "Dibujos",
     "genres": [
       "Animación",
       "Familia",
       "Película de TV",
       "Misterio",
+      "Fantasía"
+    ],
+    "year": "1988",
+    "rating": "7.4",
+    "updated": "2026-12-22 23:01:57",
+    "type": "movie"
+  },
+  {
+    "tmdb": 256747,
+    "title": "¡Sí, j*der! Una serie con la que todos nos identificamos",
+    "plot": "La serie sigue a tres amigas viviendo la feminidad en un mundo impredecible y dominado por la tecnología.",
+    "poster": "https://image.tmdb.org/t/p/w500/aBX5oD3W7PqK9qKsfZBvr9UghWj.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/yXK0KSc89P5iTtoaFPXG9kNDoPU.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Comedia",
+      "Animación"
+    ],
+    "year": "2025",
+    "rating": "7.6",
+    "updated": "2026-12-22 23:01:57",
+    "type": "series"
+  },
+  {
+    "tmdb": 284908,
+    "title": "Scooby-Doo! Spooky Games",
+    "plot": "Sin sinopsis disponible.",
+    "poster": "https://image.tmdb.org/t/p/w500/AjY5HHXgQEk3kFXRHTvLZpaOeOJ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/rSm57S0jnq6aXEx03NvGkHWWe5p.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Misterio",
+      "Animación",
+      "Familia",
       "Comedia"
     ],
-    "year": "1987",
-    "rating": "7.3",
+    "year": "2012",
+    "rating": "8.2",
     "updated": "2026-12-22 23:01:57",
     "type": "movie"
   },
@@ -1346,145 +1856,6 @@
     "type": "series"
   },
   {
-    "tmdb": 576153,
-    "title": "Flee",
-    "plot": "Sin sinopsis disponible.",
-    "poster": "https://image.tmdb.org/t/p/w500/iYoEelzG4z98eoRGuD8dpVrHX0x.jpg",
-    "backdrop": "",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Ciencia ficción"
-    ],
-    "year": "2012",
-    "rating": "2.2",
-    "updated": "2026-12-22 23:01:57",
-    "type": "movie"
-  },
-  {
-    "tmdb": 20542,
-    "title": "Delgo",
-    "plot": "Delgo cuenta una historia situada en un mundo mágico en el que se combina acción, humor y romance; una fantasía con batallas épicas, traidores malignos, monstruos y héroes voladores. Delgo (estrenada el 12 de diciembre de 2008 en EEUU) ostenta el record de ser la película con peor inicio de público en cine, proyectándose en 2.000 salas y habiendo recaudado únicamente 500.000 dólares.",
-    "poster": "https://image.tmdb.org/t/p/w500/wtk430tDLZ0Ql5jCUWCja8qJJQQ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/phlfaINv7hOb7oCon3PHidPUHdF.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Aventura",
-      "Fantasía",
-      "Animación",
-      "Ciencia ficción",
-      "Familia"
-    ],
-    "year": "2008",
-    "rating": "4.5",
-    "updated": "2026-12-22 23:01:57",
-    "type": "movie"
-  },
-  {
-    "tmdb": 31158,
-    "title": "Sandra, detective de cuentos",
-    "plot": "Sandra ha heredado de su abuelo la profesión de detective en el Mundo de los Cuentos, un lugar donde habitan los personajes de los cuentos de siempre. La jovencita cuenta con la ayuda de Fo, un elfo que le ayuda a resolver los misteriosos casos de ese mundo paralelo.",
-    "poster": "https://image.tmdb.org/t/p/w500/drfdWYyp1Tg27y99Rk3dWUI3pYt.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/eh4UaUMVoMVaXzgcYmOn0TXVz6k.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Misterio",
-      "Familia",
-      "Kids"
-    ],
-    "year": "2009",
-    "rating": "7.9",
-    "updated": "2026-12-22 23:01:57",
-    "type": "series"
-  },
-  {
-    "tmdb": 136994,
-    "title": "Grendel Grendel Grendel",
-    "plot": "Esta es una historia animada que cubre la antigua leyenda de Beowulf, narrada por el propio Grendel, el 'monstruo' de la leyenda. Dirigida más a adultos que a niños, esta versión presenta algunos giros interesantes del cuento tradicional y está basada en una novela del crítico y académico estadounidense John Gardner.",
-    "poster": "https://image.tmdb.org/t/p/w500/dRCY9pCrtQZOeLm6PvWUo5Ox78S.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/vZc5anOYvHHgn3R98wLDO23iaol.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Fantasía"
-    ],
-    "year": "1981",
-    "rating": "4.8",
-    "updated": "2026-12-22 23:01:57",
-    "type": "movie"
-  },
-  {
-    "tmdb": 81046,
-    "title": "El príncipe dragón",
-    "plot": "Un descubrimiento extraordinario inspira a dos príncipes y a la elfo que iba a matarlos a unir fuerzas para traer la paz entre sus pueblos.",
-    "poster": "https://image.tmdb.org/t/p/w500/z28WEP1zEECKuq5eFzFkEkRraEG.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/sD3OAmfxHRXWmZFROjRRL3HcPXj.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Action & Adventure",
-      "Sci-Fi & Fantasy",
-      "Familia"
-    ],
-    "year": "2018",
-    "rating": "8.1",
-    "updated": "2026-12-22 23:01:57",
-    "type": "series"
-  },
-  {
-    "tmdb": 131378,
-    "title": "Hora de aventuras: Fionna y Cake",
-    "plot": "Fionna y Cake, con la ayuda del anterior Rey del Hielo, se embarcan en una aventura multiversal y en un viaje de autodescubrimiento.",
-    "poster": "https://image.tmdb.org/t/p/w500/2tgXQ9NU48mNgpsEWfyVzTb2Ho8.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/vRAM2el4bAygzUWfwXdt34E71Ee.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Action & Adventure",
-      "Comedia",
-      "Sci-Fi & Fantasy"
-    ],
-    "year": "2023",
-    "rating": "8.6",
-    "updated": "2026-12-22 23:01:57",
-    "type": "series"
-  },
-  {
-    "tmdb": 6029,
-    "title": "Hot Wheels AcceleRacers - Shorts",
-    "plot": "El espectáculo toma los autos de juguete Hot Wheels de Mattel y los pone en una situación de reinicio, con carreras que recuerdan a Tron. Esta es una serie de secuelas de Hot Wheels World Race. Ambos espectáculos tienen lugar en California. Sony BMG distribuía una banda sonora y los juguetes se vendieron en las tiendas y se regalaron en la comida feliz de McDonald's.",
-    "poster": "https://image.tmdb.org/t/p/w500/bnP13nx6bgJ5fzqZSlknIaztvQd.jpg",
-    "backdrop": "",
-    "category": "Dibujos",
-    "genres": [
-      "Sci-Fi & Fantasy",
-      "Action & Adventure",
-      "Animación"
-    ],
-    "year": "2005",
-    "rating": "9.5",
-    "updated": "2026-12-22 23:01:57",
-    "type": "series"
-  },
-  {
-    "tmdb": 126506,
-    "title": "Smiling Friends",
-    "plot": "Smiling Friends es una pequeña empresa dedicada a repartir felicidad por el mundo, donde sus trabajadores vivirán locas aventuras.",
-    "poster": "https://image.tmdb.org/t/p/w500/q3CSxl3G06MBc73TpHWwBYYTPxL.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/qjHTkQ3QUlw6sxkIhugqNYsRJnR.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Sci-Fi & Fantasy"
-    ],
-    "year": "2020",
-    "rating": "8.6",
-    "updated": "2026-12-22 23:01:57",
-    "type": "series"
-  },
-  {
     "tmdb": 100605,
     "title": "La oveja Shaun: Aventuras en Mossy Bottom",
     "plot": "Sin sinopsis disponible.",
@@ -1497,166 +1868,6 @@
     ],
     "year": "2020",
     "rating": "8.1",
-    "updated": "2026-12-22 23:01:57",
-    "type": "series"
-  },
-  {
-    "tmdb": 418,
-    "title": "Un cachorro llamado Scooby Doo",
-    "plot": "Spin-Off de la serie original Scooby Doo que nos muestra las divertidas aventuras del joven cachorro Scooby y sus amigos Shaggy, Daphne, Velma y Fred cuando eran pequeños.",
-    "poster": "https://image.tmdb.org/t/p/w500/uk2LWNUuISMgeuuzQM2sSiN6DNM.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/tnGkk8SH68n6DbcFg3J4oVKA5Ml.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Misterio",
-      "Comedia",
-      "Familia",
-      "Kids"
-    ],
-    "year": "1988",
-    "rating": "7.5",
-    "updated": "2026-12-22 23:01:57",
-    "type": "series"
-  },
-  {
-    "tmdb": 1061798,
-    "title": "Jim Queen",
-    "plot": "En la escena gay parisina, Jim es el rey de Gym Queens, la comunidad más sexy y codiciada de las redes sociales. Un día, se da cuenta de que ha sido infectado por Heterosis, un extraño virus que diezma la comunidad y convierte a los gays en... ¡heterosexuales! Jim pierde su trono y es abandonado por todo su entorno. Todos menos un seguidor: Lucien, un escuálido joven virgen. Juntos, emprenden un viaje a través del Marais (el pueblo gay parisino), en busca del misterioso doctor Ragoult, que afirma haber encontrado una cura para el virus. Esta cura no sólo podría salvar a Jim, sino también evitar la extinción de la homosexualidad.",
-    "poster": "https://image.tmdb.org/t/p/w500/mpF0hbb9Z0SUuYSxLK2PUYImFjJ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/vQw05sfFEVCVpysDAU5C8NU1gMO.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia"
-    ],
-    "year": "2026",
-    "rating": "7.7",
-    "updated": "2026-12-22 23:01:57",
-    "type": "movie"
-  },
-  {
-    "tmdb": 68340,
-    "title": "El Chapulín Colorado animado",
-    "plot": "Un héroe usa su carisma para ayudar a los indefensos quienes terminan ayudándolo a él, causando situaciones graciosas y muy divertidas.",
-    "poster": "https://image.tmdb.org/t/p/w500/nO9Ik4eH7RTX9r11qPtUWfMsWJA.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/jAs6nprfPlm9Mh2lCLVoCtq0T5r.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Familia"
-    ],
-    "year": "2015",
-    "rating": "8.5",
-    "updated": "2026-12-22 23:01:57",
-    "type": "series"
-  },
-  {
-    "tmdb": 12902,
-    "title": "Scooby-Doo y el monstruo del lago Ness",
-    "plot": "Scooby-Doo, Shaggy y la pandilla de El Misterio, S.A. viajan a Escocia de vacaciones y se encuentran de pronto haciendo frente a la mayor monstruosidad que se podrían esperar: el monstruo del Lago Ness. ¿Pero existe de verdad? Las primeras evidencias apuntan a un sí.",
-    "poster": "https://image.tmdb.org/t/p/w500/xOfR8r6J5wFhuXPly16CVPWONV2.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/mQqfADnMPodCsY6pamofoxKtQwm.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Familia",
-      "Aventura",
-      "Animación",
-      "Comedia",
-      "Fantasía",
-      "Misterio"
-    ],
-    "year": "2004",
-    "rating": "7.2",
-    "updated": "2026-12-22 23:01:57",
-    "type": "movie"
-  },
-  {
-    "tmdb": 245881,
-    "title": "¡Scooby-Doo!: Navidades siniestras",
-    "plot": "Shaggy, Scooby-Doo y la pandilla participan en desfile de vacaciones en Navidad de una tienda de juguetes donde descubren la torre del reloj embrujada abandonada con un problemático pasado, un siniestro muñeco de nieve acosa a las calles y acompañado de una gran tormenta de nieve, que amenaza con cerrar la tienda de juguetes para siempre y solo Shaggy, Scooby y la Pandilla de Misterios S.A., son capaces de resolver el misterio.",
-    "poster": "https://image.tmdb.org/t/p/w500/rVd898dHDsKMqKYtXhCZXjnrwCA.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/AqhARqCkWCjf22JrmybJZu3GsRQ.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Misterio",
-      "Animación",
-      "Aventura",
-      "Comedia",
-      "Familia"
-    ],
-    "year": "2012",
-    "rating": "8.0",
-    "updated": "2026-12-22 23:01:57",
-    "type": "movie"
-  },
-  {
-    "tmdb": 45752,
-    "title": "¡Scooby-Doo! Miedo En El Campamento",
-    "plot": "Scooby-Doo y sus amigos se encuentran en un campamento de verano en el que cada vez que alguien cuenta una historia de miedo, la criatura de la que se habla ¡cobra vida!. Pero la pandilla de Misterio a La Orden no se asusta tan fácilmente. Reúnanse alrededor de la fogata para asar algunos chicos malos. Scooby-Doo, Shaggy, Freddy, Daphne y Vilma tratan de obtener pistas para resolver los misterios del Hombre del Bosque, el Pescador y el Espíritu del Cañón Negro. Y, por supuesto, ¡Shaggy y Scooby-Doo siguen muy de cerca el caso Qué hay para cenar!",
-    "poster": "https://image.tmdb.org/t/p/w500/odIvS781cBXRLkzlVis2jpQaxCz.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/oVROUaJkzEBAlNbUKnXQiiKbJRf.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Familia",
-      "Misterio"
-    ],
-    "year": "2010",
-    "rating": "7.7",
-    "updated": "2026-12-22 23:01:57",
-    "type": "movie"
-  },
-  {
-    "tmdb": 235995,
-    "title": "Hot Wheels, ¡a correr!",
-    "plot": "Seis chavales van al campamento del Garaje Definitivo con el objetivo de aprender todo lo necesario para convertirse en la próxima generación de pilotos de Hot Wheels.",
-    "poster": "https://image.tmdb.org/t/p/w500/cAamhOi2YapbDz8ob2GDe1QvaX9.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/7HFQqh7084HWqFoDkrStEZ0RE9J.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Kids",
-      "Action & Adventure"
-    ],
-    "year": "2024",
-    "rating": "8.3",
-    "updated": "2026-12-22 23:01:57",
-    "type": "series"
-  },
-  {
-    "tmdb": 297102,
-    "title": "Scooby-Doo! El gol tenebroso",
-    "plot": "Sin sinopsis disponible.",
-    "poster": "https://image.tmdb.org/t/p/w500/lgkNF6ZWoJ12O9XpxjVK2zNf5aw.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/vMnQQE7uhmw5ws1wd4osMNLh1Sd.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Familia",
-      "Misterio",
-      "Animación",
-      "Comedia"
-    ],
-    "year": "2014",
-    "rating": "8.1",
-    "updated": "2026-12-22 23:01:57",
-    "type": "movie"
-  },
-  {
-    "tmdb": 226684,
-    "title": "¡Despierta, Carlo!",
-    "plot": "Carlo es un niño divertido que adora las galletas y las aventuras. Pero cuando cae en un sueño profundo y mágico, las cosas cambian radicalmente.",
-    "poster": "https://image.tmdb.org/t/p/w500/kNfgnkczmgrp6Bj9D8hoeCh2lJK.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/wcsCFlO6hOScWgd44M3VyFhgJLq.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Action & Adventure",
-      "Animación"
-    ],
-    "year": "2023",
-    "rating": "8.3",
     "updated": "2026-12-22 23:01:57",
     "type": "series"
   },
@@ -1679,41 +1890,6 @@
     "type": "movie"
   },
   {
-    "tmdb": 587070,
-    "title": "Elcano y Magallanes: la primera vuelta al mundo",
-    "plot": "El primer viaje alrededor del mundo comenzó bajo el mando de Fernando de Magallanes y fue concluido por Juan Sebastián Elcano. Cinco barcos salieron de Sevilla el 20 de septiembre de 1519. Tormentas, hambrunas, tribus... Tres años después, solo uno logró regresar. Una increíble aventura alrededor del planeta cuya redondez fue finalmente comprobada.",
-    "poster": "https://image.tmdb.org/t/p/w500/4etn1Mbmkb4DZVKdOwwDAjYS4gR.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/73UaVMT3AlCsyEw1AYvvlzXchFK.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Aventura",
-      "Animación",
-      "Comedia",
-      "Familia",
-      "Historia"
-    ],
-    "year": "2019",
-    "rating": "5.5",
-    "updated": "2026-12-22 23:01:57",
-    "type": "movie"
-  },
-  {
-    "tmdb": 57532,
-    "title": "La Patrulla Canina",
-    "plot": "Protagonizada por 6 heroicos cachorros: Chase, Marshall, Rocky, Zuma, Rubble y Skye, que son entrenados y dirigidos por Ryder, un niño de 10 años que los rescató y les enseñó a utilizar sus habilidades para ayudar a los demás, formando la patrulla canina.",
-    "poster": "https://image.tmdb.org/t/p/w500/aTDo8zoo3wOW789rWYfHT83ufJ9.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/7OrV2aAH5Yp7hA9zCCvUloLvZtl.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Kids"
-    ],
-    "year": "2013",
-    "rating": "7",
-    "updated": "2026-12-22 23:01:57",
-    "type": "series"
-  },
-  {
     "tmdb": 34700,
     "title": "Kalle Stropp y Grodan Boll",
     "plot": "Cuando secuestran a Hönan, los bromistas verdes Kalle Stropp y Grodan Boll inician la búsqueda con buen pie. Después de muchas dificultades peligrosas, logran salvar a su amigo. Pero nunca lo habrían conseguido sin la ayuda de Plåt-Nickla.",
@@ -1729,24 +1905,6 @@
     "rating": "6.0",
     "updated": "2026-12-22 23:01:57",
     "type": "movie"
-  },
-  {
-    "tmdb": 344137,
-    "title": "The Scooby-Doo Show",
-    "plot": "Sin sinopsis disponible.",
-    "poster": "https://image.tmdb.org/t/p/w500/slxQKR2LUELKy8UJejaRfne3SRV.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/amV881Eyujpd6x2HvOZn9EHgzcN.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Familia",
-      "Misterio"
-    ],
-    "year": "1976",
-    "rating": "7.5",
-    "updated": "2026-12-22 23:01:57",
-    "type": "series"
   },
   {
     "tmdb": 992187,
@@ -1834,25 +1992,6 @@
     "type": "series"
   },
   {
-    "tmdb": 13354,
-    "title": "Scooby-Doo y el abominable hombre de las nieves",
-    "plot": "Las vacaciones a París son interrumpidas cuando Scooby Doo y Shaggy pierden su conexión y accidentalmente, acaban en medio de una expedición de paracaidismo en el Himalaya. Allí se enfrentarán al espantoso y legendario abominable hombre de las nieves.",
-    "poster": "https://image.tmdb.org/t/p/w500/9HUqPRMjSBE09XTyVrjObFNykKV.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/b3YTgRg33zNzn60Fi44Z1LpwAUO.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Familia",
-      "Comedia",
-      "Animación",
-      "Aventura",
-      "Misterio"
-    ],
-    "year": "2007",
-    "rating": "7.3",
-    "updated": "2026-12-22 23:01:57",
-    "type": "movie"
-  },
-  {
     "tmdb": 35257,
     "title": "Cuento de Navidad, de Charles Dickens",
     "plot": "El Dr. Lambert está preocupado por la creciente deuda del centro sanitario. Belle, la enfermera, intenta tranquilizarle diciendo que hay gente buena que les ayudará con donativos.",
@@ -1888,55 +2027,6 @@
     "type": "series"
   },
   {
-    "tmdb": 32520,
-    "title": "Kika Superbruja",
-    "plot": "Sin sinopsis disponible.",
-    "poster": "https://image.tmdb.org/t/p/w500/zUNimbkO4sPzr77AJlUcNsW4tXf.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/abzY9qIBvvjHte8LhKkQCKxMyNF.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Familia"
-    ],
-    "year": "2004",
-    "rating": "10",
-    "updated": "2026-12-22 23:01:57",
-    "type": "series"
-  },
-  {
-    "tmdb": 103407,
-    "title": "Vera: Cuentos fantásticos",
-    "plot": "Gracias a la magia de la peonza de las historias, Vera y sus amigos versionan cuentos de toda la vida como \"Pinocho\" y \"Caperucita Roja\".",
-    "poster": "https://image.tmdb.org/t/p/w500/97zzdYwoQUYJmtk0vz4hnG7Xpzx.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/aBQSIJGC358DXkmffMMIbWO5MY5.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Kids",
-      "Animación"
-    ],
-    "year": "2020",
-    "rating": "8.5",
-    "updated": "2026-12-22 23:01:57",
-    "type": "series"
-  },
-  {
-    "tmdb": 1175959,
-    "title": "La Princesa Cisne: Mucho Más Que Para Siempre",
-    "plot": "Decididos a descubrir la verdad sobre su difunto padre, el rey Derek y la reina Odettese embarcan en una aventura épica. Como nuevos miembros del Concejo de Coronas, Derek y Odette empiezan a averiguar lo que verdaderamente pasó. Pero cuando alguien intenta acabar con sus vidas, deciden hacerse pasar por los Barrymore, unos famosos magos itinerantes.",
-    "poster": "https://image.tmdb.org/t/p/w500/3oKpJtSHtigndM1rsbEY60eer1L.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/eesx37T8UDuTKIRvmdGvGIKKcp3.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Familia",
-      "Aventura"
-    ],
-    "year": "2023",
-    "rating": "4.9",
-    "updated": "2026-12-22 23:01:57",
-    "type": "movie"
-  },
-  {
     "tmdb": 2192,
     "title": "Robotech",
     "plot": "Serie de TV (1985). 85 episodios. Los avances científicos obtenidos por la humanidad a partir de los restos de una nave alienígena estrellada en el Pacifico Sur, lamentablemente también traerán como consecuencia una serie de guerras contra diferentes razas extraterrestres.",
@@ -1969,24 +2059,6 @@
     "rating": "8.4",
     "updated": "2026-12-22 23:01:57",
     "type": "series"
-  },
-  {
-    "tmdb": 260310,
-    "title": "Space Dogs: Aventura en el espacio",
-    "plot": "Pushok, un atrevido cachorro astronauta, está en una misión para encontrar a su padre, que se encuentra atrapado en la luna. Desafi ando todas las posibilidades, Pushok despega en un cohete para rescatar a su familia, pero rápidamente descubre que no se encuentra solo y se topa en su camino con un mono y con pequeños alienígenas. ¿Podrá Pushok salvar a su familia? ¿Será esta una misión imposible?",
-    "poster": "https://image.tmdb.org/t/p/w500/85JSesbw7AFvmvn5smrxCXdWgM5.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/bAmw3veZOgNbJ0XgeGudDIrQjl2.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Aventura",
-      "Animación",
-      "Comedia",
-      "Familia"
-    ],
-    "year": "2014",
-    "rating": "4.5",
-    "updated": "2026-12-22 23:01:57",
-    "type": "movie"
   },
   {
     "tmdb": 85349,
@@ -3432,79 +3504,6 @@
     ],
     "year": "2024",
     "rating": "5.0",
-    "updated": "2026-12-21 15:01:31",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1216512,
-    "title": "Los Casagrande: La película",
-    "plot": "Durante un viaje a México para celebrar que cumple 12 años, Ronnie Anne libera sin querer a una semidiosa atrapada en una montaña… y recurre a su familia para arreglarlo.",
-    "poster": "https://image.tmdb.org/t/p/w500/mJdA4HiJa6oT8Uk4nD6UZtodBTE.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/9L6qUlNYbL6XgYTXPKOlMtphzSu.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Familia"
-    ],
-    "year": "2024",
-    "rating": "7.0",
-    "updated": "2026-12-21 15:01:31",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1147400,
-    "title": "Miraculous World: París, las aventuras de Shadybug y Claw Noir",
-    "plot": "En esta intrigante trama, los superhéroes Ladybug y Cat Noir se enfrentan a un sorprendente descubrimiento: la existencia de un universo paralelo donde la realidad que conocen se ve invertida. En este mundo alternativo, los portadores de los Prodigios de la mariquita y el gato, normalmente héroes, son los villanos. Por otro lado, el portador del Prodigio de la mariposa, usualmente un antagonista en su mundo, emerge como el héroe. Este descubrimiento lleva a Ladybug y Cat Noir a una serie de aventuras y desafíos mientras navegan por esta realidad distorsionada, cuestionando sus identidades y roles como superhéroes y enfrentándose a la complejidad de bien y mal en un contexto completamente nuevo.",
-    "poster": "https://image.tmdb.org/t/p/w500/A7YDBDf9z1jvORT3omeD01Ez47S.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/hU1Q9YVzdYhokr8a9gLywnSUMlN.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Familia",
-      "Acción",
-      "Aventura",
-      "Fantasía"
-    ],
-    "year": "2024",
-    "rating": "7.3",
-    "updated": "2026-12-21 15:01:31",
-    "type": "movie"
-  },
-  {
-    "tmdb": 588648,
-    "title": "Guardiana de dragones (Dragonkeeper)",
-    "plot": "Son tiempos oscuros en la China imperial. Los dragones, antaño amigos y sabios aliados de los hombres, han sido perseguidos durante años y encerrados en mazmorras. En una remota fortaleza en las montañas, una niña ayuda a escapar al último de los dragones y se une a él en una apasionante misión para recuperar el tesoro más preciado: El último huevo de dragón, robado por un malvado hechicero que quiere explotar su potencial mágico para alcanzar la inmortalidad. Adaptación de la primera de las seis novelas de la saga literaria homónima de Carole Wilkins.",
-    "poster": "https://image.tmdb.org/t/p/w500/rgBHNpiLZMPzFHyTJruQQ3IT7Lp.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/h9YlRHAZWOWtGonllmj6JJg1FrE.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Familia",
-      "Acción",
-      "Aventura",
-      "Fantasía"
-    ],
-    "year": "2024",
-    "rating": "7.5",
-    "updated": "2026-12-21 15:01:31",
-    "type": "movie"
-  },
-  {
-    "tmdb": 945013,
-    "title": "Los exploradores",
-    "plot": "Sigue a Alfonso, de 11 años, heredero de Don Quijote, y a sus tres conejos imaginarios, a los que se unen Pancho y Victoria. Con el poder de su amistad, salvan su querido pueblo natal en algún lugar de La Mancha de una gran tormenta.. Sueñan lo imposible, superan sus miedos y utilizan su imaginación para encontrar la verdadera fuerza que hay detrás de la tormenta.",
-    "poster": "https://image.tmdb.org/t/p/w500/g7ki03zoFRnqMVLno8kUyCQAeWP.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/2h6qOO1fdlv3MtZKFOSobu1No9K.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Aventura",
-      "Comedia",
-      "Fantasía"
-    ],
-    "year": "2024",
-    "rating": "6.9",
     "updated": "2026-12-21 15:01:31",
     "type": "movie"
   }
