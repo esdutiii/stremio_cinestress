@@ -1,25 +1,25 @@
 [
   {
+    "tmdb": 62884,
+    "title": "Forjado a fuego",
+    "plot": "Cuatro herreros especializados compiten en la fabricación de espadas y todo tipo de armas. 'Forjado a fuego' convierte la artesanía, la leyenda y la emoción de la creación de armas en una batalla de ingenio a contrarreloj. Los concursantes compiten en una serie de desafíos eliminatorios utilizando el 'almacén' de herramientas de que disponen; cada reto se centra en la fabricación de un arma que será valorada por un reconocido grupo de expertos. La carrera para crear el arma elegida en cada episodio se convierte en un viaje por la historia de la armería con limitaciones de tiempo y un final explosivo. La serie presenta nuevas armas y concursantes, así como asombrosas pruebas a las que van a someter sus creaciones.",
+    "poster": "https://image.tmdb.org/t/p/w500/s8RSMfkfNKO5Bz08bktb1RgVsDQ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/xOnS8d82wB19YcVWT2r2RDGsQOm.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2015",
+    "rating": "7.9",
+    "updated": "2026-12-24 12:01:24",
+    "type": "series"
+  },
+  {
     "tmdb": 305526,
     "title": "Hasta el fin del mundo",
     "plot": "El programa pone a prueba la resistencia física, mental y la capacidad de convivencia de parejas formadas por personalidades del entretenimiento, la cultura, las redes sociales y el deporte. A lo largo de exigentes etapas que atraviesan diversos países y ecosistemas, los concursantes avanzan hacia un punto de meta final desconocido.",
     "poster": "https://image.tmdb.org/t/p/w500/qkKwXsYKdMgzveF0TEkVcvnwGR4.jpg",
     "backdrop": "https://image.tmdb.org/t/p/original/jOljLaBu3SVlaiYyQR0MTqOpJmr.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2025",
-    "rating": "8",
-    "updated": "2026-12-23 23:02:15",
-    "type": "series"
-  },
-  {
-    "tmdb": 287474,
-    "title": "Universo Calleja",
-    "plot": "Descubre las últimas aventuras de Jesús Calleja en Universo Calleja. Esta temporada contará con Sandra Barneda, Antonio Orozco y Carlos Latre, entre otros.",
-    "poster": "https://image.tmdb.org/t/p/w500/tuApQkHIGEaLL2Z7Vmc8SuXD74B.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/701bVgEQW9Ygy9SO4PwYaNhVmGr.jpg",
     "category": "Reality",
     "genres": [
       "Reality"
@@ -40,6 +40,21 @@
       "Reality"
     ],
     "year": "2009",
+    "rating": "8",
+    "updated": "2026-12-23 23:02:15",
+    "type": "series"
+  },
+  {
+    "tmdb": 287474,
+    "title": "Universo Calleja",
+    "plot": "Descubre las últimas aventuras de Jesús Calleja en Universo Calleja. Esta temporada contará con Sandra Barneda, Antonio Orozco y Carlos Latre, entre otros.",
+    "poster": "https://image.tmdb.org/t/p/w500/tuApQkHIGEaLL2Z7Vmc8SuXD74B.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/701bVgEQW9Ygy9SO4PwYaNhVmGr.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2025",
     "rating": "8",
     "updated": "2026-12-23 23:02:15",
     "type": "series"
@@ -83,22 +98,6 @@
     "extra_sources": [],
     "extra_sources_checked": true,
     "extra_sources_checked_at": "2026-11-20 12:53:41"
-  },
-  {
-    "tmdb": 128493,
-    "title": "Fiebre del oro - Fortuna bajo cero",
-    "plot": "El invierno golpea con fuerza y el suelo rico en oro se congela. Una temporada minera termina y comienza la lucha por la siguiente. Para tener éxito, hay que luchar en condiciones árticas con temperaturas bajo cero.",
-    "poster": "https://image.tmdb.org/t/p/w500/y4vscZ6Cxhze0CClxlTNr0gL9MO.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/qO1cr2hdWtbFjooSPl4B5idzQIx.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality",
-      "Drama"
-    ],
-    "year": "2021",
-    "rating": "8.1",
-    "updated": "2026-12-23 23:02:12",
-    "type": "series"
   },
   {
     "tmdb": 248484,
@@ -458,6 +457,22 @@
     ],
     "year": "2026",
     "rating": "7.1",
+    "updated": "2026-12-23 23:02:12",
+    "type": "series"
+  },
+  {
+    "tmdb": 128493,
+    "title": "Fiebre del oro - Fortuna bajo cero",
+    "plot": "El invierno golpea con fuerza y el suelo rico en oro se congela. Una temporada minera termina y comienza la lucha por la siguiente. Para tener éxito, hay que luchar en condiciones árticas con temperaturas bajo cero.",
+    "poster": "https://image.tmdb.org/t/p/w500/y4vscZ6Cxhze0CClxlTNr0gL9MO.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/qO1cr2hdWtbFjooSPl4B5idzQIx.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality",
+      "Drama"
+    ],
+    "year": "2021",
+    "rating": "8.1",
     "updated": "2026-12-23 23:02:12",
     "type": "series"
   },
@@ -2274,21 +2289,6 @@
     ],
     "year": "2015",
     "rating": "5.0",
-    "updated": "2026-10-25 11:25:50",
-    "type": "series"
-  },
-  {
-    "tmdb": 62884,
-    "title": "Forjado a fuego",
-    "plot": "Cuatro herreros especializados compiten en la fabricación de espadas y todo tipo de armas. 'Forjado a fuego' convierte la artesanía, la leyenda y la emoción de la creación de armas en una batalla de ingenio a contrarreloj.",
-    "poster": "https://image.tmdb.org/t/p/w500/s8RSMfkfNKO5Bz08bktb1RgVsDQ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/xOnS8d82wB19YcVWT2r2RDGsQOm.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2015",
-    "rating": "7.9",
     "updated": "2026-10-25 11:25:50",
     "type": "series"
   },
