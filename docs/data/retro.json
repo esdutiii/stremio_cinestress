@@ -1,5 +1,22 @@
 [
   {
+    "tmdb": 67557,
+    "title": "El gran tour",
+    "plot": "Jeremy Clarkson, Richard Hammond y James May vuelven con The Grand Tour. Un programa sobre aventura, emociones y amistad... mientras aceptes que aquellos a quienes llamas amigos son también de lo más inaguantables. A veces es incluso un programa sobre coches. Sígueles en su aventura global.",
+    "poster": "https://image.tmdb.org/t/p/w500/3Pcqu6QliBWJ8vsOVClVLddPnZw.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/AvH03Lj5lMYxmlPc7prNQLWw6JY.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality",
+      "Comedia",
+      "Talk"
+    ],
+    "year": "2016",
+    "rating": "8.0",
+    "updated": "2026-12-24 14:01:27",
+    "type": "series"
+  },
+  {
     "tmdb": 62884,
     "title": "Forjado a fuego",
     "plot": "Cuatro herreros especializados compiten en la fabricación de espadas y todo tipo de armas. 'Forjado a fuego' convierte la artesanía, la leyenda y la emoción de la creación de armas en una batalla de ingenio a contrarreloj. Los concursantes compiten en una serie de desafíos eliminatorios utilizando el 'almacén' de herramientas de que disponen; cada reto se centra en la fabricación de un arma que será valorada por un reconocido grupo de expertos. La carrera para crear el arma elegida en cada episodio se convierte en un viaje por la historia de la armería con limitaciones de tiempo y un final explosivo. La serie presenta nuevas armas y concursantes, así como asombrosas pruebas a las que van a someter sus creaciones.",
@@ -15,21 +32,6 @@
     "type": "series"
   },
   {
-    "tmdb": 305526,
-    "title": "Hasta el fin del mundo",
-    "plot": "El programa pone a prueba la resistencia física, mental y la capacidad de convivencia de parejas formadas por personalidades del entretenimiento, la cultura, las redes sociales y el deporte. A lo largo de exigentes etapas que atraviesan diversos países y ecosistemas, los concursantes avanzan hacia un punto de meta final desconocido.",
-    "poster": "https://image.tmdb.org/t/p/w500/qkKwXsYKdMgzveF0TEkVcvnwGR4.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/jOljLaBu3SVlaiYyQR0MTqOpJmr.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2025",
-    "rating": "8",
-    "updated": "2026-12-23 23:02:15",
-    "type": "series"
-  },
-  {
     "tmdb": 31277,
     "title": "Electric Dreams",
     "plot": "Sin sinopsis disponible.",
@@ -40,21 +42,6 @@
       "Reality"
     ],
     "year": "2009",
-    "rating": "8",
-    "updated": "2026-12-23 23:02:15",
-    "type": "series"
-  },
-  {
-    "tmdb": 287474,
-    "title": "Universo Calleja",
-    "plot": "Descubre las últimas aventuras de Jesús Calleja en Universo Calleja. Esta temporada contará con Sandra Barneda, Antonio Orozco y Carlos Latre, entre otros.",
-    "poster": "https://image.tmdb.org/t/p/w500/tuApQkHIGEaLL2Z7Vmc8SuXD74B.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/701bVgEQW9Ygy9SO4PwYaNhVmGr.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2025",
     "rating": "8",
     "updated": "2026-12-23 23:02:15",
     "type": "series"
@@ -100,19 +87,33 @@
     "extra_sources_checked_at": "2026-11-20 12:53:41"
   },
   {
-    "tmdb": 248484,
-    "title": "El show de las bromas mágicas con Justin Willman",
-    "plot": "El mago, humorista e ilusionista profesional Justin Willman y su equipo gastan bromas pesadas a personas desprevenidas para ayudar a otras a tomarse la revancha.",
-    "poster": "https://image.tmdb.org/t/p/w500/cIFbeIiOs38wlVB61waLP7GWpbk.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/nKlZ8xGjiJEXQWZRvirBcPHZaa2.jpg",
+    "tmdb": 287474,
+    "title": "Universo Calleja",
+    "plot": "Descubre las últimas aventuras de Jesús Calleja en Universo Calleja. Esta temporada contará con Sandra Barneda, Antonio Orozco y Carlos Latre, entre otros.",
+    "poster": "https://image.tmdb.org/t/p/w500/tuApQkHIGEaLL2Z7Vmc8SuXD74B.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/701bVgEQW9Ygy9SO4PwYaNhVmGr.jpg",
     "category": "Reality",
     "genres": [
-      "Reality",
-      "Comedia"
+      "Reality"
     ],
-    "year": "2024",
-    "rating": "6.9",
-    "updated": "2026-12-23 23:02:12",
+    "year": "2025",
+    "rating": "8",
+    "updated": "2026-12-23 23:02:15",
+    "type": "series"
+  },
+  {
+    "tmdb": 305526,
+    "title": "Hasta el fin del mundo",
+    "plot": "El programa pone a prueba la resistencia física, mental y la capacidad de convivencia de parejas formadas por personalidades del entretenimiento, la cultura, las redes sociales y el deporte. A lo largo de exigentes etapas que atraviesan diversos países y ecosistemas, los concursantes avanzan hacia un punto de meta final desconocido.",
+    "poster": "https://image.tmdb.org/t/p/w500/qkKwXsYKdMgzveF0TEkVcvnwGR4.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/jOljLaBu3SVlaiYyQR0MTqOpJmr.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2025",
+    "rating": "8",
+    "updated": "2026-12-23 23:02:15",
     "type": "series"
   },
   {
@@ -473,6 +474,22 @@
     ],
     "year": "2021",
     "rating": "8.1",
+    "updated": "2026-12-23 23:02:12",
+    "type": "series"
+  },
+  {
+    "tmdb": 248484,
+    "title": "El show de las bromas mágicas con Justin Willman",
+    "plot": "El mago, humorista e ilusionista profesional Justin Willman y su equipo gastan bromas pesadas a personas desprevenidas para ayudar a otras a tomarse la revancha.",
+    "poster": "https://image.tmdb.org/t/p/w500/cIFbeIiOs38wlVB61waLP7GWpbk.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/nKlZ8xGjiJEXQWZRvirBcPHZaa2.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality",
+      "Comedia"
+    ],
+    "year": "2024",
+    "rating": "6.9",
     "updated": "2026-12-23 23:02:12",
     "type": "series"
   },
