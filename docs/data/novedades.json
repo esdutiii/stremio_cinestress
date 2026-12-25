@@ -1,83 +1,966 @@
 [
   {
-    "tmdb": 207704,
-    "title": "Las de la última fila",
-    "plot": "Las de la última fila es la historia de cinco treintañeras, amigas íntimas desde el instituto, que año sí año también se van una semana juntas de escapada. Pero este año ha surgido algo que las obligará a inventar nuevas reglas para su juego. Lo mismo que hay viajes que pueden cambiarte la vida para siempre, también hay vidas que pueden cambiar tus viajes para siempre.",
-    "poster": "https://image.tmdb.org/t/p/w500/6BYd8sGyGoUuOzhNsQo0tvSPzsk.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/9sM4r9bciR6f6rO5jmmiAVJkK7t.jpg",
+    "tmdb": 24106,
+    "title": "Campeones hacia el Mundial: Oliver y Benji",
+    "plot": "Tras haber ganado el campeonato del mundo sub19, Tsubasa Ozora pide la mano de su gran amiga, Sanae, quien no se lo piensa mucho y acepta. También ha sido fichado por el Barcelona F.C., mientras que los demás se van a distintos equipos profesionales, como Hyuga, que se va al Juventus, o Wabayashi, quien se va al Hamburgo... Los demás se reparten en toda la J-League.",
+    "poster": "https://image.tmdb.org/t/p/w500/vN3UriDKOYWSPMOeodgHOqUBUJZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/wj29buGmdKH1crhCnq6GEM6PczN.jpg",
+    "category": "Anime",
+    "genres": [
+      "Animación",
+      "Drama",
+      "Action & Adventure"
+    ],
+    "year": "2001",
+    "rating": "7.8",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 2317,
+    "title": "Me llamo Earl",
+    "plot": "La vida de Earl está llena de decisiones erróneas. Cuando, de repente, un pequeño premio de lotería parece anunciar un cambio en su vida, es atropellado por un coche y el billete premiado desaparece volando mientras Earl está inconsciente. En el hospital Carson Daly le enseña que el éxito de una persona depende del bien que haga a los demás. Tras salir del hospital, Earl encuentra el billete y decide empezar a hacer el bien: empieza por elaborar una lista con todas las cosas que ha hecho mal para ir compensándolas con buenas acciones.",
+    "poster": "https://image.tmdb.org/t/p/w500/sW9cTzqujvtkNUJOsT1guGGEmxj.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/rd52cDIGTREhYeASRYycOzdrdTB.jpg",
     "category": "Serie",
     "genres": [
+      "Comedia"
+    ],
+    "year": "2005",
+    "rating": "7.6",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 15473,
+    "title": "LD 50 Dosis letal",
+    "plot": "Tras recibir un mensaje cifrado en su página web, un grupo de activistas por los derechos de los animales se ponen en camino para liberar a un compañero, que es víctima de un terrible calvario. La misión de rescate que, en principio, debería ser una operación sencilla, desencadena una serie de hechos terroríficos.",
+    "poster": "https://image.tmdb.org/t/p/w500/A7NArHuzu5ixZxZWKtTFXslcu87.jpg",
+    "backdrop": "",
+    "category": "Película",
+    "genres": [
+      "Terror"
+    ],
+    "year": "2003",
+    "rating": "3.5",
+    "updated": "2026-12-25 22:01:18",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1579433,
+    "title": "Misiones cruzadas 2",
+    "plot": "Justo cuando la vida vuelve a la normalidad, una misión secreta irrumpe en la vida de un ex agente y su esposa, una detective: recuperar un tesoro real perdido de la dinastía Joseon.",
+    "poster": "https://image.tmdb.org/t/p/w500/ym2DZMaUA9slGG18LGN7OfvbXeV.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/hzEDpvrYkhSzNhT6Y51JoHMUUjV.jpg",
+    "category": "Película",
+    "genres": [
+      "Acción",
+      "Comedia"
+    ],
+    "year": "2026",
+    "rating": "6.5",
+    "updated": "2026-12-25 22:01:18",
+    "type": "movie"
+  },
+  {
+    "tmdb": 816952,
+    "title": "El exorcismo de mi mejor amiga",
+    "plot": "Es el año 1988. Abby y Gretchen, estudiantes de segundo año de secundaria, han sido mejores amigas desde pequeñas. Pero después de que una noche salen a nadar desnudas algo sale mal. Gretchen comienza a actuar rara, está de mal humor e irritable. Y empiezan a ocurrir incidentes extraños cada vez que ella está cerca. Abby sospecha que algo extraño sucede, lo que la lleva a investigar, haciendo algunos descubrimientos sorprendentes y aterradores.",
+    "poster": "https://image.tmdb.org/t/p/w500/wmz93VQwDOIKZuGHPZQPt2h2qHW.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/9sCFmRA3nIDpAkiYH19oTFujF14.jpg",
+    "category": "Película",
+    "genres": [
+      "Terror",
+      "Comedia"
+    ],
+    "year": "2022",
+    "rating": "5.6",
+    "updated": "2026-12-25 22:01:18",
+    "type": "movie"
+  },
+  {
+    "tmdb": 241259,
+    "title": "Mi reno de peluche",
+    "plot": "Cuando un cómico en apuros tiene un gesto amable con una mujer vulnerable, desencadena una obsesión enfermiza que amenaza con destrozar la vida de ambos.",
+    "poster": "https://image.tmdb.org/t/p/w500/jw9nQ72ggrdQHFU3KbtegCi2KJP.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2qLYxCyxf4fim0X5OqM5FjZqWXu.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama"
+    ],
+    "year": "2024",
+    "rating": "7.5",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 153312,
+    "title": "Tulsa King",
+    "plot": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta.",
+    "poster": "https://image.tmdb.org/t/p/w500/6ryay9RQfT5jrY9i1dveUUGryAO.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
+    "category": "Serie",
+    "genres": [
+      "Crimen",
       "Drama",
       "Comedia"
     ],
     "year": "2022",
-    "rating": "7.5",
-    "updated": "2026-12-25 20:01:31",
+    "rating": "8.3",
+    "updated": "2026-12-25 22:01:18",
     "type": "series"
   },
   {
-    "tmdb": 16934,
-    "title": "Vampiros (Dark Shadows)",
-    "plot": "La serie comienza con la resurrección de Barnabas Collins, que sale de su ataúd después de ser enterrado en 1790. La Dra. Julia Hoffman le ayuda a curar su vampirismo, y él se libera de la maldición que Angelique Collins le lanzó. Más tarde, Victoria se transporta a 1790, después de una sesión de espiritismo, en la que Bernabé estaba tratando de ponerse en contacto con su hermana, Sarah Collins, quien murió en 1790.",
-    "poster": "https://image.tmdb.org/t/p/w500/9bmenBCtDMuKsKVg3DMrKBvNtbd.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/iYfthKOg9HYGF3fJMJSig5XP4ls.jpg",
+    "tmdb": 238106,
+    "title": "Los años nuevos",
+    "plot": "Óscar cumple treinta años el día de Nochevieja con la vida casi resuelta. Ana cumple treinta años el día de Año Nuevo con la vida aún por resolver. Se conocen, se enamoran, y comienzan una relación que durará diez años.",
+    "poster": "https://image.tmdb.org/t/p/w500/i5C8WaWBSImmQ3LgMcgbvdoL3iz.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/zxprUqcYanTstDcxuvZOMuOoJ1e.jpg",
     "category": "Serie",
     "genres": [
-      "Soap",
-      "Sci-Fi & Fantasy"
+      "Drama"
     ],
-    "year": "1991",
+    "year": "2024",
     "rating": "7.9",
-    "updated": "2026-12-25 20:01:31",
+    "updated": "2026-12-25 22:01:18",
     "type": "series"
   },
   {
-    "tmdb": 325848,
-    "title": "Volverías con tu ex 2",
-    "plot": "Sin sinopsis disponible.",
-    "poster": "https://image.tmdb.org/t/p/w500/5y2QlgkyNzER3fbayTjNHGSqNBV.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/hjOy5yYRXeo7jWs0Y9wAUXb9B6w.jpg",
+    "tmdb": 2583,
+    "title": "Principal sospechoso",
+    "plot": "La protagonista es Jane Tennison (Mirren), una tenaz y trabajadora inspectora de policía de Londres.",
+    "poster": "https://image.tmdb.org/t/p/w500/vhlbnMgz9hBouXWmxBS2RjFC03S.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/3qaIDtU8gtHBj4m2K4s4upMrplG.jpg",
+    "category": "Serie",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Misterio"
+    ],
+    "year": "1991",
+    "rating": "7.8",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 255972,
+    "title": "Caída del cielo",
+    "plot": "Una mirada en profundidad al aparente 'accidente' de paracaidismo de Victoria Cilliers durante el cual fallaron tanto su paracaídas principal como el de reserva, enviándola directo al suelo. El incidente puso en marcha una investigación por parte de un par de detectives tenaces, la DC Maddy Hennah y el DI Paul Franklin, que pasaron dos años tirando de los hilos de la vida de Emile, revelando aventuras, deudas, clubes sexuales, acompañantes e intenciones asesinas.",
+    "poster": "https://image.tmdb.org/t/p/w500/7N9hGrDMo8MKD0CRYTeyKbJwjAj.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/gymeluq6IXRcrZnyYOSjkMy8UcC.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental",
+      "Crimen"
+    ],
+    "year": "2024",
+    "rating": "6.8",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 242224,
+    "title": "Babadook",
+    "plot": "Seis años después de la violenta muerte de su marido, Amelia continúa perdida intentando educar a Samuel, su hijo de seis años, que vive aterrorizado por un monstruo que se le aparece en sueños y amenaza con matarlos. Cuando un inquietante libro de cuentos llamado “The Babadook” aparece en su casa, Samuel se muestra convencido de que el Babadook es la criatura sobre la que ha estado soñando. Cuando sus alucinaciones entran en una espiral fuera de control, se vuelve impredecible y violento. Amelia, muy asustada por el comportamiento de su hijo, se ve forzada a medicarle. Pero cuando comienza a vislumbrar una presencia siniestra a su alrededor, Amelia poco a poco se da cuenta de que aquello sobre lo que Samuel la ha estado advirtiendo puede ser real.",
+    "poster": "https://image.tmdb.org/t/p/w500/9jLmXkKEQO5go44qcMO8MURNBul.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/t18ocAG0cpgC1AP288SseqmXqB5.jpg",
+    "category": "Película",
+    "genres": [
+      "Drama",
+      "Terror"
+    ],
+    "year": "2014",
+    "rating": "6.5",
+    "updated": "2026-12-25 22:01:18",
+    "type": "movie"
+  },
+  {
+    "tmdb": 81520,
+    "title": "72 animales peligrosos Asia",
+    "plot": "Desde colmillos hasta garras y picaduras venenosas, todos manejan armas mortales. ¿Pero qué criatura será coronada como la más feroz de todas?",
+    "poster": "https://image.tmdb.org/t/p/w500/cpEWS8KTYnm60v3qieutLKC9Enx.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/rYhleEDrzVzCDzjAV6jAUa729Q3.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2018",
+    "rating": "6.5",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 214582,
+    "title": "El plan del diablo",
+    "plot": "Los concursantes se enfrentan en juegos de ingenio y estrategia, luchando por ser coronados ganadores e irse a casa con el premio final.",
+    "poster": "https://image.tmdb.org/t/p/w500/vn2inE6FLuzUwWz5Q7hzFqyIQD9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/4LrM5d8FtNNSqzXyEoOVX2EiMd.jpg",
     "category": "Reality",
     "genres": [
       "Reality"
     ],
-    "year": "2026",
-    "rating": "0",
-    "updated": "2026-12-25 20:01:31",
-    "type": "series"
-  },
-  {
-    "tmdb": 213241,
-    "title": "Agencia Lockwood",
-    "plot": "En Londres, los cazadores de fantasmas adolescentes más talentosos viajan todas las noches en un peligroso combate con espíritus mortales. Entre las muchas agencias corporativas con personal adulto, una pequeña empresa nueva está sola: Lockwood & Co., operada por dos adolescentes y una niña dotada psíquicamente que son un trío renegado sin motivos financieros, supervisión adulta y destinados a desentrañar un misterio que cambiará el curso de la historia.",
-    "poster": "https://image.tmdb.org/t/p/w500/7hjTTn3tvOswHvWBQjpuJBENrvB.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/t65wB2iajohomOYqcQVwjBFebHh.jpg",
-    "category": "Serie",
-    "genres": [
-      "Sci-Fi & Fantasy",
-      "Action & Adventure"
-    ],
     "year": "2023",
-    "rating": "7.4",
-    "updated": "2026-12-25 20:01:31",
+    "rating": "7.5",
+    "updated": "2026-12-25 22:01:18",
     "type": "series"
   },
   {
-    "tmdb": 219446,
-    "title": "Familia",
-    "plot": "Aslan es el jefe del clan mafioso de los Soykan y el encargado de gestionar el club nocturno, herencia familiar, del que todos dependen. Es un hombre exitoso, pero su numerosa familia no hace más que darle problemas por lo que decide comenzar a ver a un psicólogo que le ayude a manejar estas situaciones. En ese punto, su vida se cruzará con la de Devin, una joven y exitosa profesional que también arrastra una pesada historia familiar. Ambos buscarán curar sus heridas juntos entre las contradicciones del amor y del odio familia.",
-    "poster": "https://image.tmdb.org/t/p/w500/7lnpFjzq3GsNq175HdhO9LOP1Jy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/pGNjkVKZ6icRj3WsceB5Nd4i6fI.jpg",
+    "tmdb": 233686,
+    "title": "Karma",
+    "plot": "Un fatídico accidente entrelaza las vidas de seis personas en esta historia de karma y misterio, en la que todos se deben enfrentar a sus propias verdades y oscuros lazos.",
+    "poster": "https://image.tmdb.org/t/p/w500/kFx0FD0Cgns9OThcSkAmWYcnYzu.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/66X23qG4RPk7XPDQCFFHHCage3M.jpg",
     "category": "Serie",
     "genres": [
-      "Action & Adventure",
       "Crimen",
       "Drama"
     ],
+    "year": "2025",
+    "rating": "7.6",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 10588,
+    "title": "El gato",
+    "plot": "Durante un día lluvioso, y mientras su madre está fuera, Conrad, Sally y su pez mascota reciben la visita del travieso Gato con Sombrero. La diversión pronto se convierte en caos, y los hermanos deben descubrir cómo librarse del maníaco Gato.",
+    "poster": "https://image.tmdb.org/t/p/w500/61lpYW9NTJ1UYsCuE78lEvlHXzx.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ihOd5W6qOgrBSLj0uDTnGs8k1aa.jpg",
+    "category": "Película",
+    "genres": [
+      "Fantasía",
+      "Aventura",
+      "Familia",
+      "Comedia"
+    ],
+    "year": "2003",
+    "rating": "5.4",
+    "updated": "2026-12-25 22:01:18",
+    "type": "movie"
+  },
+  {
+    "tmdb": 2875,
+    "title": "MacGyver",
+    "plot": "La serie gira en torno a las misiones que realiza el personaje principal Angus MacGyver para distintas instituciones, sobre todo para la Fundación Phoenix. En la serie, MacGyver resuelve todos los problemas que se le plantean haciendo uso de su gran inteligencia, su conocimiento académico en ciencias e ingeniería y su habilidad para la construcción de herramientas con elementos cotidianos de su entorno.",
+    "poster": "https://image.tmdb.org/t/p/w500/zhgJNHbFxGkqdsKdkZLBrDWagOv.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/dW58Jn2Fi29P5tC0oSJ6YWhiV9E.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama",
+      "Action & Adventure",
+      "Crimen"
+    ],
+    "year": "1985",
+    "rating": "7.6",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 475210,
+    "title": "El final de todo",
+    "plot": "Tras un misterioso cataclismo, un hombre se propone atravesar el país de punta a punta afrontando mil y un peligros con tal de reencontrarse con su novia embarazada.",
+    "poster": "https://image.tmdb.org/t/p/w500/k2qO672N3FgpVT7a9bSjBQJikEg.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/27RtdnNXPVC5SKDLVjmpijFgyx3.jpg",
+    "category": "Película",
+    "genres": [
+      "Ciencia ficción",
+      "Suspense",
+      "Acción"
+    ],
+    "year": "2018",
+    "rating": "5.2",
+    "updated": "2026-12-25 22:01:18",
+    "type": "movie"
+  },
+  {
+    "tmdb": 343144,
+    "title": "Barcelona, noche de invierno",
+    "plot": "Secuela de la película 'Barcelona, nit d'estiu' dirigida por Dani de la Orden.  Diversas historias de amor se mezclan durante la mágica noche de reyes en la ciudad de Barcelona.",
+    "poster": "https://image.tmdb.org/t/p/w500/n9f8GnTvkjNCuWUkvS5HCb2LXjv.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/f0u7oOAmGC5sHyKMxAY3ARb9WFx.jpg",
+    "category": "Película",
+    "genres": [
+      "Romance",
+      "Comedia",
+      "Drama"
+    ],
+    "year": "2015",
+    "rating": "6.3",
+    "updated": "2026-12-25 22:01:18",
+    "type": "movie"
+  },
+  {
+    "tmdb": 258899,
+    "title": "Evolution",
+    "plot": "Chris Packham narra la extraordinaria historia de la evolución animal, desde el origen de la vida hasta la aparición de una asombrosa diversidad de especies. A lo largo de millones de generaciones, los animales han desarrollado formas, comportamientos y características sorprendentes, dando lugar a un mundo tan extraño como fascinante.",
+    "poster": "https://image.tmdb.org/t/p/w500/ioar0bFoR9dgzvuIkCzlON5G2EY.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/7t86NTgEu82yVM8fef1J9BAlrAe.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2026",
+    "rating": "8.8",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 2211,
+    "title": "'Allo 'Allo!",
+    "plot": "Originalmente emitida por la BBC, la serie de televisión Allo Allo contó con gran éxito internacional y estuvo en antena nada menos que nueve temporadas desde 1984 hasta 1992 con un total de 81 episodios y 4 especiales. La acción transcurre durante la Segunda Guerra Mundial, en la Francia ocupada por las tropas alemanas, donde encontramos al mujeriego René que regenta un café frecuentado tanto por franceses como por alemanes y se ve obligado a mantener un delicado equilibrio para agradar a la Resistencia y a las tropas nazis.",
+    "poster": "https://image.tmdb.org/t/p/w500/8r9k5JfEkewyCEORQ4qOcuDgZKY.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2a1hYmEcgjvsgAfIpqXmSFVdh53.jpg",
+    "category": "Serie",
+    "genres": [
+      "Comedia",
+      "War & Politics"
+    ],
+    "year": "1984",
+    "rating": "7.8",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 261615,
+    "title": "Envidiosa",
+    "plot": "Después de una ruptura muy dolorosa, Vicky, con cerca de 40 años, busca un nuevo amor. No sabe que lo que la espera es un profundo —y divertido— proceso de autodescubrimiento.",
+    "poster": "https://image.tmdb.org/t/p/w500/jx9j67VSSQA8ng3cbNrQPlZWbjS.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/raxf7xkf1ZwddzQSIl4hdakr8YR.jpg",
+    "category": "Serie",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "year": "2024",
+    "rating": "8.1",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 259882,
+    "title": "Golden Kamuy: En busca de los prisioneros de Hokkaido",
+    "plot": "Con dos fragmentos del mapa en su poder, Sugimoto y Asirpa continúan la búsqueda de los otros 22 convictos tatuados, cuyos cuerpos esconden la clave del tesoro escondido.",
+    "poster": "https://image.tmdb.org/t/p/w500/jgZ04jSTB9ncjLk9ia6F9bmJQPX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/25lGEIekLkbZ8ys4YNLlhBAYfF9.jpg",
+    "category": "Serie",
+    "genres": [
+      "Action & Adventure",
+      "Comedia",
+      "Misterio"
+    ],
+    "year": "2024",
+    "rating": "7.8",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 76453,
+    "title": "72 Animales Peligrosos: América Latina",
+    "plot": "Felinos de gran fuerza, arácnidos indestructibles y serpientes de terrible mordedura son solo el comienzo de esta serie sobre los animales más letales de Latinoamérica.",
+    "poster": "https://image.tmdb.org/t/p/w500/qQGNq92ltS6XwsNt7B9Lq4GlyYo.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/qNqzmfmJUKjRxVXZEEEym0mVdFe.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2017",
+    "rating": "6.5",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 317647,
+    "title": "Valentina de Montblanc",
+    "plot": "La princesa Valentina recorrerá diferentes lugares del territorio catalán y se encontrará con personajes tan míticos como Patufet o el mismísimo Sant Jordi.",
+    "poster": "https://image.tmdb.org/t/p/w500/1YTZnvzy4ykP35JsWfH5JX5gsw0.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/qLumc3NuOqv2AtS2AzjKNFKL4To.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Sci-Fi & Fantasy",
+      "Action & Adventure",
+      "Kids"
+    ],
+    "year": "2026",
+    "rating": "0",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 253391,
+    "title": "Sheriff Country",
+    "plot": "Mickey Fox investiga actividades criminales y patrulla las calles de la pequeña ciudad de Edgewater mientras lidia con su padre ex-convicto y un misterioso incidente que involucra a su caprichosa hija.",
+    "poster": "https://image.tmdb.org/t/p/w500/hBrbAYp4SGMkNYZGPeFhEd0xW7Z.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/mhTIUNa9BI019NuXrUBYYCkZ199.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama",
+      "Crimen"
+    ],
+    "year": "2025",
+    "rating": "7.3",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 88018,
+    "title": "El baile de los esqueletos",
+    "plot": "Un cuarteto de esqueletos de cementerio sale a jugar y bailar por la noche.",
+    "poster": "https://image.tmdb.org/t/p/w500/lvy1IdhWgRUS8fhSz3C2icTBFGc.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/kw44acMdZBc1NAvuHAdMRO4i4pi.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Música",
+      "Comedia",
+      "Terror"
+    ],
+    "year": "1929",
+    "rating": "7.3",
+    "updated": "2026-12-25 22:01:18",
+    "type": "movie"
+  },
+  {
+    "tmdb": 212907,
+    "title": "La promesa",
+    "plot": "En la España de 1913, una mujer consigue un trabajo en el palacio de La Promesa como recompensa por salvar al hijo de los marqueses, pero nadie sabe que ella tiene sus propios planes, que incluyen vengar la muerte de su madre y encontrar a su hermano desaparecido.",
+    "poster": "https://image.tmdb.org/t/p/w500/y656ZhHU2Hh3bmC5vBtMa2vKpUM.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/1bUJrX1j5FepXrGM4cOX7vjfsjm.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama",
+      "Misterio",
+      "Soap"
+    ],
+    "year": "2023",
+    "rating": "8.5",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 249605,
+    "title": "Ramsés el Grande",
+    "plot": "Seti I se encontraba aún en la flor de la vida cuando murió inesperadamente en 1279 a. C. Aunque breve, su reinado de 10 años fue brillante y le permitió al príncipe Ramsés completar una educación óptima de cara a su futuro papel como rey y engendrar muchos hijos para que su legado no se perdiera. La muerte de Seti I marcó el inicio de un reinado histórico: el de Ramsés II. Desde el principio, este impuso un estilo único y perseveró en su deseo de restaurar la grandiosidad de Egipto y de expandir sus territorios. Se erigió en un faraón distinguido por sus proezas como constructor y guerrero.",
+    "poster": "https://image.tmdb.org/t/p/w500/xp5kUQSNSaZTezQGO2VRBeKjAwI.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/jbgCmM5THOqxU2Y9nfjBS2KlIA.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2024",
+    "rating": "7.6",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 241100,
+    "title": "Mr Bates contra Correos",
+    "plot": "Uno de los mayores errores judiciales de la historia jurídica británica, en el que cientos de empleados de Correos inocentes fueron acusados erróneamente de robo, fraude y falsedad contable. El motivo real: un fallo técnico en el software de contabilidad implementado en todas las administraciones que falsea los datos en perjuicio de los operadores. Liderados por Alan Bates, uno de los primeros damnificados, el grupo inicia una ardua batalla legal contra la oficina postal británica, que niega rotundamente los hechos hasta límites inhumanos.",
+    "poster": "https://image.tmdb.org/t/p/w500/wQO5JsmHi40vvUzaRO4oab8DsTy.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/5LF7wUhDEOrpkE0Web0YNccpLvF.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama"
+    ],
+    "year": "2024",
+    "rating": "7.9",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 235924,
+    "title": "El ADN del delito",
+    "plot": "Un grupo de agentes federales va a tener que recurrir a su ingenio para descifrar las claves de un espectacular robo.",
+    "poster": "https://image.tmdb.org/t/p/w500/sKETyavKQOqsxaA2lq3T3iGnvTC.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/x7J7YydPEnTZm6JoTqbKOYkVb8e.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama",
+      "Crimen",
+      "Action & Adventure"
+    ],
     "year": "2023",
     "rating": "7.5",
-    "updated": "2026-12-25 20:01:31",
+    "updated": "2026-12-25 22:01:18",
     "type": "series"
+  },
+  {
+    "tmdb": 236654,
+    "title": "Ucrania: los que se quedaron",
+    "plot": "Inspirada en hechos reales, cuenta las consecuencias inmediatas de la invasión de Ucrania por parte de los rusos en febrero de 2022 a través de las historias cotidianas de quienes, por una razón u otra, no pudieron o no quisieron salir del país. Entre los protagonistas de estas historias están Olga, su marido y sus dos hijas, obligados a confinarse en una habitación con el exmarido de ella; Klaus, un médico alemán que viaja hasta Kiev para sacar del país a su novia; Andriy Danilko, una estrella del pop que debe aprender a vivir por primera vez sin su equipo y termina convirtiéndose en un símbolo de resistencia en redes sociales; o los encargados de un zoo que deciden quedarse al cuidado de los animales.\n\nUna serie de ficción escrita, dirigida y protagonizada por un equipo enteramente ucraniano que se acerca desde dentro a la realidad de una guerra más cercana de lo que parece.",
+    "poster": "https://image.tmdb.org/t/p/w500/mTDv2skErehK0PFjzYm1SlvXDOg.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/6N3HOPI6uQcqUTcboQ3t1ECHoIE.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama",
+      "War & Politics"
+    ],
+    "year": "2023",
+    "rating": "7.4",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 1101383,
+    "title": "El final de Oak Street",
+    "plot": "Después de que un misterioso fenómeno cósmico arranque Oak Street de su entorno suburbano y transporte a sus habitantes a un lugar desconocido, la familia Platt pronto descubre que su propia supervivencia depende de que permanezcan unidos mientras se orientan en un entorno que ya no reconocen.",
+    "poster": "https://image.tmdb.org/t/p/w500/g9DUGw8ufetrwhCIrwq3h1NlpWO.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/w9AiymbmQGt3jdtsm78HdfKkChy.jpg",
+    "category": "Película",
+    "genres": [
+      "Ciencia ficción",
+      "Misterio",
+      "Suspense"
+    ],
+    "year": "2026",
+    "rating": "6.9",
+    "updated": "2026-12-25 22:01:18",
+    "type": "movie"
+  },
+  {
+    "tmdb": 303630,
+    "title": "Cupertino",
+    "plot": "Un abogado luchador se enfrenta a un poderoso gigante tecnológico en una batalla legal de alto riesgo, navegando por el despiadado mundo de Silicon Valley mientras lucha por la justicia y los derechos de los más desfavorecidos.",
+    "poster": "https://image.tmdb.org/t/p/w500/70AhJpOqU2oKyQF2paJA764CSje.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/f9BMWxAWzFqXtqayrAyNbDFg9cK.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama"
+    ],
+    "year": "2026",
+    "rating": "5.8",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 223249,
+    "title": "100 años de Warner Bros",
+    "plot": "Un siglo de películas y televisión. Este especial de cuatro episodios analiza el incomparable impacto global de Warner Bros. en el arte, los negocios y la cultura.",
+    "poster": "https://image.tmdb.org/t/p/w500/cHFm5vVPkuQjcs3piF75Cf3aSrl.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ocfRB5tUjrGBvwZ2HXun0OQG4yE.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2023",
+    "rating": "7.5",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 758323,
+    "title": "El exorcista del papa",
+    "plot": "Película sobre Gabriele Amorth, un sacerdote que ejerció como exorcista principal del Vaticano, realizando más de cien mil exorcismos a lo largo de su vida. Amorth escribió dos libros de memorias donde detalló sus experiencias luchando contra Satanás.",
+    "poster": "https://image.tmdb.org/t/p/w500/kdknWP9bsQfS6I6aZQyJGBmhn2t.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/3oqmk6mNWPatBKcjOOJLp5WW9zN.jpg",
+    "category": "Película",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "year": "2023",
+    "rating": "6.8",
+    "updated": "2026-12-25 22:01:18",
+    "type": "movie"
+  },
+  {
+    "tmdb": 229154,
+    "title": "Shaun White: La última ronda",
+    "plot": "Con acceso sin precedentes y material de archivo personal nunca antes visto, la docuserie es un retrato revelador del tres veces medallista de oro olímpico y uno de los mejores atletas en dos deportes distintos, el snowboard y el skateboarding, Shaun White. Es una historia que incluye luchas infantiles con una afección cardíaca congénita, el desarrollo de su inigualable talento, los sacrificios realizados por sus padres poco convencionales pero que lo apoyaron notablemente, el paso al snowboard profesional a una edad temprana y, por supuesto, sus hazañas en los Juegos Olímpicos, donde tiene el récord de más medallas de oro por un snowboarder.",
+    "poster": "https://image.tmdb.org/t/p/w500/55KqD9V87rZMbB2VlbGzoVaATls.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/4YfikWiS2OsJW5OIbgd3TJkBn0J.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2023",
+    "rating": "7.7",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 468225,
+    "title": "El estornino",
+    "plot": "Tras sufrir una pérdida, una mujer se las tiene que ver con un pájaro peleón que se ha apoderado de su jardín... y un marido que no encuentra la forma de seguir adelante.",
+    "poster": "https://image.tmdb.org/t/p/w500/9Zm8NWBZ4NKp7Gxw5pSDodmN1Dy.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/1tDelhmpG8KzFdU3QvOhBScm4sS.jpg",
+    "category": "Película",
+    "genres": [
+      "Drama"
+    ],
+    "year": "2021",
+    "rating": "6.9",
+    "updated": "2026-12-25 22:01:18",
+    "type": "movie"
+  },
+  {
+    "tmdb": 879440,
+    "title": "El hilo imperceptible",
+    "plot": "Un hijo adolescente con dos padres hace un documental sobre ellos, pero un giro argumental en la vida real de su familia le sorprende.",
+    "poster": "https://image.tmdb.org/t/p/w500/etaZNjnQQfV1hd3CqidUmQ3rUhW.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/uouDZk79SVDyW4HuTVO108zmLbW.jpg",
+    "category": "Película",
+    "genres": [
+      "Familia",
+      "Drama",
+      "Comedia"
+    ],
+    "year": "2022",
+    "rating": "6.5",
+    "updated": "2026-12-25 22:01:18",
+    "type": "movie"
+  },
+  {
+    "tmdb": 248866,
+    "title": "Mi amiga Nokotan es un ciervo",
+    "plot": "Nadie sabe que Torako solía ser un delincuente. Todos sus compañeros sólo la conocen como la estudiante perfecta. Pero todo cambia cuando Nokotan, una estudiante transferida con astas, entra en su vida. Las astas no son lo único extraño de Nokotan. ¡Su nariz de venado puede olfatear el pasado secreto de Torako! Ya sea en la escuela o en el zoológico, el caos sigue cada paso de esta niña de ojos saltones. ¡Torako tiene tantas preguntas! ¿Nokotan es un ciervo, una niña o algo intermedio?",
+    "poster": "https://image.tmdb.org/t/p/w500/y7h00LmESVz6lOz5UtQ4MUmLk1y.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/6GmVVDEjnA4HuSany5otbR8xaET.jpg",
+    "category": "Anime",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Sci-Fi & Fantasy"
+    ],
+    "year": "2024",
+    "rating": "7.5",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 254987,
+    "title": "DEAD DEAD DEMONS DEDEDEDE DESTRUCTION",
+    "plot": "Mientras el mundo se ve amenazado por la repentina aparición de una misteriosa nave nodriza alienígena, los mejores amigos Koyama Kadode y Nakagawa “Ontan” Oran continúan con su vida en la escuela secundaria. Pero a medida que crecen, enfrentan preguntas existenciales, aprenden las complejidades de la edad adulta y que la verdadera amenaza puede no venir de arriba.",
+    "poster": "https://image.tmdb.org/t/p/w500/jdnZ6ePiPu8kuZp7qZnqdJglrZ4.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ld1UMkzjVsA1midityNjHTAX79v.jpg",
+    "category": "Anime",
+    "genres": [
+      "Animación",
+      "Drama",
+      "Sci-Fi & Fantasy",
+      "Comedia"
+    ],
+    "year": "2024",
+    "rating": "7.5",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 305487,
+    "title": "El laberinto de las mariposas",
+    "plot": "Un agente secreto con un historial impecable es traicionado y se convierte en el hombre más buscado de España. Mientras lucha por limpiar su nombre y desenmascarar a quienes pretenden perpetrar un robo millonario de las arcas del Estado, descubrirá que el amor puede ser su mayor debilidad… o su única salvación.",
+    "poster": "https://image.tmdb.org/t/p/w500/wMYhvYY3T5w1jTLdrPqYjsP7gNL.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/hcJA0mrkWr9ijihv01GadWwBIbM.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama"
+    ],
+    "year": "2026",
+    "rating": "8.2",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 220043,
+    "title": "Polar Park",
+    "plot": "De vuelta a su pueblo natal, un famoso escritor de novelas policíacas se encuentra tras la pista de un asesino en serie con una imaginación desviada. Un gendarme cartesiano que se cree agente del FBI le acompaña en su investigación.",
+    "poster": "https://image.tmdb.org/t/p/w500/xTIFX4hMcpHQnwsFBXv3khpeOkZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/vFMJoQ2jxbwdaHnUSG9wp2QcUsr.jpg",
+    "category": "Serie",
+    "genres": [
+      "Misterio",
+      "Comedia",
+      "Crimen"
+    ],
+    "year": "2023",
+    "rating": "7.1",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 226285,
+    "title": "Elsbeth",
+    "plot": "Después de su exitosa carrera en Chicago, Elsbeth Tascioni, una abogada astuta pero poco convencional, utiliza su singular punto de vista para hacer observaciones únicas y arrinconar a criminales brillantes junto con la policía de Nueva York.",
+    "poster": "https://image.tmdb.org/t/p/w500/7lnNSbT90qwtrn1h9TvEkVFMz2P.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/5PqkJBZdzkZnfg0LCuKcrHlspco.jpg",
+    "category": "Serie",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Comedia"
+    ],
+    "year": "2024",
+    "rating": "6.6",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 255358,
+    "title": "THE GHOST IN THE SHELL",
+    "plot": "En el Japón de 2029, la cíborg Motoko Kusanagi aspira a dirigir un comando que detenga a las amenazas emergentes. El jefe Aramaki convierte a su equipo en la Sección 9 de Seguridad Pública: la unidad blindada. Mientras, una conspiración internacional apunta a un hacker llamado el Titiritero. ¿Qué destino le espera a Kusanagi? ¿Qué busca este hacker? ¡Empieza una nueva era del ciberpunk!",
+    "poster": "https://image.tmdb.org/t/p/w500/n0YA8GrukYlUnskWZzDjGIh24BY.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2aZc3aNtycEDYkYbcuu6Q2QQ9bD.jpg",
+    "category": "Anime",
+    "genres": [
+      "Animación",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "year": "2026",
+    "rating": "8.0",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 255752,
+    "title": "El hotel embrujado",
+    "plot": "Una madre soltera hereda el hotel de su difunto hermano y se muda a vivir allí con su amable fantasma y unos huéspedes muy exigentes que no van a marcharse.",
+    "poster": "https://image.tmdb.org/t/p/w500/7SWQKKMULwbBTx5oi4K0UyO575y.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/lqsufP0yMhQ04SZx3ZlXTay4whw.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Sci-Fi & Fantasy",
+      "Action & Adventure"
+    ],
+    "year": "2025",
+    "rating": "8.2",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 258558,
+    "title": "El caso Yara Gambirasio: Más allá de toda duda razonable",
+    "plot": "Esta docuserie indaga en la desaparición de Yara, una chica de 13 años, y en la desconcertante investigación que perturbó la paz de un pueblecito italiano.",
+    "poster": "https://image.tmdb.org/t/p/w500/txyRdcrDUgj8n8XxlMHsDro8jZ1.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/wEixzDp4g3cUL9JndCi5rDuDTGr.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2024",
+    "rating": "7.2",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 244808,
+    "title": "ぬきたし THE ANIMATION",
+    "plot": "En la isla de Seiran, la sociedad secreta NLNS está unida por Junnosuke Tachibana, quien está decidido a aplastar una ley. Han encontrado un benefactor, un hombre rico desconocido, que les ofrece una base secreta y dinero en efectivo. Su misión es localizar a una chica misteriosa y detener la ley, manteniendo a los SHO fuera de su rastro.",
+    "poster": "https://image.tmdb.org/t/p/w500/zlybZJXfu4IpPnWXhnRtobl9BgZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/pXhc72xuESvMh8F2TvlWiQazGPB.jpg",
+    "category": "Anime",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Drama",
+      "Sci-Fi & Fantasy"
+    ],
+    "year": "2025",
+    "rating": "7.5",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 346698,
+    "title": "Barbie",
+    "plot": "Barbie vive en Barbieland donde todo es ideal y lleno de música y color. Un buen día decide conocer el mundo real. Cuando el CEO de Mattel se entere, tratará de evitarlo a toda costa y devolver a Barbie a una caja.",
+    "poster": "https://image.tmdb.org/t/p/w500/fNtqD4BTFj0Bgo9lyoAtmNFzxHN.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/1esAE8sLJRWWFsLLeh5r3g2WanI.jpg",
+    "category": "Película",
+    "genres": [
+      "Comedia",
+      "Aventura",
+      "Fantasía"
+    ],
+    "year": "2023",
+    "rating": "6.9",
+    "updated": "2026-12-25 22:01:18",
+    "type": "movie"
+  },
+  {
+    "tmdb": 280948,
+    "title": "Fiebre de primavera",
+    "plot": "Yun Bom, después de sufrir un desengaño sentimental en Seúl, se traslada a la pequeña ciudad de Sinsu para empezar de nuevo como profesora. Aunque al principio se muestra distante y fría, poco a poco vuelve a descubrir la alegría tras conocer a Sun Jae-gyu.",
+    "poster": "https://image.tmdb.org/t/p/w500/sj7Gb79b5f45EC4IQBQPqJjLjNP.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/nRxbtO6OchyepUL2Zr4dpMZsdsX.jpg",
+    "category": "Serie",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "year": "2026",
+    "rating": "8.1",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 280043,
+    "title": "Cóyotl, héroe y bestia",
+    "plot": "En un pueblo de México disputado por narcos, el joven Lupe acepta convertirse en un hombre-bestia para proteger a su gente.",
+    "poster": "https://image.tmdb.org/t/p/w500/9RU8ed2xBacl8FiFLB9E28VlF3d.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/37uTdjd7s4FA8uQsN5LqwXr3MRF.jpg",
+    "category": "Serie",
+    "genres": [
+      "Action & Adventure",
+      "Sci-Fi & Fantasy",
+      "Drama"
+    ],
+    "year": "2025",
+    "rating": "7.5",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 1560681,
+    "title": "Los colores del mal: Negro",
+    "plot": "La desaparición de un niño en un apacible pueblo lleva a un fiscal recién llegado a desenterrar secretos ligados a un viejo caso de personas desaparecidas.",
+    "poster": "https://image.tmdb.org/t/p/w500/cyASW7irDybUePt5Lv5SeMoNs7c.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2D3W3Jp0VYsLhXTEfnvhbMvQEzk.jpg",
+    "category": "Película",
+    "genres": [
+      "Suspense",
+      "Misterio",
+      "Crimen"
+    ],
+    "year": "2026",
+    "rating": "6.7",
+    "updated": "2026-12-25 22:01:18",
+    "type": "movie"
+  },
+  {
+    "tmdb": 244416,
+    "title": "Malicia",
+    "plot": "Un joven misterioso consigue trabajo con una familia adinerada. ¿Descubrirán su identidad antes de que sus planes destruyan todo lo que aman?",
+    "poster": "https://image.tmdb.org/t/p/w500/ujf2fILk8t3oG6w5B4PgS5mYVCa.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/AsWevUaVrwK1kiJFAoo9YKMgYty.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama",
+      "Misterio"
+    ],
+    "year": "2025",
+    "rating": "6.4",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 242054,
+    "title": "La residencia",
+    "plot": "Una excéntrica y brillante inspectora investiga un crimen en la Casa Blanca, donde todos los empleados e invitados a la cena de Estado esconden un secreto y podrían ser el asesino.",
+    "poster": "https://image.tmdb.org/t/p/w500/myTlch3h2jr3Ue6QUGkfWgCp6JH.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ycwQXWQry40VV12RDa3B4fF1yWB.jpg",
+    "category": "Serie",
+    "genres": [
+      "Comedia",
+      "Crimen",
+      "Misterio"
+    ],
+    "year": "2025",
+    "rating": "7.5",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 88384,
+    "title": "Bright Minds",
+    "plot": "La comandante Raphaëlle Coste ve como su vida da un vuelco de 180 grados cuando entra en ella Astrid Nielsen, una colaboradora de la policía con Asperger.",
+    "poster": "https://image.tmdb.org/t/p/w500/iW4BO29HJvma2lFoCLSwRAINSyt.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/myrp6HO70ZOeG2rCVjkkFZGIZUh.jpg",
+    "category": "Serie",
+    "genres": [
+      "Crimen"
+    ],
+    "year": "2020",
+    "rating": "8",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 2669,
+    "title": "Motín a bordo",
+    "plot": "La conocida historia del teniente Bligh, cuya crueldad conduce a un motín en su barco. Esta versión sigue los esfuerzos tanto de Fletcher Christian para llevar a sus hombres más allá del alcance de la flota británica, y el épico viaje del teniente Bligh para llegar con los que se mantienen leales a Timor Oriental en un pequeño bote salvavidas.",
+    "poster": "https://image.tmdb.org/t/p/w500/5W3INXe7TWGjnHRCwcaosVAVgXS.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/aOHACmU6271TJjzK5X8bF6wISVM.jpg",
+    "category": "Película",
+    "genres": [
+      "Acción",
+      "Drama",
+      "Historia"
+    ],
+    "year": "1984",
+    "rating": "6.7",
+    "updated": "2026-12-25 22:01:18",
+    "type": "movie"
+  },
+  {
+    "tmdb": 216811,
+    "title": "Tríada",
+    "plot": "Después de enterarse de que fue separada al nacer de sus dos hermanas idénticas, Rebecca se embarca en un peligroso viaje para descubrir la verdad sobre sus orígenes.",
+    "poster": "https://image.tmdb.org/t/p/w500/xwZVZCXUq2ir54zYtfHtJgyf1Hy.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/jlbIkIkiNCvfGt8b9Vq5xiX2nvK.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama",
+      "Misterio"
+    ],
+    "year": "2023",
+    "rating": "7.5",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 58384,
+    "title": "El fantasma del lago",
+    "plot": "Hace casi cien años, tres estudiantes de la Escuela Hellestad fueron brutalmente asesina-dos por un granjero del pueblo. Después de haber cometido los asesinatos, el granjero se suicidó ahogándose en un lago. Su cuerpo nunca se encontró. Años más tarde, los estudiantes de la Escuela Hellestad lo recuerdan como la leyenda del fantasma ahogado: cuenta que cada año el fantasma regresa a Hellestad. Un día, en la Escuela Hellestad ocurre otra tragedia. Rebecca, una estudiante, ha muerto al saltar desde el tejado de la escuela. El director de la escuela tiene razones para ocultar las circunstancias que conduje-ron a su muerte. Sara (Rebecka Hemse), otra estudiante, está in-vestigando sobre la leyenda del fantasma ahogado. Descubre que la hija del granjero fue violada y asesinada en su época de estu-diante en la escuela.",
+    "poster": "https://image.tmdb.org/t/p/w500/AE31ZAHXLE1lVO0CC7o2dJZ7Tl.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/xRcACL8ifYEwoESpRC6vEvUQEYi.jpg",
+    "category": "Película",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "year": "2004",
+    "rating": "4.8",
+    "updated": "2026-12-25 22:01:18",
+    "type": "movie"
+  },
+  {
+    "tmdb": 569094,
+    "title": "Spider-Man: Cruzando el Multiverso",
+    "plot": "Tras reencontrarse con Gwen Stacy, el amigable vecindario de Spider-Man de Brooklyn al completo es catapultado a través del Multiverso, donde se encuentra con un equipo de Spidermans encargados de proteger su propia existencia. Pero cuando los héroes se enfrentan sobre cómo manejar una nueva amenaza, Miles se encuentra enfrentado a las otras Arañas y debe redefinir lo que significa ser un héroe para poder salvar a la gente que más quiere.",
+    "poster": "https://image.tmdb.org/t/p/w500/37WcNMgNOMxdhT87MFl7tq7FM1.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/kVd3a9YeLGkoeR50jGEXM6EqseS.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+    ],
+    "year": "2023",
+    "rating": "8.3",
+    "updated": "2026-12-25 22:01:18",
+    "type": "movie"
+  },
+  {
+    "tmdb": 982843,
+    "title": "El gran diluvio",
+    "plot": "En el que podría ser el último día en la Tierra, una lucha a vida o muerte en un piso inundado se convierte en la única esperanza de supervivencia de la humanidad.",
+    "poster": "https://image.tmdb.org/t/p/w500/qIzSyT2AmDxkcQ0zOAeTbtZR9EQ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/218MafWtM9XpPRuNdh0uhrNezi5.jpg",
+    "category": "Película",
+    "genres": [
+      "Ciencia ficción",
+      "Aventura",
+      "Drama"
+    ],
+    "year": "2025",
+    "rating": "5.9",
+    "updated": "2026-12-25 22:01:18",
+    "type": "movie"
   },
   {
     "tmdb": 215866,
@@ -93,183 +976,251 @@
     ],
     "year": "2025",
     "rating": "7.7",
-    "updated": "2026-12-25 20:01:31",
+    "updated": "2026-12-25 22:01:18",
     "type": "series"
   },
   {
-    "tmdb": 214587,
-    "title": "Bye Bye Earth",
-    "plot": "Belle Lablac no encaja al ser la única humana en un mundo repleto de animales antropomórficos. No tiene colmillos, ni piel, ni escamas, ni garras. Sola y deseos de descubrir de dónde procede, Belle parte a un viaje para encontrar respuestas a las preguntas que la acechan. Portando únicamente su gigantesca espada, Runding, se enfrenta a un mundo de posibilidades y problemas con la esperanza de alcanzar a descubrir la verdad.",
-    "poster": "https://image.tmdb.org/t/p/w500/8UMsYwrvaIjDx4ItY7kjMkufyGj.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/7KI43sAChDcCrLGT2kBACXduDX8.jpg",
+    "tmdb": 1012652,
+    "title": "Psycho-Pass: Providence",
+    "plot": "Enero de 2118. La inspectora jefe del Departamento de Investigación Criminal, Akane Tsunemori, recibe un informe sobre un incidente en un navío extranjero: se ha hallado el cadáver de la profesora Milicia Stronskaya. Al reunirse con Shinya Kogami, un antiguo fugitivo del Departamento de Investigación Criminal, Akane se enfrenta a un caso que no tarda en superar sus expectativas. Los Papeles de Stronskaya podrían revelar una verdad que haría tambalearse al gobierno japonés, e incluso al Sistema Sibyl, hasta sus cimientos.",
+    "poster": "https://image.tmdb.org/t/p/w500/loQnGx81zO3RDf1VmNiGZf60mCg.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/6TwCGF6M9di9yFxFmg76F90It2f.jpg",
     "category": "Anime",
     "genres": [
       "Animación",
-      "Sci-Fi & Fantasy",
-      "Action & Adventure"
+      "Crimen",
+      "Misterio",
+      "Suspense"
     ],
-    "year": "2024",
-    "rating": "6.9",
-    "updated": "2026-12-25 20:01:31",
+    "year": "2023",
+    "rating": "6.8",
+    "updated": "2026-12-25 22:01:18",
+    "type": "movie"
+  },
+  {
+    "tmdb": 239691,
+    "title": "Isabel Preylser, mi Navidad",
+    "plot": "Isabel Preysler nos recibe en la intimidad de su casa para mostrar cómo celebra una de las fechas más especiales del año: la Navidad. Isabel organiza con la ayuda de sus trabajadores hasta el más mínimo detalle y comparte con sus hijos la ilusión del presente y la nostalgia del pasado.",
+    "poster": "https://image.tmdb.org/t/p/w500/nzFCtyKuXNroDkXuKlrvzJEPqCz.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/fixMuEkAKdFkNKv6NzLj0TfHuHt.jpg",
+    "category": "Documental",
+    "genres": [
+      "Reality",
+      "Documental",
+      "Familia"
+    ],
+    "year": "2023",
+    "rating": "7.1",
+    "updated": "2026-12-25 22:01:18",
     "type": "series"
   },
   {
-    "tmdb": 208878,
-    "title": "Violeta como el mar",
-    "plot": "Violeta regresa a Palermo en búsqueda del paradero de su padre. Allí, como periodista, empieza a cubrir información sobre crímenes colaborando con el inspector Francesco Demir.",
-    "poster": "https://image.tmdb.org/t/p/w500/ityM3jloJHwQh8jQivDKlNBgPAF.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/kLiwgVtM1Vg9R5aftu23zyITvCo.jpg",
+    "tmdb": 227554,
+    "title": "Citas Barcelona",
+    "plot": "Muestra los encuentros entre dos potenciales parejas, integrando un elemento en común en todas ellas: la ciudad de Barcelona, que se explorará desde diferentes ángulos. Continuación de la serie \"Cites\", a su vez nueva versión de la británica \"Dates\".",
+    "poster": "https://image.tmdb.org/t/p/w500/6Qf8nLW9CRY9buBFOItbTCuvHb7.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2PQy8sNlfR6SlcE4UD4XoxruVlN.jpg",
     "category": "Serie",
     "genres": [
-      "Crimen",
       "Drama",
-      "Misterio"
+      "Comedia"
     ],
-    "year": "2022",
-    "rating": "7.5",
-    "updated": "2026-12-25 20:01:31",
+    "year": "2023",
+    "rating": "7.3",
+    "updated": "2026-12-25 22:01:18",
     "type": "series"
   },
   {
-    "tmdb": 203740,
-    "title": "Rebelión lunar",
-    "plot": "Un heredero despreocupado se convierte en el principal sospechoso de un ataque a la Tierra y se une a una unidad militar especial para encontrar al verdadero autor del ataque.",
-    "poster": "https://image.tmdb.org/t/p/w500/3KXXOJQKuFehJ1Dy0ygkcFaXEcX.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/3TNfl1aqFhbIdZn2fl8ftQ3XXBC.jpg",
-    "category": "Anime",
+    "tmdb": 82596,
+    "title": "Emily en París",
+    "plot": "Nuevas pasiones. Nuevas modas. ¿Nueva Emily? Una intrépida estadounidense experta en marketing alza el vuelo en la vida y el amor tras conseguir el trabajo de sus sueños en París.",
+    "poster": "https://image.tmdb.org/t/p/w500/2xexlAAXCdRE9e3EG35oYlMHJq2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/xkKIruOg4NoADdPjJJrvfiJHRdZ.jpg",
+    "category": "Serie",
     "genres": [
-      "Animación",
-      "Action & Adventure",
-      "Sci-Fi & Fantasy"
+      "Drama",
+      "Comedia"
     ],
-    "year": "2025",
-    "rating": "6.8",
-    "updated": "2026-12-25 20:01:31",
+    "year": "2020",
+    "rating": "7.5",
+    "updated": "2026-12-25 22:01:18",
     "type": "series"
   },
   {
-    "tmdb": 207717,
-    "title": "Desde cero",
-    "plot": "Una artista se enamora de un chef en Italia y se embarca en un viaje transformador, donde descubre el amor, la pérdida, la resiliencia y la esperanza entre culturas y continentes.",
-    "poster": "https://image.tmdb.org/t/p/w500/dHirVG9NBnkrZjjd9obp18Z3iW3.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/mNXnh4Ua8wMvSlAiXXzX7G3Ko5p.jpg",
+    "tmdb": 263062,
+    "title": "No tenéis ni **** idea",
+    "plot": "Luis Enrique es uno de los entrenadores más fascinantes del panorama futbolístico contemporáneo por su visión radical del fútbol, de las relaciones personales, la vida pública y la vida en general. Su amplio recorrido como futbolista internacional en el Real Madrid y el FC Barcelona, sus grandes éxitos como entrenador del Barça de Messi y Neymar y al frente de la Selección española, sus duras vivencias personales, su particular relación con la prensa… todo lo que tiene que ver con Luis Enrique aflora a lo largo de un año en el que afronta el reto más exigente de su trayectoria: ganar la Champions League con el PSG.",
+    "poster": "https://image.tmdb.org/t/p/w500/d6wBfUWEmhbxgNRHbqBghDz66Wb.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/f95dSQAXkDiuNztjU2s7A97VBcG.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2024",
+    "rating": "8",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 273912,
+    "title": "La canción",
+    "plot": "En 1968, TVE inicia un proceso para seleccionar a un cantante que interprete la canción \"La, la, la\", compuesto por el Dúo Dinámico, en Eurovisión. En un primer momento, Joan Manuel Serrat, quien grabó el tema en catalán, había sido elegido; sin embargo, el régimen franquista se opuso a que cantara en una lengua cooficial y el cantautor abandonó. Fue tras ello cuando Massiel apareció en la ecuación y se inició el periplo para alcanzar la única victoria de España en Eurovisión.",
+    "poster": "https://image.tmdb.org/t/p/w500/lrr7x7TlbFVxUB8PVFlbhHeFcsa.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/7YFhdAzpW6dGAQzQYtqrJ1lfqVY.jpg",
     "category": "Serie",
     "genres": [
       "Drama"
     ],
-    "year": "2022",
-    "rating": "7.5",
-    "updated": "2026-12-25 20:01:31",
+    "year": "2025",
+    "rating": "7.6",
+    "updated": "2026-12-25 22:01:18",
     "type": "series"
   },
   {
-    "tmdb": 158439,
-    "title": "María Antonieta",
-    "plot": "María Antonieta tiene solo 14 años cuando deja su Austria natal para casarse con el Delfín de Francia. Su cometido: proporcionar un heredero que asegure una alianza entre las dos naciones. Pero las cosas no son fáciles para ella, es solo una extranjera en una corte llena de intrigas y con una particular familia política y además su esposo parece no mostrar ningún interés por ella. La joven María Antonieta debe madurar deprisa en este entorno hostil en el que combatirá a sus enemigos, tratará de buscar aliados y sobrellevará la presión constante de asegurar la continuidad de los Borbón. Sus armas: un carisma natural y un gusto exquisito para la moda que la convertirán no solo en un icono de su época si no en una mujer adelantada a su tiempo.",
-    "poster": "https://image.tmdb.org/t/p/w500/xYbze7bEOtXNmkl2g7S2ROAuk86.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/fDb7cQEchbFrz9obz891xD1P65z.jpg",
-    "category": "Serie",
+    "tmdb": 225292,
+    "title": "McGregor Forever",
+    "plot": "El luchador Conor McGregor se convirtió en la principal atracción de la UFC por sus golpes brutales y su chulería. Esta fascinante serie documental muestra su agitada carrera.",
+    "poster": "https://image.tmdb.org/t/p/w500/8vjMXey1TDjtXMTzxxG8c0GHvgr.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ajSkoyrl0o905KukpcZpZMa5FfF.jpg",
+    "category": "Documental",
     "genres": [
-      "Drama",
-      "War & Politics"
+      "Documental"
     ],
-    "year": "2022",
+    "year": "2023",
     "rating": "7.5",
-    "updated": "2026-12-25 20:01:31",
+    "updated": "2026-12-25 22:01:18",
     "type": "series"
   },
   {
-    "tmdb": 423988,
-    "title": "Autodestrucción",
-    "plot": "Autodestrucción es una versión de un mundo futuro, como si fuera un videojuego, y que a través de una serie de experimentos consiguen energía ilimitada de los universos paralelos. Todo parecer ir bien cuando algo del experimento sale mal. Para salvar a su familia del tremendo desastre provocado, el piloto Will Porter deberá conseguir que la caja Redivider llegue a una torre y así salvar a la humanidad.",
-    "poster": "https://image.tmdb.org/t/p/w500/dFJKcJcEjbSB7ROjDYboBO9ROCC.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/8bYGpm2EqSibuaulyAzop0r2EWn.jpg",
+    "tmdb": 913290,
+    "title": "Barbarian",
+    "plot": "Una joven que viaja a Detroit para una entrevista de trabajo alquila una casa para pasar la noche. Pero cuando llega a altas horas de la noche, descubre que la casa está doblemente reservada y que un hombre extraño ya se está quedando allí. En contra de su buen juicio, decide pasar la noche allí, pero pronto descubre que hay mucho más que temer que un invitado inesperado.",
+    "poster": "https://image.tmdb.org/t/p/w500/1YyGqOsEkWjdkBMeUrxhtiLRvlD.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/kSeU4uk19t82k6Cao7hc6ktDYhF.jpg",
     "category": "Película",
     "genres": [
-      "Ciencia ficción",
-      "Acción",
+      "Terror",
+      "Misterio",
       "Suspense"
     ],
-    "year": "2017",
-    "rating": "4.9",
-    "updated": "2026-12-25 20:01:31",
+    "year": "2022",
+    "rating": "6.8",
+    "updated": "2026-12-25 22:01:18",
     "type": "movie"
   },
   {
-    "tmdb": 17519,
-    "title": "Zeke y Luther",
-    "plot": "Zeke y Luther amigos de toda la vida inician una aventura para convertirse en los mejores patinadores del mundo.",
-    "poster": "https://image.tmdb.org/t/p/w500/qghY5Oj1ND5iYJpf8ViuiTbwSNm.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/8JjoTjafHCtqe8LIkNzTpWDYV0Y.jpg",
+    "tmdb": 213375,
+    "title": "VisionQuest",
+    "plot": "Tras reiniciarse, Visión ha estado huyendo de quienes pretenden convertirlo en un arma y ahora se encuentra escondido. Buscando un nuevo propósito, pide consejo a las distintas IA que están integradas en su programación, incluidos Friday, Edith, Jarvis y el infame Ultrón. Su discreta existencia llega a su fin cuando una recompensa por su cabeza le obliga a huir junto a Thomas Shepard, un misterioso joven que podría ser la reencarnación de su hijo. Mientras evita ser capturado, Visión tendrá que enfrentarse a su propia naturaleza, resistirse a la influencia de Ultrón y desentrañar el misterio que rodea a su joven compañero si quiere sobrevivir.",
+    "poster": "https://image.tmdb.org/t/p/w500/oi9AqvVPEIjuQW3YmoFquoQKllj.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
     "category": "Serie",
     "genres": [
-      "Comedia",
-      "Familia"
+      "Sci-Fi & Fantasy",
+      "Drama"
     ],
-    "year": "2009",
-    "rating": "7.7",
-    "updated": "2026-12-25 20:01:31",
+    "year": "2026",
+    "rating": "8.1",
+    "updated": "2026-12-25 22:01:18",
     "type": "series"
   },
   {
-    "tmdb": 214582,
-    "title": "El plan del diablo",
-    "plot": "Los concursantes se enfrentan en juegos de ingenio y estrategia, luchando por ser coronados ganadores e irse a casa con el premio final.",
-    "poster": "https://image.tmdb.org/t/p/w500/vn2inE6FLuzUwWz5Q7hzFqyIQD9.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/4LrM5d8FtNNSqzXyEoOVX2EiMd.jpg",
+    "tmdb": 2228,
+    "title": "Pinky y Cerebro",
+    "plot": "Son dos ratones de laboratorio alterados genéticamente que viven en los laboratorios Acme. En cada episodio Cerebro idea un plan para tratar de conquistar al mundo junto a Pinky.\n\n",
+    "poster": "https://image.tmdb.org/t/p/w500/8vOh5PAM3BUSXN0ZYbavhe6U3C2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ifwnVxLzrvMSuTKUxvinpjDNov1.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Familia",
+      "Sci-Fi & Fantasy",
+      "Kids"
+    ],
+    "year": "1995",
+    "rating": "7.6",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 230014,
+    "title": "Time Zone",
+    "plot": "Diez jugadores se enfrentarán a una competición llena de retos en un juego contra el tiempo para derrotar a la Master of Time, la conocida presentadora de eSports y streamer Cristinini.",
+    "poster": "https://image.tmdb.org/t/p/w500/bwAb7L4eF0e45DxktTfPawTU8ct.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/nILYkcO40zFLLj9TTg3egYuRc6L.jpg",
     "category": "Reality",
     "genres": [
       "Reality"
     ],
     "year": "2023",
-    "rating": "7.5",
-    "updated": "2026-12-25 20:01:31",
-    "type": "series"
-  },
-  {
-    "tmdb": 158916,
-    "title": "Pálpito",
-    "plot": "Él quiere vengarse de los traficantes de órganos que mataron a su esposa. Ella fue la que recibió su corazón. Cuando se enamoran, ninguno sabe lo que los une.",
-    "poster": "https://image.tmdb.org/t/p/w500/jHV0cRQQSBi2juHsvhOOosKHGJ8.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/eMHyiOFhLYOF1XSs1WCIB4YIhz3.jpg",
-    "category": "Serie",
-    "genres": [
-      "Soap",
-      "Misterio"
-    ],
-    "year": "2022",
     "rating": "7.6",
-    "updated": "2026-12-25 20:01:31",
+    "updated": "2026-12-25 22:01:18",
     "type": "series"
   },
   {
-    "tmdb": 156122,
-    "title": "L'Ora",
-    "plot": "Serie de TV (2022). 10 episodios. Palermo, años 50: los reporteros del diario “L’Ora” relacionan una serie de oscuros crímenes a la mafia siciliana. Es una misión que pone repetidamente sus vidas en peligro. Fue en \"L'Ora\" donde se utilizó por primera vez la palabra \"mafia\" en un titular. La reacción de la Cosa Nostra no se hizo esperar.",
-    "poster": "https://image.tmdb.org/t/p/w500/c2PkB9q3qSMMdlMjrUHy0124dpx.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/fexcQl39UDNrna4PkKIQlHF19Rr.jpg",
+    "tmdb": 247518,
+    "title": "Grotesquerie",
+    "plot": "Una serie de crímenes atroces ha perturbado a una pequeña comunidad. La inspectora Lois Tryon siente que son inquietantemente personales, como si alguien se estuviera burlando de ella.",
+    "poster": "https://image.tmdb.org/t/p/w500/oskgLp7inXPU9NgfL2NWRW0KK2e.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/tUdqnpN03fQFWAe5O7d61O2lNkr.jpg",
     "category": "Serie",
     "genres": [
       "Drama",
+      "Misterio",
       "Crimen"
     ],
-    "year": "2022",
-    "rating": "8",
-    "updated": "2026-12-25 20:01:31",
+    "year": "2024",
+    "rating": "7.2",
+    "updated": "2026-12-25 22:01:18",
     "type": "series"
   },
   {
-    "tmdb": 201285,
-    "title": "LIGHT & MAGIC",
-    "plot": "Cuando George Lucas se propuso hacer Star Wars, no sabía que revolucionaría una industria. Esta serie de seis episodios cuenta la evolución de Industrial Light & Magic, compañía responsable por los icónicos efectos visuales de Star Wars, E. T., Terminator 2, Jurassic Park y muchas otras películas. Esta es la historia del equipo de genios creativos que puso la magia en las películas que amamos.",
-    "poster": "https://image.tmdb.org/t/p/w500/tqWaho7qF5t7lraogxvMY9RwWSz.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/wFRY4qnUbJrq3GL0glmOdkkwJbJ.jpg",
-    "category": "Documental",
+    "tmdb": 228051,
+    "title": "Romina Poderosa",
+    "plot": "El mundo conocerá a una nueva heroína en esta historia llena de adrenalina y velocidad. Juanita Molina (La Reina del flow 2) es Romina, apasionada del downhill y defensora de los más débiles",
+    "poster": "https://image.tmdb.org/t/p/w500/7x1fR7YoXWphEbaQFeZZ34g2BGd.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/9kxWbS88J0BFApxwaFoCv76w5ll.jpg",
+    "category": "Serie",
     "genres": [
-      "Documental"
+      "Drama",
+      "Soap"
+    ],
+    "year": "2023",
+    "rating": "7.9",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 228477,
+    "title": "Zorro",
+    "plot": "Diego de la Vega es elegido para ser el nuevo Zorro, pero su único propósito es desenmascarar a los asesinos de su padre y llevarlos ante la justicia. A medida que asume el papel de Zorro, Diego no solo lucha por la justicia en Los Ángeles, sino que también descubre los desafíos de ser un héroe y cómo su papel afecta a California en el siglo XIX.",
+    "poster": "https://image.tmdb.org/t/p/w500/pWnuHnjseVStjwz69IFenolGkRK.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/f5ZF7H4y9k4bRLyg9obIUlMbDSs.jpg",
+    "category": "Serie",
+    "genres": [
+      "Action & Adventure",
+      "Drama"
+    ],
+    "year": "2024",
+    "rating": "7.3",
+    "updated": "2026-12-25 22:01:18",
+    "type": "series"
+  },
+  {
+    "tmdb": 210213,
+    "title": "Gannibal",
+    "plot": "Tras causar un incidente, y con la esperanza de que la familia pase página del mismo, el agente de policía Daigo Agawa se muda con su familia a Kuge, un pueblo de campo en el que su anterior policía había desaparecido. Este pueblo subsiste gracias a la silvicultura y sus habitantes se ganan el pan con la leña del ciprés. La familia Goto está a cargo del trabajo y lidera gran parte del pueblo. Un día, encuentran el cuerpo de una señora en la montaña. Según los Goto, la atacó un oso, pero Daigo descubre en el brazo de la señora una mordedura de humano. Daigo empieza a sospechar que algo va mal en el pueblo.",
+    "poster": "https://image.tmdb.org/t/p/w500/avui6r4QjOzRlSs6Emu9AdU9dLO.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/oilobjVpXlSaDDj67raoNqdHrfB.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama",
+      "Crimen",
+      "Action & Adventure"
     ],
     "year": "2022",
-    "rating": "7.9",
+    "rating": "7.7",
     "updated": "2026-12-25 20:01:31",
     "type": "series"
   },
@@ -291,100 +1242,35 @@
     "type": "series"
   },
   {
-    "tmdb": 206629,
-    "title": "Días con mi hermanastra",
-    "plot": "Cuando su padre se vuelve a casar, Yuta Asamura termina compartiendo techo con su nueva hermanastra, Saki Ayase, la chica más atractiva de su grado. Con las cicatrices de los problemáticos divorcios de sus padres, prometen mantener una distancia respetuosa. Pero lo que comienza como una camaradería cautelosa se convierte en algo más profundo a partir de experiencias compartidas. ¿Es admiración, amor familiar o algo más?",
-    "poster": "https://image.tmdb.org/t/p/w500/u9Em1XurYnmR0m36VntK6PakxIx.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/4VobhteGHVBfW5tDF1ZL4gymssz.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "Drama"
-    ],
-    "year": "2024",
-    "rating": "7.6",
-    "updated": "2026-12-25 20:01:31",
-    "type": "series"
-  },
-  {
-    "tmdb": 18096,
-    "title": "Watchmen: Motion Comic",
-    "plot": "The Watchmen: Motion Comic es una serie animada de comics animados de cine estadounidense para 2008, basada en la serie de cómics Watchmen, escrita por Alan Moore e ilustrada por Dave Gibbons. La serie consta de doce segmentos abreviados de 25-30 minutos, cada uno basado y compartiendo un nombre con uno de los doce capítulos del libro. Tanto los personajes masculinos como femeninos son interpretados por el actor Tom Stechschulte.",
-    "poster": "https://image.tmdb.org/t/p/w500/4SlzzLCUob17iteLPfyROywTcH5.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/mzpBA778OSImfJzktgxwPVfI2JX.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Drama",
-      "Sci-Fi & Fantasy",
-      "Misterio"
-    ],
-    "year": "2008",
-    "rating": "7.6",
-    "updated": "2026-12-25 20:01:31",
-    "type": "series"
-  },
-  {
-    "tmdb": 195258,
-    "title": "Parques nacionales majestuosos",
-    "plot": "Narrada por el expresidente Barack Obama, esta impresionante docuserie destaca algunos de los parques nacionales más espectaculares del planeta.",
-    "poster": "https://image.tmdb.org/t/p/w500/2ieBOcPdTS74Wx0yzluZI1SRuhA.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/59ajV5dGQ1pgnb0PLRZvYFnRmxV.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2022",
-    "rating": "7.5",
-    "updated": "2026-12-25 20:01:31",
-    "type": "series"
-  },
-  {
-    "tmdb": 1120881,
-    "title": "Aunque es de noche",
-    "plot": "En La Cañada, el asentamiento irregular más grande de Europa, no hay luz desde hace más de un año. A la luz del fuego, Toni, un chico de trece años, descubre que su mejor amigo Nasser se marcha para siempre. Entre leyendas sobre un posible futuro, Toni captura los últimos momentos con su amigo e intenta encontrar la forma de quedarse conectado a él.",
-    "poster": "https://image.tmdb.org/t/p/w500/oNYGh6WgkAUHmpkK3dYlUGBZCj6.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ndu8wvsYH1SEaPHRT3ChIjHPo0i.jpg",
+    "tmdb": 338953,
+    "title": "Animales fantásticos III. Los secretos de Dumbledore",
+    "plot": "El profesor Albus Dumbledore sabe que el poderoso mago oscuro Gellert Grindelwald está haciendo planes para apoderarse del mundo mágico. Incapaz de detenerlo él solo, confía en el Magizoólogo Newt Scamander para dirigir un intrépido equipo de magos, brujas y un valiente panadero Muggle en una misión peligrosa, donde se encuentran con antiguos y nuevos animales y se enfrentan a una legión cada vez más numerosa de seguidores de Grindelwald.",
+    "poster": "https://image.tmdb.org/t/p/w500/yOeuJdwag4bAlnvgrdweRoiuXGC.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/zGLHX92Gk96O1DJvLil7ObJTbaL.jpg",
     "category": "Película",
     "genres": [
-      "Drama"
+      "Fantasía",
+      "Aventura"
     ],
-    "year": "2023",
-    "rating": "4.1",
+    "year": "2022",
+    "rating": "6.6",
     "updated": "2026-12-25 20:01:31",
     "type": "movie"
   },
   {
-    "tmdb": 155724,
-    "title": "Christian",
-    "plot": "En los suburbios de Roma vive Christian, un matón con un poder que, usado de la manera correcta, le puede sacar de su vida criminal. Christian trabaja para Lino, un mafioso que controla un gigantesco edificio en las afueras de Roma. Junto a Davide, el hijo del capo, Christian lidia con amenazas y extorsiones, pero aspira a un puesto más alto dentro del grupo criminal. Las cosas empeoran debido a un misterioso y severo dolor en sus manos que le impide realizar tareas simples y que continúa con la aparición de dos misteriosos estigmas. Poco después, Christian revive milagrosamente a Rachele, su vecina drogadicta.",
-    "poster": "https://image.tmdb.org/t/p/w500/6LsADzNnCQE6IusbRYnNyX0CYaX.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ij7u6dEfBzL0MprnbrxNOEkxDSm.jpg",
-    "category": "Serie",
+    "tmdb": 214587,
+    "title": "Bye Bye Earth",
+    "plot": "Belle Lablac no encaja al ser la única humana en un mundo repleto de animales antropomórficos. No tiene colmillos, ni piel, ni escamas, ni garras. Sola y deseos de descubrir de dónde procede, Belle parte a un viaje para encontrar respuestas a las preguntas que la acechan. Portando únicamente su gigantesca espada, Runding, se enfrenta a un mundo de posibilidades y problemas con la esperanza de alcanzar a descubrir la verdad.",
+    "poster": "https://image.tmdb.org/t/p/w500/8UMsYwrvaIjDx4ItY7kjMkufyGj.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/7KI43sAChDcCrLGT2kBACXduDX8.jpg",
+    "category": "Anime",
     "genres": [
-      "Misterio",
-      "Crimen",
-      "Drama"
-    ],
-    "year": "2022",
-    "rating": "7.5",
-    "updated": "2026-12-25 20:01:31",
-    "type": "series"
-  },
-  {
-    "tmdb": 210213,
-    "title": "Gannibal",
-    "plot": "Tras causar un incidente, y con la esperanza de que la familia pase página del mismo, el agente de policía Daigo Agawa se muda con su familia a Kuge, un pueblo de campo en el que su anterior policía había desaparecido. Este pueblo subsiste gracias a la silvicultura y sus habitantes se ganan el pan con la leña del ciprés. La familia Goto está a cargo del trabajo y lidera gran parte del pueblo. Un día, encuentran el cuerpo de una señora en la montaña. Según los Goto, la atacó un oso, pero Daigo descubre en el brazo de la señora una mordedura de humano. Daigo empieza a sospechar que algo va mal en el pueblo.",
-    "poster": "https://image.tmdb.org/t/p/w500/avui6r4QjOzRlSs6Emu9AdU9dLO.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/oilobjVpXlSaDDj67raoNqdHrfB.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama",
-      "Crimen",
+      "Animación",
+      "Sci-Fi & Fantasy",
       "Action & Adventure"
     ],
-    "year": "2022",
-    "rating": "7.7",
+    "year": "2024",
+    "rating": "6.9",
     "updated": "2026-12-25 20:01:31",
     "type": "series"
   },
@@ -405,6 +1291,21 @@
     "type": "series"
   },
   {
+    "tmdb": 210905,
+    "title": "Habilidad física: 100",
+    "plot": "Cien concursantes en plena forma física se enfrentan en una sucesión de pruebas extenuantes para ganar la competición y hacerse con un premio en metálico.",
+    "poster": "https://image.tmdb.org/t/p/w500/h0U4wWpKNO00CW5rntc5yIU9EBv.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/msrw4yMwqrUgGDzQSRRNSgkamBt.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2023",
+    "rating": "7.6",
+    "updated": "2026-12-25 20:01:31",
+    "type": "series"
+  },
+  {
     "tmdb": 333101,
     "title": "La isla del tesoro",
     "plot": "Cuando Jim se hace con un legendario mapa del tesoro, las acciones inteligentes y decididas de su madre, Bess, hacen que él acabe en posesión de una valiosa información que pone en peligro la vida de ambos. A bordo del «Hispaniola», Jim y Bess se ven atrapados entre el encantador y aterrador pirata Long John Silver y el elegante y traicionero agente británico Aaron Graham.",
@@ -420,18 +1321,35 @@
     "type": "series"
   },
   {
-    "tmdb": 213375,
-    "title": "VisionQuest",
-    "plot": "Tras reiniciarse, Visión ha estado huyendo de quienes pretenden convertirlo en un arma y ahora se encuentra escondido. Buscando un nuevo propósito, pide consejo a las distintas IA que están integradas en su programación, incluidos Friday, Edith, Jarvis y el infame Ultrón. Su discreta existencia llega a su fin cuando una recompensa por su cabeza le obliga a huir junto a Thomas Shepard, un misterioso joven que podría ser la reencarnación de su hijo. Mientras evita ser capturado, Visión tendrá que enfrentarse a su propia naturaleza, resistirse a la influencia de Ultrón y desentrañar el misterio que rodea a su joven compañero si quiere sobrevivir.",
-    "poster": "https://image.tmdb.org/t/p/w500/oi9AqvVPEIjuQW3YmoFquoQKllj.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
+    "tmdb": 156122,
+    "title": "L'Ora",
+    "plot": "Serie de TV (2022). 10 episodios. Palermo, años 50: los reporteros del diario “L’Ora” relacionan una serie de oscuros crímenes a la mafia siciliana. Es una misión que pone repetidamente sus vidas en peligro. Fue en \"L'Ora\" donde se utilizó por primera vez la palabra \"mafia\" en un titular. La reacción de la Cosa Nostra no se hizo esperar.",
+    "poster": "https://image.tmdb.org/t/p/w500/c2PkB9q3qSMMdlMjrUHy0124dpx.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/fexcQl39UDNrna4PkKIQlHF19Rr.jpg",
     "category": "Serie",
     "genres": [
-      "Sci-Fi & Fantasy",
+      "Drama",
+      "Crimen"
+    ],
+    "year": "2022",
+    "rating": "8",
+    "updated": "2026-12-25 20:01:31",
+    "type": "series"
+  },
+  {
+    "tmdb": 155724,
+    "title": "Christian",
+    "plot": "En los suburbios de Roma vive Christian, un matón con un poder que, usado de la manera correcta, le puede sacar de su vida criminal. Christian trabaja para Lino, un mafioso que controla un gigantesco edificio en las afueras de Roma. Junto a Davide, el hijo del capo, Christian lidia con amenazas y extorsiones, pero aspira a un puesto más alto dentro del grupo criminal. Las cosas empeoran debido a un misterioso y severo dolor en sus manos que le impide realizar tareas simples y que continúa con la aparición de dos misteriosos estigmas. Poco después, Christian revive milagrosamente a Rachele, su vecina drogadicta.",
+    "poster": "https://image.tmdb.org/t/p/w500/6LsADzNnCQE6IusbRYnNyX0CYaX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ij7u6dEfBzL0MprnbrxNOEkxDSm.jpg",
+    "category": "Serie",
+    "genres": [
+      "Misterio",
+      "Crimen",
       "Drama"
     ],
-    "year": "2026",
-    "rating": "8.1",
+    "year": "2022",
+    "rating": "7.5",
     "updated": "2026-12-25 20:01:31",
     "type": "series"
   },
@@ -452,46 +1370,79 @@
     "type": "series"
   },
   {
-    "tmdb": 210905,
-    "title": "Habilidad física: 100",
-    "plot": "Cien concursantes en plena forma física se enfrentan en una sucesión de pruebas extenuantes para ganar la competición y hacerse con un premio en metálico.",
-    "poster": "https://image.tmdb.org/t/p/w500/h0U4wWpKNO00CW5rntc5yIU9EBv.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/msrw4yMwqrUgGDzQSRRNSgkamBt.jpg",
-    "category": "Reality",
+    "tmdb": 1120881,
+    "title": "Aunque es de noche",
+    "plot": "En La Cañada, el asentamiento irregular más grande de Europa, no hay luz desde hace más de un año. A la luz del fuego, Toni, un chico de trece años, descubre que su mejor amigo Nasser se marcha para siempre. Entre leyendas sobre un posible futuro, Toni captura los últimos momentos con su amigo e intenta encontrar la forma de quedarse conectado a él.",
+    "poster": "https://image.tmdb.org/t/p/w500/oNYGh6WgkAUHmpkK3dYlUGBZCj6.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ndu8wvsYH1SEaPHRT3ChIjHPo0i.jpg",
+    "category": "Película",
     "genres": [
-      "Reality"
+      "Drama"
     ],
     "year": "2023",
-    "rating": "7.6",
+    "rating": "4.1",
+    "updated": "2026-12-25 20:01:31",
+    "type": "movie"
+  },
+  {
+    "tmdb": 91768,
+    "title": "Ascendance of a Bookworm",
+    "plot": "Urano Motuso es una joven amante de los libros que va a cumplir su sueño de trabajar como bibliotecaria. Sin embargo, durante un terremoto, muere aplastada por el colapso de una estantería de la biblioteca. Cuando recupera la consciencia, descubre que se ha reencarnado en otro mundo en el cuerpo de Myne, una niña hija de un pobre soldado en la ciudad de Ehrenfest, donde los libros son escasos y solo están accesibles para los nobles. Así que decide imprimir y crear sus propios libros para poder leer de nuevo.",
+    "poster": "https://image.tmdb.org/t/p/w500/cBgA4PdYNr0EqXB1naRe1ndrC33.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2ta3O7D1Nh42nTZof9qxJCVAvwk.jpg",
+    "category": "Anime",
+    "genres": [
+      "Animación",
+      "Drama",
+      "Sci-Fi & Fantasy"
+    ],
+    "year": "2019",
+    "rating": "8.0",
     "updated": "2026-12-25 20:01:31",
     "type": "series"
   },
   {
-    "tmdb": 17937,
-    "title": "Buscadores de fantasmas",
-    "plot": "Buscadores de fantasmas (Ghost Adventures en inglés) es un docurreality estadounidense emitido por primera vez el 17 de octubre de 2008 a través de Travel Channel. El programa está producido por MY-Tupelo Entertainment,1 y sigue a dos parapsicólogos: Zak Bagans y Aaron Goodwin, los cuales investigan fenómenos paranormales en casas que se creen encantadas.2 El documental está presentado y narrado por Zak Bagans.",
-    "poster": "https://image.tmdb.org/t/p/w500/owB4ocb8cX3k0EYkBPlS5sEC5WT.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/u64huzTnF3jEYUXJ4BDlpHy2L3K.jpg",
+    "tmdb": 325848,
+    "title": "Volverías con tu ex 2",
+    "plot": "Sin sinopsis disponible.",
+    "poster": "https://image.tmdb.org/t/p/w500/5y2QlgkyNzER3fbayTjNHGSqNBV.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/hjOy5yYRXeo7jWs0Y9wAUXb9B6w.jpg",
     "category": "Reality",
     "genres": [
       "Reality"
     ],
-    "year": "2008",
+    "year": "2026",
+    "rating": "0",
+    "updated": "2026-12-25 20:01:31",
+    "type": "series"
+  },
+  {
+    "tmdb": 208878,
+    "title": "Violeta como el mar",
+    "plot": "Violeta regresa a Palermo en búsqueda del paradero de su padre. Allí, como periodista, empieza a cubrir información sobre crímenes colaborando con el inspector Francesco Demir.",
+    "poster": "https://image.tmdb.org/t/p/w500/ityM3jloJHwQh8jQivDKlNBgPAF.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/kLiwgVtM1Vg9R5aftu23zyITvCo.jpg",
+    "category": "Serie",
+    "genres": [
+      "Crimen",
+      "Drama",
+      "Misterio"
+    ],
+    "year": "2022",
     "rating": "7.5",
     "updated": "2026-12-25 20:01:31",
     "type": "series"
   },
   {
-    "tmdb": 201213,
-    "title": "Oni: La leyenda del dios del trueno",
-    "plot": "En un mundo místico de dioses y espíritus japoneses, una valiente niña se esfuerza por seguir los pasos de su misterioso padre y encontrar sus verdaderos poderes.",
-    "poster": "https://image.tmdb.org/t/p/w500/ojMb0YJFAVEQGU9VnEVJPalX7Jo.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/oo1yZwo2qJcQtEGpEGosZQMdw5u.jpg",
-    "category": "Dibujos",
+    "tmdb": 158439,
+    "title": "María Antonieta",
+    "plot": "María Antonieta tiene solo 14 años cuando deja su Austria natal para casarse con el Delfín de Francia. Su cometido: proporcionar un heredero que asegure una alianza entre las dos naciones. Pero las cosas no son fáciles para ella, es solo una extranjera en una corte llena de intrigas y con una particular familia política y además su esposo parece no mostrar ningún interés por ella. La joven María Antonieta debe madurar deprisa en este entorno hostil en el que combatirá a sus enemigos, tratará de buscar aliados y sobrellevará la presión constante de asegurar la continuidad de los Borbón. Sus armas: un carisma natural y un gusto exquisito para la moda que la convertirán no solo en un icono de su época si no en una mujer adelantada a su tiempo.",
+    "poster": "https://image.tmdb.org/t/p/w500/xYbze7bEOtXNmkl2g7S2ROAuk86.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/fDb7cQEchbFrz9obz891xD1P65z.jpg",
+    "category": "Serie",
     "genres": [
-      "Animación",
-      "Action & Adventure",
-      "Sci-Fi & Fantasy"
+      "Drama",
+      "War & Politics"
     ],
     "year": "2022",
     "rating": "7.5",
@@ -517,11 +1468,140 @@
     "type": "movie"
   },
   {
-    "tmdb": 214231,
-    "title": "Antiguo Egipto: Crónicas de un imperio",
-    "plot": "Hace unos 5.000 años, surgió en el Nilo uno de los imperios más grandes y poderosos de todos los tiempos: el antiguo Egipto. Cada episodio destaca un aspecto de esta fascinante cultura. La serie cuenta con elaboradas animaciones 3D, que garantizan una experiencia inmersiva y apasionante en uno de los imperios más poderosos de todos los tiempos.",
-    "poster": "https://image.tmdb.org/t/p/w500/jy6uQeiMFIXmkh367SOyHdQvpog.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/4gD0muE8Vpz4Xc3IdTDAXvVj45M.jpg",
+    "tmdb": 17937,
+    "title": "Buscadores de fantasmas",
+    "plot": "Buscadores de fantasmas (Ghost Adventures en inglés) es un docurreality estadounidense emitido por primera vez el 17 de octubre de 2008 a través de Travel Channel. El programa está producido por MY-Tupelo Entertainment,1 y sigue a dos parapsicólogos: Zak Bagans y Aaron Goodwin, los cuales investigan fenómenos paranormales en casas que se creen encantadas.2 El documental está presentado y narrado por Zak Bagans.",
+    "poster": "https://image.tmdb.org/t/p/w500/owB4ocb8cX3k0EYkBPlS5sEC5WT.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/u64huzTnF3jEYUXJ4BDlpHy2L3K.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2008",
+    "rating": "7.5",
+    "updated": "2026-12-25 20:01:31",
+    "type": "series"
+  },
+  {
+    "tmdb": 158916,
+    "title": "Pálpito",
+    "plot": "Él quiere vengarse de los traficantes de órganos que mataron a su esposa. Ella fue la que recibió su corazón. Cuando se enamoran, ninguno sabe lo que los une.",
+    "poster": "https://image.tmdb.org/t/p/w500/jHV0cRQQSBi2juHsvhOOosKHGJ8.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/eMHyiOFhLYOF1XSs1WCIB4YIhz3.jpg",
+    "category": "Serie",
+    "genres": [
+      "Soap",
+      "Misterio"
+    ],
+    "year": "2022",
+    "rating": "7.6",
+    "updated": "2026-12-25 20:01:31",
+    "type": "series"
+  },
+  {
+    "tmdb": 17519,
+    "title": "Zeke y Luther",
+    "plot": "Zeke y Luther amigos de toda la vida inician una aventura para convertirse en los mejores patinadores del mundo.",
+    "poster": "https://image.tmdb.org/t/p/w500/qghY5Oj1ND5iYJpf8ViuiTbwSNm.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/8JjoTjafHCtqe8LIkNzTpWDYV0Y.jpg",
+    "category": "Serie",
+    "genres": [
+      "Comedia",
+      "Familia"
+    ],
+    "year": "2009",
+    "rating": "7.7",
+    "updated": "2026-12-25 20:01:31",
+    "type": "series"
+  },
+  {
+    "tmdb": 16934,
+    "title": "Vampiros (Dark Shadows)",
+    "plot": "La serie comienza con la resurrección de Barnabas Collins, que sale de su ataúd después de ser enterrado en 1790. La Dra. Julia Hoffman le ayuda a curar su vampirismo, y él se libera de la maldición que Angelique Collins le lanzó. Más tarde, Victoria se transporta a 1790, después de una sesión de espiritismo, en la que Bernabé estaba tratando de ponerse en contacto con su hermana, Sarah Collins, quien murió en 1790.",
+    "poster": "https://image.tmdb.org/t/p/w500/9bmenBCtDMuKsKVg3DMrKBvNtbd.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/iYfthKOg9HYGF3fJMJSig5XP4ls.jpg",
+    "category": "Serie",
+    "genres": [
+      "Soap",
+      "Sci-Fi & Fantasy"
+    ],
+    "year": "1991",
+    "rating": "7.9",
+    "updated": "2026-12-25 20:01:31",
+    "type": "series"
+  },
+  {
+    "tmdb": 18096,
+    "title": "Watchmen: Motion Comic",
+    "plot": "The Watchmen: Motion Comic es una serie animada de comics animados de cine estadounidense para 2008, basada en la serie de cómics Watchmen, escrita por Alan Moore e ilustrada por Dave Gibbons. La serie consta de doce segmentos abreviados de 25-30 minutos, cada uno basado y compartiendo un nombre con uno de los doce capítulos del libro. Tanto los personajes masculinos como femeninos son interpretados por el actor Tom Stechschulte.",
+    "poster": "https://image.tmdb.org/t/p/w500/4SlzzLCUob17iteLPfyROywTcH5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/mzpBA778OSImfJzktgxwPVfI2JX.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Drama",
+      "Sci-Fi & Fantasy",
+      "Misterio"
+    ],
+    "year": "2008",
+    "rating": "7.6",
+    "updated": "2026-12-25 20:01:31",
+    "type": "series"
+  },
+  {
+    "tmdb": 206629,
+    "title": "Días con mi hermanastra",
+    "plot": "Cuando su padre se vuelve a casar, Yuta Asamura termina compartiendo techo con su nueva hermanastra, Saki Ayase, la chica más atractiva de su grado. Con las cicatrices de los problemáticos divorcios de sus padres, prometen mantener una distancia respetuosa. Pero lo que comienza como una camaradería cautelosa se convierte en algo más profundo a partir de experiencias compartidas. ¿Es admiración, amor familiar o algo más?",
+    "poster": "https://image.tmdb.org/t/p/w500/u9Em1XurYnmR0m36VntK6PakxIx.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/4VobhteGHVBfW5tDF1ZL4gymssz.jpg",
+    "category": "Anime",
+    "genres": [
+      "Animación",
+      "Drama"
+    ],
+    "year": "2024",
+    "rating": "7.6",
+    "updated": "2026-12-25 20:01:31",
+    "type": "series"
+  },
+  {
+    "tmdb": 207704,
+    "title": "Las de la última fila",
+    "plot": "Las de la última fila es la historia de cinco treintañeras, amigas íntimas desde el instituto, que año sí año también se van una semana juntas de escapada. Pero este año ha surgido algo que las obligará a inventar nuevas reglas para su juego. Lo mismo que hay viajes que pueden cambiarte la vida para siempre, también hay vidas que pueden cambiar tus viajes para siempre.",
+    "poster": "https://image.tmdb.org/t/p/w500/6BYd8sGyGoUuOzhNsQo0tvSPzsk.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/9sM4r9bciR6f6rO5jmmiAVJkK7t.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama",
+      "Comedia"
+    ],
+    "year": "2022",
+    "rating": "7.5",
+    "updated": "2026-12-25 20:01:31",
+    "type": "series"
+  },
+  {
+    "tmdb": 213241,
+    "title": "Agencia Lockwood",
+    "plot": "En Londres, los cazadores de fantasmas adolescentes más talentosos viajan todas las noches en un peligroso combate con espíritus mortales. Entre las muchas agencias corporativas con personal adulto, una pequeña empresa nueva está sola: Lockwood & Co., operada por dos adolescentes y una niña dotada psíquicamente que son un trío renegado sin motivos financieros, supervisión adulta y destinados a desentrañar un misterio que cambiará el curso de la historia.",
+    "poster": "https://image.tmdb.org/t/p/w500/7hjTTn3tvOswHvWBQjpuJBENrvB.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/t65wB2iajohomOYqcQVwjBFebHh.jpg",
+    "category": "Serie",
+    "genres": [
+      "Sci-Fi & Fantasy",
+      "Action & Adventure"
+    ],
+    "year": "2023",
+    "rating": "7.4",
+    "updated": "2026-12-25 20:01:31",
+    "type": "series"
+  },
+  {
+    "tmdb": 213305,
+    "title": "Libby, estás en casa?",
+    "plot": "Un estudio sobre la desaparición de Libby Squire, una universitaria de 21 años cuyo secuestro y asesinato desencadenó la mayor persecución de la historia policial de Humberside, Inglaterra, y culminó con el arresto del carnicero Pawel Relowicz.",
+    "poster": "https://image.tmdb.org/t/p/w500/je2hPf3T8kVF2AT6zDct4jcGDb2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/R0DFpE8M4Fys26wCBv2IqLH8lx.jpg",
     "category": "Documental",
     "genres": [
       "Documental"
@@ -532,27 +1612,124 @@
     "type": "series"
   },
   {
-    "tmdb": 338953,
-    "title": "Animales fantásticos III. Los secretos de Dumbledore",
-    "plot": "El profesor Albus Dumbledore sabe que el poderoso mago oscuro Gellert Grindelwald está haciendo planes para apoderarse del mundo mágico. Incapaz de detenerlo él solo, confía en el Magizoólogo Newt Scamander para dirigir un intrépido equipo de magos, brujas y un valiente panadero Muggle en una misión peligrosa, donde se encuentran con antiguos y nuevos animales y se enfrentan a una legión cada vez más numerosa de seguidores de Grindelwald.",
-    "poster": "https://image.tmdb.org/t/p/w500/yOeuJdwag4bAlnvgrdweRoiuXGC.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/zGLHX92Gk96O1DJvLil7ObJTbaL.jpg",
-    "category": "Película",
+    "tmdb": 203740,
+    "title": "Rebelión lunar",
+    "plot": "Un heredero despreocupado se convierte en el principal sospechoso de un ataque a la Tierra y se une a una unidad militar especial para encontrar al verdadero autor del ataque.",
+    "poster": "https://image.tmdb.org/t/p/w500/3KXXOJQKuFehJ1Dy0ygkcFaXEcX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/3TNfl1aqFhbIdZn2fl8ftQ3XXBC.jpg",
+    "category": "Anime",
     "genres": [
-      "Fantasía",
-      "Aventura"
+      "Animación",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "year": "2025",
+    "rating": "6.8",
+    "updated": "2026-12-25 20:01:31",
+    "type": "series"
+  },
+  {
+    "tmdb": 219446,
+    "title": "Familia",
+    "plot": "Aslan es el jefe del clan mafioso de los Soykan y el encargado de gestionar el club nocturno, herencia familiar, del que todos dependen. Es un hombre exitoso, pero su numerosa familia no hace más que darle problemas por lo que decide comenzar a ver a un psicólogo que le ayude a manejar estas situaciones. En ese punto, su vida se cruzará con la de Devin, una joven y exitosa profesional que también arrastra una pesada historia familiar. Ambos buscarán curar sus heridas juntos entre las contradicciones del amor y del odio familia.",
+    "poster": "https://image.tmdb.org/t/p/w500/7lnpFjzq3GsNq175HdhO9LOP1Jy.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/pGNjkVKZ6icRj3WsceB5Nd4i6fI.jpg",
+    "category": "Serie",
+    "genres": [
+      "Action & Adventure",
+      "Crimen",
+      "Drama"
+    ],
+    "year": "2023",
+    "rating": "7.5",
+    "updated": "2026-12-25 20:01:31",
+    "type": "series"
+  },
+  {
+    "tmdb": 207717,
+    "title": "Desde cero",
+    "plot": "Una artista se enamora de un chef en Italia y se embarca en un viaje transformador, donde descubre el amor, la pérdida, la resiliencia y la esperanza entre culturas y continentes.",
+    "poster": "https://image.tmdb.org/t/p/w500/dHirVG9NBnkrZjjd9obp18Z3iW3.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/mNXnh4Ua8wMvSlAiXXzX7G3Ko5p.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama"
     ],
     "year": "2022",
-    "rating": "6.6",
+    "rating": "7.5",
+    "updated": "2026-12-25 20:01:31",
+    "type": "series"
+  },
+  {
+    "tmdb": 423988,
+    "title": "Autodestrucción",
+    "plot": "Autodestrucción es una versión de un mundo futuro, como si fuera un videojuego, y que a través de una serie de experimentos consiguen energía ilimitada de los universos paralelos. Todo parecer ir bien cuando algo del experimento sale mal. Para salvar a su familia del tremendo desastre provocado, el piloto Will Porter deberá conseguir que la caja Redivider llegue a una torre y así salvar a la humanidad.",
+    "poster": "https://image.tmdb.org/t/p/w500/dFJKcJcEjbSB7ROjDYboBO9ROCC.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/8bYGpm2EqSibuaulyAzop0r2EWn.jpg",
+    "category": "Película",
+    "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Suspense"
+    ],
+    "year": "2017",
+    "rating": "4.9",
     "updated": "2026-12-25 20:01:31",
     "type": "movie"
   },
   {
-    "tmdb": 213305,
-    "title": "Libby, estás en casa?",
-    "plot": "Un estudio sobre la desaparición de Libby Squire, una universitaria de 21 años cuyo secuestro y asesinato desencadenó la mayor persecución de la historia policial de Humberside, Inglaterra, y culminó con el arresto del carnicero Pawel Relowicz.",
-    "poster": "https://image.tmdb.org/t/p/w500/je2hPf3T8kVF2AT6zDct4jcGDb2.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/R0DFpE8M4Fys26wCBv2IqLH8lx.jpg",
+    "tmdb": 201285,
+    "title": "LIGHT & MAGIC",
+    "plot": "Cuando George Lucas se propuso hacer Star Wars, no sabía que revolucionaría una industria. Esta serie de seis episodios cuenta la evolución de Industrial Light & Magic, compañía responsable por los icónicos efectos visuales de Star Wars, E. T., Terminator 2, Jurassic Park y muchas otras películas. Esta es la historia del equipo de genios creativos que puso la magia en las películas que amamos.",
+    "poster": "https://image.tmdb.org/t/p/w500/tqWaho7qF5t7lraogxvMY9RwWSz.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/wFRY4qnUbJrq3GL0glmOdkkwJbJ.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2022",
+    "rating": "7.9",
+    "updated": "2026-12-25 20:01:31",
+    "type": "series"
+  },
+  {
+    "tmdb": 195258,
+    "title": "Parques nacionales majestuosos",
+    "plot": "Narrada por el expresidente Barack Obama, esta impresionante docuserie destaca algunos de los parques nacionales más espectaculares del planeta.",
+    "poster": "https://image.tmdb.org/t/p/w500/2ieBOcPdTS74Wx0yzluZI1SRuhA.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/59ajV5dGQ1pgnb0PLRZvYFnRmxV.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2022",
+    "rating": "7.5",
+    "updated": "2026-12-25 20:01:31",
+    "type": "series"
+  },
+  {
+    "tmdb": 201213,
+    "title": "Oni: La leyenda del dios del trueno",
+    "plot": "En un mundo místico de dioses y espíritus japoneses, una valiente niña se esfuerza por seguir los pasos de su misterioso padre y encontrar sus verdaderos poderes.",
+    "poster": "https://image.tmdb.org/t/p/w500/ojMb0YJFAVEQGU9VnEVJPalX7Jo.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/oo1yZwo2qJcQtEGpEGosZQMdw5u.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "year": "2022",
+    "rating": "7.5",
+    "updated": "2026-12-25 20:01:31",
+    "type": "series"
+  },
+  {
+    "tmdb": 214231,
+    "title": "Antiguo Egipto: Crónicas de un imperio",
+    "plot": "Hace unos 5.000 años, surgió en el Nilo uno de los imperios más grandes y poderosos de todos los tiempos: el antiguo Egipto. Cada episodio destaca un aspecto de esta fascinante cultura. La serie cuenta con elaboradas animaciones 3D, que garantizan una experiencia inmersiva y apasionante en uno de los imperios más poderosos de todos los tiempos.",
+    "poster": "https://image.tmdb.org/t/p/w500/jy6uQeiMFIXmkh367SOyHdQvpog.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/4gD0muE8Vpz4Xc3IdTDAXvVj45M.jpg",
     "category": "Documental",
     "genres": [
       "Documental"
@@ -575,56 +1752,6 @@
     ],
     "year": "2022",
     "rating": "8.1",
-    "updated": "2026-12-25 20:01:31",
-    "type": "series"
-  },
-  {
-    "tmdb": 212907,
-    "title": "La promesa",
-    "plot": "En la España de 1913, una mujer consigue un trabajo en el palacio de La Promesa como recompensa por salvar al hijo de los marqueses, pero nadie sabe que ella tiene sus propios planes, que incluyen vengar la muerte de su madre y encontrar a su hermano desaparecido.",
-    "poster": "https://image.tmdb.org/t/p/w500/y656ZhHU2Hh3bmC5vBtMa2vKpUM.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/1bUJrX1j5FepXrGM4cOX7vjfsjm.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama",
-      "Misterio",
-      "Soap"
-    ],
-    "year": "2023",
-    "rating": "8.5",
-    "updated": "2026-12-25 20:01:31",
-    "type": "series"
-  },
-  {
-    "tmdb": 2211,
-    "title": "'Allo 'Allo!",
-    "plot": "Originalmente emitida por la BBC, la serie de televisión Allo Allo contó con gran éxito internacional y estuvo en antena nada menos que nueve temporadas desde 1984 hasta 1992 con un total de 81 episodios y 4 especiales. La acción transcurre durante la Segunda Guerra Mundial, en la Francia ocupada por las tropas alemanas, donde encontramos al mujeriego René que regenta un café frecuentado tanto por franceses como por alemanes y se ve obligado a mantener un delicado equilibrio para agradar a la Resistencia y a las tropas nazis.",
-    "poster": "https://image.tmdb.org/t/p/w500/8r9k5JfEkewyCEORQ4qOcuDgZKY.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/2a1hYmEcgjvsgAfIpqXmSFVdh53.jpg",
-    "category": "Serie",
-    "genres": [
-      "Comedia",
-      "War & Politics"
-    ],
-    "year": "1984",
-    "rating": "7.8",
-    "updated": "2026-12-25 20:01:31",
-    "type": "series"
-  },
-  {
-    "tmdb": 91768,
-    "title": "Ascendance of a Bookworm",
-    "plot": "Urano Motuso es una joven amante de los libros que va a cumplir su sueño de trabajar como bibliotecaria. Sin embargo, durante un terremoto, muere aplastada por el colapso de una estantería de la biblioteca. Cuando recupera la consciencia, descubre que se ha reencarnado en otro mundo en el cuerpo de Myne, una niña hija de un pobre soldado en la ciudad de Ehrenfest, donde los libros son escasos y solo están accesibles para los nobles. Así que decide imprimir y crear sus propios libros para poder leer de nuevo.",
-    "poster": "https://image.tmdb.org/t/p/w500/cBgA4PdYNr0EqXB1naRe1ndrC33.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/2ta3O7D1Nh42nTZof9qxJCVAvwk.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "Drama",
-      "Sci-Fi & Fantasy"
-    ],
-    "year": "2019",
-    "rating": "8.0",
     "updated": "2026-12-25 20:01:31",
     "type": "series"
   },
@@ -1279,22 +2406,6 @@
     "type": "series"
   },
   {
-    "tmdb": 82596,
-    "title": "Emily en París",
-    "plot": "Nuevas pasiones. Nuevas modas. ¿Nueva Emily? Una intrépida estadounidense experta en marketing alza el vuelo en la vida y el amor tras conseguir el trabajo de sus sueños en París.",
-    "poster": "https://image.tmdb.org/t/p/w500/2xexlAAXCdRE9e3EG35oYlMHJq2.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/xkKIruOg4NoADdPjJJrvfiJHRdZ.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama",
-      "Comedia"
-    ],
-    "year": "2020",
-    "rating": "7.5",
-    "updated": "2026-12-25 17:01:22",
-    "type": "series"
-  },
-  {
     "tmdb": 128591,
     "title": "Nuestra gente",
     "plot": "Una madre soltera de voluntad fuerte se propone recuperar el nombre de su familia y causar un impacto con su revolucionaria línea de cuidado del cabello, pero descubre un oscuro secreto sobre el pasado de su propia madre que pondrá su mundo patas arriba.",
@@ -1324,1109 +2435,6 @@
     "year": "1996",
     "rating": "7.6",
     "updated": "2026-12-25 17:01:22",
-    "type": "series"
-  },
-  {
-    "tmdb": 303858,
-    "title": "Money Monster",
-    "plot": "Lee Gates (George Clooney), un famoso presentador de televisión, es también uno de los principales gurús de Wall Street. Pero cuando el joven Kyle Budwell (Jack O'Connell), siguiendo sus consejos, pierde todo el dinero de su familia, decide secuestrar a Gates durante la emisión en directo de su programa.",
-    "poster": "https://image.tmdb.org/t/p/w500/l9V0EnK4NfoNfG9ncTJG5ggU84u.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ct5kjqyBwzH6OSxuOIluChs3FFN.jpg",
-    "category": "Película",
-    "genres": [
-      "Suspense",
-      "Drama"
-    ],
-    "year": "2016",
-    "rating": "6.4",
-    "updated": "2026-12-25 17:01:22",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1241982,
-    "title": "Vaiana 2",
-    "plot": "Tras recibir una inesperada llamada de sus antepasados, Vaiana debe viajar a los lejanos mares de Oceanía y adentrarse en peligrosas aguas perdidas para vivir una aventura sin precedentes.",
-    "poster": "https://image.tmdb.org/t/p/w500/bit1B5F7IQydiWqdwAAD8f9TkXs.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/vYqt6kb4lcF8wwqsMMaULkP9OEn.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Aventura",
-      "Animación",
-      "Comedia",
-      "Familia",
-      "Fantasía"
-    ],
-    "year": "2024",
-    "rating": "6.9",
-    "updated": "2026-12-25 17:01:22",
-    "type": "movie"
-  },
-  {
-    "tmdb": 125816,
-    "title": "Las flores perdidas de Alice Hart",
-    "plot": "Tras perder a sus padres en un misterioso incendio con solo nueve años, Alice Hart se cría con su abuela June en una granja de flores donde aprende que hay secretos dentro de los secretos. Años después, sin embargo, el descubrimiento de una traición empuja a Alice a afrontar su pasado.",
-    "poster": "https://image.tmdb.org/t/p/w500/297NMT7s8zSP2FugFvfgThXrbum.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/koU92vPMZFoWn2SD1w0IoOzAxFm.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama",
-      "Misterio"
-    ],
-    "year": "2023",
-    "rating": "7.6",
-    "updated": "2026-12-25 17:01:22",
-    "type": "series"
-  },
-  {
-    "tmdb": 130,
-    "title": "¡Más grandes y traviesos!",
-    "plot": "Los Rugrats son ahora preadolescentes teniendo que lidiar con nuevos problemas, hacer nuevos amigos y alcanzar sus sueños.",
-    "poster": "https://image.tmdb.org/t/p/w500/wtGZJHeFBvjLAxf7fMAYZ7vz6iw.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/5GMQBGCiDUOKAsJeldusezidedt.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Familia"
-    ],
-    "year": "2003",
-    "rating": "7.5",
-    "updated": "2026-12-25 17:01:22",
-    "type": "series"
-  },
-  {
-    "tmdb": 286927,
-    "title": "Marusía: Vientos de Honor",
-    "plot": "El nuevo curso comienza en la Escuela Naval Militar de Marín marcado por la muerte de una alumna en el curso anterior. Teresa Ibarra, la recién nombrada comandante directora de la Escuela, no solo se enfrenta a las consecuencias del suceso, sino que, además, debe investigar sus causas. En paralelo, Carmela, Jahzara y Renata, tres jóvenes procedentes de diferentes entornos sociales y con distintas motivaciones, ingresan en la Escuela dispuestas a labrarse un futuro en la Defensa Naval. A ello se suman los conflictos derivados de sus complejas historias personales y sus fuertes personalidades.",
-    "poster": "https://image.tmdb.org/t/p/w500/ylsorX45Eo3hl2LYjegg8nQweBb.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/gbSoQeqCAoSxFY2skyshzTIex.jpg",
-    "category": "Serie",
-    "genres": [],
-    "year": "2026",
-    "rating": "1",
-    "updated": "2026-12-25 17:01:22",
-    "type": "series"
-  },
-  {
-    "tmdb": 1056360,
-    "title": "American Fiction",
-    "plot": "El profesor de inglés y escritor Thelonious 'Monk' Ellison escribe una novela satírica bajo seudónimo, con la intención de denunciar la hipocresía de la industria editorial.",
-    "poster": "https://image.tmdb.org/t/p/w500/reCA39ozy3wtQ2br2Q8Dm3AhYdC.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/3mpgltEMgPf8zFtPnAWdDVN8ZT1.jpg",
-    "category": "Película",
-    "genres": [
-      "Comedia",
-      "Drama"
-    ],
-    "year": "2023",
-    "rating": "7.2",
-    "updated": "2026-12-25 17:01:22",
-    "type": "movie"
-  },
-  {
-    "tmdb": 763285,
-    "title": "Ambulance. Plan de huida",
-    "plot": "Después del complicado asalto a un banco, dos hermanos roban una ambulancia y toman como rehén a una paramédico.",
-    "poster": "https://image.tmdb.org/t/p/w500/y7Lnz3ayJyW9IWmbA0M19vpBbu4.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/peJmavN1H3Js9SiqQbPNs8Hgwgr.jpg",
-    "category": "Película",
-    "genres": [
-      "Acción",
-      "Crimen",
-      "Drama",
-      "Suspense"
-    ],
-    "year": "2022",
-    "rating": "6.6",
-    "updated": "2026-12-25 17:01:22",
-    "type": "movie"
-  },
-  {
-    "tmdb": 194,
-    "title": "Amelie",
-    "plot": "Amélie Poulain (Audrey Tautou) es una joven camarera que vive en París y que tiene una imaginación desbordante. Un día, encuentra una caja con objetos antiguos que pertenecían al antiguo inquilino de su apartamento. Amélie decide devolver la caja a su dueño y ver su reacción. Al ver la felicidad que le provoca, Amélie se propone hacer felices a los demás con pequeños gestos. Así, ayuda a sus vecinos, a sus compañeros de trabajo y a su padre, mientras se divierte con sus ocurrencias. Pero en su búsqueda de la felicidad ajena, Amélie se olvida de la suya propia, hasta que conoce a Nino Quincampoix (Mathieu Kassovitz), un joven coleccionista de fotos que le roba el corazón.",
-    "poster": "https://image.tmdb.org/t/p/w500/mYvUib00miJWxWkiXhy3QnrCj96.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/6n53UI4mX9QMfe2S0Pgt8mGebY1.jpg",
-    "category": "Película",
-    "genres": [
-      "Comedia",
-      "Romance"
-    ],
-    "year": "2001",
-    "rating": "7.9",
-    "updated": "2026-12-25 17:01:22",
-    "type": "movie"
-  },
-  {
-    "tmdb": 124067,
-    "title": "Tiempo de victoria: La dinastía de los Lakers",
-    "plot": "Crónica de las vidas personales y profesionales de los jugadores de Los Ángeles Lakers en los años ochenta, una de las dinastías más veneradas del deporte y un equipo que definió una era dentro y fuera de la pista.",
-    "poster": "https://image.tmdb.org/t/p/w500/cBA7chH5bN5VTRfpU4cHFZ807De.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/Avl8fHtx4QUfdv15grQTHK8ACvr.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama",
-      "Comedia"
-    ],
-    "year": "2022",
-    "rating": "7.6",
-    "updated": "2026-12-25 17:01:22",
-    "type": "series"
-  },
-  {
-    "tmdb": 126437,
-    "title": "Ao Ashi",
-    "plot": "Aoi Ashito es un estudiante de tercer año de secundaria de Ehime. Detrás de su juego rudo se esconde su inmenso talento, pero Ashito sufre un gran revés debido a su personalidad demasiado sencilla. El director del equipo juvenil del club J1 Tokyo City Esperion, Fukuda Tetsuya, aparece frente a Ashito. Fukuda ve el potencial ilimitado de Ashito y lo invita a participar en las pruebas de su equipo en Tokio.",
-    "poster": "https://image.tmdb.org/t/p/w500/zoQf7ZycPDtrxRWTLMlw7DMqgPI.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/87IQdOn34p1z2KTdM4IZ1N8bWaH.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación"
-    ],
-    "year": "2022",
-    "rating": "7.8",
-    "updated": "2026-12-25 17:01:22",
-    "type": "series"
-  },
-  {
-    "tmdb": 12786,
-    "title": "Los misterios de Murdoch",
-    "plot": "En la década de 1890, el inspector de policía William Murdoch utiliza técnicas forenses radicales para la época, incluidas las pruebas de huellas dactilares y de detección, y con este enfoque más científico puede resolver los casos de homicidio más resonantes de la ciudad.",
-    "poster": "https://image.tmdb.org/t/p/w500/1mAo1Mt2c7p3AJ4U0MyKhks62KO.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/hYmHyUlJMQgeazELoHnORrEQ0vE.jpg",
-    "category": "Serie",
-    "genres": [
-      "Misterio",
-      "Drama"
-    ],
-    "year": "2008",
-    "rating": "7.7",
-    "updated": "2026-12-25 17:01:22",
-    "type": "series"
-  },
-  {
-    "tmdb": 128113,
-    "title": "Los Winchester",
-    "plot": "Antes de Sam y Dean, estaban John y Mary. Contada desde la perspectiva del narrador Dean Winchester, esta es la épica historia de amor no contada de cómo John conoció a Mary, y cómo arriesgaron todo no solo para salvar a su amor, sino al mundo entero.",
-    "poster": "https://image.tmdb.org/t/p/w500/okAPf7KvGfUkzMr4dFlMQ1pizYJ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/kGXNlhU9YBfchZlr1Ju7RivzeGC.jpg",
-    "category": "Serie",
-    "genres": [
-      "Action & Adventure",
-      "Sci-Fi & Fantasy",
-      "Drama"
-    ],
-    "year": "2022",
-    "rating": "7.5",
-    "updated": "2026-12-25 17:01:22",
-    "type": "series"
-  },
-  {
-    "tmdb": 126255,
-    "title": "Ada Masalı, El Cuento de la Isla",
-    "plot": "Haziran es una mujer urbanita y trabajadora que vive en Estambul. Enamorada de su estilo de vida, tiene las ideas claras y la suficiente ambición como para conseguir todo lo que se propone. Hasta que, por motivos de trabajo, es trasladada a una isla alejada de las grandes aglomeraciones. Allí conocerá a Poyraz, un joven isleño con un concepto de la vida muy diferente que quedará unido para siempre a ella de manera inesperada y con algún que otro secreto de por medio.",
-    "poster": "https://image.tmdb.org/t/p/w500/wddLRva7PQFjgMIrEaJUpZuswIZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/hxXMLBzeVJQUJ8iRZpMzaPs7hoM.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama",
-      "Comedia"
-    ],
-    "year": "2021",
-    "rating": "7.9",
-    "updated": "2026-12-25 17:01:22",
-    "type": "series"
-  },
-  {
-    "tmdb": 110948,
-    "title": "El show de Snoopy",
-    "plot": "Tan bailarín y soñador como siempre, vuelve el perro más emblemático del mundo. Acompaña a este simpático beagle en sus nuevas aventuras con su mejor amigo Emilio y el resto de la pandilla Peanuts.",
-    "poster": "https://image.tmdb.org/t/p/w500/7VArREhMVdHdwYILQTrcAHJsgwB.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/o04090TAInK18zXAkp71Duq8Qbx.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación"
-    ],
-    "year": "2021",
-    "rating": "7.7",
-    "updated": "2026-12-25 16:01:21",
-    "type": "series"
-  },
-  {
-    "tmdb": 110180,
-    "title": "Amor en Cadenas",
-    "plot": "Katerina Verbitskaya fue criada como una dama noble por su madrina Anna Chervinskaya, pero para todo el mundo ella es solo propiedad de Peter Chervinsky. Tras enamorarse del noble Alexey Kosach el camino hacia la libertad y el amor de criada tendrá que superar muchas pruebas.",
-    "poster": "https://image.tmdb.org/t/p/w500/jzeRhsGQQjw5KCYibU6c3GDe5X0.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/OiKYEC2y8SBa6ZcwQm7ZqQDz66.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama"
-    ],
-    "year": "2019",
-    "rating": "7.5",
-    "updated": "2026-12-25 16:01:21",
-    "type": "series"
-  },
-  {
-    "tmdb": 110209,
-    "title": "#Luimelia '77",
-    "plot": "Nuevo montaje de la historia de la vida de Luisita y Amelia en \"Amar es para siempre\" para que sus fieles seguidores/as puedan disfrutar de su historia de amor enmarcada de forma nueva e incomparable.",
-    "poster": "https://image.tmdb.org/t/p/w500/jp0rk5Y6ZDSxtEajBBBcDWLGF5z.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/lGbYjG2is4yUPfJAE20iqvopmrM.jpg",
-    "category": "Serie",
-    "genres": [
-      "Soap",
-      "Drama"
-    ],
-    "year": "2020",
-    "rating": "7.9",
-    "updated": "2026-12-25 16:01:21",
-    "type": "series"
-  },
-  {
-    "tmdb": 111150,
-    "title": "Valley of Tears",
-    "plot": "6 de octubre de 1973. Los estados árabes liderados por Egipto y Siria lanzaron una invasión sorpresa y casi invadieron Israel durante el día más sagrado del calendario judío: Yom Kipur. La historia se cuenta a través de los ojos de tres personajes, cuyas vidas fueron arrojadas al corazón de la batalla y sus efectos embriagadores y adictivos, así como sus absurdos.",
-    "poster": "https://image.tmdb.org/t/p/w500/bscqaJmja9SWTpr9Zo3UaKve0s4.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/eGU7JAUZBYYcESm6p9tvxQAkG6c.jpg",
-    "category": "Serie",
-    "genres": [
-      "War & Politics",
-      "Drama"
-    ],
-    "year": "2020",
-    "rating": "7.4",
-    "updated": "2026-12-25 16:01:21",
-    "type": "series"
-  },
-  {
-    "tmdb": 110642,
-    "title": "Resident Evil: Oscuridad infinita",
-    "plot": "Años después de los escalofriantes eventos en Raccoon City, Claire y Leon se ven envueltos en una siniestra conspiración cuando un ataque viral arrasa la Casa Blanca.",
-    "poster": "https://image.tmdb.org/t/p/w500/fX9g0ULNjF0e7ESBBlsdo4QMcVG.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/uPHXbrh9jlq2XgfjjTFlkJfgtOQ.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "Drama",
-      "Action & Adventure",
-      "Sci-Fi & Fantasy"
-    ],
-    "year": "2021",
-    "rating": "7.5",
-    "updated": "2026-12-25 16:01:21",
-    "type": "series"
-  },
-  {
-    "tmdb": 708,
-    "title": "Alta tensión",
-    "plot": "El agente 007 se enfrenta a una nueva misión en Bratislava: ha sido designado expresamente por el general Koskov para que lo proteja al desertar de la KGB. Tras escapar hacia Austria, Koskov se reúne con la organización de Bond en Londres para ponerlos al corriente de los planes de general Puskin, que tiene la intención de asesinar a una serie de agentes británicos. Bond no cree la historia de Koskov, más aún cuando éste es capturado de nuevo por la KGB. Para dar con el paradero de Koskov, Bond regresa a Bratislav, donde encuentra a la novia del general, que también corre peligro. La ayuda a escapar, y descubre que Koskov se halla en Tanger junto al general Whitaker, traficante de armas.",
-    "poster": "https://image.tmdb.org/t/p/w500/gwJV5Vr4XbLWfPqYUTCJwTEhZUq.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ebaq0ecL1Tu39rIExfHwE4ToFl2.jpg",
-    "category": "Película",
-    "genres": [
-      "Acción",
-      "Aventura",
-      "Suspense"
-    ],
-    "year": "1987",
-    "rating": "6.5",
-    "updated": "2026-12-25 16:01:21",
-    "type": "movie"
-  },
-  {
-    "tmdb": 105288,
-    "title": "Zac Efron: Con los pies en la tierra",
-    "plot": "El actor Zac Efron visita muchos países junto a Darin Olien, experto en salud y bienestar, en un programa de viajes que busca formas de vivir saludables y sostenibles.",
-    "poster": "https://image.tmdb.org/t/p/w500/6bV0xV1M0Snvj43vgJHWw8N9cNt.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/prs7zCDXmcoN0iDxac91LGO1QKZ.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2020",
-    "rating": "7.6",
-    "updated": "2026-12-25 16:01:21",
-    "type": "series"
-  },
-  {
-    "tmdb": 105476,
-    "title": "Meikyuu Black Company",
-    "plot": "Kinji Ninomiya nunca trabajó un día en su vida hasta que fue transportado a un mundo de fantasía donde se ve obligado a trabajar en las minas de cristal.",
-    "poster": "https://image.tmdb.org/t/p/w500/oI8GUl7CPzlEXwjtPJfjnudbsp4.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/cna8tIbeTAwhzclYkMVxUWOvQ6z.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Action & Adventure",
-      "Sci-Fi & Fantasy"
-    ],
-    "year": "2021",
-    "rating": "7.4",
-    "updated": "2026-12-25 16:01:21",
-    "type": "series"
-  },
-  {
-    "tmdb": 106388,
-    "title": "Las luminosas",
-    "plot": "Kirby Mazrachi (Elisabeth Moss) vive en un mundo de realidades cambiantes desde que fuera víctima de un brutal ataque. Al descubrir que un asesinato reciente está relacionado con lo que le sucedió años atrás, se une al veterano reportero Dan Velazquez para comprender su presente y enfrentarse a su pasado.",
-    "poster": "https://image.tmdb.org/t/p/w500/j5KRj1junA9L6fg02L01uMGpGPB.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/1cEOLsPv7I1Dzo6i24u7PnR6TsF.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama",
-      "Misterio",
-      "Crimen"
-    ],
-    "year": "2022",
-    "rating": "7.4",
-    "updated": "2026-12-25 16:01:21",
-    "type": "series"
-  },
-  {
-    "tmdb": 836950,
-    "title": "Ama",
-    "plot": "Ama cuenta la historia de muchas mujeres expuestas en soledad a la mitificada maternidad. Tras varias advertencias, Ade echa a su amiga Pepa de su casa y esta termina viéndose en la calle junto a Leila, su hija de seis años. Sin nadie que las ayude, Pepa y Leila lucharán solas para encontrar un lugar donde vivir. Enfrentándose a cada obstáculo, emprenderán una búsqueda que conllevará también un acercamiento dentro de su relación antes prácticamente inexistente y distante. Se creará un nuevo vínculo entre madre e hija, donde tendrán cabida las equivocaciones y la desidealización.",
-    "poster": "https://image.tmdb.org/t/p/w500/qTo1hY8rBlFtTSYslsn4Osa4Wl3.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/6BCOWjDXoLALtvd2ZTwwEkrOaGB.jpg",
-    "category": "Película",
-    "genres": [
-      "Drama"
-    ],
-    "year": "2021",
-    "rating": "6.3",
-    "updated": "2026-12-25 16:01:21",
-    "type": "movie"
-  },
-  {
-    "tmdb": 106404,
-    "title": "Area 88",
-    "plot": "Miniserie de OVAs (1985-1986). En lo profundo de las llanuras arenosas del reino de Oriente Medio de Asran, el japonés Makoto Shinjou viaja a la remota base Area 88 a documentarse sobre las actividades de los pilotos mercenarios que allí combaten para ganarse la vida. Entre sus filas se encuentra Shin Kazama, un piloto japonés que fue engañado por su mejor amigo para firmar un contrato con el escuadrón de combate de Asran. Además debido a esto, perdió su carrera como piloto de línea aérea y la posibilidad de casarse con su novia Ryoko Tsugumo. Ahora, Shin tiene tres opciones para salir de Area 88 y regresar a Japón: servir al grupo de mercenarios durante tres años, ganar 1,5 millones de dólares o intentar huir a través del desierto.",
-    "poster": "https://image.tmdb.org/t/p/w500/4qJEpoLAiyrRznnOcVJyqUSXHgr.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/aBXMcKS4JzAFE1QuhJFnUnNYVbA.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "Action & Adventure",
-      "Drama"
-    ],
-    "year": "1985",
-    "rating": "7.5",
-    "updated": "2026-12-25 16:01:21",
-    "type": "series"
-  },
-  {
-    "tmdb": 411135,
-    "title": "Amanecer oscuro",
-    "plot": "En un futuro post-apocalíptico, un joven debe abandonar el Oasis –uno de los últimos lugares seguros que quedan- para embarcarse en una peligrosa aventura por el desierto. El objetivo de esta odisea es encontrar un medicamento que cure a su madre, que está al borde de la muerte. Así tendrá que superar numerosos peligrosos, entre ellos un enfrentamiento directo con el señor de la guerra que controla esa zona del mundo.",
-    "poster": "https://image.tmdb.org/t/p/w500/19z8ehFschVeg9dxzWMHpxsSDvh.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/sukQ2u7ebigO0AvLJrTbji5Rfmx.jpg",
-    "category": "Película",
-    "genres": [
-      "Ciencia ficción"
-    ],
-    "year": "2018",
-    "rating": "4.2",
-    "updated": "2026-12-25 16:01:21",
-    "type": "movie"
-  },
-  {
-    "tmdb": 125940,
-    "title": "Vampire Academy",
-    "plot": "En un mundo de privilegios y glamour, la amistad de dos mujeres jóvenes trasciende sus clases sorprendentemente diferentes mientras se preparan para completar su educación e ingresar a la sociedad real de vampiros. Basado en las novelas para adultos jóvenes de Richelle Mead.",
-    "poster": "https://image.tmdb.org/t/p/w500/fVwWkJBbOtxM7VKg7PS1IkjYpQc.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/fFeIBjX7Rk6eoEwGMq9jugrV2yP.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama",
-      "Sci-Fi & Fantasy"
-    ],
-    "year": "2022",
-    "rating": "7.5",
-    "updated": "2026-12-25 16:01:21",
-    "type": "series"
-  },
-  {
-    "tmdb": 120998,
-    "title": "Poker Face",
-    "plot": "Charlie Cale es una trabajadora de casino con una capacidad innata para detectar mentiras. Huyendo de su jefe, la joven viaja por los Estados Unidos y por el camino se encuentra con variopintos personajes y se dedica a resolver homicidios utilizando su don.",
-    "poster": "https://image.tmdb.org/t/p/w500/zDeWkJRkKzzbNukbroQohjc4Q5P.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ccOzCmrglAjRGtqv5ClTaBEsWt8.jpg",
-    "category": "Serie",
-    "genres": [
-      "Crimen",
-      "Misterio"
-    ],
-    "year": "2023",
-    "rating": "7.4",
-    "updated": "2026-12-25 16:01:21",
-    "type": "series"
-  },
-  {
-    "tmdb": 116799,
-    "title": "El abogado del Lincoln",
-    "plot": "Mickey Haller, el famoso abogado de Los Ángeles, hace lo que sea necesario para ganar sus casos mientras lidia con el sistema de justicia penal desde su emblemático Lincoln.",
-    "poster": "https://image.tmdb.org/t/p/w500/w4kfFjqanJuvkVOg1nb2ag1VG2e.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/jBFOVEE5sMIyT141YIqIwyU8Y1D.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama",
-      "Crimen"
-    ],
-    "year": "2022",
-    "rating": "7.7",
-    "updated": "2026-12-25 16:01:21",
-    "type": "series"
-  },
-  {
-    "tmdb": 119033,
-    "title": "Stanley Tucci. Recorriendo Italia",
-    "plot": "Stanley Tucci viaja por Italia para descubrir los secretos y las delicias de las cocinas regionales del país.",
-    "poster": "https://image.tmdb.org/t/p/w500/cRXl99OqcxBNBi7EinzUlPq3U0d.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/4oD57zQlpCoUuVq0wm076ZWFIVx.jpg",
-    "category": "Documental",
-    "genres": [
-      "Reality",
-      "Documental"
-    ],
-    "year": "2021",
-    "rating": "7.0",
-    "updated": "2026-12-25 16:01:21",
-    "type": "series"
-  },
-  {
-    "tmdb": 119988,
-    "title": "El inocente",
-    "plot": "Una muerte accidental arrastra a un hombre a un turbio mundo de intrigas y asesinatos. Cuando por fin encuentra el amor y la libertad, una llamada resucita su pesadilla.",
-    "poster": "https://image.tmdb.org/t/p/w500/4S4WD60F020WAltGxaRS9jDjpQZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/gB9l7epUG4lZKe68bTdL6u6eZCK.jpg",
-    "category": "Serie",
-    "genres": [
-      "Crimen",
-      "Misterio",
-      "Drama"
-    ],
-    "year": "2021",
-    "rating": "7.5",
-    "updated": "2026-12-25 16:01:21",
-    "type": "series"
-  },
-  {
-    "tmdb": 121658,
-    "title": "FBI: Internacional",
-    "plot": "Los agentes de élite de la división internacional del FBI viajan por el mundo con el objetivo de proteger a los estadounidenses dondequiera que estén.",
-    "poster": "https://image.tmdb.org/t/p/w500/1JB0ZI31zCk9gx6dVey5hKgxdOy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/8JtKCIBzf3AYbsxBFSL74NoGH2u.jpg",
-    "category": "Serie",
-    "genres": [
-      "Crimen",
-      "Drama"
-    ],
-    "year": "2021",
-    "rating": "7.4",
-    "updated": "2026-12-25 16:01:21",
-    "type": "series"
-  },
-  {
-    "tmdb": 126,
-    "title": "Misterios sin Resolver: Episodios Originales de Robert Stack",
-    "plot": "Sin sinopsis disponible.",
-    "poster": "https://image.tmdb.org/t/p/w500/1bOXbWqNsRU2ykPiE586I18coLf.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/jCXk0VvqiyulPBzHf1hDN1PK0mW.jpg",
-    "category": "Serie",
-    "genres": [
-      "Misterio",
-      "Drama",
-      "Crimen"
-    ],
-    "year": "1988",
-    "rating": "7.7",
-    "updated": "2026-12-25 16:01:21",
-    "type": "series"
-  },
-  {
-    "tmdb": 112693,
-    "title": "Kin",
-    "plot": "Tras el asesinato de un joven, su familia se embarca en una guerra de bandas contra un cártel internacional, una guerra imposible de ganar. Se trata de David contra Goliat. Superados en número, financiación y armas, los Kinsella se refugian en su fortaleza de Dublín mientras sus negocios fracasan, y se van eliminando a los miembros de la familia y sus socios.",
-    "poster": "https://image.tmdb.org/t/p/w500/2wTsgQQBruGQcjM0PjFr5l5MjEw.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ggAS074NNNiYMc83Ms25pB87iy0.jpg",
-    "category": "Serie",
-    "genres": [
-      "Crimen",
-      "Drama"
-    ],
-    "year": "2021",
-    "rating": "7.6",
-    "updated": "2026-12-25 16:01:21",
-    "type": "series"
-  },
-  {
-    "tmdb": 105177,
-    "title": "Misterios sin resolver",
-    "plot": "Casos reales de desapariciones estremecedoras, asesinatos escalofriantes y encuentros paranormales inspiran el atrapante relanzamiento de esta icónica serie documental.",
-    "poster": "https://image.tmdb.org/t/p/w500/5Gn9hoJZUiJX5yb4datIcoq3Day.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/xvTMD2R3sVesWPvQN8gVYEeFWDV.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental",
-      "Drama",
-      "Misterio"
-    ],
-    "year": "2020",
-    "rating": "7.6",
-    "updated": "2026-12-25 16:01:21",
-    "type": "series"
-  },
-  {
-    "tmdb": 113219,
-    "title": "Dr. Slump",
-    "plot": "El profesor Senbe Norimaki, también conocido como Doctor Slump, es un inventor torpe que vive con su esposa y su hija robot fuera de control, Arale. El trío se involucra con frecuencia en aventuras surrealistas con los otros habitantes de su tierra extraña.",
-    "poster": "https://image.tmdb.org/t/p/w500/1n7RNPewHdM44NVqwPTHggZIICk.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/itYm3qYY4uB4II0zd91puV0fs6P.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "Comedia"
-    ],
-    "year": "1997",
-    "rating": "7.8",
-    "updated": "2026-12-25 16:01:21",
-    "type": "series"
-  },
-  {
-    "tmdb": 114461,
-    "title": "Ahsoka",
-    "plot": "Ambientada después de la caída del Imperio, la serie sigue al antiguo caballero Jedi mientras investiga una amenaza que se cierne sobre la galaxia.",
-    "poster": "https://image.tmdb.org/t/p/w500/yTvWa3syCJSyDrVelsBThUxrpSN.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/31GIcUUcdQPRkVtmdqgQWJMhXj1.jpg",
-    "category": "Serie",
-    "genres": [
-      "Sci-Fi & Fantasy",
-      "Action & Adventure",
-      "Drama",
-      "War & Politics"
-    ],
-    "year": "2023",
-    "rating": "7.4",
-    "updated": "2026-12-25 16:01:21",
-    "type": "series"
-  },
-  {
-    "tmdb": 123192,
-    "title": "The Crowded Room",
-    "plot": "Un thriller psicológico ambientado en Manhattan en el verano de 1979, cuando arrestan a un joven por un crimen espeluznante y una insólita investigadora debe resolver el misterio que se esconde tras él.",
-    "poster": "https://image.tmdb.org/t/p/w500/ycvMXrRjpWBKB59n8hbyLuGtuNB.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/kv9KH67hsVJ8RLplUBoc1kZlAtY.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama",
-      "Crimen",
-      "Misterio"
-    ],
-    "year": "2023",
-    "rating": "7.6",
-    "updated": "2026-12-25 16:01:21",
-    "type": "series"
-  },
-  {
-    "tmdb": 108664,
-    "title": "Después del huracán",
-    "plot": "Basada en los hechos reales del huracán Katrina. Cuando suben las aguas, falla la electricidad, y se dispara el calor, el personal médico de un hospital de Nueva Orleans se ve obligado a tomar decisiones profundas y desgarradoras.",
-    "poster": "https://image.tmdb.org/t/p/w500/f08GEWr5MwCPGGeaaCfmEM4pE6s.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/wlzOQRDD5k5sDXUimLgZfWcd6nz.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama"
-    ],
-    "year": "2022",
-    "rating": "7.5",
-    "updated": "2026-12-25 16:01:21",
-    "type": "series"
-  },
-  {
-    "tmdb": 114466,
-    "title": "¡Baymax!",
-    "plot": "Regresa a la fantástica ciudad de San Fransokyo, donde el afable, inflable e inimitable robot compañero de atención médica, Baymax, se dispone a hacer lo que fue programado para hacer: ayudar a los demás.",
-    "poster": "https://image.tmdb.org/t/p/w500/hHile3F4B9QO87hPGbPe2kiiorv.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/4cc6nqWpwe6V7ivixpcLFWhuiIm.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Familia"
-    ],
-    "year": "2022",
-    "rating": "7.5",
-    "updated": "2026-12-25 16:01:21",
-    "type": "series"
-  },
-  {
-    "tmdb": 674324,
-    "title": "Almas en pena de Inisherin",
-    "plot": "Pádraic y Colm son dos amigos de toda la vida que se encuentran en un callejón sin salida cuando Colm pone inesperadamente fin a su amistad. Un aturdido Pádraic, ayudado por su hermana Siobhán y el problemático joven isleño Dominic se esfuerza por reparar la relación, negándose a aceptar un no por respuesta. Pero los repetidos esfuerzos de Pádraic no hacen más que reforzar la determinación de su antiguo amigo, y cuando Colm le da un ultimátum desesperado los acontecimientos se intensifican rápidamente, con consecuencias impactantes.",
-    "poster": "https://image.tmdb.org/t/p/w500/24zHdUTv3dHOB9VLsPPvx0WGntA.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/1vXD5HXqkhvsXFHE7KmCPZGPR1e.jpg",
-    "category": "Película",
-    "genres": [
-      "Drama",
-      "Comedia"
-    ],
-    "year": "2022",
-    "rating": "7.4",
-    "updated": "2026-12-25 15:01:27",
-    "type": "movie"
-  },
-  {
-    "tmdb": 399360,
-    "title": "Alpha",
-    "plot": "Alpha es una aventura épica ambientada en la última Edad de Hielo. Europa, 20.000 años atrás. En mitad de su primera cacería con el grupo de élite de su tribu, un joven es herido y dado por muerto. Al despertar se encontrará débil y solo, y deberá aprender a sobrevivir y abrirse camino ante la dura y cruel naturaleza. Acompañado a regañadientes de un lobo abandonado por su manada, los dos aprenderán a confiar el uno en el otro, convertirse en aliados y superar los innumerables peligros para, contra toda posibilidad, encontrar el camino a casa antes de que llegue el letal invierno.",
-    "poster": "https://image.tmdb.org/t/p/w500/kkvXeUfENk9ZG4ImsGCzpLnxXy3.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/Gn7CHQKw5rgQrnVQhvGnlOaD8F.jpg",
-    "category": "Película",
-    "genres": [
-      "Aventura",
-      "Drama"
-    ],
-    "year": "2018",
-    "rating": "6.5",
-    "updated": "2026-12-25 15:01:27",
-    "type": "movie"
-  },
-  {
-    "tmdb": 104711,
-    "title": "Edens Zero",
-    "plot": "A bordo de Edens Zero, un chico solitario con el poder de controlar la gravedad se embarca en una aventura para encontrar a una legendaria diosa espacial.",
-    "poster": "https://image.tmdb.org/t/p/w500/2sJPpcEd83mILobIlDG1Jexu9bj.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/1c1SDpDayNCr4EkC6dQH7Eun4BR.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Action & Adventure",
-      "Sci-Fi & Fantasy"
-    ],
-    "year": "2021",
-    "rating": "7.5",
-    "updated": "2026-12-25 15:01:27",
-    "type": "series"
-  },
-  {
-    "tmdb": 1032,
-    "title": "Aída",
-    "plot": "Teleserie protagonizada por Carmen Machi en el papel de Aída que surgió como un spin-off (serie que nace de un personaje de otra serie) de la exitosa telecomedia recién terminada \"7 Vidas\", de la que Aída era un popular personaje. La serie comienza cuando Aída hereda la casa de su padre y se muda con sus hijos Lorena y Jonathan a vivir con su madre Eugenia, intentando sacar su familia adelante.",
-    "poster": "https://image.tmdb.org/t/p/w500/poEaDSpLbpKeA2OI4n2X6K4udYd.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/olWu25uH1KAYYVBYez6uCyXSDgl.jpg",
-    "category": "Serie",
-    "genres": [
-      "Comedia",
-      "Drama"
-    ],
-    "year": "2005",
-    "rating": "7.9",
-    "updated": "2026-12-25 15:01:27",
-    "type": "series"
-  },
-  {
-    "tmdb": 102966,
-    "title": "100 días para enamorarnos",
-    "plot": "Cuando Connie se harta de que su marido la ignore y nunca haga nada en casa, acuerdan separarse 100 días para ver si así surge de nuevo la chispa entre ellos.",
-    "poster": "https://image.tmdb.org/t/p/w500/r13t1ohRQAlZpsjxgTKY7ypkWPc.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/iPzuUglKoIdWzETeRl6XEUeYdwr.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama",
-      "Comedia"
-    ],
-    "year": "2020",
-    "rating": "7.7",
-    "updated": "2026-12-25 15:01:27",
-    "type": "series"
-  },
-  {
-    "tmdb": 504172,
-    "title": "Mula",
-    "plot": "Earl Stone siempre ha antepuesto su trabajo a la familia. Ahora, ya octogenario y a punto de que su negocio de floricultura sea embargado, le surge una oportunidad de salir adelante con un trabajo aparentemente fácil: solo requiere conducir.",
-    "poster": "https://image.tmdb.org/t/p/w500/hNcHTQnerOX0uYl9oFMWQ7W7gvd.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/h51DdjaDD2aPu1fLHsmpJaaJinS.jpg",
-    "category": "Película",
-    "genres": [
-      "Crimen",
-      "Drama"
-    ],
-    "year": "2018",
-    "rating": "6.8",
-    "updated": "2026-12-25 15:01:27",
-    "type": "movie"
-  },
-  {
-    "tmdb": 224377,
-    "title": "Harry Potter",
-    "plot": "Harry Potter no tiene nada de especial, al menos eso es lo que siempre dice su tía Petunia. El día que cumple 11 años, una carta de admisión en el Colegio Hogwarts de Magia y Hechicería le abre a Harry un mundo oculto: un mundo de diversión, amistad y magia. Pero esta nueva aventura conlleva un gran riesgo, ya que Harry se ve obligado a enfrentarse a un peligroso enemigo de su pasado.",
-    "poster": "https://image.tmdb.org/t/p/w500/a2GxWR4986mkv2xBsl4xrf85eHj.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/mXFq1Njk2qSIIe2ujTSQL4Mz55y.jpg",
-    "category": "Serie",
-    "genres": [
-      "Sci-Fi & Fantasy",
-      "Action & Adventure"
-    ],
-    "year": "2026",
-    "rating": "7.1",
-    "updated": "2026-12-25 15:01:27",
-    "type": "series"
-  },
-  {
-    "tmdb": 93740,
-    "title": "Fundación",
-    "plot": "Basada en la fascinante obra de Isaac Asimov, Foundation gira en torno a un grupo de exiliados en el ocaso del Imperio Galáctico y su afán por salvar a la humanidad y reconstruir la civilización.",
-    "poster": "https://image.tmdb.org/t/p/w500/wSUYYcMMNtob0qslOwA0PAcqH0J.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/7NNNXo0qG2SqH4JoG7GPvJ2hzes.jpg",
-    "category": "Serie",
-    "genres": [
-      "Sci-Fi & Fantasy",
-      "Drama"
-    ],
-    "year": "2021",
-    "rating": "7.7",
-    "updated": "2026-12-25 15:01:27",
-    "type": "series"
-  },
-  {
-    "tmdb": 99486,
-    "title": "Tyler Perry's Young Dylan",
-    "plot": "La abuela del joven Dylan decide enviarlo a vivir indefinidamente con la familia de su adinerado hijo. La casa de la familia Wilson pronto se pone patas arriba cuando los estilos de vida chocan entre la aspirante a estrella del hip hop y sus primos heterosexuales.",
-    "poster": "https://image.tmdb.org/t/p/w500/gch0Y3uJTsHhbEgMdmpDx9Wippc.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/vhQffuCmvj9LGl5ZaEdt90VjfcM.jpg",
-    "category": "Serie",
-    "genres": [
-      "Comedia",
-      "Familia",
-      "Kids"
-    ],
-    "year": "2020",
-    "rating": "7.6",
-    "updated": "2026-12-25 15:01:27",
-    "type": "series"
-  },
-  {
-    "tmdb": 97645,
-    "title": "Solar Opposites",
-    "plot": "Una familia de alienígenas aterriza en la Tierra y debe refugiarse en el centro de Estados Unidos.",
-    "poster": "https://image.tmdb.org/t/p/w500/nuBD4dlO7gfg4RhW0sS0pTeiYRc.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/1cVt0Tm7erwYT5lyae9vUkPr4XY.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Comedia",
-      "Animación",
-      "Sci-Fi & Fantasy"
-    ],
-    "year": "2020",
-    "rating": "7.8",
-    "updated": "2026-12-25 15:01:27",
-    "type": "series"
-  },
-  {
-    "tmdb": 99581,
-    "title": "Unorthodox",
-    "plot": "Una judía jasídica de Brooklyn huye a Berlín para escapar de un matrimonio concertado y es acogida por un grupo de músicos. Pero el pasado acaba por dar con ella.",
-    "poster": "https://image.tmdb.org/t/p/w500/rddTOsGPKsw9c3unOiI9htsVneX.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/8R6xJGZuwr9Qj6dmSeCYw1WRNov.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama"
-    ],
-    "year": "2020",
-    "rating": "7.7",
-    "updated": "2026-12-25 15:01:27",
-    "type": "series"
-  },
-  {
-    "tmdb": 47714,
-    "title": "Niños robados",
-    "plot": "Antonio, un agente de policía italiano, tiene la misión de escoltar a dos hermanos, Rosetta y Luciano, desde Milán hasta un hogar de acogida en Sicilia. Después de que su madre fuera arrestada por obligar a Rosetta a prostituirse, Antonio se encarga de asegurar que los niños lleguen sanos y salvos a su nuevo hogar. A lo largo del viaje, el policía y los jóvenes hermanos entablarán una entrañable amistad.",
-    "poster": "https://image.tmdb.org/t/p/w500/5wZNH5wcHZWK0rnWoVQLKQXU7Af.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/vX69GeZwAQQhDg8tCFZkZTIBBeV.jpg",
-    "category": "Película",
-    "genres": [
-      "Drama"
-    ],
-    "year": "1992",
-    "rating": "7.6",
-    "updated": "2026-12-25 15:01:27",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1052939,
-    "title": "Alta mar",
-    "plot": "El viaje de tres parejas a bordo de un yate de lujo pasará de ser una experiencia emocionante a una terrible pesadilla.",
-    "poster": "https://image.tmdb.org/t/p/w500/vvsLsS8xOE9X0UaZy31b2gwNdrJ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/2UpBvMFiUD86b20Ds8VRqdNOgH1.jpg",
-    "category": "Película",
-    "genres": [
-      "Suspense"
-    ],
-    "year": "2023",
-    "rating": "5.0",
-    "updated": "2026-12-25 15:01:27",
-    "type": "movie"
-  },
-  {
-    "tmdb": 95403,
-    "title": "The Peripheral",
-    "plot": "Atrapada en un pequeño pueblo de los Apalaches, jugar videojuegos es la única manera que una joven tiene para escapar de la rutina. Es tan buena jugadora, que una empresa le envía un nuevo sistema de videojuegos para que lo pruebe, pero tiene una sorpresa. Desbloquea sus sueños de encontrar un propósito, romance y glamour en lo que parece un juego, poniéndola a ella y su familia en peligro.",
-    "poster": "https://image.tmdb.org/t/p/w500/aCObyETnCoLrPQasvypmER1r2xE.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/hIZFG7MK4leU4axRFKJWqrjhmxZ.jpg",
-    "category": "Serie",
-    "genres": [
-      "Sci-Fi & Fantasy",
-      "Drama"
-    ],
-    "year": "2022",
-    "rating": "7.6",
-    "updated": "2026-12-25 15:01:27",
-    "type": "series"
-  },
-  {
-    "tmdb": 838197,
-    "title": "...Y si no, nos enfadamos",
-    "plot": "Dos hermanos que llevan 25 años sin hablarse se reúnen para recuperar el minibólido de su padre... Remake en forma de secuela de la película homónima de Terence Hill y Bud Spencer de 1974.",
-    "poster": "https://image.tmdb.org/t/p/w500/uX4FWqSblo88dfxNELoIhBg6e5J.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/9mprVUhXPjdpSaiSon44uG9Dnv2.jpg",
-    "category": "Película",
-    "genres": [
-      "Comedia",
-      "Acción"
-    ],
-    "year": "2022",
-    "rating": "6.0",
-    "updated": "2026-12-25 15:01:27",
-    "type": "movie"
-  },
-  {
-    "tmdb": 99799,
-    "title": "Alex Rider",
-    "plot": "Alex es un chico común que intenta encajar entre los demás, pero también es especialmente inteligente y tiene habilidad para escalar muros o perseguir coches con la bicicleta. Lo que está a punto de descubrir es que toda su vida le han estado preparando para convertirse en espía.",
-    "poster": "https://image.tmdb.org/t/p/w500/7VkzkvA0XckUClWrlkt4fnmTrkL.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/qAaOTF6zEujZDY5Qn7671Wjtnk4.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama",
-      "Action & Adventure"
-    ],
-    "year": "2020",
-    "rating": "7.8",
-    "updated": "2026-12-25 15:01:27",
-    "type": "series"
-  },
-  {
-    "tmdb": 96650,
-    "title": "Las aventuras de Paddington",
-    "plot": "El joven oso Paddington se divierte mientras realiza actividades y hace nuevos hallazgos, y luego le escribe cartas a su tía Lucy contándole todos los acontecimientos",
-    "poster": "https://image.tmdb.org/t/p/w500/8kueFMhO5zvrXgBtM8mdEOJRV2D.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/r4ymAKfEBtz6bXRf7e12Xn0RZFe.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Familia",
-      "Kids"
-    ],
-    "year": "2019",
-    "rating": "7.6",
-    "updated": "2026-12-25 15:01:27",
-    "type": "series"
-  },
-  {
-    "tmdb": 97970,
-    "title": "Narcosantos",
-    "plot": "Basado en la historia real de un hombre coreano que se convierte en narcotraficante en Surinam, un país de Sudamérica.",
-    "poster": "https://image.tmdb.org/t/p/w500/jIwFGs5YgxmVGhjEHohLbPmMLAU.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/haIqIHTTZPebqPTz3ktte1VEUDL.jpg",
-    "category": "Serie",
-    "genres": [
-      "Crimen"
-    ],
-    "year": "2022",
-    "rating": "7.6",
-    "updated": "2026-12-25 15:01:27",
-    "type": "series"
-  },
-  {
-    "tmdb": 98566,
-    "title": "Circuito de cortos",
-    "plot": "Si pudieras contar cualquier historia con el equipo de talentosos artistas de Walt Disney Animation Studios, ¿qué crearías? Bienvenido a Short Circuit, un programa experimental e innovador en el que cualquier persona del estudio puede presentar una idea y ser seleccionado para crear su propio cortometraje.",
-    "poster": "https://image.tmdb.org/t/p/w500/cBCZCNy2OZTeCUm2xqJoRPCFBsq.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/w733Z2n4uQVQs0AXBrMdxjboy5d.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Familia"
-    ],
-    "year": "2020",
-    "rating": "7.5",
-    "updated": "2026-12-25 15:01:27",
-    "type": "series"
-  },
-  {
-    "tmdb": 98967,
-    "title": "Lo de Évole",
-    "plot": "Formato de autor que aborda en cada temporada distintas historias personales que comparten un hilo común y con el trasfondo social que se ha convertido en el sello del periodista.",
-    "poster": "https://image.tmdb.org/t/p/w500/pEMhQ3CTv6yBvfz9jmcHJaI3ahe.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/GrWanK2e5ljoqtjz3XyiMIqqJf.jpg",
-    "category": "Documental",
-    "genres": [
-      "Talk",
-      "Documental"
-    ],
-    "year": "2020",
-    "rating": "7.6",
-    "updated": "2026-12-25 15:01:27",
-    "type": "series"
-  },
-  {
-    "tmdb": 101571,
-    "title": "Munou na Nana",
-    "plot": "En un futuro donde monstruos amenazan a la humanidad, jóvenes con poderes especiales son entrenados en escuelas. Entre ellos, una estudiante sin habilidades usa su inteligencia y manipulación para enfrentar a sus enemigos.",
-    "poster": "https://image.tmdb.org/t/p/w500/wMXNJRa7OV6DwYQ53WuE0hXX6KB.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/2oz6ZzO9SygE0stV0qoIkKQkmFB.jpg",
-    "category": "Anime",
-    "genres": [
-      "Animación",
-      "Sci-Fi & Fantasy",
-      "Misterio"
-    ],
-    "year": "2020",
-    "rating": "7.6",
-    "updated": "2026-12-25 15:01:27",
-    "type": "series"
-  },
-  {
-    "tmdb": 93352,
-    "title": "The Family Man: Agente Antiterrorista",
-    "plot": "Sigue el viaje de Srikant Tiwari, un hombre que intenta lograr un equilibrio entre las responsabilidades de su familia mientras trabaja para una célula especial altamente secreta de la Agencia Nacional de Inteligencia, intentando detectar y prevenir ataques terroristas a gran escala en el país, sus territorios y los ciudadanos.",
-    "poster": "https://image.tmdb.org/t/p/w500/rV1UTbYb5I8UAAcuTgOnEnOJhXf.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/eEzKigDI64OomZV6VTJvoPGmVu1.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama",
-      "Action & Adventure"
-    ],
-    "year": "2019",
-    "rating": "7.7",
-    "updated": "2026-12-25 14:01:40",
-    "type": "series"
-  },
-  {
-    "tmdb": 93166,
-    "title": "The Capture",
-    "plot": "Un oportuno thriller de espionaje moderno que explora las apremiantes preguntas sobre la vigilancia y la desinformación. En Londres, la condena del antiguo soldado Shaun Emery, es anulada después de que se demuestre que fue encarcelado gracias a pruebas de vídeo defectuosas. Pero tras un nuevo arresto, la tenaz y joven detective encargada de su caso comienza a descubrir una compleja conspiración a gran escala que involucra grabaciones de cámaras de seguridad manipuladas. La vida de Shaun da un giro sorprendente y pronto deberá luchar por su libertad una vez más.",
-    "poster": "https://image.tmdb.org/t/p/w500/6keUrgntgKt299a39UJCDYldb8b.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/5bQ4eGwQy0jTeMzk7XE1ES0xSb6.jpg",
-    "category": "Serie",
-    "genres": [
-      "Crimen",
-      "Drama",
-      "Misterio"
-    ],
-    "year": "2019",
-    "rating": "7.5",
-    "updated": "2026-12-25 14:01:40",
-    "type": "series"
-  },
-  {
-    "tmdb": 93405,
-    "title": "El juego del calamar",
-    "plot": "Cientos de personas con problemas de dinero aceptan una invitación rarísima para competir en juegos infantiles. Dentro los esperan un tentador premio y desafíos letales.",
-    "poster": "https://image.tmdb.org/t/p/w500/74qMRUy0lwkBBi39vsQVerIDkHj.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/2meX1nMdScFOoV4370rqHWKmXhY.jpg",
-    "category": "Serie",
-    "genres": [
-      "Action & Adventure",
-      "Misterio",
-      "Drama"
-    ],
-    "year": "2021",
-    "rating": "7.8",
-    "updated": "2026-12-25 14:01:40",
-    "type": "series"
-  },
-  {
-    "tmdb": 92875,
-    "title": "Sanditon",
-    "plot": "Sanditon es el nombre de un antiguo pueblo de pescadores que se está transformando en un balneario de moda. Allí se encuentra Charlotte Heywood, una mujer liberal y moderna para la época y también muy impulsiva que desea reinventarse. La trama da un giro cuando salen a la luz las agendas ocultas de los personajes, cuya fortuna depende del éxito comercial de Sanditon.",
-    "poster": "https://image.tmdb.org/t/p/w500/iKMCbTAkEgvA97M8Isdqp4t12Cf.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/4gxTA1akaDjbOvPRXldemOmZGP8.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama"
-    ],
-    "year": "2019",
-    "rating": "7.5",
-    "updated": "2026-12-25 14:01:40",
-    "type": "series"
-  },
-  {
-    "tmdb": 94245,
-    "title": "Swagger",
-    "plot": "Un prodigio del baloncesto debe recorrer por un laberinto de presiones si quiere superar los obstáculos y aprender lo que de verdad significa tener valor.",
-    "poster": "https://image.tmdb.org/t/p/w500/j8YGDHlh7tPjIJFPG7HkI53Rbb5.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/7JtmSaeMYO4iAykezEAXAHTd7Yl.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama"
-    ],
-    "year": "2021",
-    "rating": "7.7",
-    "updated": "2026-12-25 14:01:40",
-    "type": "series"
-  },
-  {
-    "tmdb": 91557,
-    "title": "Ragnarok",
-    "plot": "Un pequeño pueblo de Noruega atraviesa inviernos cálidos con tormentas devastadoras. La batalla del fin del mundo parece inevitable, a menos que alguien actúe a tiempo.",
-    "poster": "https://image.tmdb.org/t/p/w500/1LRLLWGvs5sZdTzuMqLEahb88Pc.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/wu444tM9YBllq9UcBv5TeidO3j3.jpg",
-    "category": "Serie",
-    "genres": [
-      "Sci-Fi & Fantasy",
-      "Drama",
-      "Misterio"
-    ],
-    "year": "2020",
-    "rating": "7.7",
-    "updated": "2026-12-25 14:01:40",
-    "type": "series"
-  },
-  {
-    "tmdb": 97333,
-    "title": "El ocaso de los dioses",
-    "plot": "Zack Snyder propone una audaz y cruenta visión de la mitología nórdica en esta serie de animación para adultos con una heroína alzada en pie de guerra contra los dioses.",
-    "poster": "https://image.tmdb.org/t/p/w500/m8kRULSibaOT7ganTCkd7NeDgAm.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ogUGWvP2mcvEWeb5J8PTnlNukXG.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Sci-Fi & Fantasy",
-      "Action & Adventure"
-    ],
-    "year": "2024",
-    "rating": "7.7",
-    "updated": "2026-12-25 14:01:40",
-    "type": "series"
-  },
-  {
-    "tmdb": 94536,
-    "title": "Hernán",
-    "plot": "Ambientada en 1519. Narra la conquista de México por parte de las tropas de Hernán Cortés, desde el punto de vista de ocho de sus principales protagonistas: el propio Cortés, su amante indígena La Malinche, Moctezuma, Pedro Alvarado, Xicoténcatl, Cristóbal de Olid, Bernal Díaz del Castillo y Gonzalo de Sandoval.",
-    "poster": "https://image.tmdb.org/t/p/w500/adJ2jnpz77ai4coQqNzzBQ0OiXN.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/e0dB6bD6fWGYHUAgdaye7O2Ggaj.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama",
-      "Action & Adventure"
-    ],
-    "year": "2019",
-    "rating": "7.9",
-    "updated": "2026-12-25 14:01:40",
     "type": "series"
   }
 ]
