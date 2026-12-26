@@ -1,5 +1,37 @@
 [
   {
+    "tmdb": 171802,
+    "title": "Blade Runner 2099",
+    "plot": "Cora, una fugitiva convertida en Blade Runner, se alía con Olwen, una replicante moribunda, para dar caza a un fugitivo en un Los Ángeles renacido. Juntas descubren una verdad que amenaza con destruir su frágil ciudad.",
+    "poster": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
+    "category": "Serie",
+    "genres": [
+      "Sci-Fi & Fantasy",
+      "Drama"
+    ],
+    "year": "2026",
+    "rating": "6.3",
+    "updated": "2026-12-26 22:01:28",
+    "type": "series"
+  },
+  {
+    "tmdb": 31585,
+    "title": "Rookie Blue",
+    "plot": "Lo han conseguido: ya son policías. Ahora sólo tienen que aprender a comportarse como tales. Cinco novatos recién salidos de la academia aprenderán en la calle lo que es ser un agente de la ley.",
+    "poster": "https://image.tmdb.org/t/p/w500/rUINbQ8JKiQwN9g9PYJ6Nu0Iap1.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2vrv8S6xfVSbiak5uosssgMDhJf.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama",
+      "Crimen"
+    ],
+    "year": "2010",
+    "rating": "7.6",
+    "updated": "2026-12-26 22:01:28",
+    "type": "series"
+  },
+  {
     "tmdb": 3475,
     "title": "The L Word",
     "plot": "La primera temporada de The L Word se estrenó el 18 de enero de 2004 y terminó el 11 de abril de 2004. La temporada presenta a Bette Porter y Tina Kennard, una pareja en una relación de siete años que intenta tener un hijo; Marina Ferrer, propietaria del café local The Planet; Jenny Schecter, quien recientemente se mudó a Los Ángeles para vivir con su novio Tim Haspell; Shane McCutcheon, una estilista andrógina y altamente sexual; Alice Pieszecki, una periodista bisexual que mantiene The Chart; Dana Fairbanks, una tenista profesional encerrada; y Kit Porter, la media hermana de Bette.",
@@ -12,6 +44,40 @@
     ],
     "year": "2004",
     "rating": "7.6",
+    "updated": "2026-12-26 21:01:20",
+    "type": "series"
+  },
+  {
+    "tmdb": 33213,
+    "title": "Shake It Up",
+    "plot": "CeCe y Rocky son dos amigas que tienen en común su pasión por el baile. Sus vidas dan un giro cuando se presentan al casting para participar en el programa de televisión con más éxito del momento: \"Shake It Up Chicago\".",
+    "poster": "https://image.tmdb.org/t/p/w500/hDAcbygpj7h6jdv56Ydmlnb9TPN.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/9Iy10uBC7AxCiXjkNOfP838jLtR.jpg",
+    "category": "Serie",
+    "genres": [
+      "Familia",
+      "Kids",
+      "Comedia",
+      "Drama"
+    ],
+    "year": "2010",
+    "rating": "7.5",
+    "updated": "2026-12-26 21:01:20",
+    "type": "series"
+  },
+  {
+    "tmdb": 3828,
+    "title": "Canción triste de Hill Street",
+    "plot": "Crónica de la vida cotidiana en una comisaría neoyorquina, que muestra la cara más humana de los personajes: sus miedos, sus flaquezas, sus relaciones personales. \"Tengan cuidado ahí fuera\", recomendaba el sargento Esterhaus a sus agentes tras la rutinaria charla matinal. Hill Street Blues consiguió numerosos Emmys (los Oscar televisivos) e inauguró un nuevo estilo.",
+    "poster": "https://image.tmdb.org/t/p/w500/w3ck59ERLzEATqRFe1Nd2ZMQvtZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/Am2ZRSkoOQd00kmhUF7QtOFbLWQ.jpg",
+    "category": "Serie",
+    "genres": [
+      "Drama",
+      "Crimen"
+    ],
+    "year": "1981",
+    "rating": "7.5",
     "updated": "2026-12-26 21:01:20",
     "type": "series"
   },
@@ -51,40 +117,6 @@
     "type": "series"
   },
   {
-    "tmdb": 33213,
-    "title": "Shake It Up",
-    "plot": "CeCe y Rocky son dos amigas que tienen en común su pasión por el baile. Sus vidas dan un giro cuando se presentan al casting para participar en el programa de televisión con más éxito del momento: \"Shake It Up Chicago\".",
-    "poster": "https://image.tmdb.org/t/p/w500/hDAcbygpj7h6jdv56Ydmlnb9TPN.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/9Iy10uBC7AxCiXjkNOfP838jLtR.jpg",
-    "category": "Serie",
-    "genres": [
-      "Familia",
-      "Kids",
-      "Comedia",
-      "Drama"
-    ],
-    "year": "2010",
-    "rating": "7.5",
-    "updated": "2026-12-26 21:01:20",
-    "type": "series"
-  },
-  {
-    "tmdb": 3828,
-    "title": "Canción triste de Hill Street",
-    "plot": "Crónica de la vida cotidiana en una comisaría neoyorquina, que muestra la cara más humana de los personajes: sus miedos, sus flaquezas, sus relaciones personales. \"Tengan cuidado ahí fuera\", recomendaba el sargento Esterhaus a sus agentes tras la rutinaria charla matinal. Hill Street Blues consiguió numerosos Emmys (los Oscar televisivos) e inauguró un nuevo estilo.",
-    "poster": "https://image.tmdb.org/t/p/w500/w3ck59ERLzEATqRFe1Nd2ZMQvtZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/Am2ZRSkoOQd00kmhUF7QtOFbLWQ.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama",
-      "Crimen"
-    ],
-    "year": "1981",
-    "rating": "7.5",
-    "updated": "2026-12-26 21:01:20",
-    "type": "series"
-  },
-  {
     "tmdb": 31941,
     "title": "Blue Mountain State",
     "plot": "Serie de comedia centrada en una universidad con gran tradición en el fútbol americano, Blue Mountain State, y su extraño equipo \"The Goats\" (Las Cabras). Trata temas sobre la vida universitaria y todo lo que la rodea como el fútbol americano, ligar con chicas, borracheras, fiestas salvajes y las novatadas. Una serie que supone una mezcla entre \"National Lampoon's Animal House\" y \"Van Wilder\".",
@@ -96,22 +128,6 @@
     ],
     "year": "2010",
     "rating": "7.5",
-    "updated": "2026-12-26 21:01:20",
-    "type": "series"
-  },
-  {
-    "tmdb": 171802,
-    "title": "Blade Runner 2099",
-    "plot": "Cora, una fugitiva convertida en Blade Runner, se alía con Olwen, una replicante moribunda, para dar caza a un fugitivo en un Los Ángeles renacido. Juntas descubren una verdad que amenaza con destruir su frágil ciudad.",
-    "poster": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
-    "category": "Serie",
-    "genres": [
-      "Sci-Fi & Fantasy",
-      "Drama"
-    ],
-    "year": "2026",
-    "rating": "6.3",
     "updated": "2026-12-26 21:01:20",
     "type": "series"
   },
@@ -178,22 +194,6 @@
     ],
     "year": "2009",
     "rating": "7.5",
-    "updated": "2026-12-26 20:01:21",
-    "type": "series"
-  },
-  {
-    "tmdb": 31585,
-    "title": "Rookie Blue",
-    "plot": "Lo han conseguido: ya son policías. Ahora sólo tienen que aprender a comportarse como tales. Cinco novatos recién salidos de la academia aprenderán en la calle lo que es ser un agente de la ley.",
-    "poster": "https://image.tmdb.org/t/p/w500/rUINbQ8JKiQwN9g9PYJ6Nu0Iap1.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/2vrv8S6xfVSbiak5uosssgMDhJf.jpg",
-    "category": "Serie",
-    "genres": [
-      "Drama",
-      "Crimen"
-    ],
-    "year": "2010",
-    "rating": "7.6",
     "updated": "2026-12-26 20:01:21",
     "type": "series"
   },
