@@ -1,5 +1,20 @@
 [
   {
+    "tmdb": 60216,
+    "title": "La voz",
+    "plot": "Cuatro artistas del panorama nacional e internacional son los responsables de hacer girar sus sillas en el plató de ‘La Voz’. Presentado por Eva González y acompañado de cuatro coaches exitosos en el panorama musical, este concurso de música promete emoción, espectáculo y mucho más talento. Cuatro espectaculares artistas del panorama nacional e internacional que lideran las listas de ventas y que serán los responsables de hacer girar sus sillas en el plató de ‘La Voz’.",
+    "poster": "https://image.tmdb.org/t/p/w500/fl8hJPHTaWQCdXbBPZVoLMAA1zP.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/cRqZs46oQwcYiCNsLEgYBUiM0fJ.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2012",
+    "rating": "7",
+    "updated": "2026-12-29 15:01:50",
+    "type": "series"
+  },
+  {
     "tmdb": 249522,
     "title": "Beast Games",
     "plot": "Unos increíbles 1000 concursantes compiten en desafíos físicos y mentales por una oportunidad de ganar un enorme premio en efectivo de 5 millones de dólares. Semana a semana, los concursantes utilizarán su fuerza e ingenio para permanecer en el juego, ¡con la esperanza de ser el ganador multimillonario!",
@@ -129,6 +144,26 @@
     "extra_sources_checked_at": "2026-11-20 12:53:41"
   },
   {
+    "tmdb": 124045,
+    "title": "Drag Race España",
+    "plot": "‘Drag Race España’ buscará a la mejor superestrella drag a través de una carrera de desafíos. En cada programa, las concursantes tendrán que superar las distintas pruebas propuestas por el equipo para no ser eliminadas y conseguir así coronarse como la ganadora...",
+    "poster": "https://image.tmdb.org/t/p/w500/d9KWJiUpoaQDoafjxfEIv6kGlvF.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/bHjlnAV7uzCKGUsf02hr0BGRLCX.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2021",
+    "rating": "7.2",
+    "updated": "2026-12-28 23:02:14",
+    "type": "series",
+    "has_extra_sources": false,
+    "extra_sources_count": 0,
+    "extra_sources": [],
+    "extra_sources_checked": true,
+    "extra_sources_checked_at": "2026-11-20 12:53:41"
+  },
+  {
     "tmdb": 62884,
     "title": "Forjado a fuego",
     "plot": "Cuatro herreros especializados compiten en la fabricación de espadas y todo tipo de armas. 'Forjado a fuego' convierte la artesanía, la leyenda y la emoción de la creación de armas en una batalla de ingenio a contrarreloj. Los concursantes compiten en una serie de desafíos eliminatorios utilizando el 'almacén' de herramientas de que disponen; cada reto se centra en la fabricación de un arma que será valorada por un reconocido grupo de expertos. La carrera para crear el arma elegida en cada episodio se convierte en un viaje por la historia de la armería con limitaciones de tiempo y un final explosivo. La serie presenta nuevas armas y concursantes, así como asombrosas pruebas a las que van a someter sus creaciones.",
@@ -157,41 +192,6 @@
     ],
     "year": "2016",
     "rating": "8.0",
-    "updated": "2026-12-28 23:02:14",
-    "type": "series"
-  },
-  {
-    "tmdb": 124045,
-    "title": "Drag Race España",
-    "plot": "‘Drag Race España’ buscará a la mejor superestrella drag a través de una carrera de desafíos. En cada programa, las concursantes tendrán que superar las distintas pruebas propuestas por el equipo para no ser eliminadas y conseguir así coronarse como la ganadora...",
-    "poster": "https://image.tmdb.org/t/p/w500/d9KWJiUpoaQDoafjxfEIv6kGlvF.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/bHjlnAV7uzCKGUsf02hr0BGRLCX.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2021",
-    "rating": "7.2",
-    "updated": "2026-12-28 23:02:14",
-    "type": "series",
-    "has_extra_sources": false,
-    "extra_sources_count": 0,
-    "extra_sources": [],
-    "extra_sources_checked": true,
-    "extra_sources_checked_at": "2026-11-20 12:53:41"
-  },
-  {
-    "tmdb": 287474,
-    "title": "Universo Calleja",
-    "plot": "Descubre las últimas aventuras de Jesús Calleja en Universo Calleja. Esta temporada contará con Sandra Barneda, Antonio Orozco y Carlos Latre, entre otros.",
-    "poster": "https://image.tmdb.org/t/p/w500/tuApQkHIGEaLL2Z7Vmc8SuXD74B.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/701bVgEQW9Ygy9SO4PwYaNhVmGr.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2025",
-    "rating": "8",
     "updated": "2026-12-28 23:02:14",
     "type": "series"
   },
@@ -241,6 +241,21 @@
     "type": "series"
   },
   {
+    "tmdb": 287474,
+    "title": "Universo Calleja",
+    "plot": "Descubre las últimas aventuras de Jesús Calleja en Universo Calleja. Esta temporada contará con Sandra Barneda, Antonio Orozco y Carlos Latre, entre otros.",
+    "poster": "https://image.tmdb.org/t/p/w500/tuApQkHIGEaLL2Z7Vmc8SuXD74B.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/701bVgEQW9Ygy9SO4PwYaNhVmGr.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2025",
+    "rating": "8",
+    "updated": "2026-12-28 23:02:14",
+    "type": "series"
+  },
+  {
     "tmdb": 305526,
     "title": "Hasta el fin del mundo",
     "plot": "El programa pone a prueba la resistencia física, mental y la capacidad de convivencia de parejas formadas por personalidades del entretenimiento, la cultura, las redes sociales y el deporte. A lo largo de exigentes etapas que atraviesan diversos países y ecosistemas, los concursantes avanzan hacia un punto de meta final desconocido.",
@@ -271,23 +286,6 @@
     "type": "series"
   },
   {
-    "tmdb": 139798,
-    "title": "Infierno para solteros",
-    "plot": "Estos solteros con ganas de divertirse buscan el amor en una isla desierta de la que solo pueden escapar por parejas para disfrutar de noches románticas en el paraíso.",
-    "poster": "https://image.tmdb.org/t/p/w500/4M7XMjpqUtFMsv05g5D9LhULFaT.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/bkz7rStamWJxC3lp9TUpU9GR18S.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality",
-      "Comedia",
-      "Talk"
-    ],
-    "year": "2021",
-    "rating": "7.5",
-    "updated": "2026-12-28 23:02:14",
-    "type": "series"
-  },
-  {
     "tmdb": 95676,
     "title": "La isla de las tentaciones",
     "plot": "Cinco parejas que viven un momento crítico en su relación buscan la respuesta a la gran pregunta ¿Están hechos el uno para el otro? Los participantes vivirán separados pero no estarán solos. Convivirán con diez solteros y diez solteras que quieren encontrar el amor. Cuando esta experiencia termine, tendrán que decidir cómo quieren volver a casa: con su pareja, solos o con su nuevo amor.",
@@ -308,6 +306,23 @@
     "extra_sources_checked_at": "2026-11-20 12:53:41"
   },
   {
+    "tmdb": 139798,
+    "title": "Infierno para solteros",
+    "plot": "Estos solteros con ganas de divertirse buscan el amor en una isla desierta de la que solo pueden escapar por parejas para disfrutar de noches románticas en el paraíso.",
+    "poster": "https://image.tmdb.org/t/p/w500/4M7XMjpqUtFMsv05g5D9LhULFaT.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/bkz7rStamWJxC3lp9TUpU9GR18S.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality",
+      "Comedia",
+      "Talk"
+    ],
+    "year": "2021",
+    "rating": "7.5",
+    "updated": "2026-12-28 23:02:14",
+    "type": "series"
+  },
+  {
     "tmdb": 210905,
     "title": "Habilidad física: 100",
     "plot": "Cien concursantes en plena forma física se enfrentan en una sucesión de pruebas extenuantes para ganar la competición y hacerse con un premio en metálico.",
@@ -320,21 +335,6 @@
     "year": "2023",
     "rating": "7.6",
     "updated": "2026-12-28 23:02:14",
-    "type": "series"
-  },
-  {
-    "tmdb": 88273,
-    "title": "La fiebre del oro: Minas perdidas",
-    "plot": "Programa en el que Dave Turin intenta recuperar el esplendor de unas minas abandonadas que ahora pueden tener una segunda vida y convertirse en una fuente de riqueza gracias a la intervención de Dave.",
-    "poster": "https://image.tmdb.org/t/p/w500/pwuI6fytScPeDnLpxFPLEZXJYYU.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/aydVMJDWON46Fb1YiaFh8ChQD01.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2019",
-    "rating": "8",
-    "updated": "2026-12-28 23:02:09",
     "type": "series"
   },
   {
@@ -696,6 +696,21 @@
     ],
     "year": "2012",
     "rating": "0",
+    "updated": "2026-12-28 23:02:09",
+    "type": "series"
+  },
+  {
+    "tmdb": 88273,
+    "title": "La fiebre del oro: Minas perdidas",
+    "plot": "Programa en el que Dave Turin intenta recuperar el esplendor de unas minas abandonadas que ahora pueden tener una segunda vida y convertirse en una fuente de riqueza gracias a la intervención de Dave.",
+    "poster": "https://image.tmdb.org/t/p/w500/pwuI6fytScPeDnLpxFPLEZXJYYU.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/aydVMJDWON46Fb1YiaFh8ChQD01.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2019",
+    "rating": "8",
     "updated": "2026-12-28 23:02:09",
     "type": "series"
   },
@@ -2539,21 +2554,6 @@
     "year": "2025",
     "rating": "6.8",
     "updated": "2026-10-21 17:27:16",
-    "type": "series"
-  },
-  {
-    "tmdb": 60216,
-    "title": "La voz",
-    "plot": "Cuatro artistas del panorama nacional e internacional son los responsables de hacer girar sus sillas en el plató de ‘La Voz’. Presentado por Eva González y acompañado de cuatro coaches exitosos en el panorama musical, este concurso de música promete emoción, espectáculo y mucho más talento.",
-    "poster": "https://image.tmdb.org/t/p/w500/xmHXBc1pjDXMx0BbqVjjDa1BnIk.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/35qk5z543XYpILMgwhzLOJ1WWbt.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2012",
-    "rating": "7.5",
-    "updated": "2026-10-20 06:17:10",
     "type": "series"
   },
   {
