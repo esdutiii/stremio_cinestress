@@ -1,17 +1,34 @@
 [
   {
-    "tmdb": 245926,
-    "title": "Momentos decisivos: La bomba y la Guerra Fría",
-    "plot": "Recurriendo a testimonios en primera persona y declaraciones de personalidades destacadas de todo el mundo, esta exhaustiva docuserie analiza la Guerra Fría y sus consecuencias.",
-    "poster": "https://image.tmdb.org/t/p/w500/hJXsCmbSV72uWlYOrwg9KZavMKV.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/6mtckKQpbLughrBxztop4HY5XXM.jpg",
+    "tmdb": 248795,
+    "title": "Expedientes de lo inexplicable",
+    "plot": "Esta escalofriante docuserie de investigación nos presenta encuentros espeluznantes, desapariciones extrañas, sucesos inquietantes y otros fenómenos, como poco, desconcertantes.",
+    "poster": "https://image.tmdb.org/t/p/w500/dogpT47yjFTBQ5N3T5x64YHMWZK.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/xni6GjlXyj8xQwVAwZRNKYuDIBi.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental",
+      "Crimen",
+      "Misterio"
+    ],
+    "year": "2024",
+    "rating": "6.6",
+    "updated": "2026-12-30 19:01:27",
+    "type": "series"
+  },
+  {
+    "tmdb": 251568,
+    "title": "Muros",
+    "plot": "A un lado de los muros está la libertad. Al otro, los protagonistas de esta serie: Cata, Diego, Culopato, Mehdi, Mari, Eugenio, Feli, Isidoro, Bárbara y Yago. Sus relatos hablan de todo lo que la vida puede dar y quitar a una persona, de las consecuencias de cada pequeña decisión, de la culpa y del miedo.\n\nRodada durante varios meses en cuatro centros penitenciarios - Acebuche (Almería), Madrid I Mujeres (Alcalá de Henares), Madrid V (Soto del Real) y Teixeiro (A Coruña) - \"Muros\" se adentra donde ya solo están ellos, un microcosmos con sus rutinas y sus reglas propias que empieza con un recuento al amanecer y acaba cuando se cierran las celdas a última hora de la tarde. Diez historias que se entrecruzan con otras muchas para conformar entre todas un retrato nunca antes visto de una realidad que permanece aislada del mundo.",
+    "poster": "https://image.tmdb.org/t/p/w500/1LeTXbaoeBvdjA4tGiU7CImGZXE.jpg",
+    "backdrop": "",
     "category": "Documental",
     "genres": [
       "Documental"
     ],
     "year": "2024",
-    "rating": "8.1",
-    "updated": "2026-12-30 18:01:29",
+    "rating": "0",
+    "updated": "2026-12-30 19:01:27",
     "type": "series"
   },
   {
@@ -26,6 +43,21 @@
     ],
     "year": "2023",
     "rating": "7.8",
+    "updated": "2026-12-30 18:01:29",
+    "type": "series"
+  },
+  {
+    "tmdb": 245926,
+    "title": "Momentos decisivos: La bomba y la Guerra Fría",
+    "plot": "Recurriendo a testimonios en primera persona y declaraciones de personalidades destacadas de todo el mundo, esta exhaustiva docuserie analiza la Guerra Fría y sus consecuencias.",
+    "poster": "https://image.tmdb.org/t/p/w500/hJXsCmbSV72uWlYOrwg9KZavMKV.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/6mtckKQpbLughrBxztop4HY5XXM.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2024",
+    "rating": "8.1",
     "updated": "2026-12-30 18:01:29",
     "type": "series"
   },
@@ -61,22 +93,6 @@
     "type": "series"
   },
   {
-    "tmdb": 228966,
-    "title": "Calle y Poche: Sin etiquetas",
-    "plot": "En la cima de sus exitosas carreras como creadores de contenido, Calle y Poché regresan a Colombia para reunirse con sus familias, su grupo de amigos y enfrentar los desafíos de su relación romántica combinados con sus ambiciones individuales.",
-    "poster": "https://image.tmdb.org/t/p/w500/ivyt3ahhqHi3U0zNMCNWmJuOpaJ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/wghFdgAbMpvdqsbHVAFSoTJ9fQZ.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental",
-      "Reality"
-    ],
-    "year": "2023",
-    "rating": "7.5",
-    "updated": "2026-12-30 16:01:30",
-    "type": "series"
-  },
-  {
     "tmdb": 229166,
     "title": "Última llamada: El asesino en serie de la Nueva York queer",
     "plot": "Mientras la crisis del SIDA se intensifica a principios de la década de 1990, aumentan la homofobia y los crímenes de odio, y un asesino en serie se aprovecha de los hombres homosexuales en la ciudad de Nueva York al infiltrarse en la vida nocturna queer para identificar a sus víctimas.",
@@ -89,6 +105,22 @@
     ],
     "year": "2023",
     "rating": "6.4",
+    "updated": "2026-12-30 16:01:30",
+    "type": "series"
+  },
+  {
+    "tmdb": 228966,
+    "title": "Calle y Poche: Sin etiquetas",
+    "plot": "En la cima de sus exitosas carreras como creadores de contenido, Calle y Poché regresan a Colombia para reunirse con sus familias, su grupo de amigos y enfrentar los desafíos de su relación romántica combinados con sus ambiciones individuales.",
+    "poster": "https://image.tmdb.org/t/p/w500/ivyt3ahhqHi3U0zNMCNWmJuOpaJ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/wghFdgAbMpvdqsbHVAFSoTJ9fQZ.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental",
+      "Reality"
+    ],
+    "year": "2023",
+    "rating": "7.5",
     "updated": "2026-12-30 16:01:30",
     "type": "series"
   },
@@ -108,21 +140,6 @@
     "type": "series"
   },
   {
-    "tmdb": 218137,
-    "title": "El swing perfecto",
-    "plot": "Esta fascinante docuserie sigue a un diverso grupo de golfistas profesionales (dentro y fuera del campo) a lo largo de una extenuante temporada de torneos.",
-    "poster": "https://image.tmdb.org/t/p/w500/fOfyPUtjl95hESjBlDR9otX62Gi.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/1zc15dGUXpOMA6E1iuEJYkLgU6v.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2023",
-    "rating": "7.5",
-    "updated": "2026-12-30 15:01:27",
-    "type": "series"
-  },
-  {
     "tmdb": 216667,
     "title": "F.C. Barcelona: Una nueva era",
     "plot": "El Fútbol Club Barcelona ha disfrutado del mejor fútbol del planeta a lo largo de su historia. Sin embargo, los últimos años no han estado a la altura del prestigio del club. Tras haberlo ganado todo como capitán, seremos testigos directos de cómo Xavi Hernández es el elegido para dirigir el nuevo proyecto y recuperar el estilo y los éxitos de antaño.",
@@ -138,18 +155,18 @@
     "type": "series"
   },
   {
-    "tmdb": 208952,
-    "title": "Réplicas: El terremoto en el Everest y Nepal",
-    "plot": "Testimonios de los sobrevivientes e imágenes reales le dan forma a esta emotiva docuserie sobre el mortífero terremoto que sacudió Nepal en 2015.",
-    "poster": "https://image.tmdb.org/t/p/w500/8ejcagdDQLDBO1C0Mwo5VAfWZ5a.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/qFlZhNvxOkK7KaNA6swUCVRLmbD.jpg",
+    "tmdb": 218137,
+    "title": "El swing perfecto",
+    "plot": "Esta fascinante docuserie sigue a un diverso grupo de golfistas profesionales (dentro y fuera del campo) a lo largo de una extenuante temporada de torneos.",
+    "poster": "https://image.tmdb.org/t/p/w500/fOfyPUtjl95hESjBlDR9otX62Gi.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/1zc15dGUXpOMA6E1iuEJYkLgU6v.jpg",
     "category": "Documental",
     "genres": [
       "Documental"
     ],
-    "year": "2022",
-    "rating": "7.1",
-    "updated": "2026-12-30 13:01:34",
+    "year": "2023",
+    "rating": "7.5",
+    "updated": "2026-12-30 15:01:27",
     "type": "series"
   },
   {
@@ -164,6 +181,21 @@
     ],
     "year": "2019",
     "rating": "7.5",
+    "updated": "2026-12-30 13:01:34",
+    "type": "series"
+  },
+  {
+    "tmdb": 316992,
+    "title": "II Guerra Mundial por Tom Hanks",
+    "plot": "Durante ocho décadas, la Segunda Guerra Mundial ha sido el conflicto más devastador y decisivo de la historia moderna. Esta serie, presentada por por Tom Hanks, la reexamina con la mirada del nuevo siglo.",
+    "poster": "https://image.tmdb.org/t/p/w500/MPN0glmZV3JnZfmXtKF32SRhDD.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/xVN8rq2VM9cvFmM0grv1AFnhO6d.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2026",
+    "rating": "8.3",
     "updated": "2026-12-30 13:01:34",
     "type": "series"
   },
@@ -183,17 +215,17 @@
     "type": "series"
   },
   {
-    "tmdb": 316992,
-    "title": "II Guerra Mundial por Tom Hanks",
-    "plot": "Durante ocho décadas, la Segunda Guerra Mundial ha sido el conflicto más devastador y decisivo de la historia moderna. Esta serie, presentada por por Tom Hanks, la reexamina con la mirada del nuevo siglo.",
-    "poster": "https://image.tmdb.org/t/p/w500/MPN0glmZV3JnZfmXtKF32SRhDD.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/xVN8rq2VM9cvFmM0grv1AFnhO6d.jpg",
+    "tmdb": 208952,
+    "title": "Réplicas: El terremoto en el Everest y Nepal",
+    "plot": "Testimonios de los sobrevivientes e imágenes reales le dan forma a esta emotiva docuserie sobre el mortífero terremoto que sacudió Nepal en 2015.",
+    "poster": "https://image.tmdb.org/t/p/w500/8ejcagdDQLDBO1C0Mwo5VAfWZ5a.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/qFlZhNvxOkK7KaNA6swUCVRLmbD.jpg",
     "category": "Documental",
     "genres": [
       "Documental"
     ],
-    "year": "2026",
-    "rating": "8.3",
+    "year": "2022",
+    "rating": "7.1",
     "updated": "2026-12-30 13:01:34",
     "type": "series"
   },
@@ -337,6 +369,22 @@
     "type": "series"
   },
   {
+    "tmdb": 117909,
+    "title": "Exterminad a todos los salvajes",
+    "plot": "Miniserie documental de 4 episodios sobre la conquista del Nuevo Mundo.",
+    "poster": "https://image.tmdb.org/t/p/w500/pQc3n9iBPql56Hk56IQ0AlyaujP.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/aooSUBQNAhrZ8hoYk2RzXNZFt1V.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental",
+      "Drama"
+    ],
+    "year": "2021",
+    "rating": "7.4",
+    "updated": "2026-12-30 04:04:28",
+    "type": "series"
+  },
+  {
     "tmdb": 116019,
     "title": "Onision: In Real Life",
     "plot": "Sin sinopsis disponible.",
@@ -369,22 +417,6 @@
     "type": "series"
   },
   {
-    "tmdb": 117909,
-    "title": "Exterminad a todos los salvajes",
-    "plot": "Miniserie documental de 4 episodios sobre la conquista del Nuevo Mundo.",
-    "poster": "https://image.tmdb.org/t/p/w500/pQc3n9iBPql56Hk56IQ0AlyaujP.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/aooSUBQNAhrZ8hoYk2RzXNZFt1V.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental",
-      "Drama"
-    ],
-    "year": "2021",
-    "rating": "7.4",
-    "updated": "2026-12-30 04:04:28",
-    "type": "series"
-  },
-  {
     "tmdb": 101978,
     "title": "Galería Disney / Star Wars : The Mandalorian",
     "plot": "‘Disney Gallery: The Mandalorian’ es una serie documental de ocho episodios que permite mirar tras el telón de ‘The Mandalorian’. Cada capítulo explora una faceta diferente de la primera serie de televisión de acción real de Star Wars a través de entrevistas, imágenes nunca antes vistas y conversaciones en mesas redondas organizadas por Jon Favreau.",
@@ -397,6 +429,39 @@
     "year": "2020",
     "rating": "7.3",
     "updated": "2026-12-30 04:04:24",
+    "type": "series"
+  },
+  {
+    "tmdb": 294611,
+    "title": "Conversaciones con asesinos: Las cintas del Hijo de Sam",
+    "plot": "Esta serie documental mezcla entrevistas actuales con grabaciones inéditas para explorar el impacto del asesino en serie David Berkowitz en el Nueva York de los años 70.",
+    "poster": "https://image.tmdb.org/t/p/w500/bSJ221k1EOuBHiye7ae29VqxjnS.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/yhY39CpkRZIDLQFYMd4K0JdTg55.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental",
+      "Crimen"
+    ],
+    "year": "2025",
+    "rating": "7.3",
+    "updated": "2026-12-29 23:02:20",
+    "type": "series"
+  },
+  {
+    "tmdb": 222633,
+    "title": "Air Cocaine",
+    "plot": "Marzo de 2013, Punta Cana. Un jet privado a punto de despegar con destino de Saint-Tropez es interceptado por las autoridades dominicanas. A bordo, son arrestados cuatro franceses. El jet transporta 700 kilos de cocaína. La operación es grabada por las autoridades dominicanas y observada por un miembro de la agencia antidroga de los Estados Unidos. Estalla el caso \"Air Cocaína\".",
+    "poster": "https://image.tmdb.org/t/p/w500/vJHyUyhcw45cVwc7LkQ42o81Qfd.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/bSlg71X0brBNyrkHmRbEBJ5MEor.jpg",
+    "category": "Documental",
+    "genres": [
+      "Action & Adventure",
+      "Documental",
+      "Crimen"
+    ],
+    "year": "2023",
+    "rating": "7.5",
+    "updated": "2026-12-29 23:02:20",
     "type": "series"
   },
   {
@@ -415,33 +480,46 @@
     "type": "series"
   },
   {
-    "tmdb": 340615,
-    "title": "Los juicios de Karen Read",
-    "plot": "Una serie documental que examina la muerte del policía de Boston John O'Keefe y el controvertido juicio de su novia Karen Read por su asesinato. El caso terminó con un jurado indeciso en 2024: los fiscales solicitaron un nuevo juicio, mientras que la defensa de Read pretendía desestimar los cargos.",
-    "poster": "https://image.tmdb.org/t/p/w500/449rpusr7ZtAqSsLcYHXqiIJfw7.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/bn3UWOaVNFPXNOJhuL42W67CSKb.jpg",
+    "tmdb": 238105,
+    "title": "Archivos secretos del Vaticano: El Papa y el Diablo",
+    "plot": "A través del acceso exclusivo a los archivos del Vaticano, esta serie documental investiga la controvertida historia del Papa Pío XII antes, durante e inmediatamente después de la Segunda Guerra Mundial.",
+    "poster": "https://image.tmdb.org/t/p/w500/2brBaisoTM4a5Yss3gXxgARdnS5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/290qShPegc6DGmef00htgEpUugt.jpg",
     "category": "Documental",
     "genres": [
-      "Crimen",
       "Documental",
-      "Drama"
+      "War & Politics"
     ],
-    "year": "2026",
-    "rating": "5.6",
+    "year": "2024",
+    "rating": "0",
     "updated": "2026-12-29 23:02:20",
     "type": "series"
   },
   {
-    "tmdb": 222633,
-    "title": "Air Cocaine",
-    "plot": "Marzo de 2013, Punta Cana. Un jet privado a punto de despegar con destino de Saint-Tropez es interceptado por las autoridades dominicanas. A bordo, son arrestados cuatro franceses. El jet transporta 700 kilos de cocaína. La operación es grabada por las autoridades dominicanas y observada por un miembro de la agencia antidroga de los Estados Unidos. Estalla el caso \"Air Cocaína\".",
-    "poster": "https://image.tmdb.org/t/p/w500/vJHyUyhcw45cVwc7LkQ42o81Qfd.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/bSlg71X0brBNyrkHmRbEBJ5MEor.jpg",
+    "tmdb": 31752,
+    "title": "Monty Python: Casi la verdad (La versión de los abogados)",
+    "plot": "Documental realizado en conmemoración del cuadragésimo aniversario del grupo cómico Monty Python. Además de narrar la historia del grupo desde sus inicios hasta la actualidad, sigue la carrera de cada uno de sus miembros desde la disolución del grupo. En la realización de Monty Python: Almost The Truth, intervinieron confesos fans del grupo como Jimmy Fallon, Dan Aykroyd, Seth Green, Eddie Izzard, Simon Pegg, Tim Roth y Hugh Hefner (creador del imperio Playboy). Merecido homenaje a quienes sirvieron de fuente de inspiración para muchas series de comedia británica de los últimos años.",
+    "poster": "https://image.tmdb.org/t/p/w500/uInSp6YyYS41nL3Imlzh5Jyvqn9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/vq2Vo641ULMC37uMUwmxdstgjlI.jpg",
     "category": "Documental",
     "genres": [
-      "Action & Adventure",
       "Documental",
-      "Crimen"
+      "Comedia"
+    ],
+    "year": "2009",
+    "rating": "7.5",
+    "updated": "2026-12-29 23:02:20",
+    "type": "series"
+  },
+  {
+    "tmdb": 236022,
+    "title": "Robbie Williams - Crudo. Honesto. Real.",
+    "plot": "Tras 25 años de una carrera inigualable en solitario, Robbie recuerda épocas pasadas y reflexiona sobre toda una vida bajo los focos.",
+    "poster": "https://image.tmdb.org/t/p/w500/1p83qorKxcTS4UTEJ87k14VGOyR.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/mo8HWsYp05y7gQrjs6ubtX888ml.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
     ],
     "year": "2023",
     "rating": "7.5",
@@ -465,86 +543,6 @@
     "type": "series"
   },
   {
-    "tmdb": 32115,
-    "title": "Informe Robinson",
-    "plot": "Informe Robinson es un programa de televisión de deportes emitido mensualmente dirigido y presentado por el ex-jugador de fútbol Michael Robinson.",
-    "poster": "https://image.tmdb.org/t/p/w500/vzyoqk28B70Z4WkXAU5MQYEIAqq.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/jESfJg95FpYAwibrm60kme1cc5V.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2007",
-    "rating": "7.4",
-    "updated": "2026-12-29 23:02:20",
-    "type": "series"
-  },
-  {
-    "tmdb": 294611,
-    "title": "Conversaciones con asesinos: Las cintas del Hijo de Sam",
-    "plot": "Esta serie documental mezcla entrevistas actuales con grabaciones inéditas para explorar el impacto del asesino en serie David Berkowitz en el Nueva York de los años 70.",
-    "poster": "https://image.tmdb.org/t/p/w500/bSJ221k1EOuBHiye7ae29VqxjnS.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/yhY39CpkRZIDLQFYMd4K0JdTg55.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental",
-      "Crimen"
-    ],
-    "year": "2025",
-    "rating": "7.3",
-    "updated": "2026-12-29 23:02:20",
-    "type": "series"
-  },
-  {
-    "tmdb": 340816,
-    "title": "Sicarios",
-    "plot": "Marbella no es solo una ciudad. Es un estilo de vida identificado con lujo, aristocracia y fiestas. Muchas fiestas. Es un lugar para ver y ser visto. Pero en la Costa del Sol también hay crimen organizado, narcotráfico, blanqueo de dinero, ajustes de cuentas y sicarios. Esta historia estalla el día de una primera comunión, pero venía de lejos.",
-    "poster": "https://image.tmdb.org/t/p/w500/dSPPab7ijse6YJZxBN3afreGXdw.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/x2sRsj6TC3CbCFyYtDLoPOoE8uj.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental",
-      "Crimen",
-      "Drama"
-    ],
-    "year": "2026",
-    "rating": "6.5",
-    "updated": "2026-12-29 23:02:20",
-    "type": "series"
-  },
-  {
-    "tmdb": 31752,
-    "title": "Monty Python: Casi la verdad (La versión de los abogados)",
-    "plot": "Documental realizado en conmemoración del cuadragésimo aniversario del grupo cómico Monty Python. Además de narrar la historia del grupo desde sus inicios hasta la actualidad, sigue la carrera de cada uno de sus miembros desde la disolución del grupo. En la realización de Monty Python: Almost The Truth, intervinieron confesos fans del grupo como Jimmy Fallon, Dan Aykroyd, Seth Green, Eddie Izzard, Simon Pegg, Tim Roth y Hugh Hefner (creador del imperio Playboy). Merecido homenaje a quienes sirvieron de fuente de inspiración para muchas series de comedia británica de los últimos años.",
-    "poster": "https://image.tmdb.org/t/p/w500/uInSp6YyYS41nL3Imlzh5Jyvqn9.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/vq2Vo641ULMC37uMUwmxdstgjlI.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental",
-      "Comedia"
-    ],
-    "year": "2009",
-    "rating": "7.5",
-    "updated": "2026-12-29 23:02:20",
-    "type": "series"
-  },
-  {
-    "tmdb": 301588,
-    "title": "Silencio en clase: relato de un encubrimiento",
-    "plot": "Un profesor de la Internationella Engelska Skolan (Escuela Internacional de Inglés) en Karlstad tomó fotos y videos de los estudiantes durante seis años. Más tarde convirtió esas imágenes en pornografía infantil que distribuyó en línea.",
-    "poster": "https://image.tmdb.org/t/p/w500/tUocgHzjDwyupDIXGthQx6ar5U3.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/tUHn6TpgO086tgzzIYLsYCZqCQw.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental",
-      "Crimen"
-    ],
-    "year": "2025",
-    "rating": "7.5",
-    "updated": "2026-12-29 23:02:20",
-    "type": "series"
-  },
-  {
     "tmdb": 282405,
     "title": "Cacería implacable: O. J. Simpson",
     "plot": "El Bronco blanco. Los guantes. El juicio del siglo. Esta serie documental investiga el impactante caso de asesinato que se convirtió en un fenómeno cultural.",
@@ -557,6 +555,69 @@
     ],
     "year": "2025",
     "rating": "7.2",
+    "updated": "2026-12-29 23:02:20",
+    "type": "series"
+  },
+  {
+    "tmdb": 282201,
+    "title": "Cómo sobrevivimos a la caída de los Black Hawk",
+    "plot": "Soldados estadounidenses y luchadores somalíes rememoran, con todo detalle, la batalla de Mogadiscio de 1993 y el ahora famoso derribo de tres helicópteros Black Hawk.",
+    "poster": "https://image.tmdb.org/t/p/w500/t0mMRKA0p913w8bh9dwTOVL7KSe.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/9zh63vQFLaCmWpSU575q5lTu2yu.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental",
+      "War & Politics"
+    ],
+    "year": "2025",
+    "rating": "7.4",
+    "updated": "2026-12-29 23:02:20",
+    "type": "series"
+  },
+  {
+    "tmdb": 236006,
+    "title": "A por Gotti",
+    "plot": "New York, años 80. La avaricia reina y los mafiosos controlan la ciudad. John Gotti es el más peligroso de todos... y siempre está a un paso por delante de la ley.",
+    "poster": "https://image.tmdb.org/t/p/w500/hMhQQolWIsvdpAaa1PnEiFpm2MI.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/bW20pAvhZbEkmK4XxrsTuAXsDjd.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental",
+      "Crimen"
+    ],
+    "year": "2023",
+    "rating": "7.1",
+    "updated": "2026-12-29 23:02:20",
+    "type": "series"
+  },
+  {
+    "tmdb": 85833,
+    "title": "Conversaciones con asesinos: Las cintas de Ted Bundy",
+    "plot": "Entrevistas actuales, imágenes de archivo y grabaciones de audio hechas en el corredor de la muerte configuran un retrato mordaz del famoso asesino en serie Ted Bundy.",
+    "poster": "https://image.tmdb.org/t/p/w500/p6A49pGVruEieLAdobGrzrLnOHm.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/3JDoDeoCOWZTrAFaE1tm2fcOeVU.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental",
+      "Crimen"
+    ],
+    "year": "2019",
+    "rating": "7.4",
+    "updated": "2026-12-29 23:02:20",
+    "type": "series"
+  },
+  {
+    "tmdb": 294011,
+    "title": "Todos los tiburones",
+    "plot": "Cuatro equipos de expertos y entusiastas de los tiburones viajan por todo el mundo tratando de encontrar las especies de tiburones más escurridizas en esta competencia de realidad fantástica.",
+    "poster": "https://image.tmdb.org/t/p/w500/WVOR7QJiW4jcnShKzOzLL4XyPg.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/cwPutYXhFLpbHvvozcZMAnAdDDp.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2025",
+    "rating": "7.3",
     "updated": "2026-12-29 23:02:20",
     "type": "series"
   },
@@ -577,21 +638,6 @@
     "type": "series"
   },
   {
-    "tmdb": 294011,
-    "title": "Todos los tiburones",
-    "plot": "Cuatro equipos de expertos y entusiastas de los tiburones viajan por todo el mundo tratando de encontrar las especies de tiburones más escurridizas en esta competencia de realidad fantástica.",
-    "poster": "https://image.tmdb.org/t/p/w500/WVOR7QJiW4jcnShKzOzLL4XyPg.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/cwPutYXhFLpbHvvozcZMAnAdDDp.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2025",
-    "rating": "7.3",
-    "updated": "2026-12-29 23:02:20",
-    "type": "series"
-  },
-  {
     "tmdb": 284387,
     "title": "Los Oligarcas Rusos del Petróleo",
     "plot": "Esta serie documental nos muestra las últimas cuatro décadas de la historia económica y financiera de Rusia, a través del nacimiento, ascenso y caída de sus oligarcas.\n\nCon reveladores testimonios e imágenes de archivo, esta investigación revela cómo un reducido grupo de hombres se hizo con el control de la economía rusa y se convirtió en socio de las grandes potencias occidentales (en beneficio propio y al servicio de Vladimir Putin). Así, comprobamos cómo un sistema creado por los oligarcas rusos y estrechamente vinculado a la industria rusa del petróleo y el gas corrompió las finanzas mundiales por orden del presidente ruso. Centrándose en sus antecedentes, motivaciones, métodos y ambiciones, la serie pone al descubierto un sistema económico mafioso, que ha sabido adaptarse a las convulsiones geopolíticas actuales.",
@@ -607,33 +653,19 @@
     "type": "series"
   },
   {
-    "tmdb": 290418,
-    "title": "Sherri Papini: Caught in the Lie",
-    "plot": "Sherri Papini, quien fingió su propio secuestro, rompe su silencio y vuelve a visitar las mentiras, los secretos y las impactantes consecuencias de un engaño que cautivó a la nación.",
-    "poster": "https://image.tmdb.org/t/p/w500/U6PzODiMqutKGso8kKa2GlJvCh.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/58RvYCJvofiwTIaxZcGsjDNV7w6.jpg",
+    "tmdb": 340615,
+    "title": "Los juicios de Karen Read",
+    "plot": "Una serie documental que examina la muerte del policía de Boston John O'Keefe y el controvertido juicio de su novia Karen Read por su asesinato. El caso terminó con un jurado indeciso en 2024: los fiscales solicitaron un nuevo juicio, mientras que la defensa de Read pretendía desestimar los cargos.",
+    "poster": "https://image.tmdb.org/t/p/w500/449rpusr7ZtAqSsLcYHXqiIJfw7.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/bn3UWOaVNFPXNOJhuL42W67CSKb.jpg",
     "category": "Documental",
     "genres": [
+      "Crimen",
       "Documental",
-      "Crimen"
+      "Drama"
     ],
-    "year": "2025",
-    "rating": "8",
-    "updated": "2026-12-29 23:02:20",
-    "type": "series"
-  },
-  {
-    "tmdb": 70177,
-    "title": "Abstract: el arte del diseño",
-    "plot": "Adéntrate en las mentes de los diseñadores más innovadores que trabajan en una amplia gama de disciplinas y descubre cómo influye el diseño en nuestras vidas.",
-    "poster": "https://image.tmdb.org/t/p/w500/mBpWUNGlB66cP6ght7NyT3jXmWN.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/uY0D6sVLjqCgLJW0ytc5EKyJvoX.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2017",
-    "rating": "7.8",
+    "year": "2026",
+    "rating": "5.6",
     "updated": "2026-12-29 23:02:20",
     "type": "series"
   },
@@ -653,33 +685,95 @@
     "type": "series"
   },
   {
-    "tmdb": 229282,
-    "title": "Sofía y la vida real",
-    "plot": "Por primera vez, una serie documental se sumerge en ocho décadas de historia a través de un personaje decisivo para entender la evolución de la Corona española: La Reina Sofía. Esta es la historia de una reina que reinó en España durante 4 décadas críticas en la historia de España entre la dictadura franquista y la democracia.",
-    "poster": "https://image.tmdb.org/t/p/w500/82hPob9OIzI4zpqXWGpT2pXxozS.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/vZpDVg7yAekdgXx4x59cDmmwB7M.jpg",
+    "tmdb": 68558,
+    "title": "Apocalipsis: El ascenso de Hitler",
+    "plot": "Adolf Hitler (1889-1945) era alguien mediocre que subió al poder debido a la ceguera y a la ignorancia de los alemanes, que creían que no era más que un soñador excéntrico. Pero cuando la crisis de 1929 devastó la economía, la población, temerosa del caos y del comunismo, votó por él. Y nadie defendió la democracia. Mientras la dictadura extendía su sombra implacable, el líder reclamaba la paz, pero estaba preparando el Apocalipsis.",
+    "poster": "https://image.tmdb.org/t/p/w500/frTgYXAHvFdkj8B4fab8HujSaRK.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/AeLvk0Toxb4GH8jBfhuTSMoOKU7.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental",
+      "War & Politics"
+    ],
+    "year": "2011",
+    "rating": "7.5",
+    "updated": "2026-12-29 23:02:20",
+    "type": "series"
+  },
+  {
+    "tmdb": 213608,
+    "title": "Nuestro universo",
+    "plot": "Esta ambiciosa serie documental muestra la extraordinaria historia del universo a lo largo de millones de años y su inextricable conexión con la vida en la Tierra.",
+    "poster": "https://image.tmdb.org/t/p/w500/h2vjL6bUmoTu3vLVrkgoNjTgIhN.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/6iKU8ttTQhbZAysn0gQvlU2NvqO.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2022",
+    "rating": "7.8",
+    "updated": "2026-12-29 23:02:20",
+    "type": "series"
+  },
+  {
+    "tmdb": 230239,
+    "title": "Antiguas civilizaciones",
+    "plot": "Una serie documental de BBC que aporta un nuevo enfoque global de la historia antigua enlazando el devenir de cinco poderosas civilizaciones: Egipto, China, Grecia, Roma y la India. En este relato que une las historias de oriente y occidente se muestran los desafíos sociales, tecnológicos y físicos a los que tuvieron que enfrentarse estas sociedades en su batalla por la supervivencia y la dominación del mundo antiguo.\n\nA lo largo de seis episodios, se revela un mundo interconectado a través del comercio, la guerra o la transmisión de ideas, donde cada territorio encontró soluciones diferentes a problemas comunes. Esta ambiciosa producción, sustentada en espectaculares imágenes, solventes recreaciones generadas por ordenador y los testimonios de relevantes historiadores y expertos, presenta el pasado lejano como nunca antes: un juego épico de estrategia y suerte.",
+    "poster": "https://image.tmdb.org/t/p/w500/sEaGD21q9ncd9nfe3IvlX4rhq1t.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/1UTgyFa8PD6jL6QjopvDzem6ZTC.jpg",
     "category": "Documental",
     "genres": [
       "Documental"
     ],
     "year": "2023",
+    "rating": "7.5",
+    "updated": "2026-12-29 23:02:20",
+    "type": "series"
+  },
+  {
+    "tmdb": 271789,
+    "title": "Generacion click",
+    "plot": "Serie documental de cuatro episodios en torno a las consecuencias que provoca el abuso de móviles y redes sociales en adolescentes.Desvela las graves consecuencias que provoca el abuso de móviles y redes sociales en los adolescentes: ansiedad, depresión, trastornos alimenticios, obsesión por la cirugía estética, fracaso escolar e, incluso, el suicidio.",
+    "poster": "https://image.tmdb.org/t/p/w500/blwomZHEzovHDZmPp5Qa8ndK5eg.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/pTYRe5cppXaU00dcRNPxFg0U0YE.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2024",
     "rating": "8",
     "updated": "2026-12-29 23:02:20",
     "type": "series"
   },
   {
-    "tmdb": 73320,
-    "title": "Asesinos de América (American Monster)",
-    "plot": "En cualquier calle, detrás de cualquier sonrisa, se esconde un monstruo americano. Imágenes de vídeo nunca antes vistas miran directamente a los ojos de un asesino, oculto a plena vista. Mamá de al lado; papá al otro lado de la calle; El niño que nunca rompió las reglas. Cualquiera puede ser un monstruo.",
-    "poster": "https://image.tmdb.org/t/p/w500/h2aFb4tm7ygeiDC7MUCPNeYDSLy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/bqMdv8mbTprwQF5yzmFjauYB2kv.jpg",
+    "tmdb": 137646,
+    "title": "Animal",
+    "plot": "Esta serie inmersiva sigue a las criaturas más magníficas del mundo, capturando momentos nunca antes vistos, desde los conmovedores hasta los escandalosos.",
+    "poster": "https://image.tmdb.org/t/p/w500/dTUzqX7Ude2JskIBQVgldRLEaaS.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/tExscftlsu5gxID7hZ1NNZLjvTJ.jpg",
     "category": "Documental",
     "genres": [
-      "Crimen",
       "Documental"
     ],
-    "year": "2016",
-    "rating": "7.1",
+    "year": "2021",
+    "rating": "7.7",
+    "updated": "2026-12-29 23:02:20",
+    "type": "series"
+  },
+  {
+    "tmdb": 26101,
+    "title": "The Keepers",
+    "plot": "The Keepers es un documental de siete episodios que trata sobre un asesinato sin resolver que tuvo lugar hace casi 50 años. La Hermana Cathy era una monja compasiva que fue asesinada en Baltimore. Además, se sospecha de que las pruebas fueron encubiertas. A través de numerosas entrevistas con amigos, parientes, periodistas, funcionarios del gobierno y ciudadanos de Baltimore, el director del documental Ryan White (Serena) compone una historia que va más allá de la muerte. Involucra a instituciones como el Clero, el Gobierno y a la Iglesia, que en el mejor de los casos no investigó el tema y en el peor, lo encubrió. \n\nEste documental ha sido producido por Film 45 y Tripod Media para Netflix. Los productores ejecutivos son el propio White, Jessica Hargrave, Josh Braun, Ben Cotner, Jason Spingarn-Koff y Lisa Nishimura.",
+    "poster": "https://image.tmdb.org/t/p/w500/kgZE2Hx2zCGNJMPbOet9B7IcWbu.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/tXRpbIxcQeGxfs0opfm6XgXAyzX.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental",
+      "Misterio",
+      "Crimen"
+    ],
+    "year": "2017",
+    "rating": "7.4",
     "updated": "2026-12-29 23:02:20",
     "type": "series"
   },
@@ -701,6 +795,53 @@
     "type": "series"
   },
   {
+    "tmdb": 255814,
+    "title": "El hombre sin corazón",
+    "plot": "El hermano de Blanca Martínez es encontrado flotando en un fiordo sueco, el cuerpo en avanzado estado de descomposición. Lo que sigue es una serie de enigmas e irregularidades: ¿Es realmente Miguel Ángel? ¿Cómo murió? ¿Y qué pasó con su corazón?",
+    "poster": "https://image.tmdb.org/t/p/w500/icLwwIyuyQWYgNp205LBWW6Psua.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/kTAvWFHbmf6ocplmOXxBexjKokB.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2024",
+    "rating": "7.5",
+    "updated": "2026-12-29 23:02:20",
+    "type": "series"
+  },
+  {
+    "tmdb": 73320,
+    "title": "Asesinos de América (American Monster)",
+    "plot": "En cualquier calle, detrás de cualquier sonrisa, se esconde un monstruo americano. Imágenes de vídeo nunca antes vistas miran directamente a los ojos de un asesino, oculto a plena vista. Mamá de al lado; papá al otro lado de la calle; El niño que nunca rompió las reglas. Cualquiera puede ser un monstruo.",
+    "poster": "https://image.tmdb.org/t/p/w500/h2aFb4tm7ygeiDC7MUCPNeYDSLy.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/bqMdv8mbTprwQF5yzmFjauYB2kv.jpg",
+    "category": "Documental",
+    "genres": [
+      "Crimen",
+      "Documental"
+    ],
+    "year": "2016",
+    "rating": "7.1",
+    "updated": "2026-12-29 23:02:20",
+    "type": "series"
+  },
+  {
+    "tmdb": 301588,
+    "title": "Silencio en clase: relato de un encubrimiento",
+    "plot": "Un profesor de la Internationella Engelska Skolan (Escuela Internacional de Inglés) en Karlstad tomó fotos y videos de los estudiantes durante seis años. Más tarde convirtió esas imágenes en pornografía infantil que distribuyó en línea.",
+    "poster": "https://image.tmdb.org/t/p/w500/tUocgHzjDwyupDIXGthQx6ar5U3.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/tUHn6TpgO086tgzzIYLsYCZqCQw.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental",
+      "Crimen"
+    ],
+    "year": "2025",
+    "rating": "7.5",
+    "updated": "2026-12-29 23:02:20",
+    "type": "series"
+  },
+  {
     "tmdb": 1080467,
     "title": "我愛（080）",
     "plot": "Sin sinopsis disponible.",
@@ -716,93 +857,107 @@
     "type": "movie"
   },
   {
-    "tmdb": 137646,
-    "title": "Animal",
-    "plot": "Esta serie inmersiva sigue a las criaturas más magníficas del mundo, capturando momentos nunca antes vistos, desde los conmovedores hasta los escandalosos.",
-    "poster": "https://image.tmdb.org/t/p/w500/dTUzqX7Ude2JskIBQVgldRLEaaS.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/tExscftlsu5gxID7hZ1NNZLjvTJ.jpg",
+    "tmdb": 210623,
+    "title": "La Secta",
+    "plot": "Tres décadas después del trágico caso de la secta de la Orden del Templo Solar, el misterio sigue siendo muy difícil de entender y los movimientos sectarios en todo el mundo siguen prosperando. Esta serie documental arroja luz sobre el lento e infernal mecanismo de la mente, su control y las dificultades para salir de él.",
+    "poster": "https://image.tmdb.org/t/p/w500/4YGDl5clQeqeAYS9f83Zapp6OIW.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/tZzE9D8Cf5oTbIxRaNDjVMaoA7j.jpg",
     "category": "Documental",
     "genres": [
       "Documental"
     ],
-    "year": "2021",
-    "rating": "7.7",
+    "year": "2022",
+    "rating": "8",
     "updated": "2026-12-29 23:02:20",
     "type": "series"
   },
   {
-    "tmdb": 220998,
-    "title": "Quarterback",
-    "plot": "Esta docuserie sigue a los jugadores de la liga de fútbol americano Patrick Mahomes, Kirk Cousins y Marcus Mariota en el campo y en casa durante la temporada 2022-23.",
-    "poster": "https://image.tmdb.org/t/p/w500/bKdElEIyuwrbdochxCXwlaUBFaR.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/zwMnxIpQznQYi8gH2624hLJQeH.jpg",
+    "tmdb": 32115,
+    "title": "Informe Robinson",
+    "plot": "Informe Robinson es un programa de televisión de deportes emitido mensualmente dirigido y presentado por el ex-jugador de fútbol Michael Robinson.",
+    "poster": "https://image.tmdb.org/t/p/w500/vzyoqk28B70Z4WkXAU5MQYEIAqq.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/jESfJg95FpYAwibrm60kme1cc5V.jpg",
     "category": "Documental",
     "genres": [
       "Documental"
     ],
-    "year": "2023",
-    "rating": "7.8",
-    "updated": "2026-12-29 23:02:20",
-    "type": "series"
-  },
-  {
-    "tmdb": 236006,
-    "title": "A por Gotti",
-    "plot": "New York, años 80. La avaricia reina y los mafiosos controlan la ciudad. John Gotti es el más peligroso de todos... y siempre está a un paso por delante de la ley.",
-    "poster": "https://image.tmdb.org/t/p/w500/hMhQQolWIsvdpAaa1PnEiFpm2MI.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/bW20pAvhZbEkmK4XxrsTuAXsDjd.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental",
-      "Crimen"
-    ],
-    "year": "2023",
-    "rating": "7.1",
-    "updated": "2026-12-29 23:02:20",
-    "type": "series"
-  },
-  {
-    "tmdb": 282201,
-    "title": "Cómo sobrevivimos a la caída de los Black Hawk",
-    "plot": "Soldados estadounidenses y luchadores somalíes rememoran, con todo detalle, la batalla de Mogadiscio de 1993 y el ahora famoso derribo de tres helicópteros Black Hawk.",
-    "poster": "https://image.tmdb.org/t/p/w500/t0mMRKA0p913w8bh9dwTOVL7KSe.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/9zh63vQFLaCmWpSU575q5lTu2yu.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental",
-      "War & Politics"
-    ],
-    "year": "2025",
+    "year": "2007",
     "rating": "7.4",
     "updated": "2026-12-29 23:02:20",
     "type": "series"
   },
   {
-    "tmdb": 83039,
-    "title": "Sal, grasa, ácido, calor",
-    "plot": "La chef y escritora culinaria Samin Nosrat recorre el mundo para explorar cuatro claves fundamentales de la buena cocina, ofreciendo festines y consejos por igual.",
-    "poster": "https://image.tmdb.org/t/p/w500/1gFKoWfyx6s1KouN3r9WXzsKOxM.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/gto26DgBlLwD9qKAHJowFl1kqi1.jpg",
+    "tmdb": 219587,
+    "title": "Okavango: River of Dreams",
+    "plot": "Sin sinopsis disponible.",
+    "poster": "https://image.tmdb.org/t/p/w500/nkHJSjZcExGCFKH5B8Fn8stPHak.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/swTrCX15xWmSdRWYIXBUVdweAnu.jpg",
     "category": "Documental",
     "genres": [
       "Documental"
     ],
-    "year": "2018",
-    "rating": "7.8",
+    "year": "2019",
+    "rating": "8.1",
     "updated": "2026-12-29 23:02:20",
     "type": "series"
   },
   {
-    "tmdb": 238985,
-    "title": "Matar al presidente",
-    "plot": "La mañana del 20 de diciembre de 1973, un atentado de la organización terrorista ETA acabó con la vida del Almirante Luis Carrero Blanco, en ese momento el Presidente del Gobierno de España y uno de los colaboradores más cercanos al dictador Francisco Franco. En el mismo, perdieron también la vida el chófer (José Luis Pérez Mogena) y el escolta (Juan Antonio Bueno) de Carrero Blanco.\n\nEl magnicidio tuvo consecuencias decisivas en la deriva del régimen y en los hechos inmediatamente posteriores que marcaron el rumbo hacia la Transición democrática. Sin embargo, nunca se dictó una sentencia y el caso ha sido fuente de todo tipo de interpretaciones, generadas por errores inexplicables en la investigación, fallos en los cuerpos de seguridad del Estado, desaparición y manipulación de documentos e incluso dudas sobre la autoría en solitario de ETA.",
-    "poster": "https://image.tmdb.org/t/p/w500/rrnyZTafKEe6jkHtSJWxFN0Ae3w.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/wxJUv8IkL0XiVgsWcsFIlL20Jso.jpg",
+    "tmdb": 304031,
+    "title": "Gladiadores: Guerreros del mundo antiguo",
+    "plot": "Esta serie revive las vidas de los gladiadores más legendarios de la antigua Roma, desde rebeliones imposibles hasta sacrificios en la arena. A través de combates, intrigas y supervivencia extrema, muestra cómo estos guerreros marcaron el poder, la cultura y la identidad de un imperio construido sobre la violencia y el espectáculo.",
+    "poster": "https://image.tmdb.org/t/p/w500/fx7VmueHWl5YA721Ievd4RZLetD.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/jYIWdBAjCcfIuZgsFgxMlPs8Gih.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2025",
+    "rating": "8",
+    "updated": "2026-12-29 23:02:20",
+    "type": "series"
+  },
+  {
+    "tmdb": 238179,
+    "title": "El culto Love Has Won",
+    "plot": "Vida y muerte de Amy Carlson, conocida como “Mother God”, una salvadora espiritual que prometía huir del mundo “3D” a través de sus manifiestos.",
+    "poster": "https://image.tmdb.org/t/p/w500/ujtefzyfE9oHBKcv6pfxDmlHzqA.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/6cqDd6lFTQG8yOdB6lP0xMvu3nA.jpg",
     "category": "Documental",
     "genres": [
       "Documental"
     ],
     "year": "2023",
+    "rating": "7",
+    "updated": "2026-12-29 23:02:20",
+    "type": "series"
+  },
+  {
+    "tmdb": 208325,
+    "title": "¿Quien mato a  Biggie  y a Tupac ?",
+    "plot": "Veinticinco años de desprecio, controversia y conspiración llevan a una pregunta: ¿quién mató a Biggie y Tupac? Con entrevistas exclusivas y una visión única de ambos tiroteos, escuche las fascinantes respuestas de los actores clave. quien esta diciendo la verdad?",
+    "poster": "https://image.tmdb.org/t/p/w500/bMYunKD0H2jLOAGsef6KspcOttK.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/zCx4NhJE4lgCvUhkdTFaPIL1qXj.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2022",
+    "rating": "7.8",
+    "updated": "2026-12-29 23:02:20",
+    "type": "series"
+  },
+  {
+    "tmdb": 290418,
+    "title": "Sherri Papini: Caught in the Lie",
+    "plot": "Sherri Papini, quien fingió su propio secuestro, rompe su silencio y vuelve a visitar las mentiras, los secretos y las impactantes consecuencias de un engaño que cautivó a la nación.",
+    "poster": "https://image.tmdb.org/t/p/w500/U6PzODiMqutKGso8kKa2GlJvCh.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/58RvYCJvofiwTIaxZcGsjDNV7w6.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental",
+      "Crimen"
+    ],
+    "year": "2025",
     "rating": "8",
     "updated": "2026-12-29 23:02:20",
     "type": "series"
@@ -823,109 +978,32 @@
     "type": "series"
   },
   {
-    "tmdb": 210623,
-    "title": "La Secta",
-    "plot": "Tres décadas después del trágico caso de la secta de la Orden del Templo Solar, el misterio sigue siendo muy difícil de entender y los movimientos sectarios en todo el mundo siguen prosperando. Esta serie documental arroja luz sobre el lento e infernal mecanismo de la mente, su control y las dificultades para salir de él.",
-    "poster": "https://image.tmdb.org/t/p/w500/4YGDl5clQeqeAYS9f83Zapp6OIW.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/tZzE9D8Cf5oTbIxRaNDjVMaoA7j.jpg",
+    "tmdb": 28877,
+    "title": "Tierra: las fuerzas del planeta",
+    "plot": "Serie documental producida por la BBC que muestra la extraordinaria influencia de las fuerzas de la naturaleza en nuestra historia",
+    "poster": "https://image.tmdb.org/t/p/w500/enMvfrzoC2JkuCI38PhJSOg6GT6.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/zsPzeHgiw2jP27sSi0cDht0Jghw.jpg",
     "category": "Documental",
     "genres": [
       "Documental"
     ],
-    "year": "2022",
-    "rating": "8",
-    "updated": "2026-12-29 23:02:20",
-    "type": "series"
-  },
-  {
-    "tmdb": 214951,
-    "title": "Yellowstone: One-Fifty",
-    "plot": "Conoce la historia y la fauna del Parque Nacional de Yellowstone de la mano de Kevin Costner.",
-    "poster": "https://image.tmdb.org/t/p/w500/7POgNg96ss5BRVgbxCk8QxqrX36.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/1KEGwgGsndQR0Dpe03J5s8QkGEw.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2022",
+    "year": "2007",
     "rating": "8.1",
     "updated": "2026-12-29 23:02:20",
     "type": "series"
   },
   {
-    "tmdb": 219587,
-    "title": "Okavango: River of Dreams",
-    "plot": "Sin sinopsis disponible.",
-    "poster": "https://image.tmdb.org/t/p/w500/nkHJSjZcExGCFKH5B8Fn8stPHak.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/swTrCX15xWmSdRWYIXBUVdweAnu.jpg",
+    "tmdb": 243088,
+    "title": "Los Anillos de Pau",
+    "plot": "Pau Gasol, el mejor jugador español de baloncesto de todos los tiempos dejó una huella imborrable en LA Lakers, una de las más míticas franquicias de la NBA. En el equipo angelino logró dos Anillos de campeón, en las temporadas 2009 y 2010.\n\nLos Anillos de Pau recorre sus tres primeros años en los Lakers, con la consecución de los dos Anillos, y recuerda cómo vivió en primera persona la retirada de su '16' púrpura en Los Ángeles y su entrada en el Hall of Fame de la NBA.",
+    "poster": "https://image.tmdb.org/t/p/w500/jzbIajOkXdsGfa9JwLesWcH4gSa.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ewFDzwkx5wIUTWHMgfRdhMx8jDl.jpg",
     "category": "Documental",
     "genres": [
       "Documental"
-    ],
-    "year": "2019",
-    "rating": "8.1",
-    "updated": "2026-12-29 23:02:20",
-    "type": "series"
-  },
-  {
-    "tmdb": 238105,
-    "title": "Archivos secretos del Vaticano: El Papa y el Diablo",
-    "plot": "A través del acceso exclusivo a los archivos del Vaticano, esta serie documental investiga la controvertida historia del Papa Pío XII antes, durante e inmediatamente después de la Segunda Guerra Mundial.",
-    "poster": "https://image.tmdb.org/t/p/w500/2brBaisoTM4a5Yss3gXxgARdnS5.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/290qShPegc6DGmef00htgEpUugt.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental",
-      "War & Politics"
     ],
     "year": "2024",
-    "rating": "0",
-    "updated": "2026-12-29 23:02:20",
-    "type": "series"
-  },
-  {
-    "tmdb": 236022,
-    "title": "Robbie Williams - Crudo. Honesto. Real.",
-    "plot": "Tras 25 años de una carrera inigualable en solitario, Robbie recuerda épocas pasadas y reflexiona sobre toda una vida bajo los focos.",
-    "poster": "https://image.tmdb.org/t/p/w500/1p83qorKxcTS4UTEJ87k14VGOyR.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/mo8HWsYp05y7gQrjs6ubtX888ml.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2023",
     "rating": "7.5",
-    "updated": "2026-12-29 23:02:20",
-    "type": "series"
-  },
-  {
-    "tmdb": 11105,
-    "title": "Crímenes Imperfectos",
-    "plot": "Crímenes reales, brotes de enfermedades y accidentes en todo el mundo son resueltos por expertos utilizando análisis de laboratorio científicos que les ayudan a encontrar pruebas que antes eran indetectables. Un brillante trabajo científico ayuda a condenar a los culpables y liberar a los inocentes",
-    "poster": "https://image.tmdb.org/t/p/w500/rzeZTsSCo0G5biOG2UKy71QOlNy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/fjRkgcVW0KJTVqUTF4aWkTDH1qT.jpg",
-    "category": "Documental",
-    "genres": [
-      "Crimen",
-      "Documental"
-    ],
-    "year": "1996",
-    "rating": "7.9",
-    "updated": "2026-12-29 23:02:20",
-    "type": "series"
-  },
-  {
-    "tmdb": 238179,
-    "title": "El culto Love Has Won",
-    "plot": "Vida y muerte de Amy Carlson, conocida como “Mother God”, una salvadora espiritual que prometía huir del mundo “3D” a través de sus manifiestos.",
-    "poster": "https://image.tmdb.org/t/p/w500/ujtefzyfE9oHBKcv6pfxDmlHzqA.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/6cqDd6lFTQG8yOdB6lP0xMvu3nA.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2023",
-    "rating": "7",
     "updated": "2026-12-29 23:02:20",
     "type": "series"
   },
@@ -946,93 +1024,33 @@
     "type": "series"
   },
   {
-    "tmdb": 425803,
-    "title": "110%",
-    "plot": "Sin sinopsis disponible.",
-    "poster": "https://image.tmdb.org/t/p/w500/lQW5ng8MXiJ33S2FU5eRDfyWVZF.jpg",
-    "backdrop": "",
+    "tmdb": 11105,
+    "title": "Crímenes Imperfectos",
+    "plot": "Crímenes reales, brotes de enfermedades y accidentes en todo el mundo son resueltos por expertos utilizando análisis de laboratorio científicos que les ayudan a encontrar pruebas que antes eran indetectables. Un brillante trabajo científico ayuda a condenar a los culpables y liberar a los inocentes",
+    "poster": "https://image.tmdb.org/t/p/w500/rzeZTsSCo0G5biOG2UKy71QOlNy.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/fjRkgcVW0KJTVqUTF4aWkTDH1qT.jpg",
     "category": "Documental",
     "genres": [
+      "Crimen",
       "Documental"
     ],
-    "year": "2016",
-    "rating": "0",
+    "year": "1996",
+    "rating": "7.9",
     "updated": "2026-12-29 23:02:20",
-    "type": "movie"
+    "type": "series"
   },
   {
-    "tmdb": 294223,
-    "title": "América Latina: en manos de EE.UU.",
-    "plot": "Golpes de Estado, dictaduras y revoluciones han marcado la historia de América Latina. A través de relatos de exministros, opositores y sobrevivientes, este documental muestra las luchas comunes en países como Brasil, Chile y Venezuela, y cómo las intervenciones de Estados Unidos han dejado una huella profunda.",
-    "poster": "https://image.tmdb.org/t/p/w500/mvUsxC9105bD7d6nWPqcyb1Rg52.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/oK5GJLMq5RE0QoFTJhsSTuKpf4q.jpg",
+    "tmdb": 229282,
+    "title": "Sofía y la vida real",
+    "plot": "Por primera vez, una serie documental se sumerge en ocho décadas de historia a través de un personaje decisivo para entender la evolución de la Corona española: La Reina Sofía. Esta es la historia de una reina que reinó en España durante 4 décadas críticas en la historia de España entre la dictadura franquista y la democracia.",
+    "poster": "https://image.tmdb.org/t/p/w500/82hPob9OIzI4zpqXWGpT2pXxozS.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/vZpDVg7yAekdgXx4x59cDmmwB7M.jpg",
     "category": "Documental",
     "genres": [
       "Documental"
     ],
-    "year": "2025",
+    "year": "2023",
     "rating": "8",
-    "updated": "2026-12-29 23:02:20",
-    "type": "series"
-  },
-  {
-    "tmdb": 304031,
-    "title": "Gladiadores: Guerreros del mundo antiguo",
-    "plot": "Esta serie revive las vidas de los gladiadores más legendarios de la antigua Roma, desde rebeliones imposibles hasta sacrificios en la arena. A través de combates, intrigas y supervivencia extrema, muestra cómo estos guerreros marcaron el poder, la cultura y la identidad de un imperio construido sobre la violencia y el espectáculo.",
-    "poster": "https://image.tmdb.org/t/p/w500/fx7VmueHWl5YA721Ievd4RZLetD.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/jYIWdBAjCcfIuZgsFgxMlPs8Gih.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2025",
-    "rating": "8",
-    "updated": "2026-12-29 23:02:20",
-    "type": "series"
-  },
-  {
-    "tmdb": 209167,
-    "title": "Conversaciones con asesinos: Las cintas de Jeffrey Dahmer",
-    "plot": "El asesino en serie Jeffrey Dahmer confiesa sus macabros crímenes en una serie de entrevistas sin tapujos que ofrecen una inquietante mirada a una mente trastornada.",
-    "poster": "https://image.tmdb.org/t/p/w500/x7kCnzYOHWSJtxt9HXehDJr7I6J.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/42iDbOtqWqPvI3FnP3KafLFrQq.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental",
-      "Crimen"
-    ],
-    "year": "2022",
-    "rating": "7.7",
-    "updated": "2026-12-29 23:02:20",
-    "type": "series"
-  },
-  {
-    "tmdb": 270973,
-    "title": "Aaron Rodgers: Enigma",
-    "plot": "Aaron Rodgers, ‘quarterback’ de la NFL, se recupera de una lesión en el tendón de Aquiles en esta serie deportiva que narra los momentos decisivos de su vida y su carrera.",
-    "poster": "https://image.tmdb.org/t/p/w500/zeJSoA63LjtdJJYLrhC2rwuCg5d.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/hgML68Iji8YT5MynaI5yHhF2NI8.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2024",
-    "rating": "6.8",
-    "updated": "2026-12-29 23:02:20",
-    "type": "series"
-  },
-  {
-    "tmdb": 276553,
-    "title": "La ciudad de los Celtics",
-    "plot": "CELTICS CITY narra la historia, el impacto cultural y la extraordinaria historia de la franquicia más ganadora y legendaria de la NBA, los Boston Celtics, actuales campeones de la NBA en 2024. La serie contiene archivos extensos e inéditos y más de 80 entrevistas a leyendas pasadas y presentes de los Boston Celtics, desde Bob Cousy y Larry Bird hasta Jayson Tatum y Jaylen Brown.",
-    "poster": "https://image.tmdb.org/t/p/w500/m6eGpz3Bu8eSYYomtUvwUsDZW0z.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/oTFuVZoZNkspvDNbVKxbi4Cl46T.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2025",
-    "rating": "7.6",
     "updated": "2026-12-29 23:02:20",
     "type": "series"
   },
@@ -1052,48 +1070,32 @@
     "type": "series"
   },
   {
-    "tmdb": 279168,
-    "title": "Control de Puertos",
-    "plot": "Un vistazo a los desafíos diarios que enfrentan los hombres y mujeres a cargo de las operaciones en algunos de los puertos con más tráfico de España.",
-    "poster": "https://image.tmdb.org/t/p/w500/i2qSEM1lpQNOZPA90exdMfyAkmA.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/pEVMlyl0fcsIDrZxPwJyzhrckU6.jpg",
+    "tmdb": 248114,
+    "title": "El Nido: Fútbol y tragedia",
+    "plot": "Tras el trágico incendio de la escuela de futbolistas del Flamengo, las familias de las víctimas exigen respuestas y justicia al equipo más popular de Brasil.",
+    "poster": "https://image.tmdb.org/t/p/w500/pwVwiLMzB7BOfR4r64MCZ8GgdLE.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/f58zM86ZorLZHMOmRiDlLnDsJuW.jpg",
     "category": "Documental",
     "genres": [
-      "Documental",
-      "Reality"
+      "Documental"
     ],
     "year": "2024",
-    "rating": "0",
+    "rating": "8.1",
     "updated": "2026-12-29 23:02:20",
     "type": "series"
   },
   {
-    "tmdb": 223525,
-    "title": "Celtics vs Lakers: Los mejores enemigos",
-    "plot": "Una serie de tres partes que explora la rivalidad Celtics-Lakers, centrándose principalmente en la era de Larry Bird y Magic Johnson en la década de 1980, pero también examinando toda la historia de la NBA a través de la rivalidad.",
-    "poster": "https://image.tmdb.org/t/p/w500/7iP88m5JPl1dh8Qd1fhKNGx4fS5.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/jzerW2M0VS214IHAO2CvfHFnWsN.jpg",
+    "tmdb": 276553,
+    "title": "La ciudad de los Celtics",
+    "plot": "CELTICS CITY narra la historia, el impacto cultural y la extraordinaria historia de la franquicia más ganadora y legendaria de la NBA, los Boston Celtics, actuales campeones de la NBA en 2024. La serie contiene archivos extensos e inéditos y más de 80 entrevistas a leyendas pasadas y presentes de los Boston Celtics, desde Bob Cousy y Larry Bird hasta Jayson Tatum y Jaylen Brown.",
+    "poster": "https://image.tmdb.org/t/p/w500/m6eGpz3Bu8eSYYomtUvwUsDZW0z.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/oTFuVZoZNkspvDNbVKxbi4Cl46T.jpg",
     "category": "Documental",
     "genres": [
       "Documental"
     ],
-    "year": "2017",
-    "rating": "0",
-    "updated": "2026-12-29 23:02:20",
-    "type": "series"
-  },
-  {
-    "tmdb": 235345,
-    "title": "Beckham",
-    "plot": "Esta docuserie con imágenes nunca antes vistas narra el meteórico ascenso de David Beckham: desde sus orígenes humildes hasta lo más alto del fútbol mundial.",
-    "poster": "https://image.tmdb.org/t/p/w500/y9d3trMAczZWFqYvGSW6V695vf3.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/aYpkxxsDznjkAsJ7tsSH7I0ZbGT.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2023",
-    "rating": "8.0",
+    "year": "2025",
+    "rating": "7.6",
     "updated": "2026-12-29 23:02:20",
     "type": "series"
   },
@@ -1115,6 +1117,36 @@
     "type": "series"
   },
   {
+    "tmdb": 235345,
+    "title": "Beckham",
+    "plot": "Esta docuserie con imágenes nunca antes vistas narra el meteórico ascenso de David Beckham: desde sus orígenes humildes hasta lo más alto del fútbol mundial.",
+    "poster": "https://image.tmdb.org/t/p/w500/y9d3trMAczZWFqYvGSW6V695vf3.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/aYpkxxsDznjkAsJ7tsSH7I0ZbGT.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2023",
+    "rating": "8.0",
+    "updated": "2026-12-29 23:02:20",
+    "type": "series"
+  },
+  {
+    "tmdb": 223525,
+    "title": "Celtics vs Lakers: Los mejores enemigos",
+    "plot": "Una serie de tres partes que explora la rivalidad Celtics-Lakers, centrándose principalmente en la era de Larry Bird y Magic Johnson en la década de 1980, pero también examinando toda la historia de la NBA a través de la rivalidad.",
+    "poster": "https://image.tmdb.org/t/p/w500/7iP88m5JPl1dh8Qd1fhKNGx4fS5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/jzerW2M0VS214IHAO2CvfHFnWsN.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2017",
+    "rating": "0",
+    "updated": "2026-12-29 23:02:20",
+    "type": "series"
+  },
+  {
     "tmdb": 243348,
     "title": "NASCAR: A toda velocidad",
     "plot": "La pasión y la gloria de la Copa NASCAR son los motores de los pilotos y sus escuderías. En esta docuserie de deportes, todos compiten por hacer historia.",
@@ -1126,36 +1158,6 @@
     ],
     "year": "2024",
     "rating": "7.0",
-    "updated": "2026-12-29 23:02:20",
-    "type": "series"
-  },
-  {
-    "tmdb": 287291,
-    "title": "Expedientes desclasificados con David Duchovny",
-    "plot": "Desde operaciones encubiertas y experimentos extraños hasta encubrimientos letales y dispositivos nefastos, David Duchovny revela todos los secretos gubernamentales de la historia moderna que siempre sospechamos, pero cuyas respuestas nunca se revelaron. A través de las acciones extrañas e impactantes que países de todo el mundo, y sus colaboradores, han llevado a cabo en nombre del interés nacional, investigaremos la evidencia explosiva de archivos recién desclasificados que finalmente arrojará nueva luz sobre lo que realmente sucede en las sombras.",
-    "poster": "https://image.tmdb.org/t/p/w500/7TeWOOIkoPaacOJP9ZTF0jYXHqu.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/8lHWzdHDwgK9aNepQEH8LBjc3YI.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2025",
-    "rating": "6.8",
-    "updated": "2026-12-29 23:02:20",
-    "type": "series"
-  },
-  {
-    "tmdb": 233988,
-    "title": "Esta ambición desmedida",
-    "plot": "Después del éxito del disco de \"El Madrileño\", C. Tangana se enfrenta al reto de crear la gira más ambiciosa de su carrera y revolucionar el concepto del directo. \"Esta ambición desmedida\" es un viaje que sigue al artista durante más de cuatro años, desde la génesis del disco en Cuba hasta la conceptualización del show, pasando por la hostilidad de las negociaciones, los ensayos, las conversaciones incómodas, las celebraciones más íntimas y la vorágine de conciertos por toda España y Latinoamérica. Y al final, el inicio: la certeza de que hay un nuevo despertar para esta ambición desmedida.",
-    "poster": "https://image.tmdb.org/t/p/w500/hJEqK3CCmBpEg3o0q2OqTLqKHhV.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/wZm8fzoQcNRauEuAOiS8p2XKrMF.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2024",
-    "rating": "7.8",
     "updated": "2026-12-29 23:02:20",
     "type": "series"
   },
@@ -1176,32 +1178,32 @@
     "type": "series"
   },
   {
-    "tmdb": 248114,
-    "title": "El Nido: Fútbol y tragedia",
-    "plot": "Tras el trágico incendio de la escuela de futbolistas del Flamengo, las familias de las víctimas exigen respuestas y justicia al equipo más popular de Brasil.",
-    "poster": "https://image.tmdb.org/t/p/w500/pwVwiLMzB7BOfR4r64MCZ8GgdLE.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/f58zM86ZorLZHMOmRiDlLnDsJuW.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2024",
-    "rating": "8.1",
-    "updated": "2026-12-29 23:02:20",
-    "type": "series"
-  },
-  {
-    "tmdb": 200731,
-    "title": "El amor en el espectro autista",
-    "plot": "En esta docuserie romántica, personas con autismo intentan encontrar el amor y exploran el complejo mundo de las citas y las relaciones.",
-    "poster": "https://image.tmdb.org/t/p/w500/q50GySUfV7tEdDuP1M9hKNaAd4Q.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/vvIWqE39bzyUcnZFVXe3xUqNaJR.jpg",
+    "tmdb": 279168,
+    "title": "Control de Puertos",
+    "plot": "Un vistazo a los desafíos diarios que enfrentan los hombres y mujeres a cargo de las operaciones en algunos de los puertos con más tráfico de España.",
+    "poster": "https://image.tmdb.org/t/p/w500/i2qSEM1lpQNOZPA90exdMfyAkmA.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/pEVMlyl0fcsIDrZxPwJyzhrckU6.jpg",
     "category": "Documental",
     "genres": [
       "Documental",
       "Reality"
     ],
-    "year": "2022",
+    "year": "2024",
+    "rating": "0",
+    "updated": "2026-12-29 23:02:20",
+    "type": "series"
+  },
+  {
+    "tmdb": 233988,
+    "title": "Esta ambición desmedida",
+    "plot": "Después del éxito del disco de \"El Madrileño\", C. Tangana se enfrenta al reto de crear la gira más ambiciosa de su carrera y revolucionar el concepto del directo. \"Esta ambición desmedida\" es un viaje que sigue al artista durante más de cuatro años, desde la génesis del disco en Cuba hasta la conceptualización del show, pasando por la hostilidad de las negociaciones, los ensayos, las conversaciones incómodas, las celebraciones más íntimas y la vorágine de conciertos por toda España y Latinoamérica. Y al final, el inicio: la certeza de que hay un nuevo despertar para esta ambición desmedida.",
+    "poster": "https://image.tmdb.org/t/p/w500/hJEqK3CCmBpEg3o0q2OqTLqKHhV.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/wZm8fzoQcNRauEuAOiS8p2XKrMF.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2024",
     "rating": "7.8",
     "updated": "2026-12-29 23:02:20",
     "type": "series"
@@ -1222,45 +1224,15 @@
     "type": "movie"
   },
   {
-    "tmdb": 243088,
-    "title": "Los Anillos de Pau",
-    "plot": "Pau Gasol, el mejor jugador español de baloncesto de todos los tiempos dejó una huella imborrable en LA Lakers, una de las más míticas franquicias de la NBA. En el equipo angelino logró dos Anillos de campeón, en las temporadas 2009 y 2010.\n\nLos Anillos de Pau recorre sus tres primeros años en los Lakers, con la consecución de los dos Anillos, y recuerda cómo vivió en primera persona la retirada de su '16' púrpura en Los Ángeles y su entrada en el Hall of Fame de la NBA.",
-    "poster": "https://image.tmdb.org/t/p/w500/jzbIajOkXdsGfa9JwLesWcH4gSa.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ewFDzwkx5wIUTWHMgfRdhMx8jDl.jpg",
+    "tmdb": 200731,
+    "title": "El amor en el espectro autista",
+    "plot": "En esta docuserie romántica, personas con autismo intentan encontrar el amor y exploran el complejo mundo de las citas y las relaciones.",
+    "poster": "https://image.tmdb.org/t/p/w500/q50GySUfV7tEdDuP1M9hKNaAd4Q.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/vvIWqE39bzyUcnZFVXe3xUqNaJR.jpg",
     "category": "Documental",
     "genres": [
-      "Documental"
-    ],
-    "year": "2024",
-    "rating": "7.5",
-    "updated": "2026-12-29 23:02:20",
-    "type": "series"
-  },
-  {
-    "tmdb": 242845,
-    "title": "Pesadilla de un secuestro en California",
-    "plot": "Tras sufrir un ataque con secuestro incluido en 2015, una pareja es acusada de haberlo fingido todo cuando la mujer reaparece en esta docuserie sobre crímenes reales.",
-    "poster": "https://image.tmdb.org/t/p/w500/gxnJJimWHJUf2WEtc8CY39yd4dN.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/tlD0m7SiX6Cep5gQEr9JnFyvG38.jpg",
-    "category": "Documental",
-    "genres": [
-      "Crimen",
-      "Documental"
-    ],
-    "year": "2024",
-    "rating": "7.4",
-    "updated": "2026-12-29 23:02:20",
-    "type": "series"
-  },
-  {
-    "tmdb": 208325,
-    "title": "¿Quien mato a  Biggie  y a Tupac ?",
-    "plot": "Veinticinco años de desprecio, controversia y conspiración llevan a una pregunta: ¿quién mató a Biggie y Tupac? Con entrevistas exclusivas y una visión única de ambos tiroteos, escuche las fascinantes respuestas de los actores clave. quien esta diciendo la verdad?",
-    "poster": "https://image.tmdb.org/t/p/w500/bMYunKD0H2jLOAGsef6KspcOttK.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/zCx4NhJE4lgCvUhkdTFaPIL1qXj.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
+      "Documental",
+      "Reality"
     ],
     "year": "2022",
     "rating": "7.8",
@@ -1268,16 +1240,31 @@
     "type": "series"
   },
   {
-    "tmdb": 208064,
-    "title": "Diana: La investigación continúa",
-    "plot": "Acceso sin precedentes a la Policía Metropolitana de Gran Bretaña, que llevó a cabo una operación secreta sobre cómo murió la Princesa Diana, y a la policía francesa que investigaba su muerte en 1997, este documental se sumerge en las verdades, mentiras y conspiraciones del caso.",
-    "poster": "https://image.tmdb.org/t/p/w500/56MTYEkO15MCAKfpyWEwMrFLzRq.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/vbk8OiqWMBnBuQzGHzGl8wTfJr4.jpg",
+    "tmdb": 78574,
+    "title": "Elvis Presley: Buscador incansable",
+    "plot": "Experimenta al Rey como nunca lo has visto antes en este documental de dos partes que se centra en Elvis Presley, el artista musical.",
+    "poster": "https://image.tmdb.org/t/p/w500/iP4sd9xZzw2sVmlo3SC5LZI12HN.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2tHRpj9NcFD6pln1949quFdcD62.jpg",
     "category": "Documental",
     "genres": [
       "Documental"
     ],
-    "year": "2022",
+    "year": "2018",
+    "rating": "7.5",
+    "updated": "2026-12-29 23:02:20",
+    "type": "series"
+  },
+  {
+    "tmdb": 294223,
+    "title": "América Latina: en manos de EE.UU.",
+    "plot": "Golpes de Estado, dictaduras y revoluciones han marcado la historia de América Latina. A través de relatos de exministros, opositores y sobrevivientes, este documental muestra las luchas comunes en países como Brasil, Chile y Venezuela, y cómo las intervenciones de Estados Unidos han dejado una huella profunda.",
+    "poster": "https://image.tmdb.org/t/p/w500/mvUsxC9105bD7d6nWPqcyb1Rg52.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/oK5GJLMq5RE0QoFTJhsSTuKpf4q.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2025",
     "rating": "8",
     "updated": "2026-12-29 23:02:20",
     "type": "series"
@@ -1299,34 +1286,109 @@
     "type": "movie"
   },
   {
-    "tmdb": 68558,
-    "title": "Apocalipsis: El ascenso de Hitler",
-    "plot": "Adolf Hitler (1889-1945) era alguien mediocre que subió al poder debido a la ceguera y a la ignorancia de los alemanes, que creían que no era más que un soñador excéntrico. Pero cuando la crisis de 1929 devastó la economía, la población, temerosa del caos y del comunismo, votó por él. Y nadie defendió la democracia. Mientras la dictadura extendía su sombra implacable, el líder reclamaba la paz, pero estaba preparando el Apocalipsis.",
-    "poster": "https://image.tmdb.org/t/p/w500/frTgYXAHvFdkj8B4fab8HujSaRK.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/AeLvk0Toxb4GH8jBfhuTSMoOKU7.jpg",
+    "tmdb": 242845,
+    "title": "Pesadilla de un secuestro en California",
+    "plot": "Tras sufrir un ataque con secuestro incluido en 2015, una pareja es acusada de haberlo fingido todo cuando la mujer reaparece en esta docuserie sobre crímenes reales.",
+    "poster": "https://image.tmdb.org/t/p/w500/gxnJJimWHJUf2WEtc8CY39yd4dN.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/tlD0m7SiX6Cep5gQEr9JnFyvG38.jpg",
     "category": "Documental",
     "genres": [
-      "Documental",
-      "War & Politics"
+      "Crimen",
+      "Documental"
     ],
-    "year": "2011",
-    "rating": "7.5",
+    "year": "2024",
+    "rating": "7.4",
     "updated": "2026-12-29 23:02:20",
     "type": "series"
   },
   {
-    "tmdb": 85833,
-    "title": "Conversaciones con asesinos: Las cintas de Ted Bundy",
-    "plot": "Entrevistas actuales, imágenes de archivo y grabaciones de audio hechas en el corredor de la muerte configuran un retrato mordaz del famoso asesino en serie Ted Bundy.",
-    "poster": "https://image.tmdb.org/t/p/w500/p6A49pGVruEieLAdobGrzrLnOHm.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/3JDoDeoCOWZTrAFaE1tm2fcOeVU.jpg",
+    "tmdb": 220998,
+    "title": "Quarterback",
+    "plot": "Esta docuserie sigue a los jugadores de la liga de fútbol americano Patrick Mahomes, Kirk Cousins y Marcus Mariota en el campo y en casa durante la temporada 2022-23.",
+    "poster": "https://image.tmdb.org/t/p/w500/bKdElEIyuwrbdochxCXwlaUBFaR.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/zwMnxIpQznQYi8gH2624hLJQeH.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2023",
+    "rating": "7.8",
+    "updated": "2026-12-29 23:02:20",
+    "type": "series"
+  },
+  {
+    "tmdb": 214951,
+    "title": "Yellowstone: One-Fifty",
+    "plot": "Conoce la historia y la fauna del Parque Nacional de Yellowstone de la mano de Kevin Costner.",
+    "poster": "https://image.tmdb.org/t/p/w500/7POgNg96ss5BRVgbxCk8QxqrX36.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/1KEGwgGsndQR0Dpe03J5s8QkGEw.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2022",
+    "rating": "8.1",
+    "updated": "2026-12-29 23:02:20",
+    "type": "series"
+  },
+  {
+    "tmdb": 220155,
+    "title": "Morgan: en paradero desconocido",
+    "plot": "Desde una húmeda noche de 1995, la vida de Colleen Nick no ha vuelto a ser la misma cuando a su hija, Morgan Nick, la secuestraron mientras jugaba con unos amigos cerca de casa. Cuando el caso de Morgan Nick se volvió a analizar en 2020, un equipo de documentalistas estuvieron presentes junto a los inspectores, originando la investigación más dramática de los últimos 25 años.",
+    "poster": "https://image.tmdb.org/t/p/w500/vB5YhNmSAJIlX83e2KmahvVPv6C.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/wvcbrPY7re3JEyjK9hybUClFhqO.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2023",
+    "rating": "7.1",
+    "updated": "2026-12-29 23:02:20",
+    "type": "series"
+  },
+  {
+    "tmdb": 95339,
+    "title": "The Imagineering Story",
+    "plot": "En un acceso sin precedentes, el realizador nominado a los premios de la Academia, Leslie Iwerks, guía al espectador por un viaje entre bambalinas del Walt Disney Imagineering, el poco conocido centro de diseño y desarrollo de la The Walt Disney Company, para descubrir lo que hace falta para crear y construir parques temáticos Disney por todo el mundo.",
+    "poster": "https://image.tmdb.org/t/p/w500/9AXZblhInxAS9cX2qqp7mr8MlRj.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/P32v8u5z3SFV27joJX451MaeNd.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2019",
+    "rating": "7.8",
+    "updated": "2026-12-29 23:02:20",
+    "type": "series"
+  },
+  {
+    "tmdb": 425803,
+    "title": "110%",
+    "plot": "Sin sinopsis disponible.",
+    "poster": "https://image.tmdb.org/t/p/w500/lQW5ng8MXiJ33S2FU5eRDfyWVZF.jpg",
+    "backdrop": "",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2016",
+    "rating": "0",
+    "updated": "2026-12-29 23:02:20",
+    "type": "movie"
+  },
+  {
+    "tmdb": 209167,
+    "title": "Conversaciones con asesinos: Las cintas de Jeffrey Dahmer",
+    "plot": "El asesino en serie Jeffrey Dahmer confiesa sus macabros crímenes en una serie de entrevistas sin tapujos que ofrecen una inquietante mirada a una mente trastornada.",
+    "poster": "https://image.tmdb.org/t/p/w500/x7kCnzYOHWSJtxt9HXehDJr7I6J.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/42iDbOtqWqPvI3FnP3KafLFrQq.jpg",
     "category": "Documental",
     "genres": [
       "Documental",
       "Crimen"
     ],
-    "year": "2019",
-    "rating": "7.4",
+    "year": "2022",
+    "rating": "7.7",
     "updated": "2026-12-29 23:02:20",
     "type": "series"
   },
@@ -1378,47 +1440,32 @@
     "type": "series"
   },
   {
-    "tmdb": 78574,
-    "title": "Elvis Presley: Buscador incansable",
-    "plot": "Experimenta al Rey como nunca lo has visto antes en este documental de dos partes que se centra en Elvis Presley, el artista musical.",
-    "poster": "https://image.tmdb.org/t/p/w500/iP4sd9xZzw2sVmlo3SC5LZI12HN.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/2tHRpj9NcFD6pln1949quFdcD62.jpg",
+    "tmdb": 83039,
+    "title": "Sal, grasa, ácido, calor",
+    "plot": "La chef y escritora culinaria Samin Nosrat recorre el mundo para explorar cuatro claves fundamentales de la buena cocina, ofreciendo festines y consejos por igual.",
+    "poster": "https://image.tmdb.org/t/p/w500/1gFKoWfyx6s1KouN3r9WXzsKOxM.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/gto26DgBlLwD9qKAHJowFl1kqi1.jpg",
     "category": "Documental",
     "genres": [
       "Documental"
     ],
     "year": "2018",
-    "rating": "7.5",
+    "rating": "7.8",
     "updated": "2026-12-29 23:02:20",
     "type": "series"
   },
   {
-    "tmdb": 220155,
-    "title": "Morgan: en paradero desconocido",
-    "plot": "Desde una húmeda noche de 1995, la vida de Colleen Nick no ha vuelto a ser la misma cuando a su hija, Morgan Nick, la secuestraron mientras jugaba con unos amigos cerca de casa. Cuando el caso de Morgan Nick se volvió a analizar en 2020, un equipo de documentalistas estuvieron presentes junto a los inspectores, originando la investigación más dramática de los últimos 25 años.",
-    "poster": "https://image.tmdb.org/t/p/w500/vB5YhNmSAJIlX83e2KmahvVPv6C.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/wvcbrPY7re3JEyjK9hybUClFhqO.jpg",
+    "tmdb": 208064,
+    "title": "Diana: La investigación continúa",
+    "plot": "Acceso sin precedentes a la Policía Metropolitana de Gran Bretaña, que llevó a cabo una operación secreta sobre cómo murió la Princesa Diana, y a la policía francesa que investigaba su muerte en 1997, este documental se sumerge en las verdades, mentiras y conspiraciones del caso.",
+    "poster": "https://image.tmdb.org/t/p/w500/56MTYEkO15MCAKfpyWEwMrFLzRq.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/vbk8OiqWMBnBuQzGHzGl8wTfJr4.jpg",
     "category": "Documental",
     "genres": [
       "Documental"
     ],
-    "year": "2023",
-    "rating": "7.1",
-    "updated": "2026-12-29 23:02:20",
-    "type": "series"
-  },
-  {
-    "tmdb": 255814,
-    "title": "El hombre sin corazón",
-    "plot": "El hermano de Blanca Martínez es encontrado flotando en un fiordo sueco, el cuerpo en avanzado estado de descomposición. Lo que sigue es una serie de enigmas e irregularidades: ¿Es realmente Miguel Ángel? ¿Cómo murió? ¿Y qué pasó con su corazón?",
-    "poster": "https://image.tmdb.org/t/p/w500/icLwwIyuyQWYgNp205LBWW6Psua.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/kTAvWFHbmf6ocplmOXxBexjKokB.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2024",
-    "rating": "7.5",
+    "year": "2022",
+    "rating": "8",
     "updated": "2026-12-29 23:02:20",
     "type": "series"
   },
@@ -1439,53 +1486,6 @@
     "type": "series"
   },
   {
-    "tmdb": 213608,
-    "title": "Nuestro universo",
-    "plot": "Esta ambiciosa serie documental muestra la extraordinaria historia del universo a lo largo de millones de años y su inextricable conexión con la vida en la Tierra.",
-    "poster": "https://image.tmdb.org/t/p/w500/h2vjL6bUmoTu3vLVrkgoNjTgIhN.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/6iKU8ttTQhbZAysn0gQvlU2NvqO.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2022",
-    "rating": "7.8",
-    "updated": "2026-12-29 23:02:20",
-    "type": "series"
-  },
-  {
-    "tmdb": 95339,
-    "title": "The Imagineering Story",
-    "plot": "En un acceso sin precedentes, el realizador nominado a los premios de la Academia, Leslie Iwerks, guía al espectador por un viaje entre bambalinas del Walt Disney Imagineering, el poco conocido centro de diseño y desarrollo de la The Walt Disney Company, para descubrir lo que hace falta para crear y construir parques temáticos Disney por todo el mundo.",
-    "poster": "https://image.tmdb.org/t/p/w500/9AXZblhInxAS9cX2qqp7mr8MlRj.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/P32v8u5z3SFV27joJX451MaeNd.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2019",
-    "rating": "7.8",
-    "updated": "2026-12-29 23:02:20",
-    "type": "series"
-  },
-  {
-    "tmdb": 26101,
-    "title": "The Keepers",
-    "plot": "The Keepers es un documental de siete episodios que trata sobre un asesinato sin resolver que tuvo lugar hace casi 50 años. La Hermana Cathy era una monja compasiva que fue asesinada en Baltimore. Además, se sospecha de que las pruebas fueron encubiertas. A través de numerosas entrevistas con amigos, parientes, periodistas, funcionarios del gobierno y ciudadanos de Baltimore, el director del documental Ryan White (Serena) compone una historia que va más allá de la muerte. Involucra a instituciones como el Clero, el Gobierno y a la Iglesia, que en el mejor de los casos no investigó el tema y en el peor, lo encubrió. \n\nEste documental ha sido producido por Film 45 y Tripod Media para Netflix. Los productores ejecutivos son el propio White, Jessica Hargrave, Josh Braun, Ben Cotner, Jason Spingarn-Koff y Lisa Nishimura.",
-    "poster": "https://image.tmdb.org/t/p/w500/kgZE2Hx2zCGNJMPbOet9B7IcWbu.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/tXRpbIxcQeGxfs0opfm6XgXAyzX.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental",
-      "Misterio",
-      "Crimen"
-    ],
-    "year": "2017",
-    "rating": "7.4",
-    "updated": "2026-12-29 23:02:20",
-    "type": "series"
-  },
-  {
     "tmdb": 229531,
     "title": "Inside Greenpeace",
     "plot": "Greenpeace acompaña durante un año a activistas en su misión de salvar nuestro planeta, siguiéndoles en un viaje por todo el mundo para obtener información exclusiva. El equipo de rodaje no sólo acompaña a la tripulación del rompehielos \"Arctic Sunrise\" en su viaje de un mes frente a las costas de África hasta los hielos eternos de la Antártida, sino que también está al frente de algunas de las campañas más espectaculares y secretas de Greenpeace. También se adentran en el lado menos conocido de Greenpeace, incluidas sus campañas legales, su trabajo científico al más alto nivel y sus presiones políticas en pleno corazón del poder.",
@@ -1501,47 +1501,79 @@
     "type": "series"
   },
   {
-    "tmdb": 230239,
-    "title": "Antiguas civilizaciones",
-    "plot": "Una serie documental de BBC que aporta un nuevo enfoque global de la historia antigua enlazando el devenir de cinco poderosas civilizaciones: Egipto, China, Grecia, Roma y la India. En este relato que une las historias de oriente y occidente se muestran los desafíos sociales, tecnológicos y físicos a los que tuvieron que enfrentarse estas sociedades en su batalla por la supervivencia y la dominación del mundo antiguo.\n\nA lo largo de seis episodios, se revela un mundo interconectado a través del comercio, la guerra o la transmisión de ideas, donde cada territorio encontró soluciones diferentes a problemas comunes. Esta ambiciosa producción, sustentada en espectaculares imágenes, solventes recreaciones generadas por ordenador y los testimonios de relevantes historiadores y expertos, presenta el pasado lejano como nunca antes: un juego épico de estrategia y suerte.",
-    "poster": "https://image.tmdb.org/t/p/w500/sEaGD21q9ncd9nfe3IvlX4rhq1t.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/1UTgyFa8PD6jL6QjopvDzem6ZTC.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2023",
-    "rating": "7.5",
-    "updated": "2026-12-29 23:02:20",
-    "type": "series"
-  },
-  {
-    "tmdb": 28877,
-    "title": "Tierra: las fuerzas del planeta",
-    "plot": "Serie documental producida por la BBC que muestra la extraordinaria influencia de las fuerzas de la naturaleza en nuestra historia",
-    "poster": "https://image.tmdb.org/t/p/w500/enMvfrzoC2JkuCI38PhJSOg6GT6.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/zsPzeHgiw2jP27sSi0cDht0Jghw.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2007",
-    "rating": "8.1",
-    "updated": "2026-12-29 23:02:20",
-    "type": "series"
-  },
-  {
-    "tmdb": 271789,
-    "title": "Generacion click",
-    "plot": "Serie documental de cuatro episodios en torno a las consecuencias que provoca el abuso de móviles y redes sociales en adolescentes.Desvela las graves consecuencias que provoca el abuso de móviles y redes sociales en los adolescentes: ansiedad, depresión, trastornos alimenticios, obsesión por la cirugía estética, fracaso escolar e, incluso, el suicidio.",
-    "poster": "https://image.tmdb.org/t/p/w500/blwomZHEzovHDZmPp5Qa8ndK5eg.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/pTYRe5cppXaU00dcRNPxFg0U0YE.jpg",
+    "tmdb": 270973,
+    "title": "Aaron Rodgers: Enigma",
+    "plot": "Aaron Rodgers, ‘quarterback’ de la NFL, se recupera de una lesión en el tendón de Aquiles en esta serie deportiva que narra los momentos decisivos de su vida y su carrera.",
+    "poster": "https://image.tmdb.org/t/p/w500/zeJSoA63LjtdJJYLrhC2rwuCg5d.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/hgML68Iji8YT5MynaI5yHhF2NI8.jpg",
     "category": "Documental",
     "genres": [
       "Documental"
     ],
     "year": "2024",
+    "rating": "6.8",
+    "updated": "2026-12-29 23:02:20",
+    "type": "series"
+  },
+  {
+    "tmdb": 287291,
+    "title": "Expedientes desclasificados con David Duchovny",
+    "plot": "Desde operaciones encubiertas y experimentos extraños hasta encubrimientos letales y dispositivos nefastos, David Duchovny revela todos los secretos gubernamentales de la historia moderna que siempre sospechamos, pero cuyas respuestas nunca se revelaron. A través de las acciones extrañas e impactantes que países de todo el mundo, y sus colaboradores, han llevado a cabo en nombre del interés nacional, investigaremos la evidencia explosiva de archivos recién desclasificados que finalmente arrojará nueva luz sobre lo que realmente sucede en las sombras.",
+    "poster": "https://image.tmdb.org/t/p/w500/7TeWOOIkoPaacOJP9ZTF0jYXHqu.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/8lHWzdHDwgK9aNepQEH8LBjc3YI.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2025",
+    "rating": "6.8",
+    "updated": "2026-12-29 23:02:20",
+    "type": "series"
+  },
+  {
+    "tmdb": 238985,
+    "title": "Matar al presidente",
+    "plot": "La mañana del 20 de diciembre de 1973, un atentado de la organización terrorista ETA acabó con la vida del Almirante Luis Carrero Blanco, en ese momento el Presidente del Gobierno de España y uno de los colaboradores más cercanos al dictador Francisco Franco. En el mismo, perdieron también la vida el chófer (José Luis Pérez Mogena) y el escolta (Juan Antonio Bueno) de Carrero Blanco.\n\nEl magnicidio tuvo consecuencias decisivas en la deriva del régimen y en los hechos inmediatamente posteriores que marcaron el rumbo hacia la Transición democrática. Sin embargo, nunca se dictó una sentencia y el caso ha sido fuente de todo tipo de interpretaciones, generadas por errores inexplicables en la investigación, fallos en los cuerpos de seguridad del Estado, desaparición y manipulación de documentos e incluso dudas sobre la autoría en solitario de ETA.",
+    "poster": "https://image.tmdb.org/t/p/w500/rrnyZTafKEe6jkHtSJWxFN0Ae3w.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/wxJUv8IkL0XiVgsWcsFIlL20Jso.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2023",
     "rating": "8",
+    "updated": "2026-12-29 23:02:20",
+    "type": "series"
+  },
+  {
+    "tmdb": 340816,
+    "title": "Sicarios",
+    "plot": "Marbella no es solo una ciudad. Es un estilo de vida identificado con lujo, aristocracia y fiestas. Muchas fiestas. Es un lugar para ver y ser visto. Pero en la Costa del Sol también hay crimen organizado, narcotráfico, blanqueo de dinero, ajustes de cuentas y sicarios. Esta historia estalla el día de una primera comunión, pero venía de lejos.",
+    "poster": "https://image.tmdb.org/t/p/w500/dSPPab7ijse6YJZxBN3afreGXdw.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/x2sRsj6TC3CbCFyYtDLoPOoE8uj.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental",
+      "Crimen",
+      "Drama"
+    ],
+    "year": "2026",
+    "rating": "6.5",
+    "updated": "2026-12-29 23:02:20",
+    "type": "series"
+  },
+  {
+    "tmdb": 70177,
+    "title": "Abstract: el arte del diseño",
+    "plot": "Adéntrate en las mentes de los diseñadores más innovadores que trabajan en una amplia gama de disciplinas y descubre cómo influye el diseño en nuestras vidas.",
+    "poster": "https://image.tmdb.org/t/p/w500/mBpWUNGlB66cP6ght7NyT3jXmWN.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/uY0D6sVLjqCgLJW0ytc5EKyJvoX.jpg",
+    "category": "Documental",
+    "genres": [
+      "Documental"
+    ],
+    "year": "2017",
+    "rating": "7.8",
     "updated": "2026-12-29 23:02:20",
     "type": "series"
   },
@@ -3054,36 +3086,6 @@
     "year": "2022",
     "rating": "7.5",
     "updated": "2026-12-26 15:01:15",
-    "type": "series"
-  },
-  {
-    "tmdb": 155973,
-    "title": "La vida secreta de nuestras mascotas",
-    "plot": "Docuserie protagonizada por animales de todo el mundo que explora la ciencia en torno a los sentidos y habilidades de las mascotas.",
-    "poster": "https://image.tmdb.org/t/p/w500/mqadJNMFPbvoHfubBmEopvxVdzy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/AuFTBI51u1hTgTnfgG0MeJVysav.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2022",
-    "rating": "7.5",
-    "updated": "2026-12-26 15:01:15",
-    "type": "series"
-  },
-  {
-    "tmdb": 1292,
-    "title": "¿Cómo lo hacen?",
-    "plot": "Luego de observar la serie, las personas nuca podrían ver los objetos ordinarios de la misma forma en que lo hacían. Entre las cosas se incluyen: un tubo de pasta de dientes, llantas de autos y bolsas de té, entre otros. Alta tecnología se ve involucrada en la creación de simples artículos de consumo y este programa le ofrece al televidente una mirada a lo que implica la elaboración de estos.",
-    "poster": "https://image.tmdb.org/t/p/w500/kH4NDOUagtj0J5hau95QGBcy4FQ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/gFBHzqK4zRT0lFZkvPtLYSGJOWU.jpg",
-    "category": "Documental",
-    "genres": [
-      "Documental"
-    ],
-    "year": "2006",
-    "rating": "7.5",
-    "updated": "2026-12-26 14:01:20",
     "type": "series"
   }
 ]
