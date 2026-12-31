@@ -1,5 +1,21 @@
 [
   {
+    "tmdb": 45,
+    "title": "Top Gear",
+    "plot": "Programa de automóviles. Toda clase de pruebas con coches y resto de vehículos, incluyendo viajes a través de desiertos, caminos tortuosos. Experimentos con motores, lanzamientos por encima de caravanas....",
+    "poster": "https://image.tmdb.org/t/p/w500/aqM6QnuhSXzjHlKbXyKUqxaGiWu.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/bJROfBstoARn6vOqqPylYLpGYDH.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality",
+      "Talk"
+    ],
+    "year": "2002",
+    "rating": "7.6",
+    "updated": "2026-12-31 08:01:25",
+    "type": "series"
+  },
+  {
     "tmdb": 293613,
     "title": "Habilidad física: Asia",
     "plot": "En esta serie de la franquicia de «Habilidad física: 100», competidores de ocho países se enfrentan en duros desafíos para llevarse la gloria… y mil millones de wones.",
@@ -12,38 +28,6 @@
     "year": "2025",
     "rating": "7.7",
     "updated": "2026-12-31 05:02:48",
-    "type": "series"
-  },
-  {
-    "tmdb": 76286,
-    "title": "Goblin Works Garage",
-    "plot": "Sin sinopsis disponible.",
-    "poster": "https://image.tmdb.org/t/p/w500/hJ1Q4R0jsOCR41JEaZjq433EVT0.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/eBorCxtmrG3ejLPwR9LqCT0z642.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2018",
-    "rating": "7.5",
-    "updated": "2026-12-31 00:02:15",
-    "type": "series"
-  },
-  {
-    "tmdb": 139798,
-    "title": "Infierno para solteros",
-    "plot": "Estos solteros con ganas de divertirse buscan el amor en una isla desierta de la que solo pueden escapar por parejas para disfrutar de noches románticas en el paraíso.",
-    "poster": "https://image.tmdb.org/t/p/w500/4M7XMjpqUtFMsv05g5D9LhULFaT.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/bkz7rStamWJxC3lp9TUpU9GR18S.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality",
-      "Comedia",
-      "Talk"
-    ],
-    "year": "2021",
-    "rating": "7.5",
-    "updated": "2026-12-31 00:02:15",
     "type": "series"
   },
   {
@@ -384,6 +368,36 @@
     "type": "series"
   },
   {
+    "tmdb": 224330,
+    "title": "Aislados con la suegra",
+    "plot": "Para competir por un premio que les cambie la vida, varias parejas se embarcan en un viaje a un paraíso terrenal, donde deberán superar duras pruebas… ¡con la ayuda de sus suegras!",
+    "poster": "https://image.tmdb.org/t/p/w500/qcBW0v3VeCXY0YmhldHt43QVh2h.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/dVo7ITxL3jrMXVsBlqnkJsmVTP8.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2023",
+    "rating": "7.5",
+    "updated": "2026-12-31 00:02:15",
+    "type": "series"
+  },
+  {
+    "tmdb": 76286,
+    "title": "Goblin Works Garage",
+    "plot": "Sin sinopsis disponible.",
+    "poster": "https://image.tmdb.org/t/p/w500/hJ1Q4R0jsOCR41JEaZjq433EVT0.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/eBorCxtmrG3ejLPwR9LqCT0z642.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2018",
+    "rating": "7.5",
+    "updated": "2026-12-31 00:02:15",
+    "type": "series"
+  },
+  {
     "tmdb": 261887,
     "title": "La banda perfecta",
     "plot": "En este innovador concurso, cantantes con talento compiten por formar el próximo gran grupo musical sin haberse visto jamás, dejando el físico fuera de juego.",
@@ -399,16 +413,18 @@
     "type": "series"
   },
   {
-    "tmdb": 224330,
-    "title": "Aislados con la suegra",
-    "plot": "Para competir por un premio que les cambie la vida, varias parejas se embarcan en un viaje a un paraíso terrenal, donde deberán superar duras pruebas… ¡con la ayuda de sus suegras!",
-    "poster": "https://image.tmdb.org/t/p/w500/qcBW0v3VeCXY0YmhldHt43QVh2h.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/dVo7ITxL3jrMXVsBlqnkJsmVTP8.jpg",
+    "tmdb": 139798,
+    "title": "Infierno para solteros",
+    "plot": "Estos solteros con ganas de divertirse buscan el amor en una isla desierta de la que solo pueden escapar por parejas para disfrutar de noches románticas en el paraíso.",
+    "poster": "https://image.tmdb.org/t/p/w500/4M7XMjpqUtFMsv05g5D9LhULFaT.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/bkz7rStamWJxC3lp9TUpU9GR18S.jpg",
     "category": "Reality",
     "genres": [
-      "Reality"
+      "Reality",
+      "Comedia",
+      "Talk"
     ],
-    "year": "2023",
+    "year": "2021",
     "rating": "7.5",
     "updated": "2026-12-31 00:02:15",
     "type": "series"
@@ -788,22 +804,6 @@
     "year": "2020",
     "rating": "8.1",
     "updated": "2026-12-31 00:02:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 45,
-    "title": "Top Gear",
-    "plot": "Programa de automóviles. Toda clase de pruebas con coches y resto de vehículos, incluyendo viajes a través de desiertos, caminos tortuosos. Experimentos con motores, lanzamientos por encima de caravanas....",
-    "poster": "https://image.tmdb.org/t/p/w500/aqM6QnuhSXzjHlKbXyKUqxaGiWu.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/bJROfBstoARn6vOqqPylYLpGYDH.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality",
-      "Talk"
-    ],
-    "year": "2002",
-    "rating": "7.6",
-    "updated": "2026-12-31 00:02:11",
     "type": "series"
   },
   {
