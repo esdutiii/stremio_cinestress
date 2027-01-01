@@ -1,19 +1,358 @@
 [
   {
-    "tmdb": 34356,
-    "title": "Tron: La resistencia",
-    "plot": "La historia habla sobre Beck, un programa joven que se convierte en el líder hábil de una revolución dentro de La Red. Su misión es liberar a su familia y amigos del reinado de Clu 2 y su secuaz el General Tesler. Beck será entrenado por Tron, el más grande guerrero que la Red ha llegado a conocer. Tron no sólo le enseñará a Beck a luchar y a controlar las habilidades de ciclo de luz que necesita, sino que será un guía y un mentor para él a medida que crece más allá de su naturaleza juvenil. Beck, a pesar de ser impulsivo, es valiente, poderoso líder y fuerte. Destinado a convertirse en el próximo Tron de La Red, Beck se convierte en el gran enemigo del General Tesler y sus fuerzas represivas.",
-    "poster": "https://image.tmdb.org/t/p/w500/dgajee1p38rJo6ndgvJRti4eqcp.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/b3HNbmtOfskwhD9TMMbcyVa3xWm.jpg",
+    "tmdb": 72442,
+    "title": "Hotel Transilvania: La serie",
+    "plot": "Hotel Transylvania: The Series se centra en los años adolecentes de la hija de Drácula, Mavis, y sus tres amigos más cercanos: Hank N Stein, Pedro y Wendy Blob. Con Drácula fuera por motivos de \"negocios de vampiro\", Mavis finalmente encuentra su oportunidad de demostrarle a su padre lo que es capaz de hacer y con la ayuda de sus amigos decide poner en funcionamiento sus ideas brillantes para poner el hotel en movimiento.\n\nLa llegada de la tía Lydia complica las cosas, puesto que, mientras Mavis y sus amigos están dispuestos a dejarse llevar y divertirse, la hermana mayor y malvada de Drácula presiona para conseguir más orden y tradición en el hotel.\n\nLa serie animada es una producción de Sony Pictures Animation y Nelvana Limited. Protagonizan la ficción Bryn McAuley (Numb Chucks), Evany Rosen (Winston Steinburger and Sir Dudley Ding Dong), Gage Munroe (My Big, Big Friend), Josep Motiki (Rescue Heroes) y Dan Chameroy (Oh No! It's an Alien Invasion).",
+    "poster": "https://image.tmdb.org/t/p/w500/a5xJ9QR96sFma6m4YWVbQkIeQqG.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/1eSAVt4jcaYCudksnGRIiI8oOfJ.jpg",
     "category": "Dibujos",
     "genres": [
       "Animación",
-      "Drama",
-      "Action & Adventure",
+      "Comedia",
       "Sci-Fi & Fantasy",
+      "Kids"
+    ],
+    "year": "2017",
+    "rating": "6.5",
+    "updated": "2027-01-01 23:01:20",
+    "type": "series"
+  },
+  {
+    "tmdb": 138505,
+    "title": "Marvel Zombis",
+    "plot": "Cuando los Vengadores sucumben a la plaga zombi, un desesperado grupo de supervivientes descubre la clave para acabar con los superpoderosos no muertos y se juega la vida recorriendo un distópico paisaje para salvar el mundo.",
+    "poster": "https://image.tmdb.org/t/p/w500/5UbrwzZUR5lcoDds2phuahFHHhi.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/lxQMxqao3vs2ehxESrkQU6acU86.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Sci-Fi & Fantasy",
+      "Animación",
+      "Action & Adventure"
+    ],
+    "year": "2025",
+    "rating": "7.2",
+    "updated": "2027-01-01 23:01:20",
+    "type": "series"
+  },
+  {
+    "tmdb": 238151,
+    "title": "Carol y el fin del mundo",
+    "plot": "Con un apocalipsis planetario inminente, una mujer a la que le cuesta asumir el fin de los días intenta buscarle sentido a la vida durante sus últimos meses en la Tierra.",
+    "poster": "https://image.tmdb.org/t/p/w500/gHJAJwaQ7CECiLMgmXU4Ji8Mzep.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/xo2JA1IaBsqIdAjtYXCbqJgG3tq.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Drama",
+      "Sci-Fi & Fantasy"
+    ],
+    "year": "2023",
+    "rating": "7.2",
+    "updated": "2027-01-01 23:01:20",
+    "type": "series"
+  },
+  {
+    "tmdb": 95557,
+    "title": "INVENCIBLE",
+    "plot": "Cuando Mark Grayson hereda superpoderes con 17 años, se convierte en uno de los héroes más grandes de la Tierra junto con su padre. Todos sus sueños se hacen realidad... hasta que sucede algo que lo cambia todo.",
+    "poster": "https://image.tmdb.org/t/p/w500/AdcfiT5FsjUooyP7CrKzEGmP9K1.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/o5QLdLh4SDkY4yDncW0qTZXETdD.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Sci-Fi & Fantasy",
+      "Action & Adventure"
+    ],
+    "year": "2021",
+    "rating": "8.6",
+    "updated": "2027-01-01 23:01:20",
+    "type": "series"
+  },
+  {
+    "tmdb": 211069,
+    "title": "Teletubbies",
+    "plot": "Los amigos prueban un nuevo baile, primero en parejas y luego todos juntos. A los Teletubbies les encanta bailar... ¡y se quieren un montón!",
+    "poster": "https://image.tmdb.org/t/p/w500/fETLDRm3d7ScIZT3Zu09LOUphw3.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/3FbkgXfphpPi1bNvlOYCiJPpYA5.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Kids",
+      "Sci-Fi & Fantasy",
+      "Animación"
+    ],
+    "year": "2022",
+    "rating": "6.1",
+    "updated": "2027-01-01 23:01:20",
+    "type": "series"
+  },
+  {
+    "tmdb": 204358,
+    "title": "Un planeta extraño",
+    "plot": "Bienvenidos a un planeta lejano no tan diferente al nuestro, con hilarantes aunque conmovedoras observaciones sobre la vida, el amor y la amistad, contadas de forma muy peculiar.",
+    "poster": "https://image.tmdb.org/t/p/w500/eb9KtnA0ED1gGI8Rmiw4fLGEeOl.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/nPGOwVnAULxHov0i0sror9GM4Ph.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia"
+    ],
+    "year": "2023",
+    "rating": "6.0",
+    "updated": "2027-01-01 23:01:20",
+    "type": "series"
+  },
+  {
+    "tmdb": 89456,
+    "title": "Primal",
+    "plot": "Un hombre de las cavernas forma un vínculo con un dinosaurio mientras luchan por sobrevivir en un mundo hostil.",
+    "poster": "https://image.tmdb.org/t/p/w500/evxTYlsABHvKkLBtwYqlW3HYnHw.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/zBfnpI8883yeQkXK2kpLavHv9Yw.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Drama",
+      "Animación",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "year": "2019",
+    "rating": "8.6",
+    "updated": "2027-01-01 23:01:20",
+    "type": "series"
+  },
+  {
+    "tmdb": 210684,
+    "title": "In the Know",
+    "plot": "Lauren Caspian es la tercera presentadora de radio pública más popular. Es un imbécil hipócrita y bien intencionado, como tú y como yo. También es un títere stop motion. Cada episodio sigue la realización de un episodio del programa de Lauren In the Know, en el que Lauren realiza entrevistas en profundidad con invitados humanos del mundo real. Lauren colabora con un equipo diverso de personal de NPR. También son marionetas y nimrods.",
+    "poster": "https://image.tmdb.org/t/p/w500/gDZwEThWQDSpMz6mVAizer14yLc.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/3cKhfBxbCqBilFrBBbJmZGiG0d1.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Comedia",
+      "Animación"
+    ],
+    "year": "2024",
+    "rating": "6.5",
+    "updated": "2027-01-01 23:01:20",
+    "type": "series"
+  },
+  {
+    "tmdb": 261069,
+    "title": "Los diezmos",
+    "plot": "Esta antología de animación reúne tres historias independientes que exploran, desde diferentes perspectivas, una de las facetas menos conocidas del vasto y distópico universo de Warhammer 40.000. Cada episodio revela los sacrificios que deben afrontar los distintos mundos del Imperium para cumplir con el Diezmo Imperial y las terribles consecuencias de incumplir esta obligación.",
+    "poster": "https://image.tmdb.org/t/p/w500/sibqrM0ln7whbYxSaIAszHxGWuy.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/aJHSYYMKOYM3d0pDZ5YnMFRGqNW.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Sci-Fi & Fantasy",
+      "Animación",
+      "Action & Adventure"
+    ],
+    "year": "2024",
+    "rating": "6.5",
+    "updated": "2027-01-01 23:01:20",
+    "type": "series"
+  },
+  {
+    "tmdb": 134364,
+    "title": "Animaladas",
+    "plot": "Un valiente zoólogo, su avispada sobrina y un nervioso ayudante exploran el mundo mientras salvan bestias salvajes en esta cómica y educativa serie animada para adultos.",
+    "poster": "https://image.tmdb.org/t/p/w500/5ka7NX03cthg8pXfX4RDHoOyNfy.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/dpcAdO4ZgpbbviyNp6q1V2bR2CK.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Comedia",
+      "Animación"
+    ],
+    "year": "2021",
+    "rating": "5",
+    "updated": "2027-01-01 23:01:20",
+    "type": "series"
+  },
+  {
+    "tmdb": 61838,
+    "title": "Barbie: La vida en la casa de sus sueños",
+    "plot": "Únete a la icónica rubia Barbie y sus fabulosos amigos en las aventuras de detrás de las cámaras en esta animada serie web.",
+    "poster": "https://image.tmdb.org/t/p/w500/9gj2wYYIUg78qhgcg2IgeYU1yIg.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/6ZYaLOle3iKOHlXqADnxt592v3O.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
       "Familia"
     ],
     "year": "2012",
+    "rating": "7.6",
+    "updated": "2027-01-01 22:01:13",
+    "type": "series"
+  },
+  {
+    "tmdb": 106925,
+    "title": "YOLO: Crystal Fantasy",
+    "plot": "Sigue a las fiesteras australianas Sarah y Rachel mientras buscan momentos divertidos, nuevas experiencias, vibraciones positivas y horóscopos esperanzadores en la extraña ciudad de Wollongong. La búsqueda de Sarah es encontrar el amor, mientras que Rachel está hambrienta de caos, lo que a menudo los pone en conflicto cuando se encuentran con australianos surrealistas, extrañas criaturas de la selva y nómadas excéntricos.",
+    "poster": "https://image.tmdb.org/t/p/w500/skQ2X9dkXLqnb2PaBssEX9Znxy5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/aiIJGelIPKQ0NmnUqLamBSZrPxV.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Comedia",
+      "Animación"
+    ],
+    "year": "2020",
+    "rating": "7.2",
+    "updated": "2027-01-01 22:01:13",
+    "type": "series"
+  },
+  {
+    "tmdb": 251091,
+    "title": "Star Wars: Crónicas del Imperio",
+    "plot": "Una joven vengativa y un ex Jedi navegan por el despiadado Imperio Galáctico durante diferentes épocas, y sus decisiones divergentes moldean sus destinos en una galaxia que cambia rápidamente.",
+    "poster": "https://image.tmdb.org/t/p/w500/oU1Vy0tDktgwyq2IZXdb3tvogh8.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/sMxOqjwaHHXuBnHkvVyzqcOPMVF.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Sci-Fi & Fantasy",
+      "Action & Adventure"
+    ],
+    "year": "2024",
+    "rating": "7.3",
+    "updated": "2027-01-01 22:01:13",
+    "type": "series"
+  },
+  {
+    "tmdb": 653,
+    "title": "Metalocalipsis",
+    "plot": "Dethklok han llegado para hacer del mundo un lugar mucho pero mucho más…BRUTAL",
+    "poster": "https://image.tmdb.org/t/p/w500/aJ8e3EjggpnnGOPjLRUka6lt1Ly.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/59dbAk7XhoPyk4V9TsOigeaf3yf.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia"
+    ],
+    "year": "2006",
+    "rating": "7.5",
+    "updated": "2027-01-01 22:01:13",
+    "type": "series"
+  },
+  {
+    "tmdb": 2429,
+    "title": "Aaahhh!!! Monstruos",
+    "plot": "Es una serie de la televisión animada norteamericana sobre unos monstruos juveniles en entrenamiento, desarrollado por Klasky Csupo para Nickelodeon. La serie corrió para las cuatro estaciones en los Estados Unidos principales de Nickelodeon y se reestrenó en Nicktoons hasta 2006. La serie se enfoca en particular en tres monstruos (Ickis, Oblina, y Krumm) quienes asisten a una escuela para monstruos bajo un vertedero de la ciudad y aprenden a asustar a los humanos. Muchos de los episodios se resuelven alrededor de los monstruos que salen a la superficie para realizar los sustos como las asignaciones de la clase. Al parecer, la serie tiene lugar en un basural fuera del área de la ciudad de Nueva York, más probablemente en Nueva Jersey. Al contrario de la inmensa mayoría de producciones animadas, las tres voces principales (Charles Adler, Christine Cavanaugh y David Eccles) grabaron sus líneas juntos en el mismo estudio.",
+    "poster": "https://image.tmdb.org/t/p/w500/fnh1Mi108eNKayutKLSqesFgaRv.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/cvzpcE68wfD8FenvQlXw8eKPGRX.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Familia",
+      "Sci-Fi & Fantasy",
+      "Kids"
+    ],
+    "year": "1994",
+    "rating": "7.7",
+    "updated": "2027-01-01 22:01:13",
+    "type": "series"
+  },
+  {
+    "tmdb": 60554,
+    "title": "Star Wars Rebels",
+    "plot": "Star Wars Rebels retoma la tradición épica de la legendaria saga Star Wars con nuevas y emocionantes aventuras llenas de acción.  La galaxia está pasando por un período oscuro cuando el maligno Imperio Galáctico acota el cerco de su poder de un mundo a otro. Cuando comienza la serie, las fuerzas imperiales han ocupado un planeta remoto que gobiernan con puño de hierro, amargándoles la existencia a sus habitantes.\n\nEl variado grupo de inteligentes tripulantes a bordo de la nave estelar el Espíritu está entre un grupo selecto que cuenta con la valentía necesaria para enfrentarse al Imperio.\n\nJuntos, los miembros de este dispar grupo se enfrentarán a nuevos y amenazantes enemigos, se encontrarán con adversarios variopintos y se embarcarán en apasionantes aventuras para convertirse en héroes capaces de iniciar una rebelión.",
+    "poster": "https://image.tmdb.org/t/p/w500/y9YbU2SfQkdeTB64EYa9ePW2tWd.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/8BNjxMJMFp0BgqMh4PyuwZMXxh1.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Action & Adventure",
+      "Animación",
+      "Sci-Fi & Fantasy"
+    ],
+    "year": "2014",
+    "rating": "7.7",
+    "updated": "2027-01-01 22:01:13",
+    "type": "series"
+  },
+  {
+    "tmdb": 86501,
+    "title": "Tigtone",
+    "plot": "Un héroe adicto a la búsqueda se abre camino a través de un universo de fantasía satírica con ferocidad melodramática, siempre obedeciendo la letra de la ley pero nunca su espíritu.",
+    "poster": "https://image.tmdb.org/t/p/w500/35iIZANE4UTP3trCrVjZZVMcYf0.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/37eSTo6jjELb7LsOQZrlfDKeu88.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Action & Adventure",
+      "Animación",
+      "Comedia"
+    ],
+    "year": "2019",
+    "rating": "6.4",
+    "updated": "2027-01-01 22:01:13",
+    "type": "series"
+  },
+  {
+    "tmdb": 539517,
+    "title": "Constantine: Ciudad de Demonios",
+    "plot": "10 años después de un trágico error, un padre de familia, Chas, y un detective, John Constantine, intentan curar a la hija de Chas, Trish, de un misterioso coma. Con la ayuda de la Enfermera Pesadilla, la influyente Reina de los Ángeles y el brutal dios azteca Mictlantecuhtli, la pareja tendrá que enfrentarse al demonio Beroul para salvar el alma de Trish.",
+    "poster": "https://image.tmdb.org/t/p/w500/dboNLFpCn4BBFUuFXNvOtf9Ty8J.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/dPPjBf74W1j8va6KvDGePaJcqm7.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Fantasía",
+      "Animación",
+      "Terror",
+      "Acción"
+    ],
+    "year": "2018",
+    "rating": "7.6",
+    "updated": "2027-01-01 22:01:13",
+    "type": "movie"
+  },
+  {
+    "tmdb": 94280,
+    "title": "Steven Universe Future",
+    "plot": "\"Steven Universe: Future\" servirá como epílogo para la saga.",
+    "poster": "https://image.tmdb.org/t/p/w500/fDdIlvGhBNnljro1ON6T9Q3hRpq.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2yCZ1xzTNhX9d0rAGre58eBJEO5.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Action & Adventure",
+      "Comedia",
+      "Sci-Fi & Fantasy",
+      "Familia"
+    ],
+    "year": "2019",
+    "rating": "8.1",
+    "updated": "2027-01-01 22:01:13",
+    "type": "series"
+  },
+  {
+    "tmdb": 121567,
+    "title": "Koala Man",
+    "plot": "Koala Man narra la historia de Kevin, un padre de mediana edad, y su alter ego de identidad secreta cuyo único superpoder es tener una pasión obsesiva por cumplir las normas y acabar con el crimen del pueblo de Dapto. Koala Man se embarca en una misión por limpiar su pueblo de maldad, arrastrando en ocasiones a su familia, algo descontenta, a sus extravagantes aventuras.",
+    "poster": "https://image.tmdb.org/t/p/w500/omhNXYjGpx0d3ovdTSLh27XjXCa.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/64j3QBLDvPE5VXU8yUboVmuy9Sn.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia"
+    ],
+    "year": "2023",
+    "rating": "6.5",
+    "updated": "2027-01-01 22:01:13",
+    "type": "series"
+  },
+  {
+    "tmdb": 657,
+    "title": "La vida moderna de Rocko",
+    "plot": "Rocko's Modern Life (La vida moderna de Rocko en español) es una serie animada creada en 1993 en Estados Unidos por Joe Murray y trasmitida por la cadena Nickelodeon donde formó parte de los primeros Nicktoons. Esta serie animada trata de un wallaby pequeño llamado Rocko que vivía en una ciudad llamada O-Town con su perro Spunky y otros personajes.",
+    "poster": "https://image.tmdb.org/t/p/w500/yhpkWk87M37VRDwNNPyKZvM4Qn6.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/f0ILH7zFjiE4aC6Kyu5i8uQOEY9.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Kids"
+    ],
+    "year": "1993",
     "rating": "7.5",
     "updated": "2027-01-01 22:01:13",
     "type": "series"
@@ -38,357 +377,20 @@
     "type": "series"
   },
   {
-    "tmdb": 85000,
-    "title": "The Shivering Truth",
-    "plot": "The Shivering Truth es una minúscula ómnibus propulsora en miniatura de diapositivas dolorosas y desenfrenadas, todas goteando con el efecto naranja de la lógica de los sueños. Una serie de parábolas emocionales poco vinculadas sobre historias dentro de cuentos que se arrastraron desde las cavernas más profundas de su mente inconsciente y se animaron amorosamente en el movimiento de parada, en otras palabras, es la verdad.",
-    "poster": "https://image.tmdb.org/t/p/w500/b7jy4Ijpkr33VNdpeWXvTP0mVZR.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/fhdEdDXlrhqvZTH0dkILYkmE82q.jpg",
+    "tmdb": 34356,
+    "title": "Tron: La resistencia",
+    "plot": "La historia habla sobre Beck, un programa joven que se convierte en el líder hábil de una revolución dentro de La Red. Su misión es liberar a su familia y amigos del reinado de Clu 2 y su secuaz el General Tesler. Beck será entrenado por Tron, el más grande guerrero que la Red ha llegado a conocer. Tron no sólo le enseñará a Beck a luchar y a controlar las habilidades de ciclo de luz que necesita, sino que será un guía y un mentor para él a medida que crece más allá de su naturaleza juvenil. Beck, a pesar de ser impulsivo, es valiente, poderoso líder y fuerte. Destinado a convertirse en el próximo Tron de La Red, Beck se convierte en el gran enemigo del General Tesler y sus fuerzas represivas.",
+    "poster": "https://image.tmdb.org/t/p/w500/dgajee1p38rJo6ndgvJRti4eqcp.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/b3HNbmtOfskwhD9TMMbcyVa3xWm.jpg",
     "category": "Dibujos",
     "genres": [
-      "Comedia",
-      "Animación"
-    ],
-    "year": "2018",
-    "rating": "7.4",
-    "updated": "2027-01-01 22:01:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 106925,
-    "title": "YOLO: Crystal Fantasy",
-    "plot": "Sigue a las fiesteras australianas Sarah y Rachel mientras buscan momentos divertidos, nuevas experiencias, vibraciones positivas y horóscopos esperanzadores en la extraña ciudad de Wollongong. La búsqueda de Sarah es encontrar el amor, mientras que Rachel está hambrienta de caos, lo que a menudo los pone en conflicto cuando se encuentran con australianos surrealistas, extrañas criaturas de la selva y nómadas excéntricos.",
-    "poster": "https://image.tmdb.org/t/p/w500/skQ2X9dkXLqnb2PaBssEX9Znxy5.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/aiIJGelIPKQ0NmnUqLamBSZrPxV.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Comedia",
-      "Animación"
-    ],
-    "year": "2020",
-    "rating": "7.2",
-    "updated": "2027-01-01 22:01:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 131,
-    "title": "Centinelas del espacio",
-    "plot": "Tres figuras mitológicas se unen para proteger la supervivencia de la raza humana. Hércules, el hombre con superpoderes; Astrea, capaz de asumir cualquier forma animal; y Mercurio, el atleta que puede alcanzar la velocidad de la luz. Todos ellos forman el equipo más grande que la tierra haya conocido jamás. ¡Son los Centinelas del Espacio!.",
-    "poster": "https://image.tmdb.org/t/p/w500/pc4W8UW3hCbvSHrrbBFuCaGXhRu.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/3AObnfSKY8IyZblXVrv9bIBn2pd.jpg",
-    "category": "Dibujos",
-    "genres": [
+      "Animación",
+      "Drama",
+      "Action & Adventure",
       "Sci-Fi & Fantasy",
-      "Animación"
-    ],
-    "year": "1977",
-    "rating": "8.6",
-    "updated": "2027-01-01 22:01:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 134364,
-    "title": "Animaladas",
-    "plot": "Un valiente zoólogo, su avispada sobrina y un nervioso ayudante exploran el mundo mientras salvan bestias salvajes en esta cómica y educativa serie animada para adultos.",
-    "poster": "https://image.tmdb.org/t/p/w500/5ka7NX03cthg8pXfX4RDHoOyNfy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/dpcAdO4ZgpbbviyNp6q1V2bR2CK.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Comedia",
-      "Animación"
-    ],
-    "year": "2021",
-    "rating": "5",
-    "updated": "2027-01-01 22:01:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 92684,
-    "title": "Los últimos frikis del mundo",
-    "plot": "Jack Sullivan es un niño huérfano de 13 años que vive junto a su panda de amigos en una casa asentada en un árbol mientras juegan a videojuegos y luchan contra zombies tras sufrir un apocalipsis mundial.",
-    "poster": "https://image.tmdb.org/t/p/w500/lTpGn2hgB0WGFGp6Q6ArkEWWTsk.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/8mNQpab95fhyR2JF4nJ6dIORwKJ.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Sci-Fi & Fantasy"
-    ],
-    "year": "2019",
-    "rating": "8.1",
-    "updated": "2027-01-01 22:01:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 61838,
-    "title": "Barbie: La vida en la casa de sus sueños",
-    "plot": "Únete a la icónica rubia Barbie y sus fabulosos amigos en las aventuras de detrás de las cámaras en esta animada serie web.",
-    "poster": "https://image.tmdb.org/t/p/w500/9gj2wYYIUg78qhgcg2IgeYU1yIg.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/6ZYaLOle3iKOHlXqADnxt592v3O.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
       "Familia"
     ],
     "year": "2012",
-    "rating": "7.6",
-    "updated": "2027-01-01 22:01:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 79093,
-    "title": "Star Wars: La Resistencia",
-    "plot": "Kazuda Xiono, un joven piloto de la Resistencia, tiene una misión secreta para investigar la Primera Orden, una amenaza creciente en la galaxia.",
-    "poster": "https://image.tmdb.org/t/p/w500/qLl4lZwcm7MJk6U3Kk0QCmfWOU9.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/Ad2y46YKP2u81bsR4axajbbJKwS.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Sci-Fi & Fantasy",
-      "Animación",
-      "Action & Adventure"
-    ],
-    "year": "2018",
-    "rating": "6.0",
-    "updated": "2027-01-01 22:01:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 2745,
-    "title": "Aladdin",
-    "plot": "Basada en la éxitosa película que se estrenó en 1992, Aladdín - La Serie nos trae las trepidante aventuras diarias de Aladdin y su pandilla. En la serie la princesa Jasmine es tan protagonista como Aladdin y muchas veces es ella quien resuelve los líos en los que se ven metidos; el Genio, ya no vive en la lámpara mágica y por lo tanto no puede hacer desaparecer los problemas tan fácilmente como antes; Iago el loro, ha cambiado de bando y ahora es fiel a Aladdin ; Abu el travieso mono que junto con Iago siempre causan destrozos; y la Alfombra. En cada episodio Aladdin y su pandilla tendrán que vérselas con bandas de ladrones, bestias, espíritus y hechicheros. Y cuando creen que las cosas recobran la calma, siempre queda el Gran Tiburón de Arena para fastidiarlo todo. Incluso con un Genio, un loro, un mono y una alfombra mágica para ayudarles, Aladdin y Jasmine no podrán bajar la guardia ni un segundo.",
-    "poster": "https://image.tmdb.org/t/p/w500/tsDlDLIscp4untKlHU2PxnlkeHF.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/m33dSJeJ16tWTFA0CdWS1lwAxCW.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Action & Adventure",
-      "Animación",
-      "Comedia",
-      "Sci-Fi & Fantasy",
-      "Kids"
-    ],
-    "year": "1994",
-    "rating": "7.0",
-    "updated": "2027-01-01 22:01:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 121567,
-    "title": "Koala Man",
-    "plot": "Koala Man narra la historia de Kevin, un padre de mediana edad, y su alter ego de identidad secreta cuyo único superpoder es tener una pasión obsesiva por cumplir las normas y acabar con el crimen del pueblo de Dapto. Koala Man se embarca en una misión por limpiar su pueblo de maldad, arrastrando en ocasiones a su familia, algo descontenta, a sus extravagantes aventuras.",
-    "poster": "https://image.tmdb.org/t/p/w500/omhNXYjGpx0d3ovdTSLh27XjXCa.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/64j3QBLDvPE5VXU8yUboVmuy9Sn.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia"
-    ],
-    "year": "2023",
-    "rating": "6.5",
-    "updated": "2027-01-01 22:01:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 291212,
-    "title": "Matadrones",
-    "plot": "Una conmovedora historia sobre \"destruir a los humanos\". Uzi, una sardónica curritodrón en rebeldía, se hace amiga de N, un entusiasta y optimista desmontadrón enviado para destruirla, creando lo que podemos suponer es una relación muy mala para la humanidad.",
-    "poster": "https://image.tmdb.org/t/p/w500/mooF7UXq8HPxw1WUjQP74YfmxiE.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/acK2nRUIjL8YaSSoJAKapTneHZL.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Action & Adventure",
-      "Familia",
-      "Sci-Fi & Fantasy",
-      "Comedia",
-      "Misterio"
-    ],
-    "year": "2021",
-    "rating": "8.5",
-    "updated": "2027-01-01 22:01:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 251091,
-    "title": "Star Wars: Crónicas del Imperio",
-    "plot": "Una joven vengativa y un ex Jedi navegan por el despiadado Imperio Galáctico durante diferentes épocas, y sus decisiones divergentes moldean sus destinos en una galaxia que cambia rápidamente.",
-    "poster": "https://image.tmdb.org/t/p/w500/oU1Vy0tDktgwyq2IZXdb3tvogh8.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/sMxOqjwaHHXuBnHkvVyzqcOPMVF.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Sci-Fi & Fantasy",
-      "Action & Adventure"
-    ],
-    "year": "2024",
-    "rating": "7.3",
-    "updated": "2027-01-01 22:01:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 203085,
-    "title": "Star Wars: Las crónicas jedi",
-    "plot": "Adéntrate en la historia de dos jedi muy distintos: Ahsoka Tano y el Conde Dooku. Ambos serán puestos a prueba y tendrán que tomar decisiones que marcarán su destino.",
-    "poster": "https://image.tmdb.org/t/p/w500/6fNxi42CTphmvTiXHSWh2ojtrBC.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/vp52Er9JebGn49GG37jFTwx15Lw.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Sci-Fi & Fantasy",
-      "Action & Adventure"
-    ],
-    "year": "2022",
-    "rating": "7.9",
-    "updated": "2027-01-01 22:01:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 539517,
-    "title": "Constantine: Ciudad de Demonios",
-    "plot": "10 años después de un trágico error, un padre de familia, Chas, y un detective, John Constantine, intentan curar a la hija de Chas, Trish, de un misterioso coma. Con la ayuda de la Enfermera Pesadilla, la influyente Reina de los Ángeles y el brutal dios azteca Mictlantecuhtli, la pareja tendrá que enfrentarse al demonio Beroul para salvar el alma de Trish.",
-    "poster": "https://image.tmdb.org/t/p/w500/dboNLFpCn4BBFUuFXNvOtf9Ty8J.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/dPPjBf74W1j8va6KvDGePaJcqm7.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Fantasía",
-      "Animación",
-      "Terror",
-      "Acción"
-    ],
-    "year": "2018",
-    "rating": "7.6",
-    "updated": "2027-01-01 22:01:13",
-    "type": "movie"
-  },
-  {
-    "tmdb": 962,
-    "title": "Jonny Quest",
-    "plot": "Jonny Quest es un joven que junto a su padre el Doctor Benton, recorren el mundo en busca de aventuras, en sus viajes los acompaña el piloto Roger, encargado de los diferentes transportes. Juntos se enfrentaron a múltiples delincuentes internacionales y grandes peligros.",
-    "poster": "https://image.tmdb.org/t/p/w500/r2KUXlkfGdUz8wKir0gznnXymsh.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/RzL0xt6aOyzhLyqVgiGxQCf0Gf.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Action & Adventure",
-      "Animación"
-    ],
-    "year": "1964",
-    "rating": "8.0",
-    "updated": "2027-01-01 22:01:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 15260,
-    "title": "Hora de aventuras",
-    "plot": "Un niño de 12 años y su mejor amigo, un sabio perro de 28 años con poderes mágicos, se embarcan en una serie de aventuras surrealistas.",
-    "poster": "https://image.tmdb.org/t/p/w500/vpnV0g2VOounP0kHNi86oBPceMY.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/d8rse1RgMzXwmZvBpDvcG1VUO2Y.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Sci-Fi & Fantasy"
-    ],
-    "year": "2010",
-    "rating": "8.5",
-    "updated": "2027-01-01 22:01:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 128255,
-    "title": "Transformers: La guerra por Cybertron - Reino",
-    "plot": "La carrera desesperada por llegar a la Chispa Suprema termina en un extraño planeta, mientras que el futuro colisiona con el presente.",
-    "poster": "https://image.tmdb.org/t/p/w500/1HQEdk7gsLvECRzycwxW2m0o4xW.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/n0FYv29sC8R2vX4ZkzTzosMGTW8.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Action & Adventure",
-      "Sci-Fi & Fantasy"
-    ],
-    "year": "2021",
-    "rating": "7.6",
-    "updated": "2027-01-01 22:01:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 325,
-    "title": "La Patrulla Galáctica",
-    "plot": "En el año 2086, dos pacíficos extraterrestres viajaron a la Tierra buscando nuestra ayuda. En agradecimiento, nos dieron los planos del primer hiper impulsor, lo que permitió a la humanidad abrir los caminos a las estrellas. Así se reunió después un equipo selecto que protegería a la Alianza planetaria; exploradores valerosos, devotos de los más altos ideales de justicia, y dedicados a preservar ley y orden en la nueva frontera.",
-    "poster": "https://image.tmdb.org/t/p/w500/xeEDA90HHD925AD0Henrln9N3o6.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/qfUfiI8kLiSvBfQoPB89R6Re5rO.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Western",
-      "Action & Adventure"
-    ],
-    "year": "1986",
-    "rating": "7.7",
-    "updated": "2027-01-01 22:01:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 2650,
-    "title": "Los Centuriones",
-    "plot": "El Doctor Terror y su compañero Hacker unieron sus fuerzas para conquistar al mundo, solo una fuerza es capaz de detenerlos, la fuerza de tres hombres, quienes con la ayuda de un rayo especial pueden ser enviados a cualquier lugar. Con un increíble sistema de armas de ataque manejado desde la estacion espacial SkyBold, se convierten en el poder supremo del Hombre y la Máquina: Max Ray, especialista en las operaciones marinas, Jake Rockwell, especialista en las operaciones terrestres, y Ace McCloud, especialista en las operaciones aereas... Han unidos sus fuerzas contra el crimen y son: Los Centuriones",
-    "poster": "https://image.tmdb.org/t/p/w500/iQpTDb8VTMylGRK861BPxkLwVbs.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/d5INXBI1fDN0fHjMba7ZUyzAifJ.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Kids",
-      "Action & Adventure",
-      "Sci-Fi & Fantasy"
-    ],
-    "year": "1986",
-    "rating": "7.6",
-    "updated": "2027-01-01 22:01:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 122486,
-    "title": "Birdgirl",
-    "plot": "Después de ser nombrada directora ejecutiva de la corporación más grande y más absurda del mundo, Sebben & Sebben, Judy Ken Sebben, también conocida como Birdgirl, tiene que encontrar una manera de mantener el equilibrio entre su vida laboral y la de superhéroe.",
-    "poster": "https://image.tmdb.org/t/p/w500/vL4O0WQG4P4O8MpbmIRrVUFNMGC.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/zc0mxafWd2q99E5UCXcyXNn6U7M.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia"
-    ],
-    "year": "2021",
-    "rating": "6",
-    "updated": "2027-01-01 22:01:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 49289,
-    "title": "Marsupilami",
-    "plot": "Marsupilami is an animated series based on the original Marsupilami comics created by André Franquin. It was produced by Marathon Media and later, Samka Productions. Its first season was simply known as Marsupilami, however the series has been renamed multiple times throughout its run.",
-    "poster": "https://image.tmdb.org/t/p/w500/cO6EiGXSVXKncYqoPsi5UcY1q22.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/hh7kINwN2tHyIkqgOubuNtNjzCl.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia"
-    ],
-    "year": "2000",
-    "rating": "6.3",
-    "updated": "2027-01-01 22:01:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 504,
-    "title": "El Show de Ren y Stimpy",
-    "plot": "Ren y Stimpy era una serie animada de caricaturas para televisión creada por el animador canadiense John Kricfalusi, también conocido como John K. Los protagonistas son Ren Höek, un perro chihuahua neurótico, y Stimpson J. Gato, un gato bobalicón, que tienen aventuras carentes de cualquier sentido que recuerdan en ocasiones la era dorada de las caricaturas. A pesar de pertenecer a la cadena de televisión infantil Nickelodeon, la caricatura mantuvo una reputación de subversiva. En efecto, la serie expandió los límites del buen gusto en sus días con un humor por demás grotesco, excedido únicamente por las bufonadas de Beavis and Butthead o The Brothers Grunt. A pesar de ser generalmente considerado de \"poca cultura\", la serie incluye también una inteligente sátira a la cultura norteamericana y en ocasiones logró incomodar tanto a espectadores como a portavoces del gobierno. Nickelodeon eventualmente despidió a Kricfalusi de su propia creación y fue censurando la caricatura hasta convertirla en apenas un vestigio de sus inicios.",
-    "poster": "https://image.tmdb.org/t/p/w500/u4YZhMms48mgP756hniUcw6PQPU.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/jmGU6Ku6Tvr1CQhyKfLqwBxL8Wz.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Sci-Fi & Fantasy",
-      "Comedia",
-      "Familia"
-    ],
-    "year": "1991",
     "rating": "7.5",
     "updated": "2027-01-01 22:01:13",
     "type": "series"
@@ -411,299 +413,36 @@
     "type": "series"
   },
   {
-    "tmdb": 2429,
-    "title": "Aaahhh!!! Monstruos",
-    "plot": "Es una serie de la televisión animada norteamericana sobre unos monstruos juveniles en entrenamiento, desarrollado por Klasky Csupo para Nickelodeon. La serie corrió para las cuatro estaciones en los Estados Unidos principales de Nickelodeon y se reestrenó en Nicktoons hasta 2006. La serie se enfoca en particular en tres monstruos (Ickis, Oblina, y Krumm) quienes asisten a una escuela para monstruos bajo un vertedero de la ciudad y aprenden a asustar a los humanos. Muchos de los episodios se resuelven alrededor de los monstruos que salen a la superficie para realizar los sustos como las asignaciones de la clase. Al parecer, la serie tiene lugar en un basural fuera del área de la ciudad de Nueva York, más probablemente en Nueva Jersey. Al contrario de la inmensa mayoría de producciones animadas, las tres voces principales (Charles Adler, Christine Cavanaugh y David Eccles) grabaron sus líneas juntos en el mismo estudio.",
-    "poster": "https://image.tmdb.org/t/p/w500/fnh1Mi108eNKayutKLSqesFgaRv.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/cvzpcE68wfD8FenvQlXw8eKPGRX.jpg",
+    "tmdb": 65564,
+    "title": "Bunnicula",
+    "plot": "Una aventura de comedia oscura sobre Bunnicula, un conejo vampiro, Mina, su dueño y sus dos mascotas, el gato Chester y el perro Harold. En lugar de sangre, Bunnicula se alimenta de zanahorias para mantenerse, lo que le otorga súper habilidades que le resultan útiles en sus escapadas y las de sus amigos.",
+    "poster": "https://image.tmdb.org/t/p/w500/zpL2TN3GsvwiA0XJjpaJSwdV5Wo.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/sPlk2lRWANurhAevUaa4TOngZev.jpg",
     "category": "Dibujos",
     "genres": [
-      "Animación",
-      "Comedia",
-      "Familia",
-      "Sci-Fi & Fantasy",
-      "Kids"
-    ],
-    "year": "1994",
-    "rating": "7.7",
-    "updated": "2027-01-01 22:01:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 86501,
-    "title": "Tigtone",
-    "plot": "Un héroe adicto a la búsqueda se abre camino a través de un universo de fantasía satírica con ferocidad melodramática, siempre obedeciendo la letra de la ley pero nunca su espíritu.",
-    "poster": "https://image.tmdb.org/t/p/w500/35iIZANE4UTP3trCrVjZZVMcYf0.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/37eSTo6jjELb7LsOQZrlfDKeu88.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Action & Adventure",
-      "Animación",
-      "Comedia"
-    ],
-    "year": "2019",
-    "rating": "6.4",
-    "updated": "2027-01-01 22:01:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 158139,
-    "title": "El Punto Muerto: Un parque paranormal",
-    "plot": "Dos adolescentes y un perro que habla unen fuerzas para combatir demonios en un parque temático encantado... y tal vez salvar al mundo de un apocalipsis sobrenatural.",
-    "poster": "https://image.tmdb.org/t/p/w500/hWN2Y6smsfxffPUCYPHihXDqbnP.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/7KoIehYxRHb14b4YTfFzXHnTRKU.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Kids"
-    ],
-    "year": "2022",
-    "rating": "7.1",
-    "updated": "2027-01-01 22:01:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 2286,
-    "title": "Los Auténticos Cazafantasmas",
-    "plot": "Es una serie de animación basada en la película Los cazafantasmas, que fue un gran éxito de los años 1980. Esta serie se realizó entre los años 1986 y 1991, y fue producida por Columbia Pictures y DiC Entertainment. El títuloReal («Verdaderos») estuvo en disputa con la compañía Filmation y su propia versión animada de Los Cazafantasmas (The Original Ghostbusters). La serie continúa las aventuras de los doctores Peter Venkman, Egon Spengler y Ray Stantz, de Winston Zeddemore, la secretaria Janine Melnitz y su mascota, el fantasma Slimer (Pegajoso en Latinoamérica o Moquete en la versión española), en el negocio de la investigación de fenómenos paranormales.",
-    "poster": "https://image.tmdb.org/t/p/w500/kLquadlhGPfpKHkVNRgrq0tzHkL.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/vA0rSXM1gwpiefyJamQBvMbIb4B.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Action & Adventure",
       "Animación",
       "Comedia",
       "Kids",
-      "Sci-Fi & Fantasy",
-      "Familia"
-    ],
-    "year": "1986",
-    "rating": "7.6",
-    "updated": "2027-01-01 22:01:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 3122,
-    "title": "Star Wars: Clone Wars",
-    "plot": "Serie animada situada dentro del universo de Star Wars. La serie se da en medio de la Guerras Clon entre la República galáctica bajo el liderazgo del Canciller Palpatine, y la Confederación de Sistemas Independientes bajo el liderazgo del Conde Dooku.",
-    "poster": "https://image.tmdb.org/t/p/w500/jKfAVTGkf9qpGPZ4E1pNKdW6vra.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/6Bsfr4QipqfAMlv9DCk8zNACvUG.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Action & Adventure",
-      "Animación",
-      "Sci-Fi & Fantasy",
-      "Drama"
-    ],
-    "year": "2003",
-    "rating": "7.8",
-    "updated": "2027-01-01 22:01:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 1992,
-    "title": "Star Trek: La serie animada",
-    "plot": "Star Trek: The Animated Series (también conocida como The Animated Adventures of Gene Roddenberry's Star Trek), en español titulada Star Trek: La serie animada, es una serie animada de televisión estadounidense de ciencia ficción ubicada en el universo ficticio de Star Trek y continuación de Star Trek: La serie original. Fue transmitida bajo el nombre Star Trek, pero se la conoció con este largo nombre (o su abreviación ST:TAS o TAS) para diferenciarla de la serie original.",
-    "poster": "https://image.tmdb.org/t/p/w500/kvWG0bsLVQt23gZO6DI1mPosLxZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/vmcng2XQ2PoTAOB2b4Axh7Wmmjj.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Drama",
       "Sci-Fi & Fantasy"
     ],
-    "year": "1973",
-    "rating": "6.8",
+    "year": "2016",
+    "rating": "6.0",
     "updated": "2027-01-01 22:01:13",
     "type": "series"
   },
   {
-    "tmdb": 79356,
-    "title": "Tuca y Bertie",
-    "plot": "Una tucán muy despreocupada y una zorzal muy insegura son buenas amigas que se ayudan mutuamente a sortear los altibajos de la vida.",
-    "poster": "https://image.tmdb.org/t/p/w500/ibj6C3tKUJWv4thEDZNWnnTuTpf.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/4jj1tHgDFJebTe2F9a77WMsS5zU.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Comedia",
-      "Animación"
-    ],
-    "year": "2019",
-    "rating": "6.9",
-    "updated": "2027-01-01 22:01:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 93456,
-    "title": "Gru 2. Mi villano favorito",
-    "plot": "La película de animación de los estudios Universal, giraba en torno a una apacible y colorida población en la que vivía el malvado Gru. Ayudado por su batallón de Minions, unos pequeños seres de color amarillo, intentaron robar la Luna, aunque no todo acabó como esperaban. Tres niñas curiosas y algo traviesas se cruzaron en su camino, entorpeciéndole todos sus planes y conviertiendo su objetivo en una alocada hazaña interestelar.  Ahora, 'Gru, mi villano favorito 2', narra una nueva aventura en la que Gru volverá a estar acompañado de simpáticos humanoides.",
-    "poster": "https://image.tmdb.org/t/p/w500/hhksXOBVJ6Mu2BwAFgPJwZxNisd.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/uD267eSiACfWLxp47t3gYymOQRj.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Familia",
-      "Ciencia ficción"
-    ],
-    "year": "2013",
-    "rating": "6.9",
-    "updated": "2027-01-01 22:01:13",
-    "type": "movie"
-  },
-  {
-    "tmdb": 2300,
-    "title": "Space Jam",
-    "plot": "Bugs Bunny y su equipo desafían a los Nerdlucks (un grupo de pequeños extraterrestres) a un partido de baloncesto para decidir si los Looney Tunes permanecen en la Tierra o se trasladan a una lejana galaxia para trabajar en un parque de atracciones de Montaña Tontolandia. Los Nerdlucks cuentan con una poderosa arma secreta que los hace superiores: se han apoderado de las mejores cualidades de las estrellas de la NBA (Charles Barkley y Patrick Ewing). Pero también los Looney poseen un arma secreta: ¡Michael Jordan!",
-    "poster": "https://image.tmdb.org/t/p/w500/2yyw20gloVgbzR9a5B15GqPdqux.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/lWybXICZZpxnSvWSOW53XxTERUg.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Familia",
-      "Ciencia ficción",
-      "Fantasía",
-      "Comedia",
-      "Animación"
-    ],
-    "year": "1996",
-    "rating": "6.8",
-    "updated": "2027-01-01 22:01:13",
-    "type": "movie"
-  },
-  {
-    "tmdb": 6029,
-    "title": "Hot Wheels AcceleRacers - Shorts",
-    "plot": "El espectáculo toma los autos de juguete Hot Wheels de Mattel y los pone en una situación de reinicio, con carreras que recuerdan a Tron. Esta es una serie de secuelas de Hot Wheels World Race. Ambos espectáculos tienen lugar en California. Sony BMG distribuía una banda sonora y los juguetes se vendieron en las tiendas y se regalaron en la comida feliz de McDonald's.",
-    "poster": "https://image.tmdb.org/t/p/w500/bnP13nx6bgJ5fzqZSlknIaztvQd.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/bnP13nx6bgJ5fzqZSlknIaztvQd.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Sci-Fi & Fantasy",
-      "Action & Adventure",
-      "Animación"
-    ],
-    "year": "2005",
-    "rating": "9.5",
-    "updated": "2027-01-01 22:01:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 653,
-    "title": "Metalocalipsis",
-    "plot": "Dethklok han llegado para hacer del mundo un lugar mucho pero mucho más…BRUTAL",
-    "poster": "https://image.tmdb.org/t/p/w500/aJ8e3EjggpnnGOPjLRUka6lt1Ly.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/59dbAk7XhoPyk4V9TsOigeaf3yf.jpg",
+    "tmdb": 122486,
+    "title": "Birdgirl",
+    "plot": "Después de ser nombrada directora ejecutiva de la corporación más grande y más absurda del mundo, Sebben & Sebben, Judy Ken Sebben, también conocida como Birdgirl, tiene que encontrar una manera de mantener el equilibrio entre su vida laboral y la de superhéroe.",
+    "poster": "https://image.tmdb.org/t/p/w500/vL4O0WQG4P4O8MpbmIRrVUFNMGC.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/zc0mxafWd2q99E5UCXcyXNn6U7M.jpg",
     "category": "Dibujos",
     "genres": [
       "Animación",
       "Comedia"
-    ],
-    "year": "2006",
-    "rating": "7.5",
-    "updated": "2027-01-01 22:01:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 94280,
-    "title": "Steven Universe Future",
-    "plot": "\"Steven Universe: Future\" servirá como epílogo para la saga.",
-    "poster": "https://image.tmdb.org/t/p/w500/fDdIlvGhBNnljro1ON6T9Q3hRpq.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/2yCZ1xzTNhX9d0rAGre58eBJEO5.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Action & Adventure",
-      "Comedia",
-      "Sci-Fi & Fantasy",
-      "Familia"
-    ],
-    "year": "2019",
-    "rating": "8.1",
-    "updated": "2027-01-01 22:01:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 90461,
-    "title": "Monstruos a la obra",
-    "plot": "Tylor Tuskmon se ha graduado en Monstruos University como mejor alumno de su promoción y se incorpora a Monstruos S. A. para cumplir su sueño de trabajar como asustador... o no. En su primer día allí, se entera de que ya no buscan asustadores, sino bromistas, y lo reasignan temporalmente al departamento de Mantenimiento de Instalaciones Fijas y Temporales. Este cambio da al traste con los planes de Tylor, pero él se fija una nueva meta: convertirse en bromista.",
-    "poster": "https://image.tmdb.org/t/p/w500/gbV7pBAhyf1Z2YDHBR2kwYrFiQV.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/2O3ZRECju00Jod6LrVB3uRgZMXK.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Familia",
-      "Comedia",
-      "Animación"
     ],
     "year": "2021",
-    "rating": "7.1",
-    "updated": "2027-01-01 22:01:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 251,
-    "title": "Aqua Teen Hunger Force",
-    "plot": "Aclamada serie de animación emitida en el bloque Adult Swim de Cartoon Network. La serie trata de un batido, una albóndiga y una ración de patatas que son superhéroes, pero en realidad lo único que hacen es meterse en líos.",
-    "poster": "https://image.tmdb.org/t/p/w500/jCWOkfMLsT2sGHadCkmR65MWtJu.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/5QWdGKrPWJQ3WcafuYA2PXL6uQG.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia"
-    ],
-    "year": "2000",
-    "rating": "7.5",
-    "updated": "2027-01-01 22:01:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 72442,
-    "title": "Hotel Transilvania: La serie",
-    "plot": "Hotel Transylvania: The Series se centra en los años adolecentes de la hija de Drácula, Mavis, y sus tres amigos más cercanos: Hank N Stein, Pedro y Wendy Blob. Con Drácula fuera por motivos de \"negocios de vampiro\", Mavis finalmente encuentra su oportunidad de demostrarle a su padre lo que es capaz de hacer y con la ayuda de sus amigos decide poner en funcionamiento sus ideas brillantes para poner el hotel en movimiento.\n\nLa llegada de la tía Lydia complica las cosas, puesto que, mientras Mavis y sus amigos están dispuestos a dejarse llevar y divertirse, la hermana mayor y malvada de Drácula presiona para conseguir más orden y tradición en el hotel.\n\nLa serie animada es una producción de Sony Pictures Animation y Nelvana Limited. Protagonizan la ficción Bryn McAuley (Numb Chucks), Evany Rosen (Winston Steinburger and Sir Dudley Ding Dong), Gage Munroe (My Big, Big Friend), Josep Motiki (Rescue Heroes) y Dan Chameroy (Oh No! It's an Alien Invasion).",
-    "poster": "https://image.tmdb.org/t/p/w500/a5xJ9QR96sFma6m4YWVbQkIeQqG.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/1eSAVt4jcaYCudksnGRIiI8oOfJ.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Sci-Fi & Fantasy",
-      "Kids"
-    ],
-    "year": "2017",
-    "rating": "6.5",
-    "updated": "2027-01-01 22:01:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 657,
-    "title": "La vida moderna de Rocko",
-    "plot": "Rocko's Modern Life (La vida moderna de Rocko en español) es una serie animada creada en 1993 en Estados Unidos por Joe Murray y trasmitida por la cadena Nickelodeon donde formó parte de los primeros Nicktoons. Esta serie animada trata de un wallaby pequeño llamado Rocko que vivía en una ciudad llamada O-Town con su perro Spunky y otros personajes.",
-    "poster": "https://image.tmdb.org/t/p/w500/yhpkWk87M37VRDwNNPyKZvM4Qn6.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/f0ILH7zFjiE4aC6Kyu5i8uQOEY9.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Kids"
-    ],
-    "year": "1993",
-    "rating": "7.5",
-    "updated": "2027-01-01 22:01:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 60554,
-    "title": "Star Wars Rebels",
-    "plot": "Star Wars Rebels retoma la tradición épica de la legendaria saga Star Wars con nuevas y emocionantes aventuras llenas de acción.  La galaxia está pasando por un período oscuro cuando el maligno Imperio Galáctico acota el cerco de su poder de un mundo a otro. Cuando comienza la serie, las fuerzas imperiales han ocupado un planeta remoto que gobiernan con puño de hierro, amargándoles la existencia a sus habitantes.\n\nEl variado grupo de inteligentes tripulantes a bordo de la nave estelar el Espíritu está entre un grupo selecto que cuenta con la valentía necesaria para enfrentarse al Imperio.\n\nJuntos, los miembros de este dispar grupo se enfrentarán a nuevos y amenazantes enemigos, se encontrarán con adversarios variopintos y se embarcarán en apasionantes aventuras para convertirse en héroes capaces de iniciar una rebelión.",
-    "poster": "https://image.tmdb.org/t/p/w500/y9YbU2SfQkdeTB64EYa9ePW2tWd.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/8BNjxMJMFp0BgqMh4PyuwZMXxh1.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Action & Adventure",
-      "Animación",
-      "Sci-Fi & Fantasy"
-    ],
-    "year": "2014",
-    "rating": "7.7",
+    "rating": "6",
     "updated": "2027-01-01 22:01:13",
     "type": "series"
   },
@@ -746,20 +485,297 @@
     "type": "series"
   },
   {
-    "tmdb": 65564,
-    "title": "Bunnicula",
-    "plot": "Una aventura de comedia oscura sobre Bunnicula, un conejo vampiro, Mina, su dueño y sus dos mascotas, el gato Chester y el perro Harold. En lugar de sangre, Bunnicula se alimenta de zanahorias para mantenerse, lo que le otorga súper habilidades que le resultan útiles en sus escapadas y las de sus amigos.",
-    "poster": "https://image.tmdb.org/t/p/w500/zpL2TN3GsvwiA0XJjpaJSwdV5Wo.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/sPlk2lRWANurhAevUaa4TOngZev.jpg",
+    "tmdb": 85000,
+    "title": "The Shivering Truth",
+    "plot": "The Shivering Truth es una minúscula ómnibus propulsora en miniatura de diapositivas dolorosas y desenfrenadas, todas goteando con el efecto naranja de la lógica de los sueños. Una serie de parábolas emocionales poco vinculadas sobre historias dentro de cuentos que se arrastraron desde las cavernas más profundas de su mente inconsciente y se animaron amorosamente en el movimiento de parada, en otras palabras, es la verdad.",
+    "poster": "https://image.tmdb.org/t/p/w500/b7jy4Ijpkr33VNdpeWXvTP0mVZR.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/fhdEdDXlrhqvZTH0dkILYkmE82q.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Comedia",
+      "Animación"
+    ],
+    "year": "2018",
+    "rating": "7.4",
+    "updated": "2027-01-01 22:01:13",
+    "type": "series"
+  },
+  {
+    "tmdb": 158139,
+    "title": "El Punto Muerto: Un parque paranormal",
+    "plot": "Dos adolescentes y un perro que habla unen fuerzas para combatir demonios en un parque temático encantado... y tal vez salvar al mundo de un apocalipsis sobrenatural.",
+    "poster": "https://image.tmdb.org/t/p/w500/hWN2Y6smsfxffPUCYPHihXDqbnP.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/7KoIehYxRHb14b4YTfFzXHnTRKU.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Kids"
+    ],
+    "year": "2022",
+    "rating": "7.1",
+    "updated": "2027-01-01 22:01:13",
+    "type": "series"
+  },
+  {
+    "tmdb": 504,
+    "title": "El Show de Ren y Stimpy",
+    "plot": "Ren y Stimpy era una serie animada de caricaturas para televisión creada por el animador canadiense John Kricfalusi, también conocido como John K. Los protagonistas son Ren Höek, un perro chihuahua neurótico, y Stimpson J. Gato, un gato bobalicón, que tienen aventuras carentes de cualquier sentido que recuerdan en ocasiones la era dorada de las caricaturas. A pesar de pertenecer a la cadena de televisión infantil Nickelodeon, la caricatura mantuvo una reputación de subversiva. En efecto, la serie expandió los límites del buen gusto en sus días con un humor por demás grotesco, excedido únicamente por las bufonadas de Beavis and Butthead o The Brothers Grunt. A pesar de ser generalmente considerado de \"poca cultura\", la serie incluye también una inteligente sátira a la cultura norteamericana y en ocasiones logró incomodar tanto a espectadores como a portavoces del gobierno. Nickelodeon eventualmente despidió a Kricfalusi de su propia creación y fue censurando la caricatura hasta convertirla en apenas un vestigio de sus inicios.",
+    "poster": "https://image.tmdb.org/t/p/w500/u4YZhMms48mgP756hniUcw6PQPU.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/jmGU6Ku6Tvr1CQhyKfLqwBxL8Wz.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Sci-Fi & Fantasy",
+      "Comedia",
+      "Familia"
+    ],
+    "year": "1991",
+    "rating": "7.5",
+    "updated": "2027-01-01 22:01:13",
+    "type": "series"
+  },
+  {
+    "tmdb": 203085,
+    "title": "Star Wars: Las crónicas jedi",
+    "plot": "Adéntrate en la historia de dos jedi muy distintos: Ahsoka Tano y el Conde Dooku. Ambos serán puestos a prueba y tendrán que tomar decisiones que marcarán su destino.",
+    "poster": "https://image.tmdb.org/t/p/w500/6fNxi42CTphmvTiXHSWh2ojtrBC.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/vp52Er9JebGn49GG37jFTwx15Lw.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Sci-Fi & Fantasy",
+      "Action & Adventure"
+    ],
+    "year": "2022",
+    "rating": "7.9",
+    "updated": "2027-01-01 22:01:13",
+    "type": "series"
+  },
+  {
+    "tmdb": 3122,
+    "title": "Star Wars: Clone Wars",
+    "plot": "Serie animada situada dentro del universo de Star Wars. La serie se da en medio de la Guerras Clon entre la República galáctica bajo el liderazgo del Canciller Palpatine, y la Confederación de Sistemas Independientes bajo el liderazgo del Conde Dooku.",
+    "poster": "https://image.tmdb.org/t/p/w500/jKfAVTGkf9qpGPZ4E1pNKdW6vra.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/6Bsfr4QipqfAMlv9DCk8zNACvUG.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Action & Adventure",
+      "Animación",
+      "Sci-Fi & Fantasy",
+      "Drama"
+    ],
+    "year": "2003",
+    "rating": "7.8",
+    "updated": "2027-01-01 22:01:13",
+    "type": "series"
+  },
+  {
+    "tmdb": 325,
+    "title": "La Patrulla Galáctica",
+    "plot": "En el año 2086, dos pacíficos extraterrestres viajaron a la Tierra buscando nuestra ayuda. En agradecimiento, nos dieron los planos del primer hiper impulsor, lo que permitió a la humanidad abrir los caminos a las estrellas. Así se reunió después un equipo selecto que protegería a la Alianza planetaria; exploradores valerosos, devotos de los más altos ideales de justicia, y dedicados a preservar ley y orden en la nueva frontera.",
+    "poster": "https://image.tmdb.org/t/p/w500/xeEDA90HHD925AD0Henrln9N3o6.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/qfUfiI8kLiSvBfQoPB89R6Re5rO.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Western",
+      "Action & Adventure"
+    ],
+    "year": "1986",
+    "rating": "7.7",
+    "updated": "2027-01-01 22:01:13",
+    "type": "series"
+  },
+  {
+    "tmdb": 2300,
+    "title": "Space Jam",
+    "plot": "Bugs Bunny y su equipo desafían a los Nerdlucks (un grupo de pequeños extraterrestres) a un partido de baloncesto para decidir si los Looney Tunes permanecen en la Tierra o se trasladan a una lejana galaxia para trabajar en un parque de atracciones de Montaña Tontolandia. Los Nerdlucks cuentan con una poderosa arma secreta que los hace superiores: se han apoderado de las mejores cualidades de las estrellas de la NBA (Charles Barkley y Patrick Ewing). Pero también los Looney poseen un arma secreta: ¡Michael Jordan!",
+    "poster": "https://image.tmdb.org/t/p/w500/2yyw20gloVgbzR9a5B15GqPdqux.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/lWybXICZZpxnSvWSOW53XxTERUg.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Familia",
+      "Ciencia ficción",
+      "Fantasía",
+      "Comedia",
+      "Animación"
+    ],
+    "year": "1996",
+    "rating": "6.8",
+    "updated": "2027-01-01 22:01:13",
+    "type": "movie"
+  },
+  {
+    "tmdb": 93456,
+    "title": "Gru 2. Mi villano favorito",
+    "plot": "La película de animación de los estudios Universal, giraba en torno a una apacible y colorida población en la que vivía el malvado Gru. Ayudado por su batallón de Minions, unos pequeños seres de color amarillo, intentaron robar la Luna, aunque no todo acabó como esperaban. Tres niñas curiosas y algo traviesas se cruzaron en su camino, entorpeciéndole todos sus planes y conviertiendo su objetivo en una alocada hazaña interestelar.  Ahora, 'Gru, mi villano favorito 2', narra una nueva aventura en la que Gru volverá a estar acompañado de simpáticos humanoides.",
+    "poster": "https://image.tmdb.org/t/p/w500/hhksXOBVJ6Mu2BwAFgPJwZxNisd.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/uD267eSiACfWLxp47t3gYymOQRj.jpg",
     "category": "Dibujos",
     "genres": [
       "Animación",
       "Comedia",
+      "Familia",
+      "Ciencia ficción"
+    ],
+    "year": "2013",
+    "rating": "6.9",
+    "updated": "2027-01-01 22:01:13",
+    "type": "movie"
+  },
+  {
+    "tmdb": 2286,
+    "title": "Los Auténticos Cazafantasmas",
+    "plot": "Es una serie de animación basada en la película Los cazafantasmas, que fue un gran éxito de los años 1980. Esta serie se realizó entre los años 1986 y 1991, y fue producida por Columbia Pictures y DiC Entertainment. El títuloReal («Verdaderos») estuvo en disputa con la compañía Filmation y su propia versión animada de Los Cazafantasmas (The Original Ghostbusters). La serie continúa las aventuras de los doctores Peter Venkman, Egon Spengler y Ray Stantz, de Winston Zeddemore, la secretaria Janine Melnitz y su mascota, el fantasma Slimer (Pegajoso en Latinoamérica o Moquete en la versión española), en el negocio de la investigación de fenómenos paranormales.",
+    "poster": "https://image.tmdb.org/t/p/w500/kLquadlhGPfpKHkVNRgrq0tzHkL.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/vA0rSXM1gwpiefyJamQBvMbIb4B.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Action & Adventure",
+      "Animación",
+      "Comedia",
       "Kids",
+      "Sci-Fi & Fantasy",
+      "Familia"
+    ],
+    "year": "1986",
+    "rating": "7.6",
+    "updated": "2027-01-01 22:01:13",
+    "type": "series"
+  },
+  {
+    "tmdb": 1992,
+    "title": "Star Trek: La serie animada",
+    "plot": "Star Trek: The Animated Series (también conocida como The Animated Adventures of Gene Roddenberry's Star Trek), en español titulada Star Trek: La serie animada, es una serie animada de televisión estadounidense de ciencia ficción ubicada en el universo ficticio de Star Trek y continuación de Star Trek: La serie original. Fue transmitida bajo el nombre Star Trek, pero se la conoció con este largo nombre (o su abreviación ST:TAS o TAS) para diferenciarla de la serie original.",
+    "poster": "https://image.tmdb.org/t/p/w500/kvWG0bsLVQt23gZO6DI1mPosLxZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/vmcng2XQ2PoTAOB2b4Axh7Wmmjj.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Drama",
       "Sci-Fi & Fantasy"
     ],
-    "year": "2016",
-    "rating": "6.0",
+    "year": "1973",
+    "rating": "6.8",
+    "updated": "2027-01-01 22:01:13",
+    "type": "series"
+  },
+  {
+    "tmdb": 251,
+    "title": "Aqua Teen Hunger Force",
+    "plot": "Aclamada serie de animación emitida en el bloque Adult Swim de Cartoon Network. La serie trata de un batido, una albóndiga y una ración de patatas que son superhéroes, pero en realidad lo único que hacen es meterse en líos.",
+    "poster": "https://image.tmdb.org/t/p/w500/jCWOkfMLsT2sGHadCkmR65MWtJu.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/5QWdGKrPWJQ3WcafuYA2PXL6uQG.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia"
+    ],
+    "year": "2000",
+    "rating": "7.5",
+    "updated": "2027-01-01 22:01:13",
+    "type": "series"
+  },
+  {
+    "tmdb": 15260,
+    "title": "Hora de aventuras",
+    "plot": "Un niño de 12 años y su mejor amigo, un sabio perro de 28 años con poderes mágicos, se embarcan en una serie de aventuras surrealistas.",
+    "poster": "https://image.tmdb.org/t/p/w500/vpnV0g2VOounP0kHNi86oBPceMY.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/d8rse1RgMzXwmZvBpDvcG1VUO2Y.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Sci-Fi & Fantasy"
+    ],
+    "year": "2010",
+    "rating": "8.5",
+    "updated": "2027-01-01 22:01:13",
+    "type": "series"
+  },
+  {
+    "tmdb": 962,
+    "title": "Jonny Quest",
+    "plot": "Jonny Quest es un joven que junto a su padre el Doctor Benton, recorren el mundo en busca de aventuras, en sus viajes los acompaña el piloto Roger, encargado de los diferentes transportes. Juntos se enfrentaron a múltiples delincuentes internacionales y grandes peligros.",
+    "poster": "https://image.tmdb.org/t/p/w500/r2KUXlkfGdUz8wKir0gznnXymsh.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/RzL0xt6aOyzhLyqVgiGxQCf0Gf.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Action & Adventure",
+      "Animación"
+    ],
+    "year": "1964",
+    "rating": "8.0",
+    "updated": "2027-01-01 22:01:13",
+    "type": "series"
+  },
+  {
+    "tmdb": 90461,
+    "title": "Monstruos a la obra",
+    "plot": "Tylor Tuskmon se ha graduado en Monstruos University como mejor alumno de su promoción y se incorpora a Monstruos S. A. para cumplir su sueño de trabajar como asustador... o no. En su primer día allí, se entera de que ya no buscan asustadores, sino bromistas, y lo reasignan temporalmente al departamento de Mantenimiento de Instalaciones Fijas y Temporales. Este cambio da al traste con los planes de Tylor, pero él se fija una nueva meta: convertirse en bromista.",
+    "poster": "https://image.tmdb.org/t/p/w500/gbV7pBAhyf1Z2YDHBR2kwYrFiQV.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2O3ZRECju00Jod6LrVB3uRgZMXK.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Familia",
+      "Comedia",
+      "Animación"
+    ],
+    "year": "2021",
+    "rating": "7.1",
+    "updated": "2027-01-01 22:01:13",
+    "type": "series"
+  },
+  {
+    "tmdb": 131,
+    "title": "Centinelas del espacio",
+    "plot": "Tres figuras mitológicas se unen para proteger la supervivencia de la raza humana. Hércules, el hombre con superpoderes; Astrea, capaz de asumir cualquier forma animal; y Mercurio, el atleta que puede alcanzar la velocidad de la luz. Todos ellos forman el equipo más grande que la tierra haya conocido jamás. ¡Son los Centinelas del Espacio!.",
+    "poster": "https://image.tmdb.org/t/p/w500/pc4W8UW3hCbvSHrrbBFuCaGXhRu.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/3AObnfSKY8IyZblXVrv9bIBn2pd.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Sci-Fi & Fantasy",
+      "Animación"
+    ],
+    "year": "1977",
+    "rating": "8.6",
+    "updated": "2027-01-01 22:01:13",
+    "type": "series"
+  },
+  {
+    "tmdb": 291212,
+    "title": "Matadrones",
+    "plot": "Una conmovedora historia sobre \"destruir a los humanos\". Uzi, una sardónica curritodrón en rebeldía, se hace amiga de N, un entusiasta y optimista desmontadrón enviado para destruirla, creando lo que podemos suponer es una relación muy mala para la humanidad.",
+    "poster": "https://image.tmdb.org/t/p/w500/mooF7UXq8HPxw1WUjQP74YfmxiE.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/acK2nRUIjL8YaSSoJAKapTneHZL.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Action & Adventure",
+      "Familia",
+      "Sci-Fi & Fantasy",
+      "Comedia",
+      "Misterio"
+    ],
+    "year": "2021",
+    "rating": "8.5",
+    "updated": "2027-01-01 22:01:13",
+    "type": "series"
+  },
+  {
+    "tmdb": 6029,
+    "title": "Hot Wheels AcceleRacers - Shorts",
+    "plot": "El espectáculo toma los autos de juguete Hot Wheels de Mattel y los pone en una situación de reinicio, con carreras que recuerdan a Tron. Esta es una serie de secuelas de Hot Wheels World Race. Ambos espectáculos tienen lugar en California. Sony BMG distribuía una banda sonora y los juguetes se vendieron en las tiendas y se regalaron en la comida feliz de McDonald's.",
+    "poster": "https://image.tmdb.org/t/p/w500/bnP13nx6bgJ5fzqZSlknIaztvQd.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/bnP13nx6bgJ5fzqZSlknIaztvQd.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Sci-Fi & Fantasy",
+      "Action & Adventure",
+      "Animación"
+    ],
+    "year": "2005",
+    "rating": "9.5",
     "updated": "2027-01-01 22:01:13",
     "type": "series"
   },
@@ -782,34 +798,191 @@
     "type": "movie"
   },
   {
-    "tmdb": 565,
-    "title": "Los Pequeñecos",
-    "plot": "Serie de animación protagonizada por los populares \"Teleñecos\" durante su infancia en una guardería. En cada episodio, \"Los Pequeñecos\" se embarcan en una aventura (sin salir de su cuarto de juegos) aprovechando los momentos en que su niñera Nanny los deja solos.",
-    "poster": "https://image.tmdb.org/t/p/w500/oJc14qy42hABKKWlQwEguFdeTdU.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/7MvcGimIdLrreRgVPhoQLq8FHjp.jpg",
+    "tmdb": 128255,
+    "title": "Transformers: La guerra por Cybertron - Reino",
+    "plot": "La carrera desesperada por llegar a la Chispa Suprema termina en un extraño planeta, mientras que el futuro colisiona con el presente.",
+    "poster": "https://image.tmdb.org/t/p/w500/1HQEdk7gsLvECRzycwxW2m0o4xW.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/n0FYv29sC8R2vX4ZkzTzosMGTW8.jpg",
     "category": "Dibujos",
     "genres": [
       "Animación",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "year": "2021",
+    "rating": "7.6",
+    "updated": "2027-01-01 22:01:13",
+    "type": "series"
+  },
+  {
+    "tmdb": 92684,
+    "title": "Los últimos frikis del mundo",
+    "plot": "Jack Sullivan es un niño huérfano de 13 años que vive junto a su panda de amigos en una casa asentada en un árbol mientras juegan a videojuegos y luchan contra zombies tras sufrir un apocalipsis mundial.",
+    "poster": "https://image.tmdb.org/t/p/w500/lTpGn2hgB0WGFGp6Q6ArkEWWTsk.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/8mNQpab95fhyR2JF4nJ6dIORwKJ.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Sci-Fi & Fantasy"
+    ],
+    "year": "2019",
+    "rating": "8.1",
+    "updated": "2027-01-01 22:01:13",
+    "type": "series"
+  },
+  {
+    "tmdb": 2745,
+    "title": "Aladdin",
+    "plot": "Basada en la éxitosa película que se estrenó en 1992, Aladdín - La Serie nos trae las trepidante aventuras diarias de Aladdin y su pandilla. En la serie la princesa Jasmine es tan protagonista como Aladdin y muchas veces es ella quien resuelve los líos en los que se ven metidos; el Genio, ya no vive en la lámpara mágica y por lo tanto no puede hacer desaparecer los problemas tan fácilmente como antes; Iago el loro, ha cambiado de bando y ahora es fiel a Aladdin ; Abu el travieso mono que junto con Iago siempre causan destrozos; y la Alfombra. En cada episodio Aladdin y su pandilla tendrán que vérselas con bandas de ladrones, bestias, espíritus y hechicheros. Y cuando creen que las cosas recobran la calma, siempre queda el Gran Tiburón de Arena para fastidiarlo todo. Incluso con un Genio, un loro, un mono y una alfombra mágica para ayudarles, Aladdin y Jasmine no podrán bajar la guardia ni un segundo.",
+    "poster": "https://image.tmdb.org/t/p/w500/tsDlDLIscp4untKlHU2PxnlkeHF.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/m33dSJeJ16tWTFA0CdWS1lwAxCW.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Action & Adventure",
+      "Animación",
+      "Comedia",
+      "Sci-Fi & Fantasy",
       "Kids"
     ],
-    "year": "1984",
-    "rating": "7.8",
+    "year": "1994",
+    "rating": "7.0",
+    "updated": "2027-01-01 22:01:13",
+    "type": "series"
+  },
+  {
+    "tmdb": 2650,
+    "title": "Los Centuriones",
+    "plot": "El Doctor Terror y su compañero Hacker unieron sus fuerzas para conquistar al mundo, solo una fuerza es capaz de detenerlos, la fuerza de tres hombres, quienes con la ayuda de un rayo especial pueden ser enviados a cualquier lugar. Con un increíble sistema de armas de ataque manejado desde la estacion espacial SkyBold, se convierten en el poder supremo del Hombre y la Máquina: Max Ray, especialista en las operaciones marinas, Jake Rockwell, especialista en las operaciones terrestres, y Ace McCloud, especialista en las operaciones aereas... Han unidos sus fuerzas contra el crimen y son: Los Centuriones",
+    "poster": "https://image.tmdb.org/t/p/w500/iQpTDb8VTMylGRK861BPxkLwVbs.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/d5INXBI1fDN0fHjMba7ZUyzAifJ.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Kids",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "year": "1986",
+    "rating": "7.6",
+    "updated": "2027-01-01 22:01:13",
+    "type": "series"
+  },
+  {
+    "tmdb": 79356,
+    "title": "Tuca y Bertie",
+    "plot": "Una tucán muy despreocupada y una zorzal muy insegura son buenas amigas que se ayudan mutuamente a sortear los altibajos de la vida.",
+    "poster": "https://image.tmdb.org/t/p/w500/ibj6C3tKUJWv4thEDZNWnnTuTpf.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/4jj1tHgDFJebTe2F9a77WMsS5zU.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Comedia",
+      "Animación"
+    ],
+    "year": "2019",
+    "rating": "6.9",
+    "updated": "2027-01-01 22:01:13",
+    "type": "series"
+  },
+  {
+    "tmdb": 49289,
+    "title": "Marsupilami",
+    "plot": "Marsupilami is an animated series based on the original Marsupilami comics created by André Franquin. It was produced by Marathon Media and later, Samka Productions. Its first season was simply known as Marsupilami, however the series has been renamed multiple times throughout its run.",
+    "poster": "https://image.tmdb.org/t/p/w500/cO6EiGXSVXKncYqoPsi5UcY1q22.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/hh7kINwN2tHyIkqgOubuNtNjzCl.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia"
+    ],
+    "year": "2000",
+    "rating": "6.3",
+    "updated": "2027-01-01 22:01:13",
+    "type": "series"
+  },
+  {
+    "tmdb": 79093,
+    "title": "Star Wars: La Resistencia",
+    "plot": "Kazuda Xiono, un joven piloto de la Resistencia, tiene una misión secreta para investigar la Primera Orden, una amenaza creciente en la galaxia.",
+    "poster": "https://image.tmdb.org/t/p/w500/qLl4lZwcm7MJk6U3Kk0QCmfWOU9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/Ad2y46YKP2u81bsR4axajbbJKwS.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Sci-Fi & Fantasy",
+      "Animación",
+      "Action & Adventure"
+    ],
+    "year": "2018",
+    "rating": "6.0",
+    "updated": "2027-01-01 22:01:13",
+    "type": "series"
+  },
+  {
+    "tmdb": 106393,
+    "title": "Star Trek: Prodigy",
+    "plot": "Exiliados en una colonia minera fuera del espacio de la Federación, un grupo de adolescentes sin ley descubre una nave de la Flota Estelar abandonada. Dal debe reunir una tripulación poco probable para su nueva nave si van a escapar de Tars Lamora, pero The Diviner y su hija Gwyn tienen otros planes.",
+    "poster": "https://image.tmdb.org/t/p/w500/Aqub3PSzLm2F398vitkbkxjopjO.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/9WXRqIyNIV1J272dC3RdlT5aAOb.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Sci-Fi & Fantasy",
+      "Kids"
+    ],
+    "year": "2021",
+    "rating": "7.1",
     "updated": "2027-01-01 21:01:22",
     "type": "series"
   },
   {
-    "tmdb": 61740,
-    "title": "La abeja Maya",
-    "plot": "Una joven abeja llamada Maya ha dejado su colmena para descubrir la belleza y los misterios de la naturaleza. A medida que explora el prado en el que vive, conoce a otros insectos que viven allí, juega a su antojo y comparte su alegría con sus amigos. Constantemente asombrada por sus descubrimientos, el entusiasmo de Maya es contagioso!.",
-    "poster": "https://image.tmdb.org/t/p/w500/apZ4HxatCYAGDivYYE3MfvU6BIt.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/qiMGo8zBoW1Ez4QOO50rzCcGGeZ.jpg",
+    "tmdb": 96713,
+    "title": "The Midnight Gospel",
+    "plot": "Un locutor espacial atraviesa mundos delirantes en su simulador del universo y ahonda en preguntas existenciales sobre la vida, la muerte y todo lo que encierran.",
+    "poster": "https://image.tmdb.org/t/p/w500/me3kxfiFRkdto6SmDQv0nczjfmP.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/xCcFixrguEYfVOXonSWzMyjG9Nq.jpg",
     "category": "Dibujos",
     "genres": [
       "Animación",
+      "Comedia",
+      "Sci-Fi & Fantasy",
+      "Misterio"
+    ],
+    "year": "2020",
+    "rating": "8.2",
+    "updated": "2027-01-01 21:01:22",
+    "type": "series"
+  },
+  {
+    "tmdb": 2192,
+    "title": "Robotech",
+    "plot": "Serie de TV (1985). 85 episodios. Los avances científicos obtenidos por la humanidad a partir de los restos de una nave alienígena estrellada en el Pacifico Sur, lamentablemente también traerán como consecuencia una serie de guerras contra diferentes razas extraterrestres.",
+    "poster": "https://image.tmdb.org/t/p/w500/f3SIr4To9Tuie4I9D2U41XsIbpC.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/qRkmjupXyOgvhfbZnR7ciDjdCAs.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Drama",
+      "Sci-Fi & Fantasy"
+    ],
+    "year": "1985",
+    "rating": "8.5",
+    "updated": "2027-01-01 21:01:22",
+    "type": "series"
+  },
+  {
+    "tmdb": 18352,
+    "title": "El show de Garfield",
+    "plot": "Serie de TV (2008-Actualidad). Hay dos cosas importantes en la vida para un gato: la siesta y ¡la lasaña! Al menos eso es lo que piensa Garfield, un gato naranja la mar de espabilado. El show de Garfield es la versión animada en 3D de las clásicas tiras cómicas protagonizadas por el gato más perezoso y comilón de la pequeña pantalla. Esta serie es la continuación de Garfield y sus amigos.",
+    "poster": "https://image.tmdb.org/t/p/w500/jBAXfUHvVTBCsCwP1xNG6B3bZ0d.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/fP8cKfxDbCBA8qGVlfGjk9j2S4H.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia",
       "Kids"
     ],
-    "year": "2013",
-    "rating": "7.1",
+    "year": "2009",
+    "rating": "6.5",
     "updated": "2027-01-01 21:01:22",
     "type": "series"
   },
@@ -850,88 +1023,18 @@
     "type": "series"
   },
   {
-    "tmdb": 18352,
-    "title": "El show de Garfield",
-    "plot": "Serie de TV (2008-Actualidad). Hay dos cosas importantes en la vida para un gato: la siesta y ¡la lasaña! Al menos eso es lo que piensa Garfield, un gato naranja la mar de espabilado. El show de Garfield es la versión animada en 3D de las clásicas tiras cómicas protagonizadas por el gato más perezoso y comilón de la pequeña pantalla. Esta serie es la continuación de Garfield y sus amigos.",
-    "poster": "https://image.tmdb.org/t/p/w500/jBAXfUHvVTBCsCwP1xNG6B3bZ0d.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/fP8cKfxDbCBA8qGVlfGjk9j2S4H.jpg",
+    "tmdb": 61740,
+    "title": "La abeja Maya",
+    "plot": "Una joven abeja llamada Maya ha dejado su colmena para descubrir la belleza y los misterios de la naturaleza. A medida que explora el prado en el que vive, conoce a otros insectos que viven allí, juega a su antojo y comparte su alegría con sus amigos. Constantemente asombrada por sus descubrimientos, el entusiasmo de Maya es contagioso!.",
+    "poster": "https://image.tmdb.org/t/p/w500/apZ4HxatCYAGDivYYE3MfvU6BIt.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/qiMGo8zBoW1Ez4QOO50rzCcGGeZ.jpg",
     "category": "Dibujos",
     "genres": [
       "Animación",
-      "Comedia",
       "Kids"
     ],
-    "year": "2009",
-    "rating": "6.5",
-    "updated": "2027-01-01 21:01:22",
-    "type": "series"
-  },
-  {
-    "tmdb": 2192,
-    "title": "Robotech",
-    "plot": "Serie de TV (1985). 85 episodios. Los avances científicos obtenidos por la humanidad a partir de los restos de una nave alienígena estrellada en el Pacifico Sur, lamentablemente también traerán como consecuencia una serie de guerras contra diferentes razas extraterrestres.",
-    "poster": "https://image.tmdb.org/t/p/w500/f3SIr4To9Tuie4I9D2U41XsIbpC.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/qRkmjupXyOgvhfbZnR7ciDjdCAs.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Drama",
-      "Sci-Fi & Fantasy"
-    ],
-    "year": "1985",
-    "rating": "8.5",
-    "updated": "2027-01-01 21:01:22",
-    "type": "series"
-  },
-  {
-    "tmdb": 304530,
-    "title": "Fortnite x Los Simpson",
-    "plot": "Los universos de Springfield y Fortnite convergen. Homer, usando una potente energía alienígena, tiene la intención de transformar el mundo, provocando el caos.",
-    "poster": "https://image.tmdb.org/t/p/w500/g9vIuO3Fe52X6hXbiNuw0He11yh.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/z0HHrV0t1NsnrHJK6dbkJbIu2Nb.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Comedia",
-      "Animación",
-      "Sci-Fi & Fantasy",
-      "Action & Adventure"
-    ],
-    "year": "2025",
+    "year": "2013",
     "rating": "7.1",
-    "updated": "2027-01-01 21:01:22",
-    "type": "series"
-  },
-  {
-    "tmdb": 111111,
-    "title": "Sangre de Zeus",
-    "plot": "Herón, un plebeyo de la antigua Grecia, descubre que es hijo de Zeus, además de su verdadero destino: salvar al mundo de un malvado ejército.",
-    "poster": "https://image.tmdb.org/t/p/w500/9qps2QgCBEXiMUReByG5f2ngczN.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/4jDkm8KrOPFf7HpnFxkcvtaAAWp.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Action & Adventure",
-      "Sci-Fi & Fantasy"
-    ],
-    "year": "2020",
-    "rating": "7.6",
-    "updated": "2027-01-01 21:01:22",
-    "type": "series"
-  },
-  {
-    "tmdb": 606,
-    "title": "Ed, Edd y Eddy",
-    "plot": "Ed, Edd y Eddy (Ed, Edd n Eddy en inglés) es una serie animada cómica producida por Cartoon Network. La serie fue estrenada el 4 de enero de 1999 en Estados Unidos teniendo como país productor a Canadá.  El creador de la serie es el dibujante canadiense Danny Antonucci. La serie trataba de tres chicos que hacen estafas para conseguir caramelos gigantes y harán lo que sea para obtenerlos.",
-    "poster": "https://image.tmdb.org/t/p/w500/bJfMFOdABPFOmSnJQwrm3LoMLs.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/iRbNLYmqlxbqkfCuAmHaFwZ9ocY.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Kids"
-    ],
-    "year": "1999",
-    "rating": "7.8",
     "updated": "2027-01-01 21:01:22",
     "type": "series"
   },
@@ -955,35 +1058,54 @@
     "type": "series"
   },
   {
-    "tmdb": 1647,
-    "title": "Go, Diego, Go!",
-    "plot": "Go, Diego, Go! es una serie animada para niños en edad preescolar, serie secuela de Dora, la exploradora. Se estrenó dentro del bloque Nick Jr. por primera vez el 7 de abril del 2005. La serie se centra en un niño bilingüe de ocho años que ayuda a animales en peligro, la mayoría en bosques tropicales. Diego está acompañado de un jaguar llamado \"Bebé Jaguar\", su mejor amigo. Diego es el primo de Dora la exploradora, por lo que esta aparece en algunos episodios. Diego también tiene una hermana de 11 años llamada Alicia, que es experta en computadoras.",
-    "poster": "https://image.tmdb.org/t/p/w500/p7Y6IPzPRkZ4oHU0D8DOIIis70a.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/9zCZvrbl9dSZOyiiUr0bCCgtHl3.jpg",
+    "tmdb": 111111,
+    "title": "Sangre de Zeus",
+    "plot": "Herón, un plebeyo de la antigua Grecia, descubre que es hijo de Zeus, además de su verdadero destino: salvar al mundo de un malvado ejército.",
+    "poster": "https://image.tmdb.org/t/p/w500/9qps2QgCBEXiMUReByG5f2ngczN.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/4jDkm8KrOPFf7HpnFxkcvtaAAWp.jpg",
     "category": "Dibujos",
     "genres": [
       "Animación",
-      "Kids",
-      "Action & Adventure"
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
     ],
-    "year": "2005",
-    "rating": "6.1",
+    "year": "2020",
+    "rating": "7.6",
     "updated": "2027-01-01 21:01:22",
     "type": "series"
   },
   {
-    "tmdb": 69926,
-    "title": "Puffin Rock",
-    "plot": "La vida es dulce en la hermosa Puffin Rock, donde el frailecillo Oona, su hermanito Baba y sus amigos aprenden sobre la naturaleza, la amistad y la familia. ¡Sigue a los frailecillos en sus aventuras mientras exploran la isla salvaje!",
-    "poster": "https://image.tmdb.org/t/p/w500/8ZYTNkpubnG8epqlJLjaWbbO30R.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/cRTqtQJjYrJnF35D7o2bG5ksFaA.jpg",
+    "tmdb": 304530,
+    "title": "Fortnite x Los Simpson",
+    "plot": "Los universos de Springfield y Fortnite convergen. Homer, usando una potente energía alienígena, tiene la intención de transformar el mundo, provocando el caos.",
+    "poster": "https://image.tmdb.org/t/p/w500/g9vIuO3Fe52X6hXbiNuw0He11yh.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/z0HHrV0t1NsnrHJK6dbkJbIu2Nb.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Comedia",
+      "Animación",
+      "Sci-Fi & Fantasy",
+      "Action & Adventure"
+    ],
+    "year": "2025",
+    "rating": "7.1",
+    "updated": "2027-01-01 21:01:22",
+    "type": "series"
+  },
+  {
+    "tmdb": 606,
+    "title": "Ed, Edd y Eddy",
+    "plot": "Ed, Edd y Eddy (Ed, Edd n Eddy en inglés) es una serie animada cómica producida por Cartoon Network. La serie fue estrenada el 4 de enero de 1999 en Estados Unidos teniendo como país productor a Canadá.  El creador de la serie es el dibujante canadiense Danny Antonucci. La serie trataba de tres chicos que hacen estafas para conseguir caramelos gigantes y harán lo que sea para obtenerlos.",
+    "poster": "https://image.tmdb.org/t/p/w500/bJfMFOdABPFOmSnJQwrm3LoMLs.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/iRbNLYmqlxbqkfCuAmHaFwZ9ocY.jpg",
     "category": "Dibujos",
     "genres": [
       "Animación",
+      "Comedia",
       "Kids"
     ],
-    "year": "2015",
-    "rating": "7.4",
+    "year": "1999",
+    "rating": "7.8",
     "updated": "2027-01-01 21:01:22",
     "type": "series"
   },
@@ -1008,37 +1130,18 @@
     "type": "series"
   },
   {
-    "tmdb": 96713,
-    "title": "The Midnight Gospel",
-    "plot": "Un locutor espacial atraviesa mundos delirantes en su simulador del universo y ahonda en preguntas existenciales sobre la vida, la muerte y todo lo que encierran.",
-    "poster": "https://image.tmdb.org/t/p/w500/me3kxfiFRkdto6SmDQv0nczjfmP.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/xCcFixrguEYfVOXonSWzMyjG9Nq.jpg",
+    "tmdb": 69926,
+    "title": "Puffin Rock",
+    "plot": "La vida es dulce en la hermosa Puffin Rock, donde el frailecillo Oona, su hermanito Baba y sus amigos aprenden sobre la naturaleza, la amistad y la familia. ¡Sigue a los frailecillos en sus aventuras mientras exploran la isla salvaje!",
+    "poster": "https://image.tmdb.org/t/p/w500/8ZYTNkpubnG8epqlJLjaWbbO30R.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/cRTqtQJjYrJnF35D7o2bG5ksFaA.jpg",
     "category": "Dibujos",
     "genres": [
       "Animación",
-      "Comedia",
-      "Sci-Fi & Fantasy",
-      "Misterio"
+      "Kids"
     ],
-    "year": "2020",
-    "rating": "8.2",
-    "updated": "2027-01-01 21:01:22",
-    "type": "series"
-  },
-  {
-    "tmdb": 387,
-    "title": "Bob Esponja",
-    "plot": "Cerca del Atolón Bikini, a algunas leguas bajo el mar, en una ciudad submarina llamada Fondo de Bikini, vive Bob Esponja. No tiene un modo lógico de actuar en la vida, todo lo hace de una manera poco convencional. Sus buenas intenciones y sus ansias de hacer el bien suelen crear bastantes problemas. Bob Esponja ha sido producida en los estudios de Burbank, en California. Fue creado por Steve Hillenburg, el guionista de la serie de culto \"La vida moderna de Rocko\".",
-    "poster": "https://image.tmdb.org/t/p/w500/7nCFpzcQ6pQttxCdvcKfjHkY9bE.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/f3f5OzzYd8m3zN47DAjKs0sbx00.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Familia"
-    ],
-    "year": "1999",
-    "rating": "7.7",
+    "year": "2015",
+    "rating": "7.4",
     "updated": "2027-01-01 21:01:22",
     "type": "series"
   },
@@ -1056,6 +1159,23 @@
     ],
     "year": "2022",
     "rating": "7.5",
+    "updated": "2027-01-01 21:01:22",
+    "type": "series"
+  },
+  {
+    "tmdb": 38165,
+    "title": "ThunderCats",
+    "plot": "ThunderCats: Los felinos cósmicos sigue las aventuras del equipo de héroes los ThunderCats, que es un grupo de felinos humanoides extraterrestres, muy avanzados tecnológicamente pero apegados a estilos y costumbres propios de un típico relato de espadachines y hechicería, llegando a vivir en un planeta azul que ellos llamaron Tercer Planeta. La trama de la serie inicia en Thundera un planeta a punto de explotar, lo que obliga a los ThunderCats, la casta más alta de nobles thunderianos, a huir de su planeta natal, en donde vivían en paz y sin necesidad del uso de ropa ni de armas especiales, en una flota de naves espaciales.",
+    "poster": "https://image.tmdb.org/t/p/w500/9DRhh5eRLtg6lNBCahEfLtyE0Sp.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/3dZ5tX1LaTrFKc8k2WNuviGg2SO.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Sci-Fi & Fantasy",
+      "Action & Adventure"
+    ],
+    "year": "2011",
+    "rating": "7.9",
     "updated": "2027-01-01 21:01:22",
     "type": "series"
   },
@@ -1078,19 +1198,19 @@
     "type": "series"
   },
   {
-    "tmdb": 106393,
-    "title": "Star Trek: Prodigy",
-    "plot": "Exiliados en una colonia minera fuera del espacio de la Federación, un grupo de adolescentes sin ley descubre una nave de la Flota Estelar abandonada. Dal debe reunir una tripulación poco probable para su nueva nave si van a escapar de Tars Lamora, pero The Diviner y su hija Gwyn tienen otros planes.",
-    "poster": "https://image.tmdb.org/t/p/w500/Aqub3PSzLm2F398vitkbkxjopjO.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/9WXRqIyNIV1J272dC3RdlT5aAOb.jpg",
+    "tmdb": 387,
+    "title": "Bob Esponja",
+    "plot": "Cerca del Atolón Bikini, a algunas leguas bajo el mar, en una ciudad submarina llamada Fondo de Bikini, vive Bob Esponja. No tiene un modo lógico de actuar en la vida, todo lo hace de una manera poco convencional. Sus buenas intenciones y sus ansias de hacer el bien suelen crear bastantes problemas. Bob Esponja ha sido producida en los estudios de Burbank, en California. Fue creado por Steve Hillenburg, el guionista de la serie de culto \"La vida moderna de Rocko\".",
+    "poster": "https://image.tmdb.org/t/p/w500/7nCFpzcQ6pQttxCdvcKfjHkY9bE.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/f3f5OzzYd8m3zN47DAjKs0sbx00.jpg",
     "category": "Dibujos",
     "genres": [
       "Animación",
-      "Sci-Fi & Fantasy",
-      "Kids"
+      "Comedia",
+      "Familia"
     ],
-    "year": "2021",
-    "rating": "7.1",
+    "year": "1999",
+    "rating": "7.7",
     "updated": "2027-01-01 21:01:22",
     "type": "series"
   },
@@ -1112,20 +1232,503 @@
     "type": "series"
   },
   {
-    "tmdb": 38165,
-    "title": "ThunderCats",
-    "plot": "ThunderCats: Los felinos cósmicos sigue las aventuras del equipo de héroes los ThunderCats, que es un grupo de felinos humanoides extraterrestres, muy avanzados tecnológicamente pero apegados a estilos y costumbres propios de un típico relato de espadachines y hechicería, llegando a vivir en un planeta azul que ellos llamaron Tercer Planeta. La trama de la serie inicia en Thundera un planeta a punto de explotar, lo que obliga a los ThunderCats, la casta más alta de nobles thunderianos, a huir de su planeta natal, en donde vivían en paz y sin necesidad del uso de ropa ni de armas especiales, en una flota de naves espaciales.",
-    "poster": "https://image.tmdb.org/t/p/w500/9DRhh5eRLtg6lNBCahEfLtyE0Sp.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/3dZ5tX1LaTrFKc8k2WNuviGg2SO.jpg",
+    "tmdb": 565,
+    "title": "Los Pequeñecos",
+    "plot": "Serie de animación protagonizada por los populares \"Teleñecos\" durante su infancia en una guardería. En cada episodio, \"Los Pequeñecos\" se embarcan en una aventura (sin salir de su cuarto de juegos) aprovechando los momentos en que su niñera Nanny los deja solos.",
+    "poster": "https://image.tmdb.org/t/p/w500/oJc14qy42hABKKWlQwEguFdeTdU.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/7MvcGimIdLrreRgVPhoQLq8FHjp.jpg",
     "category": "Dibujos",
     "genres": [
       "Animación",
-      "Sci-Fi & Fantasy",
+      "Kids"
+    ],
+    "year": "1984",
+    "rating": "7.8",
+    "updated": "2027-01-01 21:01:22",
+    "type": "series"
+  },
+  {
+    "tmdb": 1647,
+    "title": "Go, Diego, Go!",
+    "plot": "Go, Diego, Go! es una serie animada para niños en edad preescolar, serie secuela de Dora, la exploradora. Se estrenó dentro del bloque Nick Jr. por primera vez el 7 de abril del 2005. La serie se centra en un niño bilingüe de ocho años que ayuda a animales en peligro, la mayoría en bosques tropicales. Diego está acompañado de un jaguar llamado \"Bebé Jaguar\", su mejor amigo. Diego es el primo de Dora la exploradora, por lo que esta aparece en algunos episodios. Diego también tiene una hermana de 11 años llamada Alicia, que es experta en computadoras.",
+    "poster": "https://image.tmdb.org/t/p/w500/p7Y6IPzPRkZ4oHU0D8DOIIis70a.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/9zCZvrbl9dSZOyiiUr0bCCgtHl3.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Kids",
       "Action & Adventure"
     ],
-    "year": "2011",
-    "rating": "7.9",
+    "year": "2005",
+    "rating": "6.1",
     "updated": "2027-01-01 21:01:22",
+    "type": "series"
+  },
+  {
+    "tmdb": 127372,
+    "title": "Capitán Laserhawk: Un remix de Blood Dragon",
+    "plot": "Tachado de enemigo del estado, un supersoldado cíborg busca una causa por la que merezca la pena luchar en una sociedad distópica en la que nada es lo que parece.",
+    "poster": "https://image.tmdb.org/t/p/w500/xo27H3RmU01DQSfRiikpTbUVrxZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/cg6SfBaH9y11Whwy8crYtkH3Jc9.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy",
+      "Comedia"
+    ],
+    "year": "2023",
+    "rating": "7.5",
+    "updated": "2027-01-01 20:01:17",
+    "type": "series"
+  },
+  {
+    "tmdb": 74728,
+    "title": "Carmen Sandiego",
+    "plot": "Carmen Sandiego, una ladrona sin igual, recorre el mundo para frustrar los malvados planes de la organización V.I.L.E. con la ayuda de sus ingeniosos compañeros.",
+    "poster": "https://image.tmdb.org/t/p/w500/jpis9X6awQ1X5MBm9eHRUc0N0pu.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/7gG39mNJPHzdEMlY1Gyw5mwIjRJ.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Action & Adventure",
+      "Crimen",
+      "Kids"
+    ],
+    "year": "2019",
+    "rating": "7.9",
+    "updated": "2027-01-01 20:01:17",
+    "type": "series"
+  },
+  {
+    "tmdb": 13455,
+    "title": "Los cuentos del guardián de la cripta",
+    "plot": "Los cuentos del guardián de la cripta es una serie animada destinada a los niños creada por Nelvana Limited. Se mostró en YTV en Canadá y en ABC en los Estados Unidos. En Canadá, todavía se transmite cerca de Halloween en Teletoon . Se basa en el programa de televisión de acción en vivo, Historias de la cripta , que se emitió simultáneamente en HBO . Historias del guardián de la cripta estaba dirigido a los niños y esta serie fue significativamente más suave que la versión de HBO y toda la sangre y el gore eran completamente omitidos con el fin de apuntar a la audiencia infantil. La serie fue cancelada el 10 de diciembre de 1994. En 1999, el espectáculo volvió al aire como \"Nuevas Historias del guardián de la cripta\". La animación era diferente de la de los episodios anteriores y se cambió a la Teletoon de Canadá, y a CBS en los Estados Unidos.",
+    "poster": "https://image.tmdb.org/t/p/w500/3gsAFMW4SXMvXPY7Kqcozk7ecNr.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2YaGC3NRkr2KtnFKaoB6gNC585s.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Kids",
+      "Sci-Fi & Fantasy"
+    ],
+    "year": "1993",
+    "rating": "7.8",
+    "updated": "2027-01-01 20:01:17",
+    "type": "series"
+  },
+  {
+    "tmdb": 296377,
+    "title": "Yakky Doodle",
+    "plot": "Serie animada de TV (1961-1962). 32 episodios. Yakky Doodle es un tierno patito que tiene la curiosa habilidad de meterse en líos con suma facilidad.",
+    "poster": "https://image.tmdb.org/t/p/w500/mg8e8jDyLMZoxzVqnTUuRqnr3iZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/sPXF5hrYmGSbybqnzbSwR0y6Pe6.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación"
+    ],
+    "year": "1961",
+    "rating": "10",
+    "updated": "2027-01-01 20:01:17",
+    "type": "series"
+  },
+  {
+    "tmdb": 4606,
+    "title": "Garfield y sus amigos",
+    "plot": "Cada espectáculo se divide en historias sobre ya sea Garfield y Odie y en los problemas en los que se meten, u Orson el cerdo y sus aventuras en una granja con sus compañeros los animales de granja.",
+    "poster": "https://image.tmdb.org/t/p/w500/3HyTfZ9sSCoZPYrYHMffhRVm3Af.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/6JRfdHYuwVsix08uFVxx9SWTjCK.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Kids"
+    ],
+    "year": "1988",
+    "rating": "7.3",
+    "updated": "2027-01-01 20:01:17",
+    "type": "series"
+  },
+  {
+    "tmdb": 231394,
+    "title": "Historias de las Tortugas Ninja",
+    "plot": "Las heroicas Tortugas Ninja, Leo, Mikey, Raph y Donnie, amantes de la pizza, deben aprender a encontrar sus puntos fuertes y colaborar con viejos aliados para sobrevivir a la vida adolescente y enfrentarse a nuevos villanos.",
+    "poster": "https://image.tmdb.org/t/p/w500/nZI6SaTGvTx9cUUPdib3alUq7zy.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/bTiPmPW4ZVmyFJNsxVK1UK3R96H.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy",
+      "Familia",
+      "Comedia"
+    ],
+    "year": "2024",
+    "rating": "7.8",
+    "updated": "2027-01-01 20:01:17",
+    "type": "series"
+  },
+  {
+    "tmdb": 679,
+    "title": "Xiaolin Showdown",
+    "plot": "Es una serie animada estadounidense, basada en la historia de cuatro monjes escogidos por el Maestro Fung del Templo Xiaolin, para que logren convertirse en Dragones Xiaolin y proteger a los Shen Gong Wu, unos artefactos que poseen grandes poderes mágicos, de las manos de los Heylin (fuerzas del mal), representadas principalmente por el fantasma de una antigua bruja llamada Wuya, y Jack Spicer, autoproclamado \"Genio del mal\" con el único fin de dominar el mundo.",
+    "poster": "https://image.tmdb.org/t/p/w500/mxxwz1kYyb5DBttl2VvmHgdDoRe.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/dhLi5XTGrj9R2aQa9XXfZnDhT1N.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Action & Adventure",
+      "Animación",
+      "Comedia",
+      "Kids"
+    ],
+    "year": "2003",
+    "rating": "8",
+    "updated": "2027-01-01 20:01:17",
+    "type": "series"
+  },
+  {
+    "tmdb": 211672,
+    "title": "Los minions",
+    "plot": "Los minions empezaron siendo organismos amarillos unicelulares que evolucionaron a través del tiempo, poniéndose siempre al servicio de los amos más despreciables. Ante su incapacidad para mantener a esos amos – desde el T. Rex a Napoleón –, los minions acaban encontrándose solos y caen en una profunda depresión. Sin embargo, uno de ellos, tiene un plan. Emprende un emocionante viaje para conseguir una jefa a quien servir, la terrible Scarlet Overkill. Pasarán de la helada Antártida, a la ciudad de Nueva York (Estados Unidos) en la década de 1960 para acabar en Londres (Reino Unido), donde deberán enfrentarse al mayor reto hasta la fecha: salvar a la raza ninion de la aniquilación.",
+    "poster": "https://image.tmdb.org/t/p/w500/nmqLwaTfgyWLQWbYd82w159cAqJ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/wKrxeY6lbu7KFBsWVcMH6M8avwr.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Familia",
+      "Animación",
+      "Aventura",
+      "Comedia"
+    ],
+    "year": "2015",
+    "rating": "6.4",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 156746,
+    "title": "Pretzel y sus cachorros",
+    "plot": "Conoce a Pretzel, el perro salchicha más largo del mundo y padre juguetón y comprensivo de cinco cachorros vivarachos. Junto con su mujer, Greta, animan a sus cachorros a chocar las patitas para resolver problemas y dejar su huella en el mundo.",
+    "poster": "https://image.tmdb.org/t/p/w500/d7YEW21FT3uF4rHSWgLTaoUNkeJ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ktJED96lvwkcKARgWM1dhxRJVw7.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Kids",
+      "Animación"
+    ],
+    "year": "2022",
+    "rating": "8.1",
+    "updated": "2027-01-01 20:01:17",
+    "type": "series"
+  },
+  {
+    "tmdb": 240,
+    "title": "Las aventuras de Jackie Chan",
+    "plot": "Las aventuras de Jackie Chan es una serie animada que se centra a las aventuras de una versión ficticia del conocido actor de películas de acción Jackie Chan. La serie se emitió originalmente por el bloque Kids´WB! a partir del 9 de septiembre del 2000 hasta el 8 de julio de 2005, con un total de 95 episodios en 5 temporadas. Actualmente la serie se emite en Estados Unidos por el canal Disney XD, y en Latinoamérica por el canal Boomerang. Las aventuras de Jackie Chan es una serie de episodios donde Jackie, su sobrina Jade, su tío, Toru y el capitán Black de la sección 13 tratan de parar la maldad de los demonios en los portales. Jackie es un arqueólogo y también un agente. Jackie y sus amigos quieren tener los 12 talismanes para tener poder cuando los portales se abran y tratar de eliminarlos, los talismanes solo pueden ayudar a hacer el conjuro chi rápido.",
+    "poster": "https://image.tmdb.org/t/p/w500/by2GTFpd2BQ5uJxWPlfcmfrNrfB.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/cjvyqIvCKQtUzd3J5TbVnCFbSNZ.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Action & Adventure",
+      "Animación",
+      "Comedia",
+      "Sci-Fi & Fantasy"
+    ],
+    "year": "2000",
+    "rating": "8.1",
+    "updated": "2027-01-01 20:01:17",
+    "type": "series"
+  },
+  {
+    "tmdb": 32605,
+    "title": "El show de los Looney Tunes",
+    "plot": "Nueva serie protagonizada por dos de los más famosos Looney Tunes, el pato Lucas y el conejo Bugs Bunny. Tanto ellos dos como otros personajes famosos (Yosemite Sam, la abuela, Piolín y Silvestre) vivirán juntos en una urbanización y se verán involucrados en varias aventuras en episodios de treinta minutos de duración. Paralelamente la serie incluirá cortos para amenizar la historia, protagonizados por secundarios como El diablo de Tasmania (Taz), Speedy González o Marvin el marciano, mientras que el Correcaminos y el Coyote protagonizarán cortometrajes de animación por ordenador.",
+    "poster": "https://image.tmdb.org/t/p/w500/ovnDYxgMCvifEAeRnr0g4uSR5oz.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/gAZ0mAt2Fe3EB4hREXsD5jlfZCR.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Familia",
+      "Kids"
+    ],
+    "year": "2011",
+    "rating": "8.1",
+    "updated": "2027-01-01 20:01:17",
+    "type": "series"
+  },
+  {
+    "tmdb": 11848,
+    "title": "Rebelión en la granja",
+    "plot": "Estamos en la Granja Manor, en la Inglaterra de los años cincuenta. Hartos de los maltratos que les da el brutal granjero Jones, todos los animales se unen en una violenta rebelión que excluye a todos los humanos: ha nacido la Granja Animal. Pero el entusiasmo se torna en decepción cuando los cerdos, con el dictatorial Napoleón a la cabeza, asuman el control de la revolución.",
+    "poster": "https://image.tmdb.org/t/p/w500/qkwoN87Dbos41yPEC2QUwpRyu8R.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/5MYD8Z76Bcbz55HzUTP4U6dH51V.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Drama"
+    ],
+    "year": "1954",
+    "rating": "7.0",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 10097,
+    "title": "Las aventuras de Pierre Nodoyuna y Patán en sus máquinas voladoras",
+    "plot": "Pierre Nodoyuna y Patán, su copiloto canino risitas, planean “atrapar al palomo” a bordo de sus aviones de la primera guerra mundial en sus populares y vertiginosas carreras locas. El refunfuñante Patán (“rassuh-frazza-pazza”) decide que ya ha tenido bastante y se escapa volando a su propio mundo de fantasía, ¡donde él será el jefe para variar!",
+    "poster": "https://image.tmdb.org/t/p/w500/tKytNdXhBWPYBWC2DmogIWGBSVg.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/6FGZXZrBPxwFkmkhUMXSW3by0M8.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Kids"
+    ],
+    "year": "1969",
+    "rating": "7.0",
+    "updated": "2027-01-01 20:01:17",
+    "type": "series"
+  },
+  {
+    "tmdb": 236962,
+    "title": "Roni",
+    "plot": "Roni es un joven e inseguro pintor de Barcelona con delirios de grandeza que sueña con convertirse en el artista más importante de todos los tiempos, el nuevo Picasso. Con la ayuda de sus amigos, un vecino muy especial, una madre sobreprotectora y la aparición de las figuras más representativas del mundo del arte, tanto vivas como muertas, vivirá aventuras llenas de fantasía y surrealismo mientras intenta conseguir su primera gran oportunidad, lucha contra los fantasmas del pasado y descubre que es realmente esto del ARTE y quién es él como artista.",
+    "poster": "https://image.tmdb.org/t/p/w500/ish6XBM5esuedpTYDRDenHC4mC2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/1a4X36v4oIAJmjRRbnH1001jKP7.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación"
+    ],
+    "year": "2023",
+    "rating": "8.8",
+    "updated": "2027-01-01 20:01:17",
+    "type": "series"
+  },
+  {
+    "tmdb": 138502,
+    "title": "X-Men '97",
+    "plot": "X-Men '97 vuelve a la icónica época de los años 90, donde los X-Men, un grupo de mutantes que utilizan sus asombrosos poderes para proteger a un mundo que los odia y los teme, se enfrentarán a su mayor desafío y a un nuevo, insospechado y peligroso futuro.",
+    "poster": "https://image.tmdb.org/t/p/w500/oudLzoZ9vqcH7BQAOAeHeC7bcjT.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/jIyEmnBrZtl6SEWyBoMO2hZnzMa.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ],
+    "year": "2024",
+    "rating": "8.6",
+    "updated": "2027-01-01 20:01:17",
+    "type": "series"
+  },
+  {
+    "tmdb": 37606,
+    "title": "El asombroso mundo de Gumball",
+    "plot": "Narra las divertidas aventuras de Gumball y su peculiar familia en el idílico pueblecito de Elmore. Un papá conejo rosa de 1,95 metros, una madre que se gana la vida vendiendo arco iris, un gato azul muy torpe y una conejita con un cerebro superdotado componen la familia protagonista. No hay que olvidar a Darwin, un pez rojo que se convirtió en miembro del clan el día en que le crecieron piernas y pulmones. Así es el asombroso mundo de Gumball.",
+    "poster": "https://image.tmdb.org/t/p/w500/al3wD1MqEfwifOBBFnBM5uOl9OT.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/gmO3aezFgDcrhcymhNSJLGZ3CT.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Sci-Fi & Fantasy",
+      "Comedia"
+    ],
+    "year": "2011",
+    "rating": "8.5",
+    "updated": "2027-01-01 20:01:17",
+    "type": "series"
+  },
+  {
+    "tmdb": 1061798,
+    "title": "Jim Queen",
+    "plot": "En la escena gay parisina, Jim es el rey de Gym Queens, la comunidad más sexy y codiciada de las redes sociales. Un día, se da cuenta de que ha sido infectado por Heterosis, un extraño virus que diezma la comunidad y convierte a los gays en... ¡heterosexuales! Jim pierde su trono y es abandonado por todo su entorno. Todos menos un seguidor: Lucien, un escuálido joven virgen. Juntos, emprenden un viaje a través del Marais (el pueblo gay parisino), en busca del misterioso doctor Ragoult, que afirma haber encontrado una cura para el virus. Esta cura no sólo podría salvar a Jim, sino también evitar la extinción de la homosexualidad.",
+    "poster": "https://image.tmdb.org/t/p/w500/mpF0hbb9Z0SUuYSxLK2PUYImFjJ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/vQw05sfFEVCVpysDAU5C8NU1gMO.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia"
+    ],
+    "year": "2026",
+    "rating": "7.7",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 21471,
+    "title": "Pixie, Dixie y el gato Jinks",
+    "plot": "La trama de Pixie, Dixie y el gato Jinks guarda cierto parecido con el de la serie de Tom y Jerry; pero con un nivel de violencia menor. Por otra parte Pixie, Dixie y Jinks si pueden hablar, mientras que Tom y Jerry no. De hecho la serie se apoya más en los diálogos que en la acción, debido a lo reducido del presupuesto. Un elemento importante de la trama consiste en las explicaciones dadas a los televidentes por Jinks acerca de sus planes para atrapar a Pixie y a Dixie. Sin embargo sus intentos por atraparlos son siempre anulados por la inteligencia de los dos roedores.",
+    "poster": "https://image.tmdb.org/t/p/w500/5ZumU878KJndWedQICQAKz6kCf4.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/9Z2UHEVbAgNj93YZYNUHbZf4vn0.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Kids",
+      "Animación",
+      "Comedia"
+    ],
+    "year": "1958",
+    "rating": "7.3",
+    "updated": "2027-01-01 20:01:17",
+    "type": "series"
+  },
+  {
+    "tmdb": 157221,
+    "title": "Mi padre, el cazarrecompensas intergaláctico",
+    "plot": "Un cazarrecompensas galáctico lleva al límite sus obligaciones como padre cuando sus dos hijos acaban con él en el espacio exterior y se cuelan en su misión.",
+    "poster": "https://image.tmdb.org/t/p/w500/cin0GiZM3dUpsncaeEqZDxb4ijw.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/b9DLPEpoeXH4CGgOAXVIXW9cd8p.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Action & Adventure",
+      "Comedia",
+      "Animación",
+      "Familia",
+      "Kids"
+    ],
+    "year": "2023",
+    "rating": "8.1",
+    "updated": "2027-01-01 20:01:17",
+    "type": "series"
+  },
+  {
+    "tmdb": 15520,
+    "title": "La nueva hora de Popeye",
+    "plot": "La serie sigue las divertidas y clásicas aventuras del fornido marinero Popeye, quien continúa protegiendo a su amada Olivia (Olive Oyl) y enfrentándose a su eterno rival, Bluto (o Brutus), así como a otros peculiares personajes de su entorno.",
+    "poster": "https://image.tmdb.org/t/p/w500/ePyGlz6tGN5M0VkmofgkYwWg8xd.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/lCh47nGYn7OY45gU50HkNM9gg1.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación"
+    ],
+    "year": "1978",
+    "rating": "6.8",
+    "updated": "2027-01-01 20:01:17",
+    "type": "series"
+  },
+  {
+    "tmdb": 324852,
+    "title": "Gru 3. Mi villano favorito",
+    "plot": "A Gru lo han despedido. Se ha quedado sin trabajo porque ha dejado escapar al supervillano Balthazar Bratt, estrella infantil de los años 80 que con la llegada de la pubertad lo perdió todo y ha estado creando el caos en todo el planeta.  Además, Gru va a conocer a su hermano gemelo Dru y tendrá que decidir si está listo para continuar la tradición familiar de dedicarse al crimen, y unirse a el para llevar a cabo un último golpe. Aunque ha dejado esa vida atrás… ¿volverá a convertirse Gru en un villano?",
+    "poster": "https://image.tmdb.org/t/p/w500/mz3zTmsnySgFWGc3ZsBbCQbalut.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ftRkFtAGuHngHnLiOxktq0aCVMF.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Acción",
+      "Animación",
+      "Comedia",
+      "Familia",
+      "Aventura"
+    ],
+    "year": "2017",
+    "rating": "6.4",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 20352,
+    "title": "Gru Mi villano favorito",
+    "plot": "En una alegre urbanización con cuidados jardines rodeados por verjas de madera pintadas de blanco y llenos de rosales, sobresale una casa negra con el césped amarillento. Los vecinos ignoran que debajo de la vivienda hay un enorme escondite secreto. Allí está Gru, rodeado por un pequeño ejército de lacayos, planeando el mayor robo de toda la historia. ¡Va a hacerse con la luna!",
+    "poster": "https://image.tmdb.org/t/p/w500/AsaaPLSfisdFDeasEd9r0GiZVss.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2XSeKDmIa2KxaiJy4J9e8FrIZhk.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Crimen",
+      "Ciencia ficción",
+      "Familia"
+    ],
+    "year": "2010",
+    "rating": "7.2",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 18123,
+    "title": "Scooby-Doo! Misterios, S. A.",
+    "plot": "Un pueblo pequeño y tranquilo cuenta con una larga historia de avistamientos de fantasmas, duendes, posesión de demonios y otros sucesos paranormales. Este pueblo es el hogar del famoso grupo conocido como \"Misterio a la Orden\", compuesto por los adolescentes Fred Jones, Daphne Blake, Vilma Dinkley, Shaggy Rogers y por supuesto, el gran danés Scooby-Doo, donde ellos viven junto a sus familias. Siendo esta una secuela de la serie original, retrata a la pandilla como se los vió en ¿Scooby-Doo, Dónde estás?",
+    "poster": "https://image.tmdb.org/t/p/w500/gUcaxw7wocfn1FjgiVb5P7aKNqn.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2VvLk11UlmdHFPQkDgm4KPSjLrs.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Misterio",
+      "Familia",
+      "Sci-Fi & Fantasy",
+      "Kids"
+    ],
+    "year": "2010",
+    "rating": "8.1",
+    "updated": "2027-01-01 20:01:17",
+    "type": "series"
+  },
+  {
+    "tmdb": 5150,
+    "title": "La vuelta al mundo de Willy Fog",
+    "plot": "Willy Fog es un millonario británico que apuesta que será capaz de dar la vuelta al mundo en solo ochenta días.",
+    "poster": "https://image.tmdb.org/t/p/w500/liYz7bSupyl56Zhhlb2ro0wG6bD.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/g3ZQcP5bpwco1BsuCYu9zau4Fwg.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Action & Adventure",
+      "Kids"
+    ],
+    "year": "1983",
+    "rating": "7.4",
+    "updated": "2027-01-01 20:01:17",
+    "type": "series"
+  },
+  {
+    "tmdb": 305520,
+    "title": "La buena vida",
+    "plot": "En una empresa de comida ecológica de Londres, dos grandes amigos sin blanca se meten en líos disparatados mientras tratan de ascender en el trabajo y encontrar el amor.",
+    "poster": "https://image.tmdb.org/t/p/w500/eZw5AR1FIgZeYg2gOGHQibQZhNb.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia"
+    ],
+    "year": "2026",
+    "rating": "7.4",
+    "updated": "2027-01-01 20:01:17",
+    "type": "series"
+  },
+  {
+    "tmdb": 19053,
+    "title": "Canuto Y Canito",
+    "plot": "Trata acerca de las desventuras de Canuto (Doggie Daddy) un perro parlante de color naranja, quien como padre soltero trata de hacer lo mejor al criar a Canito, su hijo amado. Por otra parte Canito (Augie Doggie) es un cachorro de inteligencia precoz muy parecido a su padre en lo físico, aunque de menor tamaño. En muchas ocasiones Canito suele ser más competente y listo que Canuto. Canito quiere mucho a su padre y se refiere a él cariñosamente con frases como \"mi viejo y cansado padre\" o \"mi siempre fiel padre\". A menudo el conflicto entre padre e hijo surge cuando Canito se hace amigo o adopta como mascota a alguien que no es del agrado de Canuto; sin embargo Canuto termina aceptándolo.",
+    "poster": "https://image.tmdb.org/t/p/w500/5jAIzVTg08r7bqCdQm0733oDeLR.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2O4DxwUcjiqWnkDq008fpcHQ5AZ.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Animación",
+      "Comedia",
+      "Kids"
+    ],
+    "year": "1959",
+    "rating": "7.5",
+    "updated": "2027-01-01 20:01:17",
+    "type": "series"
+  },
+  {
+    "tmdb": 129565,
+    "title": "Los padrinos mágicos: Más mágicos que nunca",
+    "plot": "La vida de Viv se desmorona cuando su padre la empuja a la colorida ciudad de Dimmsdale. Por suerte para Viv, su primo Timmy Turner le da Cosmo y Wanda.",
+    "poster": "https://image.tmdb.org/t/p/w500/4oRE8Y4GwSFVOoaNd5gBmlUBtz4.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/3LkNHMZKRRStyKU8zobbNSasS86.jpg",
+    "category": "Dibujos",
+    "genres": [
+      "Comedia",
+      "Kids"
+    ],
+    "year": "2022",
+    "rating": "6.3",
+    "updated": "2027-01-01 20:01:17",
     "type": "series"
   },
   {
@@ -1159,42 +1762,6 @@
     ],
     "year": "1974",
     "rating": "7",
-    "updated": "2027-01-01 20:01:17",
-    "type": "series"
-  },
-  {
-    "tmdb": 74728,
-    "title": "Carmen Sandiego",
-    "plot": "Carmen Sandiego, una ladrona sin igual, recorre el mundo para frustrar los malvados planes de la organización V.I.L.E. con la ayuda de sus ingeniosos compañeros.",
-    "poster": "https://image.tmdb.org/t/p/w500/jpis9X6awQ1X5MBm9eHRUc0N0pu.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/7gG39mNJPHzdEMlY1Gyw5mwIjRJ.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Action & Adventure",
-      "Crimen",
-      "Kids"
-    ],
-    "year": "2019",
-    "rating": "7.9",
-    "updated": "2027-01-01 20:01:17",
-    "type": "series"
-  },
-  {
-    "tmdb": 679,
-    "title": "Xiaolin Showdown",
-    "plot": "Es una serie animada estadounidense, basada en la historia de cuatro monjes escogidos por el Maestro Fung del Templo Xiaolin, para que logren convertirse en Dragones Xiaolin y proteger a los Shen Gong Wu, unos artefactos que poseen grandes poderes mágicos, de las manos de los Heylin (fuerzas del mal), representadas principalmente por el fantasma de una antigua bruja llamada Wuya, y Jack Spicer, autoproclamado \"Genio del mal\" con el único fin de dominar el mundo.",
-    "poster": "https://image.tmdb.org/t/p/w500/mxxwz1kYyb5DBttl2VvmHgdDoRe.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/dhLi5XTGrj9R2aQa9XXfZnDhT1N.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Action & Adventure",
-      "Animación",
-      "Comedia",
-      "Kids"
-    ],
-    "year": "2003",
-    "rating": "8",
     "updated": "2027-01-01 20:01:17",
     "type": "series"
   },
@@ -1235,112 +1802,6 @@
     "type": "series"
   },
   {
-    "tmdb": 127372,
-    "title": "Capitán Laserhawk: Un remix de Blood Dragon",
-    "plot": "Tachado de enemigo del estado, un supersoldado cíborg busca una causa por la que merezca la pena luchar en una sociedad distópica en la que nada es lo que parece.",
-    "poster": "https://image.tmdb.org/t/p/w500/xo27H3RmU01DQSfRiikpTbUVrxZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/cg6SfBaH9y11Whwy8crYtkH3Jc9.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Action & Adventure",
-      "Sci-Fi & Fantasy",
-      "Comedia"
-    ],
-    "year": "2023",
-    "rating": "7.5",
-    "updated": "2027-01-01 20:01:17",
-    "type": "series"
-  },
-  {
-    "tmdb": 211672,
-    "title": "Los minions",
-    "plot": "Los minions empezaron siendo organismos amarillos unicelulares que evolucionaron a través del tiempo, poniéndose siempre al servicio de los amos más despreciables. Ante su incapacidad para mantener a esos amos – desde el T. Rex a Napoleón –, los minions acaban encontrándose solos y caen en una profunda depresión. Sin embargo, uno de ellos, tiene un plan. Emprende un emocionante viaje para conseguir una jefa a quien servir, la terrible Scarlet Overkill. Pasarán de la helada Antártida, a la ciudad de Nueva York (Estados Unidos) en la década de 1960 para acabar en Londres (Reino Unido), donde deberán enfrentarse al mayor reto hasta la fecha: salvar a la raza ninion de la aniquilación.",
-    "poster": "https://image.tmdb.org/t/p/w500/nmqLwaTfgyWLQWbYd82w159cAqJ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/wKrxeY6lbu7KFBsWVcMH6M8avwr.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Familia",
-      "Animación",
-      "Aventura",
-      "Comedia"
-    ],
-    "year": "2015",
-    "rating": "6.4",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 236962,
-    "title": "Roni",
-    "plot": "Roni es un joven e inseguro pintor de Barcelona con delirios de grandeza que sueña con convertirse en el artista más importante de todos los tiempos, el nuevo Picasso. Con la ayuda de sus amigos, un vecino muy especial, una madre sobreprotectora y la aparición de las figuras más representativas del mundo del arte, tanto vivas como muertas, vivirá aventuras llenas de fantasía y surrealismo mientras intenta conseguir su primera gran oportunidad, lucha contra los fantasmas del pasado y descubre que es realmente esto del ARTE y quién es él como artista.",
-    "poster": "https://image.tmdb.org/t/p/w500/ish6XBM5esuedpTYDRDenHC4mC2.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/1a4X36v4oIAJmjRRbnH1001jKP7.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación"
-    ],
-    "year": "2023",
-    "rating": "8.8",
-    "updated": "2027-01-01 20:01:17",
-    "type": "series"
-  },
-  {
-    "tmdb": 32605,
-    "title": "El show de los Looney Tunes",
-    "plot": "Nueva serie protagonizada por dos de los más famosos Looney Tunes, el pato Lucas y el conejo Bugs Bunny. Tanto ellos dos como otros personajes famosos (Yosemite Sam, la abuela, Piolín y Silvestre) vivirán juntos en una urbanización y se verán involucrados en varias aventuras en episodios de treinta minutos de duración. Paralelamente la serie incluirá cortos para amenizar la historia, protagonizados por secundarios como El diablo de Tasmania (Taz), Speedy González o Marvin el marciano, mientras que el Correcaminos y el Coyote protagonizarán cortometrajes de animación por ordenador.",
-    "poster": "https://image.tmdb.org/t/p/w500/ovnDYxgMCvifEAeRnr0g4uSR5oz.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/gAZ0mAt2Fe3EB4hREXsD5jlfZCR.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Familia",
-      "Kids"
-    ],
-    "year": "2011",
-    "rating": "8.1",
-    "updated": "2027-01-01 20:01:17",
-    "type": "series"
-  },
-  {
-    "tmdb": 231394,
-    "title": "Historias de las Tortugas Ninja",
-    "plot": "Las heroicas Tortugas Ninja, Leo, Mikey, Raph y Donnie, amantes de la pizza, deben aprender a encontrar sus puntos fuertes y colaborar con viejos aliados para sobrevivir a la vida adolescente y enfrentarse a nuevos villanos.",
-    "poster": "https://image.tmdb.org/t/p/w500/nZI6SaTGvTx9cUUPdib3alUq7zy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/bTiPmPW4ZVmyFJNsxVK1UK3R96H.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Action & Adventure",
-      "Sci-Fi & Fantasy",
-      "Familia",
-      "Comedia"
-    ],
-    "year": "2024",
-    "rating": "7.8",
-    "updated": "2027-01-01 20:01:17",
-    "type": "series"
-  },
-  {
-    "tmdb": 13455,
-    "title": "Los cuentos del guardián de la cripta",
-    "plot": "Los cuentos del guardián de la cripta es una serie animada destinada a los niños creada por Nelvana Limited. Se mostró en YTV en Canadá y en ABC en los Estados Unidos. En Canadá, todavía se transmite cerca de Halloween en Teletoon . Se basa en el programa de televisión de acción en vivo, Historias de la cripta , que se emitió simultáneamente en HBO . Historias del guardián de la cripta estaba dirigido a los niños y esta serie fue significativamente más suave que la versión de HBO y toda la sangre y el gore eran completamente omitidos con el fin de apuntar a la audiencia infantil. La serie fue cancelada el 10 de diciembre de 1994. En 1999, el espectáculo volvió al aire como \"Nuevas Historias del guardián de la cripta\". La animación era diferente de la de los episodios anteriores y se cambió a la Teletoon de Canadá, y a CBS en los Estados Unidos.",
-    "poster": "https://image.tmdb.org/t/p/w500/3gsAFMW4SXMvXPY7Kqcozk7ecNr.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/2YaGC3NRkr2KtnFKaoB6gNC585s.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Kids",
-      "Sci-Fi & Fantasy"
-    ],
-    "year": "1993",
-    "rating": "7.8",
-    "updated": "2027-01-01 20:01:17",
-    "type": "series"
-  },
-  {
     "tmdb": 98566,
     "title": "Circuito de cortos",
     "plot": "Si pudieras contar cualquier historia con el equipo de talentosos artistas de Walt Disney Animation Studios, ¿qué crearías? Bienvenido a Short Circuit, un programa experimental e innovador en el que cualquier persona del estudio puede presentar una idea y ser seleccionado para crear su propio cortometraje.",
@@ -1373,104 +1834,6 @@
     "type": "series"
   },
   {
-    "tmdb": 4606,
-    "title": "Garfield y sus amigos",
-    "plot": "Cada espectáculo se divide en historias sobre ya sea Garfield y Odie y en los problemas en los que se meten, u Orson el cerdo y sus aventuras en una granja con sus compañeros los animales de granja.",
-    "poster": "https://image.tmdb.org/t/p/w500/3HyTfZ9sSCoZPYrYHMffhRVm3Af.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/6JRfdHYuwVsix08uFVxx9SWTjCK.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Kids"
-    ],
-    "year": "1988",
-    "rating": "7.3",
-    "updated": "2027-01-01 20:01:17",
-    "type": "series"
-  },
-  {
-    "tmdb": 156746,
-    "title": "Pretzel y sus cachorros",
-    "plot": "Conoce a Pretzel, el perro salchicha más largo del mundo y padre juguetón y comprensivo de cinco cachorros vivarachos. Junto con su mujer, Greta, animan a sus cachorros a chocar las patitas para resolver problemas y dejar su huella en el mundo.",
-    "poster": "https://image.tmdb.org/t/p/w500/d7YEW21FT3uF4rHSWgLTaoUNkeJ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ktJED96lvwkcKARgWM1dhxRJVw7.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Kids",
-      "Animación"
-    ],
-    "year": "2022",
-    "rating": "8.1",
-    "updated": "2027-01-01 20:01:17",
-    "type": "series"
-  },
-  {
-    "tmdb": 305520,
-    "title": "La buena vida",
-    "plot": "En una empresa de comida ecológica de Londres, dos grandes amigos sin blanca se meten en líos disparatados mientras tratan de ascender en el trabajo y encontrar el amor.",
-    "poster": "https://image.tmdb.org/t/p/w500/eZw5AR1FIgZeYg2gOGHQibQZhNb.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia"
-    ],
-    "year": "2026",
-    "rating": "7.4",
-    "updated": "2027-01-01 20:01:17",
-    "type": "series"
-  },
-  {
-    "tmdb": 11848,
-    "title": "Rebelión en la granja",
-    "plot": "Estamos en la Granja Manor, en la Inglaterra de los años cincuenta. Hartos de los maltratos que les da el brutal granjero Jones, todos los animales se unen en una violenta rebelión que excluye a todos los humanos: ha nacido la Granja Animal. Pero el entusiasmo se torna en decepción cuando los cerdos, con el dictatorial Napoleón a la cabeza, asuman el control de la revolución.",
-    "poster": "https://image.tmdb.org/t/p/w500/qkwoN87Dbos41yPEC2QUwpRyu8R.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/5MYD8Z76Bcbz55HzUTP4U6dH51V.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Drama"
-    ],
-    "year": "1954",
-    "rating": "7.0",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 240,
-    "title": "Las aventuras de Jackie Chan",
-    "plot": "Las aventuras de Jackie Chan es una serie animada que se centra a las aventuras de una versión ficticia del conocido actor de películas de acción Jackie Chan. La serie se emitió originalmente por el bloque Kids´WB! a partir del 9 de septiembre del 2000 hasta el 8 de julio de 2005, con un total de 95 episodios en 5 temporadas. Actualmente la serie se emite en Estados Unidos por el canal Disney XD, y en Latinoamérica por el canal Boomerang. Las aventuras de Jackie Chan es una serie de episodios donde Jackie, su sobrina Jade, su tío, Toru y el capitán Black de la sección 13 tratan de parar la maldad de los demonios en los portales. Jackie es un arqueólogo y también un agente. Jackie y sus amigos quieren tener los 12 talismanes para tener poder cuando los portales se abran y tratar de eliminarlos, los talismanes solo pueden ayudar a hacer el conjuro chi rápido.",
-    "poster": "https://image.tmdb.org/t/p/w500/by2GTFpd2BQ5uJxWPlfcmfrNrfB.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/cjvyqIvCKQtUzd3J5TbVnCFbSNZ.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Action & Adventure",
-      "Animación",
-      "Comedia",
-      "Sci-Fi & Fantasy"
-    ],
-    "year": "2000",
-    "rating": "8.1",
-    "updated": "2027-01-01 20:01:17",
-    "type": "series"
-  },
-  {
-    "tmdb": 296377,
-    "title": "Yakky Doodle",
-    "plot": "Serie animada de TV (1961-1962). 32 episodios. Yakky Doodle es un tierno patito que tiene la curiosa habilidad de meterse en líos con suma facilidad.",
-    "poster": "https://image.tmdb.org/t/p/w500/mg8e8jDyLMZoxzVqnTUuRqnr3iZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/sPXF5hrYmGSbybqnzbSwR0y6Pe6.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación"
-    ],
-    "year": "1961",
-    "rating": "10",
-    "updated": "2027-01-01 20:01:17",
-    "type": "series"
-  },
-  {
     "tmdb": 223447,
     "title": "Jentry Chau contra el inframundo",
     "plot": "A punto de cumplir 16 años, una joven redescubre sus poderes de fuego —que había reprimido durante años— y tiene que enfrentarse a sus demonios… en todos los sentidos.",
@@ -1485,126 +1848,6 @@
     ],
     "year": "2024",
     "rating": "8.1",
-    "updated": "2027-01-01 20:01:17",
-    "type": "series"
-  },
-  {
-    "tmdb": 19053,
-    "title": "Canuto Y Canito",
-    "plot": "Trata acerca de las desventuras de Canuto (Doggie Daddy) un perro parlante de color naranja, quien como padre soltero trata de hacer lo mejor al criar a Canito, su hijo amado. Por otra parte Canito (Augie Doggie) es un cachorro de inteligencia precoz muy parecido a su padre en lo físico, aunque de menor tamaño. En muchas ocasiones Canito suele ser más competente y listo que Canuto. Canito quiere mucho a su padre y se refiere a él cariñosamente con frases como \"mi viejo y cansado padre\" o \"mi siempre fiel padre\". A menudo el conflicto entre padre e hijo surge cuando Canito se hace amigo o adopta como mascota a alguien que no es del agrado de Canuto; sin embargo Canuto termina aceptándolo.",
-    "poster": "https://image.tmdb.org/t/p/w500/5jAIzVTg08r7bqCdQm0733oDeLR.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/2O4DxwUcjiqWnkDq008fpcHQ5AZ.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Kids"
-    ],
-    "year": "1959",
-    "rating": "7.5",
-    "updated": "2027-01-01 20:01:17",
-    "type": "series"
-  },
-  {
-    "tmdb": 1061798,
-    "title": "Jim Queen",
-    "plot": "En la escena gay parisina, Jim es el rey de Gym Queens, la comunidad más sexy y codiciada de las redes sociales. Un día, se da cuenta de que ha sido infectado por Heterosis, un extraño virus que diezma la comunidad y convierte a los gays en... ¡heterosexuales! Jim pierde su trono y es abandonado por todo su entorno. Todos menos un seguidor: Lucien, un escuálido joven virgen. Juntos, emprenden un viaje a través del Marais (el pueblo gay parisino), en busca del misterioso doctor Ragoult, que afirma haber encontrado una cura para el virus. Esta cura no sólo podría salvar a Jim, sino también evitar la extinción de la homosexualidad.",
-    "poster": "https://image.tmdb.org/t/p/w500/mpF0hbb9Z0SUuYSxLK2PUYImFjJ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/vQw05sfFEVCVpysDAU5C8NU1gMO.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia"
-    ],
-    "year": "2026",
-    "rating": "7.7",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 20352,
-    "title": "Gru Mi villano favorito",
-    "plot": "En una alegre urbanización con cuidados jardines rodeados por verjas de madera pintadas de blanco y llenos de rosales, sobresale una casa negra con el césped amarillento. Los vecinos ignoran que debajo de la vivienda hay un enorme escondite secreto. Allí está Gru, rodeado por un pequeño ejército de lacayos, planeando el mayor robo de toda la historia. ¡Va a hacerse con la luna!",
-    "poster": "https://image.tmdb.org/t/p/w500/AsaaPLSfisdFDeasEd9r0GiZVss.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/2XSeKDmIa2KxaiJy4J9e8FrIZhk.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Crimen",
-      "Ciencia ficción",
-      "Familia"
-    ],
-    "year": "2010",
-    "rating": "7.2",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 324852,
-    "title": "Gru 3. Mi villano favorito",
-    "plot": "A Gru lo han despedido. Se ha quedado sin trabajo porque ha dejado escapar al supervillano Balthazar Bratt, estrella infantil de los años 80 que con la llegada de la pubertad lo perdió todo y ha estado creando el caos en todo el planeta.  Además, Gru va a conocer a su hermano gemelo Dru y tendrá que decidir si está listo para continuar la tradición familiar de dedicarse al crimen, y unirse a el para llevar a cabo un último golpe. Aunque ha dejado esa vida atrás… ¿volverá a convertirse Gru en un villano?",
-    "poster": "https://image.tmdb.org/t/p/w500/mz3zTmsnySgFWGc3ZsBbCQbalut.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ftRkFtAGuHngHnLiOxktq0aCVMF.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Acción",
-      "Animación",
-      "Comedia",
-      "Familia",
-      "Aventura"
-    ],
-    "year": "2017",
-    "rating": "6.4",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 15520,
-    "title": "La nueva hora de Popeye",
-    "plot": "La serie sigue las divertidas y clásicas aventuras del fornido marinero Popeye, quien continúa protegiendo a su amada Olivia (Olive Oyl) y enfrentándose a su eterno rival, Bluto (o Brutus), así como a otros peculiares personajes de su entorno.",
-    "poster": "https://image.tmdb.org/t/p/w500/ePyGlz6tGN5M0VkmofgkYwWg8xd.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/lCh47nGYn7OY45gU50HkNM9gg1.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación"
-    ],
-    "year": "1978",
-    "rating": "6.8",
-    "updated": "2027-01-01 20:01:17",
-    "type": "series"
-  },
-  {
-    "tmdb": 21471,
-    "title": "Pixie, Dixie y el gato Jinks",
-    "plot": "La trama de Pixie, Dixie y el gato Jinks guarda cierto parecido con el de la serie de Tom y Jerry; pero con un nivel de violencia menor. Por otra parte Pixie, Dixie y Jinks si pueden hablar, mientras que Tom y Jerry no. De hecho la serie se apoya más en los diálogos que en la acción, debido a lo reducido del presupuesto. Un elemento importante de la trama consiste en las explicaciones dadas a los televidentes por Jinks acerca de sus planes para atrapar a Pixie y a Dixie. Sin embargo sus intentos por atraparlos son siempre anulados por la inteligencia de los dos roedores.",
-    "poster": "https://image.tmdb.org/t/p/w500/5ZumU878KJndWedQICQAKz6kCf4.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/9Z2UHEVbAgNj93YZYNUHbZf4vn0.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Kids",
-      "Animación",
-      "Comedia"
-    ],
-    "year": "1958",
-    "rating": "7.3",
-    "updated": "2027-01-01 20:01:17",
-    "type": "series"
-  },
-  {
-    "tmdb": 138502,
-    "title": "X-Men '97",
-    "plot": "X-Men '97 vuelve a la icónica época de los años 90, donde los X-Men, un grupo de mutantes que utilizan sus asombrosos poderes para proteger a un mundo que los odia y los teme, se enfrentarán a su mayor desafío y a un nuevo, insospechado y peligroso futuro.",
-    "poster": "https://image.tmdb.org/t/p/w500/oudLzoZ9vqcH7BQAOAeHeC7bcjT.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/jIyEmnBrZtl6SEWyBoMO2hZnzMa.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Action & Adventure",
-      "Sci-Fi & Fantasy"
-    ],
-    "year": "2024",
-    "rating": "8.6",
     "updated": "2027-01-01 20:01:17",
     "type": "series"
   },
@@ -1637,61 +1880,6 @@
       "Kids"
     ],
     "year": "2021",
-    "rating": "8.5",
-    "updated": "2027-01-01 20:01:17",
-    "type": "series"
-  },
-  {
-    "tmdb": 18123,
-    "title": "Scooby-Doo! Misterios, S. A.",
-    "plot": "Un pueblo pequeño y tranquilo cuenta con una larga historia de avistamientos de fantasmas, duendes, posesión de demonios y otros sucesos paranormales. Este pueblo es el hogar del famoso grupo conocido como \"Misterio a la Orden\", compuesto por los adolescentes Fred Jones, Daphne Blake, Vilma Dinkley, Shaggy Rogers y por supuesto, el gran danés Scooby-Doo, donde ellos viven junto a sus familias. Siendo esta una secuela de la serie original, retrata a la pandilla como se los vió en ¿Scooby-Doo, Dónde estás?",
-    "poster": "https://image.tmdb.org/t/p/w500/gUcaxw7wocfn1FjgiVb5P7aKNqn.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/2VvLk11UlmdHFPQkDgm4KPSjLrs.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Misterio",
-      "Familia",
-      "Sci-Fi & Fantasy",
-      "Kids"
-    ],
-    "year": "2010",
-    "rating": "8.1",
-    "updated": "2027-01-01 20:01:17",
-    "type": "series"
-  },
-  {
-    "tmdb": 5150,
-    "title": "La vuelta al mundo de Willy Fog",
-    "plot": "Willy Fog es un millonario británico que apuesta que será capaz de dar la vuelta al mundo en solo ochenta días.",
-    "poster": "https://image.tmdb.org/t/p/w500/liYz7bSupyl56Zhhlb2ro0wG6bD.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/g3ZQcP5bpwco1BsuCYu9zau4Fwg.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Action & Adventure",
-      "Kids"
-    ],
-    "year": "1983",
-    "rating": "7.4",
-    "updated": "2027-01-01 20:01:17",
-    "type": "series"
-  },
-  {
-    "tmdb": 37606,
-    "title": "El asombroso mundo de Gumball",
-    "plot": "Narra las divertidas aventuras de Gumball y su peculiar familia en el idílico pueblecito de Elmore. Un papá conejo rosa de 1,95 metros, una madre que se gana la vida vendiendo arco iris, un gato azul muy torpe y una conejita con un cerebro superdotado componen la familia protagonista. No hay que olvidar a Darwin, un pez rojo que se convirtió en miembro del clan el día en que le crecieron piernas y pulmones. Así es el asombroso mundo de Gumball.",
-    "poster": "https://image.tmdb.org/t/p/w500/al3wD1MqEfwifOBBFnBM5uOl9OT.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/gmO3aezFgDcrhcymhNSJLGZ3CT.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Familia",
-      "Sci-Fi & Fantasy",
-      "Comedia"
-    ],
-    "year": "2011",
     "rating": "8.5",
     "updated": "2027-01-01 20:01:17",
     "type": "series"
@@ -2024,22 +2212,6 @@
     "type": "series"
   },
   {
-    "tmdb": 129565,
-    "title": "Los padrinos mágicos: Más mágicos que nunca",
-    "plot": "La vida de Viv se desmorona cuando su padre la empuja a la colorida ciudad de Dimmsdale. Por suerte para Viv, su primo Timmy Turner le da Cosmo y Wanda.",
-    "poster": "https://image.tmdb.org/t/p/w500/4oRE8Y4GwSFVOoaNd5gBmlUBtz4.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/3LkNHMZKRRStyKU8zobbNSasS86.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Comedia",
-      "Kids"
-    ],
-    "year": "2022",
-    "rating": "6.3",
-    "updated": "2027-01-01 20:01:17",
-    "type": "series"
-  },
-  {
     "tmdb": 13781,
     "title": "Isidoro",
     "plot": "Serie de TV (1984-1987). 2 Temporadas. Serie de televisión de 88 capítulos que narra las aventuras de Isidoro, un gato doméstico atigrado y rechoncho como el famoso Garfield, al que le gusta la buena vida. Acostumbrado a los pequeños placeres que hacen más agradable la vida de un gato en la ciudad, Isidoro es también un Don Juan. Sonia, una hermosa gatita del vecindario, es el objeto de sus desvelos.",
@@ -2361,42 +2533,6 @@
     ],
     "year": "2011",
     "rating": "7.3",
-    "updated": "2027-01-01 20:01:17",
-    "type": "series"
-  },
-  {
-    "tmdb": 10097,
-    "title": "Las aventuras de Pierre Nodoyuna y Patán en sus máquinas voladoras",
-    "plot": "Pierre Nodoyuna y Patán, su copiloto canino risitas, planean “atrapar al palomo” a bordo de sus aviones de la primera guerra mundial en sus populares y vertiginosas carreras locas. El refunfuñante Patán (“rassuh-frazza-pazza”) decide que ya ha tenido bastante y se escapa volando a su propio mundo de fantasía, ¡donde él será el jefe para variar!",
-    "poster": "https://image.tmdb.org/t/p/w500/tKytNdXhBWPYBWC2DmogIWGBSVg.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/6FGZXZrBPxwFkmkhUMXSW3by0M8.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Kids"
-    ],
-    "year": "1969",
-    "rating": "7.0",
-    "updated": "2027-01-01 20:01:17",
-    "type": "series"
-  },
-  {
-    "tmdb": 157221,
-    "title": "Mi padre, el cazarrecompensas intergaláctico",
-    "plot": "Un cazarrecompensas galáctico lleva al límite sus obligaciones como padre cuando sus dos hijos acaban con él en el espacio exterior y se cuelan en su misión.",
-    "poster": "https://image.tmdb.org/t/p/w500/cin0GiZM3dUpsncaeEqZDxb4ijw.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/b9DLPEpoeXH4CGgOAXVIXW9cd8p.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Action & Adventure",
-      "Comedia",
-      "Animación",
-      "Familia",
-      "Kids"
-    ],
-    "year": "2023",
-    "rating": "8.1",
     "updated": "2027-01-01 20:01:17",
     "type": "series"
   },
@@ -2979,23 +3115,6 @@
     "type": "series"
   },
   {
-    "tmdb": 261069,
-    "title": "Los diezmos",
-    "plot": "Esta antología de animación reúne tres historias independientes que exploran, desde diferentes perspectivas, una de las facetas menos conocidas del vasto y distópico universo de Warhammer 40.000. Cada episodio revela los sacrificios que deben afrontar los distintos mundos del Imperium para cumplir con el Diezmo Imperial y las terribles consecuencias de incumplir esta obligación.",
-    "poster": "https://image.tmdb.org/t/p/w500/sibqrM0ln7whbYxSaIAszHxGWuy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/aJHSYYMKOYM3d0pDZ5YnMFRGqNW.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Sci-Fi & Fantasy",
-      "Animación",
-      "Action & Adventure"
-    ],
-    "year": "2024",
-    "rating": "6.5",
-    "updated": "2027-01-01 19:01:20",
-    "type": "series"
-  },
-  {
     "tmdb": 81425,
     "title": "Talking Tom y sus amigos",
     "plot": "Armados con equipo tecnológico, grandes ideas y un inquebrantable sentido del humor, Talking Tom y sus amigos tienen la misión de alcanzar el estrellato a toda costa.",
@@ -3341,127 +3460,6 @@
     ],
     "year": "2023",
     "rating": "6.4",
-    "updated": "2027-01-01 19:01:20",
-    "type": "series"
-  },
-  {
-    "tmdb": 238151,
-    "title": "Carol y el fin del mundo",
-    "plot": "Con un apocalipsis planetario inminente, una mujer a la que le cuesta asumir el fin de los días intenta buscarle sentido a la vida durante sus últimos meses en la Tierra.",
-    "poster": "https://image.tmdb.org/t/p/w500/gHJAJwaQ7CECiLMgmXU4Ji8Mzep.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/xo2JA1IaBsqIdAjtYXCbqJgG3tq.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Drama",
-      "Sci-Fi & Fantasy"
-    ],
-    "year": "2023",
-    "rating": "7.2",
-    "updated": "2027-01-01 19:01:20",
-    "type": "series"
-  },
-  {
-    "tmdb": 65763,
-    "title": "The New Looney Tunes",
-    "plot": "En esta serie, los Looney Tunes dejan el mundo de la sitcom y vuelven a sus raíces cómicas del slapstick. Cada episodio de Wabbit contiene dos cortos, protagonizados por Bugs Bunny.\n\nOtros personajes, como Wile E. Coyote y Yosemite Sam, se presentan a molestarlo. Algunos personajes obtienen nuevas características: Wile E. Coyote es, por ejemplo, el vecino sabelotodo mientras que Taz trabaja como empleado en contabilidad, aunque reprime su verdadero yo.\n\nSe agregan nuevos personajes que vienen a ser amigos de Bugs, como Dientes la Ardilla y una versión infatil de Pie Grande.\n\nDe la misma forma, Bugs se enfrenta a nuevos villanos, pero no sin la ayuda de sus amigos.",
-    "poster": "https://image.tmdb.org/t/p/w500/AdROLFTm3nSnqcmkhPabqdRuETZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/h8tzpd1pqyKCu5V4lw3eUiO6L9Y.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Comedia",
-      "Familia",
-      "Kids"
-    ],
-    "year": "2015",
-    "rating": "7.0",
-    "updated": "2027-01-01 19:01:20",
-    "type": "series"
-  },
-  {
-    "tmdb": 111834,
-    "title": "Pequeñas historias zen",
-    "plot": "Karl, Michael y su hermana Addy son amigos de Lago Tranquilo, un oso panda que con sabiduría y paciencia les cuenta cuentos, fábulas y acertijos para abrir sus ojos al mundo y enseñarles a convivir.",
-    "poster": "https://image.tmdb.org/t/p/w500/q0ZoTrBwsYcPaPQg1LbuMT2xct6.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/jESGW5K8tvjkbUbnrtJOygrMGYt.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Kids",
-      "Animación"
-    ],
-    "year": "2020",
-    "rating": "7.6",
-    "updated": "2027-01-01 19:01:20",
-    "type": "series"
-  },
-  {
-    "tmdb": 153528,
-    "title": "Nate el Grande",
-    "plot": "Nate Wright, estudiante de sexto grado, tiene una necesidad incesante de demostrar su genialidad al mundo. Ya sea que esté lidiando con desastres en el hogar o detención en la escuela, Nate no es ajeno a los desafíos. Afortunadamente, puede expresarse a través del mundo de dibujos animados que crea. Encantador, travieso y un imán para las desventuras: los problemas siempre son divertidos cuando Nate está cerca.",
-    "poster": "https://image.tmdb.org/t/p/w500/ggx9m1hKlBj3jsPqAJyXON1uszF.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/tVsR46n00lZyJRndrxPy9WOWzdt.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Kids",
-      "Familia",
-      "Comedia"
-    ],
-    "year": "2022",
-    "rating": "8.1",
-    "updated": "2027-01-01 19:01:20",
-    "type": "series"
-  },
-  {
-    "tmdb": 288,
-    "title": "¡Mucha Lucha!",
-    "plot": "¡Mucha lucha! fue una serie animada mexicana-estadounidense producida por Warner Bros. Animation y Nelvana que fue estrenada en Cartoon Network el 17 de agosto de 2002 y finalizada en 26 de febrero del 2005. La serie en español se emitía por la señal Cartoon Network. Es una de las primeras series animadas hechas con Macromedia Flash. La serie se estrenó de aires a las 8:30 p.m. ET/PT tiempo en 17 de agosto de 2002 en Cartoon Network en los Estados Unidos.\n\nDebido a que esta serie está relacionada con el Spanglish se pueden ver en varias escenas, títulos de episodios y lenguaje en español además de contener varias tradiciones y lugares de California y Toronto.\n\nFue usado el doblaje mexicano en todo el mundo hispanohablante, incluyendo España, debido a que la trama se desarrolla en México y los personajes son mexicanos.\n\nEl opening de la serie es ¡Mucha lucha!, interpretada por el grupo de cumbia y rock mexicano Chicos de Barrio (debido a la adquisición de la disquera MCM (propiedad de Peerless), por Time Warner), lo que la convierte en la primera canción, completamente en español, para una serie de Cartoon Network.",
-    "poster": "https://image.tmdb.org/t/p/w500/w12B6di7moo2otX4X4y3y3gKagz.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/fAK0LFIikHi8c7HLgkIQRCQQcYO.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Kids",
-      "Comedia",
-      "Animación"
-    ],
-    "year": "2002",
-    "rating": "8.1",
-    "updated": "2027-01-01 19:01:20",
-    "type": "series"
-  },
-  {
-    "tmdb": 116249,
-    "title": "Kid Cosmic",
-    "plot": "Un chico cumple el sueño de ser superhéroe cuando encuentra cinco poderosas piedras cósmicas. Pero salvar al mundo es más difícil de lo que había pensado. ¡Auxilio!",
-    "poster": "https://image.tmdb.org/t/p/w500/88HdcCMumGqGAt2kR3vVOr8NYiA.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/3twr9PEWUxb6FHVZ8hzOaBpSh8u.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Animación",
-      "Action & Adventure",
-      "Sci-Fi & Fantasy"
-    ],
-    "year": "2021",
-    "rating": "7.8",
-    "updated": "2027-01-01 19:01:20",
-    "type": "series"
-  },
-  {
-    "tmdb": 65334,
-    "title": "Miraculous: Las aventuras de Ladybug",
-    "plot": "Cuando París corre peligro, Marinette se convierte en Ladybug. Lo que no sabe, es que su apuesto amigo Adrien es Cat Noir, otro superhéroe al servicio de la ciudad.",
-    "poster": "https://image.tmdb.org/t/p/w500/z9n5ZOECtbug5h07kq7RxoLRBOZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/lH22EnM0ofC7GsVGU8dAA2RXV1c.jpg",
-    "category": "Dibujos",
-    "genres": [
-      "Action & Adventure",
-      "Animación",
-      "Kids"
-    ],
-    "year": "2015",
-    "rating": "8.1",
     "updated": "2027-01-01 19:01:20",
     "type": "series"
   }
