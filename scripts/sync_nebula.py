@@ -15,8 +15,6 @@ from core.nebula import (
     descargar_indice_nebula,
     descargar_objeto,
     obtener_clave_remota,
-    obtener_clave_telegram,
-    obtener_clave_telethon,
 )
 
 try:
@@ -342,7 +340,7 @@ def _delete_ids(conn: Any, table_name: str, ids: list[Any], is_pg: bool) -> int:
 
 
 def resolve_daily_key(conn: Any, is_pg: bool, explicit_key: str | None = None) -> str:
-    """Resolvemos la clave diaria desde argumento, entorno, key.json remoto, Telegram o estado guardado."""
+    """Resolvemos la clave diaria desde argumento, entorno, key.json remoto o estado guardado."""
     candidata = (explicit_key or os.environ.get("NEBULA_KEY") or "").strip()
     if candidata:
         _set_state(conn, "last_key", candidata.upper(), is_pg)
@@ -353,22 +351,12 @@ def resolve_daily_key(conn: Any, is_pg: bool, explicit_key: str | None = None) -
         _set_state(conn, "last_key", clave_remota, is_pg)
         return clave_remota
 
-    clave_tg = obtener_clave_telegram()
-    if clave_tg:
-        _set_state(conn, "last_key", clave_tg, is_pg)
-        return clave_tg
-
-    clave_user = obtener_clave_telethon()
-    if clave_user:
-        _set_state(conn, "last_key", clave_user, is_pg)
-        return clave_user
-
     guardada = _get_state(conn, "last_key", is_pg)
     if guardada:
         return guardada
 
     raise RuntimeError(
-        "No se encontró clave diaria de Nebula (ni NEBULA_KEY, ni key.json remoto, ni Telegram, ni nebula_state)."
+        "No se encontró clave diaria de Nebula (ni NEBULA_KEY, ni key.json remoto, ni nebula_state)."
     )
 
 
@@ -407,14 +395,24 @@ def sync_nebula(explicit_key: str | None = None, database_url: str | None = None
             int(r["q"] if hasattr(r, "keys") else r[0]) for r in cur.fetchall()
         }
 
+        _SYNC_TABLES = {"rb_titles", "rb_movie_links", "rb_episode_links"}
+        pendientes = [
+            seg for seg in (indice_b.get("seg") or [])
+            if conocidos.get(seg["n"]) != seg["h"]
+            and ("t" not in seg or schema[int(seg["t"])]["name"] in _SYNC_TABLES)
+        ]
+        print(
+            f"[Nebula] Índice {NEBULA_INDEX_ID}: {len(pendientes)} segmentos pendientes "
+            f"(filtrados de {len(indice_b.get('seg') or [])} totales).",
+            flush=True,
+        )
+
         ph = "%s" if is_pg else "?"
         seg_nuevos = 0
         filas_seg = 0
-        for seg in indice_b.get("seg") or []:
+        for idx_seg, seg in enumerate(pendientes, 1):
             nombre = seg["n"]
             hash_seg = seg["h"]
-            if conocidos.get(nombre) == hash_seg:
-                continue
 
             obj = descargar_objeto(nombre, clave_datos)
             time.sleep(0.5)
@@ -423,6 +421,10 @@ def sync_nebula(explicit_key: str | None = None, database_url: str | None = None
             filas = _upsert_rows(conn, table_def["name"], table_def["cols"], obj.get("r") or [], is_pg)
             filas_seg += filas
             seg_nuevos += 1
+            print(
+                f"[Nebula] Segmento {idx_seg}/{len(pendientes)} ({table_def['name']}): {filas} filas.",
+                flush=True,
+            )
 
             if is_pg:
                 cur.execute(
