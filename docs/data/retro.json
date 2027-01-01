@@ -1,18 +1,715 @@
 [
   {
-    "tmdb": 45,
-    "title": "Top Gear",
-    "plot": "Programa de automóviles. Toda clase de pruebas con coches y resto de vehículos, incluyendo viajes a través de desiertos, caminos tortuosos. Experimentos con motores, lanzamientos por encima de caravanas....",
-    "poster": "https://image.tmdb.org/t/p/w500/aqM6QnuhSXzjHlKbXyKUqxaGiWu.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/bJROfBstoARn6vOqqPylYLpGYDH.jpg",
+    "tmdb": 240064,
+    "title": "Captados al volante",
+    "plot": "Conductores furiosos son captados en cámara enfrentándose a otros automovilistas en algunos de los momentos de furia en la carretera más salvajes jamás registrados.",
+    "poster": "https://image.tmdb.org/t/p/w500/5LrinAZErFMTM08Zd2zI537bRZq.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/eXYB0ZwHEwcNuDyXUZeyBMR9OJ5.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2023",
+    "rating": "7",
+    "updated": "2027-01-01 16:27:33",
+    "type": "series"
+  },
+  {
+    "tmdb": 37673,
+    "title": "Grand Prix",
+    "plot": "Ocho pueblos se enfrentarán de dos en dos en cuatro programas eliminatorios, donde los cuatro mejor puntuados se clasificarán para las dos semifinales. El pueblo ganador de cada una de ellas accederá a la gran final.",
+    "poster": "https://image.tmdb.org/t/p/w500/gKFpPxHDBtEnwygbDmG9ohJvRK.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/iVmLMqK6zx2BHvJbGrWRbj7R4Ao.jpg",
+    "category": "Reality",
+    "genres": [
+      "Familia",
+      "Talk",
+      "Comedia",
+      "Reality"
+    ],
+    "year": "1995",
+    "rating": "6.8",
+    "updated": "2027-01-01 16:27:33",
+    "type": "series"
+  },
+  {
+    "tmdb": 254721,
+    "title": "Kaulitz y Kaulitz",
+    "plot": "Los gemelos y superestrellas Tom y Bill Kaulitz muestran su vida privada en Los Ángeles y Alemania en este reality divertido e intimista.",
+    "poster": "https://image.tmdb.org/t/p/w500/dX7tkJn3EXcWZDNrOh2gxyFoIKg.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/vfGsFMquWcguwTH4SBw1X07GTIr.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2024",
+    "rating": "8.1",
+    "updated": "2027-01-01 16:27:33",
+    "type": "series"
+  },
+  {
+    "tmdb": 248984,
+    "title": "Sin cerrojos: Un experimento carcelario",
+    "plot": "En este reality, un sheriff pone en marcha un experimento social revolucionario que brinda ciertas libertades a los presos de un centro penitenciario de Arkansas.",
+    "poster": "https://image.tmdb.org/t/p/w500/6PeYKmXO3zqV6ULzL6KiJG7la0V.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/dX0zH4z0k94h67b7oPB2YDQQX18.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2024",
+    "rating": "6.8",
+    "updated": "2027-01-01 16:27:33",
+    "type": "series"
+  },
+  {
+    "tmdb": 206075,
+    "title": "De casa a casoplón",
+    "plot": "Un equipo de expertos en renovaciones toma grandes riesgos y hace planes meticulosos para transformar casas por dentro y por fuera en solo doce horas.",
+    "poster": "https://image.tmdb.org/t/p/w500/1rN5YmqUeJiHErsbPzGtoqdoy9o.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/yWQ9AaOEC3fOiyMYFuidNFNbe5W.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2022",
+    "rating": "6.5",
+    "updated": "2027-01-01 16:27:33",
+    "type": "series"
+  },
+  {
+    "tmdb": 105125,
+    "title": "Manjares divinos",
+    "plot": "Las comidas diarias se convierten en creaciones culinarias extraordinarias en una competencia de comida mágica en un set comestible. Los amantes de la comida más talentosos del Reino Unido tienen el desafío de producir comidas que deben impresionar con originalidad, imágenes y sabores extraordinarios.",
+    "poster": "https://image.tmdb.org/t/p/w500/altQjpJCcwGpiW453jWoAPZMj15.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/zcje7Y0QwDSCE5p88x6IQj37bWV.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2020",
+    "rating": "6.5",
+    "updated": "2027-01-01 16:27:33",
+    "type": "series"
+  },
+  {
+    "tmdb": 99353,
+    "title": "Love Is Blind",
+    "plot": "Nick y Vanessa Lachey presentan este experimento social donde mujeres y hombres solteros buscan el amor y se comprometen... ¡antes de conocerse en persona!",
+    "poster": "https://image.tmdb.org/t/p/w500/8XhV6ke8ltRYoG4SYmibF2bGwrC.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/5sZyCtojLzqYAsz0qH9QMllu55I.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2020",
+    "rating": "6.2",
+    "updated": "2027-01-01 16:27:33",
+    "type": "series"
+  },
+  {
+    "tmdb": 102085,
+    "title": "Jugando con fuego",
+    "plot": "Gente guapa y soltera se conoce y socializa a orillas del paraíso. Pero hay trampa. Para ganar el gran premio de 100 000 dólares, tendrán que renunciar al sexo.",
+    "poster": "https://image.tmdb.org/t/p/w500/zn10h2O14pZSjrifn0iqlgUjDQP.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/wV6YSaRbA1RNI7ge71yZn3CJGzN.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2020",
+    "rating": "6.5",
+    "updated": "2027-01-01 16:27:33",
+    "type": "series"
+  },
+  {
+    "tmdb": 87387,
+    "title": "Artistas del maquillaje",
+    "plot": "En este concurso, los aspirantes a artistas del maquillaje se enfrentan a coloridos retos para ganarse un hueco en el sector de la belleza.",
+    "poster": "https://image.tmdb.org/t/p/w500/tzGWOT9h3p1Km38rUTndS4B1Lii.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/jZ5sZ4lWsHT7aXgFCOELGl2MD56.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2019",
+    "rating": "6.8",
+    "updated": "2027-01-01 16:27:33",
+    "type": "series"
+  },
+  {
+    "tmdb": 71359,
+    "title": "Home Town",
+    "plot": "Ben y Erin Napier trabajan juntos para convertir casas antiguas en casas de ensueño.",
+    "poster": "https://image.tmdb.org/t/p/w500/rabygYi2gxILpxDksguEgDoGHr8.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/x83wSnu15VezdmtKmt6RhJt9gps.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2016",
+    "rating": "6.1",
+    "updated": "2027-01-01 16:27:33",
+    "type": "series"
+  },
+  {
+    "tmdb": 34015,
+    "title": "American Restoration",
+    "plot": "American Restoration is an American reality television series airing on the History channel. Produced by Leftfield Pictures, the series is recorded in Las Vegas, Nevada, where it chronicles the daily activities at Rick's Restorations, an antique restoration shop, with its owner Rick Dale, his staff, and teenage son, as they restore various vintage items to their original condition.",
+    "poster": "https://image.tmdb.org/t/p/w500/9EDoEjYlprMICfHXcXy7Qz5EqS4.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/omBpoUUAK1esVNca21Am4OdGvNR.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2010",
+    "rating": "6.5",
+    "updated": "2027-01-01 16:27:33",
+    "type": "series"
+  },
+  {
+    "tmdb": 287390,
+    "title": "La Edad Del Amor",
+    "plot": "La edad no importa cuando los solteros buscan a su media naranja en esta serie de citas. ¿Será verdad que el amor no tiene edad, o los años se interpondrán entre ellos?",
+    "poster": "https://image.tmdb.org/t/p/w500/86zlBZhuhuE2FlXn8lGxixCQ4aS.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/l5hI3mqSrSft0ehqHBCpqN1BgHc.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2026",
+    "rating": "5.9",
+    "updated": "2027-01-01 16:27:33",
+    "type": "series"
+  },
+  {
+    "tmdb": 46874,
+    "title": "Fast N' Loud",
+    "plot": "‘Fast & Loud’ propone una carrera contrarreloj en la que la astucia y la mecánica caminan de la mano para conseguir el mayor beneficio a los dueños de ‘Gas Monkey Garage’. Ellos son Richard Rawling, un lince con vista de águila para localizar y comprar a buen precio vehículos semiabandonados en jardines y garajes del estado de Texas, y su socio Aaron Kaufman, un genio de la mecánica capaz de arreglar cualquier avería y un auténtico manitas a la hora de ‘tunear’ y customizar estas chatarras hasta transformarlas en nuevos y codiciados objetos de deseo para los amantes del motor.",
+    "poster": "https://image.tmdb.org/t/p/w500/ed1uH18JGKQ88C2cGhi0aQ1gQYL.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/86zYwuUtRCnA9QosIWpHGzpZmNP.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2012",
+    "rating": "7",
+    "updated": "2027-01-01 16:27:33",
+    "type": "series"
+  },
+  {
+    "tmdb": 300594,
+    "title": "¿Es una Tarta? Edición Halloween",
+    "plot": "¿Tarta o engaño? ¿Truco o trato? Un grupo de expertos pasteleros elabora tartas hiperrealistas con temática de Halloween en esta edición especial del exitoso concurso.",
+    "poster": "https://image.tmdb.org/t/p/w500/7CJCFVmWfza0ix3VZO9N37mEeGm.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/hWPLvmYb8jvkSHrlfgvw29HmwUW.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2025",
+    "rating": "6.8",
+    "updated": "2027-01-01 16:27:33",
+    "type": "series"
+  },
+  {
+    "tmdb": 291983,
+    "title": "Las Berrocal",
+    "plot": "'Las Berrocal' son mucho más que glamour, éxito y elegancia. Forman un clan de cuatro mujeres con personalidades arrebatadoras y una manera muy particular de mirar la vida. En un mundo complejo, ellas han creado un universo propio en el que se cuidan y se apoyan mutuamente, a pesar de las diferencias generacionales. Ahora, abren las puertas de su mundo, lleno de luces y de sombras, para darse a conocer y ayudarnos a comprender cómo han llegado a convertirse en lo que son.",
+    "poster": "https://image.tmdb.org/t/p/w500/n5Zn1MJgd52Y9u968Jp0CAtO9wI.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/vtEByBSPPjjV3xoJW5h3X79OgPb.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2025",
+    "rating": "0",
+    "updated": "2027-01-01 16:27:33",
+    "type": "series"
+  },
+  {
+    "tmdb": 241168,
+    "title": "Confianza: El juego de la codicia",
+    "plot": "En este reality, un grupo de desconocidos tiene que repartirse 250 000 dólares. ¿Dividirán el dinero a partes iguales o eliminarán a alguien para sacar tajada?",
+    "poster": "https://image.tmdb.org/t/p/w500/x8ob9bYTiCKeogI0EFzUF9ko2Tn.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/iIdEmwWVrv5cfDDup3JuxdMwSUp.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2024",
+    "rating": "6.2",
+    "updated": "2027-01-01 16:27:33",
+    "type": "series"
+  },
+  {
+    "tmdb": 226404,
+    "title": "Chatarras de lujo tex-mex",
+    "plot": "En este entretenido reality, la chatarra se convierte en oro puro en manos de estos profesionales que traen coches de México hasta El Paso para dejarlos irreconocibles.",
+    "poster": "https://image.tmdb.org/t/p/w500/oU33mgBUx0os3tLNc4RpEZa1hb2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/gU8mfWpCxN0uiNAuHr830rPMxNM.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2023",
+    "rating": "6.8",
+    "updated": "2027-01-01 16:27:33",
+    "type": "series"
+  },
+  {
+    "tmdb": 210939,
+    "title": "¿Quién es el topo?",
+    "plot": "En esta versión del clásico concurso de culto, 12 jugadores completan distintas pruebas mientras intentan averiguar qué participante está saboteando sus misiones.",
+    "poster": "https://image.tmdb.org/t/p/w500/osgeIgVnthNYMa8gpJZqJh49cu0.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/9Zq2O4a9Kv9vhwqDFWHIJEehYrX.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2022",
+    "rating": "6.9",
+    "updated": "2027-01-01 16:27:33",
+    "type": "series"
+  },
+  {
+    "tmdb": 153589,
+    "title": "Bake Off: Famosos al horno",
+    "plot": "12 concursantes, todos ellos rostros muy conocidos del panorama nacional del deporte, la música y el entretenimiento, se disputarán cada semana el premio al mejor pastelero amateur del país.",
+    "poster": "https://image.tmdb.org/t/p/w500/6I2Qjx9qr59BGzPWP6tC034gtbN.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/nNfNCvYkr945AXsPEE0FP3cwPxD.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2021",
+    "rating": "6.8",
+    "updated": "2027-01-01 16:27:33",
+    "type": "series"
+  },
+  {
+    "tmdb": 117146,
+    "title": "La carrera al fin del mundo",
+    "plot": "Carrera al centro de la Tierra es un concurso de aventuras extremo: cuatro equipos que salen de cuatro localizaciones diferentes se enfrentarán a cuatro rutas únicas, extenuantes y preciosas. El equipo que llegue primero a la meta se llevará a casa un millón de dólares. Una forma épica de poner a prueba los límites humanos. Una exhibición épica de un planeta impresionante.",
+    "poster": "https://image.tmdb.org/t/p/w500/eGaGJ4pyvR6WfMg4uGa4JfbzI9X.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/jawgPKRd4GTzBhBu2CZOFn1dl1p.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2021",
+    "rating": "6.8",
+    "updated": "2027-01-01 16:27:33",
+    "type": "series"
+  },
+  {
+    "tmdb": 94884,
+    "title": "¡Niquelao!",
+    "plot": "Niquelao! llega a España, y los novatos hacen lo imposible por evitar un desastre inminente. La Terremoto de Alcorcón y el chef Christian Escribá son los presentadores.",
+    "poster": "https://image.tmdb.org/t/p/w500/wVcCvNBRWOrUlkiuV5gvJph1VeO.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/cJ119MDTFBJQyFgQon1ABs74Pzd.jpg",
+    "category": "Reality",
+    "genres": [
+      "Familia",
+      "Reality"
+    ],
+    "year": "2019",
+    "rating": "6.9",
+    "updated": "2027-01-01 16:27:33",
+    "type": "series"
+  },
+  {
+    "tmdb": 86636,
+    "title": "Niquelao! México",
+    "plot": "Los desastres culinarios viajan a México, donde un nuevo grupo de concursantes trata de recrear dulces delicias por un premio en efectivo. La intención es lo que cuenta.",
+    "poster": "https://image.tmdb.org/t/p/w500/lcRGgpE2rOF8dp8A1FjGAXkbRke.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/89ZQH6TZmCDj7XWCnZOjL5LQopD.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2019",
+    "rating": "6.9",
+    "updated": "2027-01-01 16:27:33",
+    "type": "series"
+  },
+  {
+    "tmdb": 61120,
+    "title": "Famosos en peligro con Bear Grylls",
+    "plot": "Running Wild con Bear Grylls, el survivalist lleva a una celebridad a los lugares más remotos de los EE. UU. Y de todo el mundo para un viaje de 48 horas de su vida. Desde el paracaidismo en las montañas Catskill, hasta el descenso en rappel por los acantilados de Utah y la lucha contra el viento torrencial y la lluvia en Escocia, Grylls y cada celebridad tendrán que llevar sus mentes y cuerpos al límite para completar con éxito su viaje.",
+    "poster": "https://image.tmdb.org/t/p/w500/tBhHARlqKI2DKOQvQD9DciLjEF2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/5oeyV08lHHnCksfxSqWN0Fr5C0e.jpg",
+    "category": "Reality",
+    "genres": [
+      "Action & Adventure",
+      "Reality"
+    ],
+    "year": "2014",
+    "rating": "6.9",
+    "updated": "2027-01-01 16:27:33",
+    "type": "series"
+  },
+  {
+    "tmdb": 292225,
+    "title": "Jugando con fuego: España",
+    "plot": "Un grupo de ligones españoles llega en busca de sol, fiesta y rollitos… pero si quieren ganar los 100.000 €, tendrán que olvidarse por completo del sexo.",
+    "poster": "https://image.tmdb.org/t/p/w500/AqySBQJa936efV2Slv6kfQSOCQF.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/4urheTChPXhLb7xPqi3tP4wk3C9.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2025",
+    "rating": "7.4",
+    "updated": "2027-01-01 16:27:33",
+    "type": "series"
+  },
+  {
+    "tmdb": 158646,
+    "title": "¿Es una tarta?",
+    "plot": "Estos mañosos artistas de la repostería elaboran réplicas deliciosas de bolsos, máquinas de coser y mucho más en un genial concurso de tartas inspirado en un famoso meme.",
+    "poster": "https://image.tmdb.org/t/p/w500/nDohKinqCX0EudNNstxYWI730jI.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/rQv6AG7JAEpAJBniuxNACXhBZg8.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2022",
+    "rating": "6.8",
+    "updated": "2027-01-01 16:27:33",
+    "type": "series"
+  },
+  {
+    "tmdb": 91766,
+    "title": "Hyperdrive",
+    "plot": "Los pilotos más atrevidos del planeta ponen a prueba sus límites en el circuito más grande y canalla jamás construido. En sus coches tuneados, hombres y mujeres demostrarán su destreza al volante, su ingenio mecánico y su resiliencia emocional.",
+    "poster": "https://image.tmdb.org/t/p/w500/jvhVHPKdsyj1j2m3diD5mazl2bG.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/bZ082u4TlCRijcRlTOlNsDjej0X.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2019",
+    "rating": "7.1",
+    "updated": "2027-01-01 16:27:33",
+    "type": "series"
+  },
+  {
+    "tmdb": 34634,
+    "title": "La fiebre del oro",
+    "plot": "El oro es sinónimo de riqueza y lujo pero, como bien saben los espectadores de DMAX, detrás de la extracción del metal más preciado del mundo se esconden historias dramáticas y terribles, protagonizas por hombres que ponen sus cuerpos y sus mentes al límite para superar a los elementos y conseguir, finalmente, el preciado tesoro.",
+    "poster": "https://image.tmdb.org/t/p/w500/f0ISRnSPbJ1H58QCUZbqgomlM6x.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/bMoQdg215dulWvQNEOoMGqsOG7r.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2010",
+    "rating": "7.1",
+    "updated": "2027-01-01 16:27:33",
+    "type": "series"
+  },
+  {
+    "tmdb": 288908,
+    "title": "Final Draft",
+    "plot": "Veinticinco atletas, la mayoría retirados, compiten para ganar 30 millones de yenes para lanzar su segunda carrera. ¿Pueden superar desafíos físicos y psicológicos difíciles?",
+    "poster": "https://image.tmdb.org/t/p/w500/umOuqHcG94ZLanTYryUx3ZutIzq.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/fTuJl55toLMr80xz22Ajk89ALOm.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2025",
+    "rating": "7.5",
+    "updated": "2027-01-01 16:27:33",
+    "type": "series"
+  },
+  {
+    "tmdb": 255690,
+    "title": "Dueños de Manhattan",
+    "plot": "El magnate inmobiliario Ryan Serhant dirige una de las mayores empresas de Nueva York y empuja a sus agentes para que triunfen mientras gestionan mansiones carísimas.",
+    "poster": "https://image.tmdb.org/t/p/w500/qz67U5WBMt6LFXEKwxYEZG5pJlN.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/i21aRmSOavuhps0jvB1rZXBDwwb.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2024",
+    "rating": "6.9",
+    "updated": "2027-01-01 16:27:33",
+    "type": "series"
+  },
+  {
+    "tmdb": 233232,
+    "title": "성+인물: 대만 편",
+    "plot": "Shin Dong-youp and Sung Si-kyung embark on a laughter-filled journey to Taiwan, aiming to gain a deeper understanding of its sex culture and business.",
+    "poster": "https://image.tmdb.org/t/p/w500/b7jvOuuJSbA0EjhOnon4eEr7eKW.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ct5EvYRlNFjsDItIeePHjXiHuBU.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2023",
+    "rating": "7",
+    "updated": "2027-01-01 16:27:33",
+    "type": "series"
+  },
+  {
+    "tmdb": 225866,
+    "title": "¿Qué comemos? Con Zooey Deschanel",
+    "plot": "Zooey Deschanel is on a mission to solve everyday food dilemmas by asking the tough questions we all have about what we eat. In the supermarket and in our own kitchens, Zooey explores common food mysteries and reveals the shocking truths big food manufacturers want to hide as she uncovers simple solutions to the question, \"What am I eating?\"",
+    "poster": "https://image.tmdb.org/t/p/w500/2SCV1XxghRwhKMjxWYSMZjfFPqO.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/f1iKJev57oGim5NZKDahKEKP2sA.jpg",
+    "category": "Reality",
+    "genres": [
+      "Familia",
+      "Reality"
+    ],
+    "year": "2023",
+    "rating": "6",
+    "updated": "2027-01-01 16:27:33",
+    "type": "series"
+  },
+  {
+    "tmdb": 210689,
+    "title": "Drag Race España: All Stars",
+    "plot": "Capitaneado por Supremme De Luxe, ‘Drag Race España: All Stars’ busca a la mejor entre las mejores. En cada programa, las concursantes tendrán que superar las distintas pruebas propuestas por el equipo para no ser eliminadas y conseguir así coronarse como la ganadora. Para juzgar su trabajo, además de la propia Supremme, continúan en el programa Ana Locking, Javier Calvo y Javier Ambrossi.",
+    "poster": "https://image.tmdb.org/t/p/w500/een5CtLkRonGG8HI5Qhi6T3sAit.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/n97qiWjTmXt0KfodMLVt3wa9ODV.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2024",
+    "rating": "7.3",
+    "updated": "2027-01-01 16:27:32",
+    "type": "series"
+  },
+  {
+    "tmdb": 210922,
+    "title": "28 Días Paranormales",
+    "plot": "Tres equipos pasan 28 días cada uno en algunos de los lugares más embrujados de EE. UU. para un experimento paranormal basado en las teorías de Ed y Lorraine Warren.",
+    "poster": "https://image.tmdb.org/t/p/w500/AqcHMbvN4lkYUXKNalOxOFe025K.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/6ESvUtiCv3XqJRTU9d32I4R0Ckq.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2022",
+    "rating": "6.5",
+    "updated": "2027-01-01 16:27:32",
+    "type": "series"
+  },
+  {
+    "tmdb": 94515,
+    "title": "Cámara del terror",
+    "plot": "El miedo se une a la diversión en un programa de cámaras ocultas con participantes que son las estrellas de sus propias pelis de terror. Lástima que no tengan idea.",
+    "poster": "https://image.tmdb.org/t/p/w500/3HJpeZtU2dLfSnWLitVqiukBXoW.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/9ONBnYUJWvKVKVHE3e5pjN0G1OW.jpg",
     "category": "Reality",
     "genres": [
       "Reality",
-      "Talk"
+      "Comedia"
     ],
-    "year": "2002",
+    "year": "2019",
+    "rating": "7.0",
+    "updated": "2027-01-01 16:27:32",
+    "type": "series"
+  },
+  {
+    "tmdb": 300560,
+    "title": "La gran cita",
+    "plot": "\"La gran cita\" és un gran format d'entreteniment innovador, que connecta amb el públic jove i que fusiona realitat, emoció i tecnologia per afrontar una pregunta decisiva: pot la intel·ligència artificial anticipar l'amor millor que la imprevisibilitat humana? El programa arrenca amb 100 persones reunides per viure la cita a cegues més gran mai vista a la televisió al sud d'Europa. A totes elles les ha analitzat un equip expert en IA que ha identificat 50 parelles altament compatibles. Ni els participants ni el públic saben quines són aquestes parelles fins al moment clau. A partir d'aquí, comença un experiment únic, ple d'imprevisibilitat i sentiments a flor de pell.",
+    "poster": "https://image.tmdb.org/t/p/w500/vmxgFD5Gft8sx4UAuhppp0x2pAO.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/m87qzgA5YMWHACRXejtURIY7GPt.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2026",
+    "rating": "0",
+    "updated": "2027-01-01 16:27:32",
+    "type": "series"
+  },
+  {
+    "tmdb": 285205,
+    "title": "Million Dollar Secret",
+    "plot": "En esta despiadada competición, un millonario encubierto debe ocultar su identidad y evitar la eliminación si quiere quedarse con el dinero y ganar.",
+    "poster": "https://image.tmdb.org/t/p/w500/y0lAZqgaUXOTcsn6hPjiaJSJTnj.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/mywnDz62q8wl7TZL0znMUzpry8Z.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2025",
     "rating": "7.6",
-    "updated": "2026-12-31 08:01:25",
+    "updated": "2027-01-01 16:27:32",
+    "type": "series"
+  },
+  {
+    "tmdb": 2612,
+    "title": "Pesca radical",
+    "plot": "La pesca tal y como nosotros la conocemos, es un deporte de lo menos traicionero. Calmado, pausado, relajante… No obstante, ¿Qué pasaría si te mostrásemos su lado más oscuro? ‘Pesca radical’ lo consigue. Prepárate, porque nunca antes habrás visto algo igual. Nuestros protagonistas se enfrentarán al peligro a cada instante y lucharán con todas sus fuerzas contra el mar por volver con vida y estar junto a sus familias. Así pues, los capitanes vuelven a sus buques un año más en su ferviente búsqueda del cangrejo real ¿Lo conseguirán?",
+    "poster": "https://image.tmdb.org/t/p/w500/33wmDdOcvOW66RGHuuh3VnAHyLg.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/qdVdWLUAj9Xxrx0OIT76gWVI4fg.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2005",
+    "rating": "7.2",
+    "updated": "2027-01-01 16:27:32",
+    "type": "series"
+  },
+  {
+    "tmdb": 156077,
+    "title": "Soy Georgina",
+    "plot": "Esta es Georgina Rodríguez: madre, influencer, empresaria y pareja de Cristiano Ronaldo. Un retrato emotivo y exhaustivo de su vida cotidiana.",
+    "poster": "https://image.tmdb.org/t/p/w500/gO515QT9TPBkqwDhPjaSWYlnkpD.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/3SfKp1aTkXdxl1jSsURjHycAHAO.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2022",
+    "rating": "7.0",
+    "updated": "2027-01-01 16:27:32",
+    "type": "series"
+  },
+  {
+    "tmdb": 137584,
+    "title": "Academia del Chocolate",
+    "plot": "Ocho profesionales estudian el arte del chocolate bajo la tutela de un famoso chocolatero. Pero solo uno podrá ser el mejor de la clase y ganar la oportunidad de su vida.",
+    "poster": "https://image.tmdb.org/t/p/w500/3aRF1sqSLRGp6JYpVzu5ixH4aBG.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/bMvJ5A22rBlzfHWMD4xob1ZcBSG.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2021",
+    "rating": "7.1",
+    "updated": "2027-01-01 16:27:32",
+    "type": "series"
+  },
+  {
+    "tmdb": 298620,
+    "title": "La nueva generación de chefs",
+    "plot": "Veintiún chefs en ciernes se disputan la corona del talento generacional y 500.000 dólares en esta competición despiadada en el Instituto Culinario de EE. UU.",
+    "poster": "https://image.tmdb.org/t/p/w500/omQ06GyWE8clsxcfL9q2YrQwzvy.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/qHYzg9CL9y7qQQrOb7pAJJy1N1L.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2025",
+    "rating": "7.3",
+    "updated": "2027-01-01 16:27:32",
+    "type": "series"
+  },
+  {
+    "tmdb": 279908,
+    "title": "Aventura en pelotas: España",
+    "plot": "Cinco parejas de desconocidos se enfrentan a 21 días aislados en la jungla colombiana, ante los mayores peligros naturales, y completamente desnudos.",
+    "poster": "https://image.tmdb.org/t/p/w500/nPPPsoixIWkOaBwy89fZzaWVcrI.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/a2iGqNXHRT4P2iw2f9HwtIb4QJ9.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2025",
+    "rating": "0",
+    "updated": "2027-01-01 16:27:32",
+    "type": "series"
+  },
+  {
+    "tmdb": 275144,
+    "title": "¿Es una tarta? Edición fiestas",
+    "plot": "En esta versión navideña del concurso de repostería, vuelven reposteros de temporadas anteriores para crear sabrosas réplicas de patines de hielo, cascanueces y muchos más objetos.",
+    "poster": "https://image.tmdb.org/t/p/w500/5y6anTg9PUjsSVDfNmIHWntb2Z6.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/961OPA1TxyLY3KA5i846K19F0wF.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2024",
+    "rating": "7.3",
+    "updated": "2027-01-01 16:27:32",
+    "type": "series"
+  },
+  {
+    "tmdb": 230494,
+    "title": "La casa de ensueño de Barbie",
+    "plot": "Ashley Graham presenta este épico concurso de reformas. Ocho equipos de estrellas de HGTV crean la primera casa de Barbie en la vida real.",
+    "poster": "https://image.tmdb.org/t/p/w500/hiEDoC5G7GcNsQ7tQ2y9zsslddA.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2jDBc40ylQ8qMA0AgSPfDlsW62a.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2023",
+    "rating": "7.1",
+    "updated": "2027-01-01 16:27:32",
+    "type": "series"
+  },
+  {
+    "tmdb": 222236,
+    "title": "La Familia Stallone",
+    "plot": "Sigue al legendario actor Sylvester Stallone con su esposa e hijas en un acceso directo a su vida diaria.",
+    "poster": "https://image.tmdb.org/t/p/w500/ixyT8oYgT7tcuq4FLo4skZGhdpH.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/raN41fEUfauBJ2Nhm1spqbNFoul.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2023",
+    "rating": "7",
+    "updated": "2027-01-01 16:27:32",
+    "type": "series"
+  },
+  {
+    "tmdb": 203143,
+    "title": "Reinas al rescate",
+    "plot": "Pupi Poisson, Sharonne y Estrella Xtravaganza, guiadas por Supremme de Luxe, recorrerán varios puntos de España para dar visibilidad a varias historias LGTBIQ+ y mostrar realidades del colectivo al margen de las grandes ciudades. En este viaje por la carretera, las reinas acuden a la llamada de varias personas que han hecho una llamada de ayuda: personas relacionadas con el colectivo LGTBIQ+ que necesitan su apoyo para transmitir un mensaje de diversidad en su entorno, en pueblos pequeños de España.",
+    "poster": "https://image.tmdb.org/t/p/w500/y5Fe7hNfKoYSTrNdRVYhDkm6JzI.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/dMbmQja5SXnQmQXX9q0ZUDQMNWz.jpg",
+    "category": "Reality",
+    "genres": [
+      "Comedia",
+      "Reality"
+    ],
+    "year": "2022",
+    "rating": "8",
+    "updated": "2027-01-01 16:27:32",
+    "type": "series"
+  },
+  {
+    "tmdb": 214302,
+    "title": "Amor con fianza: Destino Cerdeña",
+    "plot": "Un nuevo grupo de parejas estables ponen a prueba sus relaciones. En su búsqueda de dinero y amor, ¿les hará daño la verdad o servirá para reforzarlas?",
+    "poster": "https://image.tmdb.org/t/p/w500/nyJJSdRH1NOqGBN5odRRvTZoF2B.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/dK1K4jekZqv1a4ntcotfbPe1lCu.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2022",
+    "rating": "7.3",
+    "updated": "2027-01-01 16:27:32",
+    "type": "series"
+  },
+  {
+    "tmdb": 249522,
+    "title": "Beast Games",
+    "plot": "Unos increíbles 1000 concursantes compiten en desafíos físicos y mentales por una oportunidad de ganar un enorme premio en efectivo de 5 millones de dólares. Semana a semana, los concursantes utilizarán su fuerza e ingenio para permanecer en el juego, ¡con la esperanza de ser el ganador multimillonario!",
+    "poster": "https://image.tmdb.org/t/p/w500/gkqCQfUuJ0xzB5xyv8G4o2bdFx4.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/vK4dOhUKeBvroylOwFaNISLbJdg.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2024",
+    "rating": "7.2",
+    "updated": "2027-01-01 16:27:30",
     "type": "series"
   },
   {
@@ -27,129 +724,130 @@
     ],
     "year": "2025",
     "rating": "7.7",
-    "updated": "2026-12-31 05:02:48",
+    "updated": "2027-01-01 16:27:30",
     "type": "series"
   },
   {
-    "tmdb": 210905,
-    "title": "Habilidad física: 100",
-    "plot": "Cien concursantes en plena forma física se enfrentan en una sucesión de pruebas extenuantes para ganar la competición y hacerse con un premio en metálico.",
-    "poster": "https://image.tmdb.org/t/p/w500/h0U4wWpKNO00CW5rntc5yIU9EBv.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/msrw4yMwqrUgGDzQSRRNSgkamBt.jpg",
+    "tmdb": 261887,
+    "title": "La banda perfecta",
+    "plot": "En este innovador concurso, cantantes con talento compiten por formar el próximo gran grupo musical sin haberse visto jamás, dejando el físico fuera de juego.",
+    "poster": "https://image.tmdb.org/t/p/w500/uNX52MJTHL8oi8vmrK8d3TElhRg.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/omBP9apbOEv9E2MNc4cjju9La9x.jpg",
     "category": "Reality",
     "genres": [
       "Reality"
     ],
-    "year": "2023",
-    "rating": "7.6",
-    "updated": "2026-12-31 00:02:15",
+    "year": "2025",
+    "rating": "7.4",
+    "updated": "2027-01-01 16:27:30",
     "type": "series"
   },
   {
-    "tmdb": 325848,
-    "title": "Volverías con tu ex 2",
-    "plot": "Sin sinopsis disponible.",
-    "poster": "https://image.tmdb.org/t/p/w500/5y2QlgkyNzER3fbayTjNHGSqNBV.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/hjOy5yYRXeo7jWs0Y9wAUXb9B6w.jpg",
+    "tmdb": 88819,
+    "title": "Portales al Infierno",
+    "plot": "Jack Osbourne y Katrina Weidman viajan por Estados Unidos resolviendo los casos paranormales más espeluznantes.",
+    "poster": "https://image.tmdb.org/t/p/w500/whxU6AT1xdNVtHO4lVFNv7mruj6.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ftCrmrZ05pXIYISqzCY1ANlMpxZ.jpg",
     "category": "Reality",
     "genres": [
       "Reality"
     ],
-    "year": "2026",
-    "rating": "0",
-    "updated": "2026-12-31 00:02:15",
+    "year": "2019",
+    "rating": "7.5",
+    "updated": "2027-01-01 16:27:30",
     "type": "series"
   },
   {
-    "tmdb": 62884,
-    "title": "Forjado a fuego",
-    "plot": "Cuatro herreros especializados compiten en la fabricación de espadas y todo tipo de armas. 'Forjado a fuego' convierte la artesanía, la leyenda y la emoción de la creación de armas en una batalla de ingenio a contrarreloj. Los concursantes compiten en una serie de desafíos eliminatorios utilizando el 'almacén' de herramientas de que disponen; cada reto se centra en la fabricación de un arma que será valorada por un reconocido grupo de expertos. La carrera para crear el arma elegida en cada episodio se convierte en un viaje por la historia de la armería con limitaciones de tiempo y un final explosivo. La serie presenta nuevas armas y concursantes, así como asombrosas pruebas a las que van a someter sus creaciones.",
-    "poster": "https://image.tmdb.org/t/p/w500/s8RSMfkfNKO5Bz08bktb1RgVsDQ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/xOnS8d82wB19YcVWT2r2RDGsQOm.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2015",
-    "rating": "7.9",
-    "updated": "2026-12-31 00:02:15",
-    "type": "series"
-  },
-  {
-    "tmdb": 67557,
-    "title": "El gran tour",
-    "plot": "Jeremy Clarkson, Richard Hammond y James May vuelven con The Grand Tour. Un programa sobre aventura, emociones y amistad... mientras aceptes que aquellos a quienes llamas amigos son también de lo más inaguantables. A veces es incluso un programa sobre coches. Sígueles en su aventura global.",
-    "poster": "https://image.tmdb.org/t/p/w500/3Pcqu6QliBWJ8vsOVClVLddPnZw.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/AvH03Lj5lMYxmlPc7prNQLWw6JY.jpg",
+    "tmdb": 133723,
+    "title": "Harry Potter: El Torneo de las Casas de Hogwarts",
+    "plot": "Este acontecimiento especial en cuatro partes mostrará a fans del universo mágico que quieran poner a prueba sus conocimientos sobre Harry Potter. Lucharán entre sí para conseguir el mayor de los honores: ganar la Copa de las Casas",
+    "poster": "https://image.tmdb.org/t/p/w500/AfJWWCRkzwgmXIjYCNUMgcSURUx.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/saCYLtfiYHxvnQzAQTP4mc6YHtX.jpg",
     "category": "Reality",
     "genres": [
       "Reality",
-      "Comedia",
-      "Talk"
+      "Familia"
     ],
-    "year": "2016",
-    "rating": "8.0",
-    "updated": "2026-12-31 00:02:15",
+    "year": "2021",
+    "rating": "7.3",
+    "updated": "2027-01-01 16:27:30",
     "type": "series"
   },
   {
-    "tmdb": 287474,
-    "title": "Universo Calleja",
-    "plot": "Descubre las últimas aventuras de Jesús Calleja en Universo Calleja. Esta temporada contará con Sandra Barneda, Antonio Orozco y Carlos Latre, entre otros.",
-    "poster": "https://image.tmdb.org/t/p/w500/tuApQkHIGEaLL2Z7Vmc8SuXD74B.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/701bVgEQW9Ygy9SO4PwYaNhVmGr.jpg",
+    "tmdb": 16961,
+    "title": "Café con Aroma de Mujer",
+    "plot": "Gaviota, una recolectora de café, y Sebastián, miembro de una de las familias más poderosas del gremio caficultor deben superar obstáculos para estar juntos. A la vez, surgen intrigas y pasiones en el mundo del comercio del café.",
+    "poster": "https://image.tmdb.org/t/p/w500/51sT2YMf3lmJpFLcYUfpFA0prgc.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/nGVqNofU3TSGmOWV6YjQHmxc6SD.jpg",
     "category": "Reality",
     "genres": [
+      "Drama",
+      "Familia",
       "Reality"
     ],
-    "year": "2025",
-    "rating": "8",
-    "updated": "2026-12-31 00:02:15",
+    "year": "1994",
+    "rating": "7.6",
+    "updated": "2027-01-01 16:27:30",
     "type": "series"
   },
   {
-    "tmdb": 305526,
-    "title": "Hasta el fin del mundo",
-    "plot": "El programa pone a prueba la resistencia física, mental y la capacidad de convivencia de parejas formadas por personalidades del entretenimiento, la cultura, las redes sociales y el deporte. A lo largo de exigentes etapas que atraviesan diversos países y ecosistemas, los concursantes avanzan hacia un punto de meta final desconocido.",
-    "poster": "https://image.tmdb.org/t/p/w500/qkKwXsYKdMgzveF0TEkVcvnwGR4.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/jOljLaBu3SVlaiYyQR0MTqOpJmr.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2025",
-    "rating": "8",
-    "updated": "2026-12-31 00:02:15",
-    "type": "series"
-  },
-  {
-    "tmdb": 214582,
-    "title": "El plan del diablo",
-    "plot": "Los concursantes se enfrentan en juegos de ingenio y estrategia, luchando por ser coronados ganadores e irse a casa con el premio final.",
-    "poster": "https://image.tmdb.org/t/p/w500/vn2inE6FLuzUwWz5Q7hzFqyIQD9.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/4LrM5d8FtNNSqzXyEoOVX2EiMd.jpg",
+    "tmdb": 224330,
+    "title": "Aislados con la suegra",
+    "plot": "Para competir por un premio que les cambie la vida, varias parejas se embarcan en un viaje a un paraíso terrenal, donde deberán superar duras pruebas… ¡con la ayuda de sus suegras!",
+    "poster": "https://image.tmdb.org/t/p/w500/10nBicYqOHwHx36OeiWuWlVsqkA.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/dVo7ITxL3jrMXVsBlqnkJsmVTP8.jpg",
     "category": "Reality",
     "genres": [
       "Reality"
     ],
     "year": "2023",
     "rating": "7.5",
-    "updated": "2026-12-31 00:02:15",
+    "updated": "2027-01-01 16:27:30",
     "type": "series"
   },
   {
-    "tmdb": 230014,
-    "title": "Time Zone",
-    "plot": "Diez jugadores se enfrentarán a una competición llena de retos en un juego contra el tiempo para derrotar a la Master of Time, la conocida presentadora de eSports y streamer Cristinini.",
-    "poster": "https://image.tmdb.org/t/p/w500/bwAb7L4eF0e45DxktTfPawTU8ct.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/nILYkcO40zFLLj9TTg3egYuRc6L.jpg",
+    "tmdb": 76286,
+    "title": "Goblin Works Garage",
+    "plot": "Three eccentric mechanics, Jimmy de Ville, Ant Partridge and Helen Stanley, are on a mission to bring the once Great British engineering company, Goblin, back to life. Together they restore some of the world's best known cars and bikes, using artisan skill to create wacky and daring designs.",
+    "poster": "https://image.tmdb.org/t/p/w500/hJ1Q4R0jsOCR41JEaZjq433EVT0.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/eBorCxtmrG3ejLPwR9LqCT0z642.jpg",
     "category": "Reality",
     "genres": [
       "Reality"
     ],
-    "year": "2023",
-    "rating": "7.6",
-    "updated": "2026-12-31 00:02:15",
+    "year": "2018",
+    "rating": "7.5",
+    "updated": "2027-01-01 16:27:30",
+    "type": "series"
+  },
+  {
+    "tmdb": 60216,
+    "title": "La voz",
+    "plot": "Cuatro artistas del panorama nacional e internacional son los responsables de hacer girar sus sillas en el plató de ‘La Voz’. Presentado por Eva González y acompañado de cuatro coaches exitosos en el panorama musical, este concurso de música promete emoción, espectáculo y mucho más talento. Cuatro espectaculares artistas del panorama nacional e internacional que lideran las listas de ventas y que serán los responsables de hacer girar sus sillas en el plató de ‘La Voz’.",
+    "poster": "https://image.tmdb.org/t/p/w500/fl8hJPHTaWQCdXbBPZVoLMAA1zP.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/88A1YrvOSNC4lS2xmMJvT7wiq9Z.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2012",
+    "rating": "7",
+    "updated": "2027-01-01 16:27:30",
+    "type": "series"
+  },
+  {
+    "tmdb": 82357,
+    "title": "Del desguace a la gloria",
+    "plot": "El colorido equipo de Gotham Garage reacondiciona una colección ecléctica de autos y camiones, intercambiando hasta un punto destacado que pueden vender por mucho dinero.",
+    "poster": "https://image.tmdb.org/t/p/w500/9EOrWdsAiA6H0NJPNgDiaBcEDQu.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/wEorWmJzaif5byvcQsGIIaqhe8A.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2018",
+    "rating": "7.4",
+    "updated": "2027-01-01 16:27:30",
     "type": "series"
   },
   {
@@ -165,252 +863,13 @@
     ],
     "year": "2005",
     "rating": "7.5",
-    "updated": "2026-12-31 00:02:15",
+    "updated": "2027-01-01 16:27:29",
     "type": "series",
     "has_extra_sources": false,
     "extra_sources_count": 0,
     "extra_sources": [],
     "extra_sources_checked": true,
     "extra_sources_checked_at": "2026-11-20 12:53:41"
-  },
-  {
-    "tmdb": 64372,
-    "title": "Ilustres Ignorantes",
-    "plot": "Ilustres ignorantes es un programa de televisión español presentado por Javier Coronas y con los colaboradores habituales Javier Cansado y Pepe Colubi. Actualmente se emite en Canal+ 1 aproximadamente de forma bimensual y se graba habitualmente en la sala Galileo Galilei de Madrid, aunque la ubicación es distinta en algunas ocasiones. En cada programa, se presenta a dos invitados (cuatro, en caso de los episodios especiales). El presentador introduce un tema con un fragmento de una serie o de una película que sirva de ejemplo sobre lo que se debatirá en el programa y, a continuación, se realiza una serie de preguntas en torno al tema que se debate. Seguidamente, el presentador realiza preguntas con respuestas cortas y, para finalizar, se realiza una sola ronda de preguntas que miden los conocimientos tanto de los colaboradores como de los invitados.",
-    "poster": "https://image.tmdb.org/t/p/w500/Ahbds2odpMWYhPpgSU8j8OYvls8.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/kDV679vDedA72qxKrO4AG0YPrhd.jpg",
-    "category": "Reality",
-    "genres": [
-      "Comedia",
-      "Reality"
-    ],
-    "year": "2008",
-    "rating": "7.4",
-    "updated": "2026-12-31 00:02:15",
-    "type": "series"
-  },
-  {
-    "tmdb": 240114,
-    "title": "Agentes del misterio",
-    "plot": "Seis \"agentes del misterio\" con mucha química tienen seis horas para resolver fenómenos paranormales. ¿Sus herramientas? Ingenio y trabajo en equipo.",
-    "poster": "https://image.tmdb.org/t/p/w500/twj3DAacgdOekUXIgh5KH9kx1kz.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/zdEjwA5cJkZyNDJuTXrYLDVb8Sb.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2024",
-    "rating": "7.3",
-    "updated": "2026-12-31 00:02:15",
-    "type": "series"
-  },
-  {
-    "tmdb": 286439,
-    "title": "El Gran Tour... pero menos",
-    "plot": "Richard y James homenajean el motor de combustión interna con momentos clásicos de El gran tour, como la Santísima Trinidad de los hipercoches, superdeportivos en Detroit, un esprint por la ciudad en un Bugatti, el tanque más loco del mundo y una carrera entre el pasado, el presente y el futuro. Y la casa de Jeremy explota. No es un vídeo sobre motores, pero Richard y James querían verlo de nuevo.",
-    "poster": "https://image.tmdb.org/t/p/w500/aKAz1l3x6hYCu2UqBVqiDRhc6Gt.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/kWjKMtfzxpmfXzhtJVlpBFOGK5s.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2025",
-    "rating": "6.6",
-    "updated": "2026-12-31 00:02:15",
-    "type": "series"
-  },
-  {
-    "tmdb": 31277,
-    "title": "Electric Dreams",
-    "plot": "Sin sinopsis disponible.",
-    "poster": "https://image.tmdb.org/t/p/w500/eW18jzBKxHQNcPRvxDv86wUss9I.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/b3d1O0o4Uh3fFX1nzZiiaEyDDCj.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2009",
-    "rating": "8",
-    "updated": "2026-12-31 00:02:15",
-    "type": "series"
-  },
-  {
-    "tmdb": 17937,
-    "title": "Buscadores de fantasmas",
-    "plot": "Buscadores de fantasmas (Ghost Adventures en inglés) es un docurreality estadounidense emitido por primera vez el 17 de octubre de 2008 a través de Travel Channel. El programa está producido por MY-Tupelo Entertainment,1 y sigue a dos parapsicólogos: Zak Bagans y Aaron Goodwin, los cuales investigan fenómenos paranormales en casas que se creen encantadas.2 El documental está presentado y narrado por Zak Bagans.",
-    "poster": "https://image.tmdb.org/t/p/w500/owB4ocb8cX3k0EYkBPlS5sEC5WT.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/u64huzTnF3jEYUXJ4BDlpHy2L3K.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2008",
-    "rating": "7.5",
-    "updated": "2026-12-31 00:02:15",
-    "type": "series"
-  },
-  {
-    "tmdb": 16961,
-    "title": "Café con Aroma de Mujer",
-    "plot": "Gaviota, una recolectora de café, y Sebastián, miembro de una de las familias más poderosas del gremio caficultor deben superar obstáculos para estar juntos. A la vez, surgen intrigas y pasiones en el mundo del comercio del café.",
-    "poster": "https://image.tmdb.org/t/p/w500/51sT2YMf3lmJpFLcYUfpFA0prgc.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/A78AhN35CMyfaYP45RgLueAJ2qb.jpg",
-    "category": "Reality",
-    "genres": [
-      "Drama",
-      "Familia",
-      "Reality"
-    ],
-    "year": "1994",
-    "rating": "7.6",
-    "updated": "2026-12-31 00:02:15",
-    "type": "series"
-  },
-  {
-    "tmdb": 249522,
-    "title": "Beast Games",
-    "plot": "Unos increíbles 1000 concursantes compiten en desafíos físicos y mentales por una oportunidad de ganar un enorme premio en efectivo de 5 millones de dólares. Semana a semana, los concursantes utilizarán su fuerza e ingenio para permanecer en el juego, ¡con la esperanza de ser el ganador multimillonario!",
-    "poster": "https://image.tmdb.org/t/p/w500/1t8GJTiZXYUXfEvLlHRXrCUuuUc.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/vK4dOhUKeBvroylOwFaNISLbJdg.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2024",
-    "rating": "7.2",
-    "updated": "2026-12-31 00:02:15",
-    "type": "series"
-  },
-  {
-    "tmdb": 124045,
-    "title": "Drag Race España",
-    "plot": "‘Drag Race España’ buscará a la mejor superestrella drag a través de una carrera de desafíos. En cada programa, las concursantes tendrán que superar las distintas pruebas propuestas por el equipo para no ser eliminadas y conseguir así coronarse como la ganadora...",
-    "poster": "https://image.tmdb.org/t/p/w500/d9KWJiUpoaQDoafjxfEIv6kGlvF.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/bHjlnAV7uzCKGUsf02hr0BGRLCX.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2021",
-    "rating": "7.2",
-    "updated": "2026-12-31 00:02:15",
-    "type": "series",
-    "has_extra_sources": false,
-    "extra_sources_count": 0,
-    "extra_sources": [],
-    "extra_sources_checked": true,
-    "extra_sources_checked_at": "2026-11-20 12:53:41"
-  },
-  {
-    "tmdb": 201897,
-    "title": "Los Montaner",
-    "plot": "Los Montaner: conoce y sigue a esta icónica familia, encabezada por uno de los artistas más importantes en la historia de la música latina, Ricardo Montaner. Esta familia de artistas se ha convertido en una de las más exitosas y comentadas en la industria del entretenimiento. Acompáñalos en su día a día mientras equilibran su vida personal con sus carreras profesionales bajo la atenta mirada del ojo público.",
-    "poster": "https://image.tmdb.org/t/p/w500/45v0DYLcxEkubBmVFPdNYP65jOt.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/1g276S25INyEuMzrNViytHi1RJH.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2022",
-    "rating": "7.8",
-    "updated": "2026-12-31 00:02:15",
-    "type": "series"
-  },
-  {
-    "tmdb": 60216,
-    "title": "La voz",
-    "plot": "Cuatro artistas del panorama nacional e internacional son los responsables de hacer girar sus sillas en el plató de ‘La Voz’. Presentado por Eva González y acompañado de cuatro coaches exitosos en el panorama musical, este concurso de música promete emoción, espectáculo y mucho más talento. Cuatro espectaculares artistas del panorama nacional e internacional que lideran las listas de ventas y que serán los responsables de hacer girar sus sillas en el plató de ‘La Voz’.",
-    "poster": "https://image.tmdb.org/t/p/w500/fl8hJPHTaWQCdXbBPZVoLMAA1zP.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/cRqZs46oQwcYiCNsLEgYBUiM0fJ.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2012",
-    "rating": "7",
-    "updated": "2026-12-31 00:02:15",
-    "type": "series"
-  },
-  {
-    "tmdb": 95676,
-    "title": "La isla de las tentaciones",
-    "plot": "Cinco parejas que viven un momento crítico en su relación buscan la respuesta a la gran pregunta ¿Están hechos el uno para el otro? Los participantes vivirán separados pero no estarán solos. Convivirán con diez solteros y diez solteras que quieren encontrar el amor. Cuando esta experiencia termine, tendrán que decidir cómo quieren volver a casa: con su pareja, solos o con su nuevo amor.",
-    "poster": "https://image.tmdb.org/t/p/w500/bPuWMRmy6AGP1XNks0Vd6VVjjy7.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/22cTK9FuzZE5WHv6ytPksen2ei1.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2020",
-    "rating": "7.1",
-    "updated": "2026-12-31 00:02:15",
-    "type": "series",
-    "has_extra_sources": false,
-    "extra_sources_count": 0,
-    "extra_sources": [],
-    "extra_sources_checked": true,
-    "extra_sources_checked_at": "2026-11-20 12:53:41"
-  },
-  {
-    "tmdb": 133723,
-    "title": "Harry Potter: El Torneo de las Casas de Hogwarts",
-    "plot": "Este acontecimiento especial en cuatro partes mostrará a fans del universo mágico que quieran poner a prueba sus conocimientos sobre Harry Potter. Lucharán entre sí para conseguir el mayor de los honores: ganar la Copa de las Casas",
-    "poster": "https://image.tmdb.org/t/p/w500/AfJWWCRkzwgmXIjYCNUMgcSURUx.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/saCYLtfiYHxvnQzAQTP4mc6YHtX.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality",
-      "Familia"
-    ],
-    "year": "2021",
-    "rating": "7.3",
-    "updated": "2026-12-31 00:02:15",
-    "type": "series"
-  },
-  {
-    "tmdb": 224330,
-    "title": "Aislados con la suegra",
-    "plot": "Para competir por un premio que les cambie la vida, varias parejas se embarcan en un viaje a un paraíso terrenal, donde deberán superar duras pruebas… ¡con la ayuda de sus suegras!",
-    "poster": "https://image.tmdb.org/t/p/w500/qcBW0v3VeCXY0YmhldHt43QVh2h.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/dVo7ITxL3jrMXVsBlqnkJsmVTP8.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2023",
-    "rating": "7.5",
-    "updated": "2026-12-31 00:02:15",
-    "type": "series"
-  },
-  {
-    "tmdb": 76286,
-    "title": "Goblin Works Garage",
-    "plot": "Sin sinopsis disponible.",
-    "poster": "https://image.tmdb.org/t/p/w500/hJ1Q4R0jsOCR41JEaZjq433EVT0.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/eBorCxtmrG3ejLPwR9LqCT0z642.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2018",
-    "rating": "7.5",
-    "updated": "2026-12-31 00:02:15",
-    "type": "series"
-  },
-  {
-    "tmdb": 261887,
-    "title": "La banda perfecta",
-    "plot": "En este innovador concurso, cantantes con talento compiten por formar el próximo gran grupo musical sin haberse visto jamás, dejando el físico fuera de juego.",
-    "poster": "https://image.tmdb.org/t/p/w500/uNX52MJTHL8oi8vmrK8d3TElhRg.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/omBP9apbOEv9E2MNc4cjju9La9x.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2025",
-    "rating": "7.4",
-    "updated": "2026-12-31 00:02:15",
-    "type": "series"
   },
   {
     "tmdb": 139798,
@@ -426,53 +885,253 @@
     ],
     "year": "2021",
     "rating": "7.5",
-    "updated": "2026-12-31 00:02:15",
+    "updated": "2027-01-01 16:27:27",
     "type": "series"
   },
   {
-    "tmdb": 93313,
-    "title": "Ghost Nation",
-    "plot": "Sin sinopsis disponible.",
-    "poster": "https://image.tmdb.org/t/p/w500/xbyFj3j8SleBYRSlwaXRbynaUsX.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/17xSRuGaKh8bp6WpM03JXmQJ9zE.jpg",
+    "tmdb": 240114,
+    "title": "Agentes del misterio",
+    "plot": "Seis \"agentes del misterio\" con mucha química tienen seis horas para resolver fenómenos paranormales. ¿Sus herramientas? Ingenio y trabajo en equipo.",
+    "poster": "https://image.tmdb.org/t/p/w500/twj3DAacgdOekUXIgh5KH9kx1kz.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/zdEjwA5cJkZyNDJuTXrYLDVb8Sb.jpg",
     "category": "Reality",
     "genres": [
       "Reality"
     ],
-    "year": "2019",
-    "rating": "8.8",
-    "updated": "2026-12-31 00:02:13",
+    "year": "2024",
+    "rating": "7.3",
+    "updated": "2027-01-01 16:27:27",
     "type": "series"
   },
   {
-    "tmdb": 298698,
-    "title": "크라임씬 제로",
-    "plot": "En este enfrentamiento misterioso, los jugadores participan en escenarios en capas como sospechosos o detectives, cada uno esforzándose por burlar a los demás y descubrir la verdad.",
-    "poster": "https://image.tmdb.org/t/p/w500/nXrnNlGBQMBL43rSzc7XW5yA3tk.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/i0kPV83Py7q0mGWiDBPLdzljeQX.jpg",
+    "tmdb": 286439,
+    "title": "El Gran Tour... pero menos",
+    "plot": "Richard y James homenajean el motor de combustión interna con momentos clásicos de El gran tour, como la Santísima Trinidad de los hipercoches, superdeportivos en Detroit, un esprint por la ciudad en un Bugatti, el tanque más loco del mundo y una carrera entre el pasado, el presente y el futuro. Y la casa de Jeremy explota. No es un vídeo sobre motores, pero Richard y James querían verlo de nuevo.",
+    "poster": "https://image.tmdb.org/t/p/w500/aKAz1l3x6hYCu2UqBVqiDRhc6Gt.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/kWjKMtfzxpmfXzhtJVlpBFOGK5s.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2025",
+    "rating": "6.6",
+    "updated": "2027-01-01 16:27:27",
+    "type": "series"
+  },
+  {
+    "tmdb": 62884,
+    "title": "Forjado a fuego",
+    "plot": "Cuatro herreros especializados compiten en la fabricación de espadas y todo tipo de armas. 'Forjado a fuego' convierte la artesanía, la leyenda y la emoción de la creación de armas en una batalla de ingenio a contrarreloj. Los concursantes compiten en una serie de desafíos eliminatorios utilizando el 'almacén' de herramientas de que disponen; cada reto se centra en la fabricación de un arma que será valorada por un reconocido grupo de expertos. La carrera para crear el arma elegida en cada episodio se convierte en un viaje por la historia de la armería con limitaciones de tiempo y un final explosivo. La serie presenta nuevas armas y concursantes, así como asombrosas pruebas a las que van a someter sus creaciones.",
+    "poster": "https://image.tmdb.org/t/p/w500/s8RSMfkfNKO5Bz08bktb1RgVsDQ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/xOnS8d82wB19YcVWT2r2RDGsQOm.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2015",
+    "rating": "7.9",
+    "updated": "2027-01-01 16:27:27",
+    "type": "series"
+  },
+  {
+    "tmdb": 67557,
+    "title": "El gran tour",
+    "plot": "Jeremy Clarkson, Richard Hammond y James May vuelven con The Grand Tour. Un programa sobre aventura, emociones y amistad... mientras aceptes que aquellos a quienes llamas amigos son también de lo más inaguantables. A veces es incluso un programa sobre coches. Sígueles en su aventura global.",
+    "poster": "https://image.tmdb.org/t/p/w500/4bRY1FiDcLnpwJAELYOLinL3fIp.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/AvH03Lj5lMYxmlPc7prNQLWw6JY.jpg",
     "category": "Reality",
     "genres": [
       "Reality",
-      "Crimen"
+      "Comedia",
+      "Talk"
     ],
-    "year": "2025",
-    "rating": "8.7",
-    "updated": "2026-12-31 00:02:13",
+    "year": "2016",
+    "rating": "8.0",
+    "updated": "2027-01-01 16:27:27",
     "type": "series"
   },
   {
-    "tmdb": 322803,
-    "title": "Supervivencia en equipo: La jungla",
-    "plot": "En una remota isla tropical, 16 participantes deben sobrevivir en la naturaleza, superar a sus rivales y formar equipo para ganar un premio de un millón de dólares.",
-    "poster": "https://image.tmdb.org/t/p/w500/mkhpV2EgA3S4xFyl7KPOpxORa04.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/vOQUiJ8sokhHTUzaH8VO0fDsEXk.jpg",
+    "tmdb": 201897,
+    "title": "Los Montaner",
+    "plot": "Los Montaner: conoce y sigue a esta icónica familia, encabezada por uno de los artistas más importantes en la historia de la música latina, Ricardo Montaner. Esta familia de artistas se ha convertido en una de las más exitosas y comentadas en la industria del entretenimiento. Acompáñalos en su día a día mientras equilibran su vida personal con sus carreras profesionales bajo la atenta mirada del ojo público.",
+    "poster": "https://image.tmdb.org/t/p/w500/45v0DYLcxEkubBmVFPdNYP65jOt.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/1g276S25INyEuMzrNViytHi1RJH.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2022",
+    "rating": "7.8",
+    "updated": "2027-01-01 16:27:27",
+    "type": "series"
+  },
+  {
+    "tmdb": 17937,
+    "title": "Buscadores de fantasmas",
+    "plot": "Buscadores de fantasmas (Ghost Adventures en inglés) es un docurreality estadounidense emitido por primera vez el 17 de octubre de 2008 a través de Travel Channel. El programa está producido por MY-Tupelo Entertainment,1 y sigue a dos parapsicólogos: Zak Bagans y Aaron Goodwin, los cuales investigan fenómenos paranormales en casas que se creen encantadas.2 El documental está presentado y narrado por Zak Bagans.",
+    "poster": "https://image.tmdb.org/t/p/w500/owB4ocb8cX3k0EYkBPlS5sEC5WT.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/u64huzTnF3jEYUXJ4BDlpHy2L3K.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2008",
+    "rating": "7.5",
+    "updated": "2027-01-01 16:27:27",
+    "type": "series"
+  },
+  {
+    "tmdb": 210905,
+    "title": "Habilidad física: 100",
+    "plot": "Cien concursantes en plena forma física se enfrentan en una sucesión de pruebas extenuantes para ganar la competición y hacerse con un premio en metálico.",
+    "poster": "https://image.tmdb.org/t/p/w500/8N9xQwHlG2k0JSKTl5iTUq7z8Yj.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/msrw4yMwqrUgGDzQSRRNSgkamBt.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2023",
+    "rating": "7.6",
+    "updated": "2027-01-01 16:27:27",
+    "type": "series"
+  },
+  {
+    "tmdb": 325848,
+    "title": "Volverías con tu ex 2",
+    "plot": "La temporada mantiene la premisa central del formato original, consistente en reunir a exparejas en un mismo encierro, donde deben convivir, competir y enfrentar conflictos pendientes de sus relaciones pasadas. Bajo el eslogan «El primer gran amor nunca se olvida», el programa incorpora nuevas dinámicas asociadas a la convivencia, las competencias físicas y las denominadas «tentaciones», en una locación ubicada en Perú.",
+    "poster": "https://image.tmdb.org/t/p/w500/5y2QlgkyNzER3fbayTjNHGSqNBV.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/hjOy5yYRXeo7jWs0Y9wAUXb9B6w.jpg",
     "category": "Reality",
     "genres": [
       "Reality"
     ],
     "year": "2026",
-    "rating": "7.1",
-    "updated": "2026-12-31 00:02:13",
+    "rating": "0",
+    "updated": "2027-01-01 16:27:27",
+    "type": "series"
+  },
+  {
+    "tmdb": 214582,
+    "title": "El plan del diablo",
+    "plot": "Los concursantes se enfrentan en juegos de ingenio y estrategia, luchando por ser coronados ganadores e irse a casa con el premio final.",
+    "poster": "https://image.tmdb.org/t/p/w500/vn2inE6FLuzUwWz5Q7hzFqyIQD9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/4LrM5d8FtNNSqzXyEoOVX2EiMd.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2023",
+    "rating": "7.6",
+    "updated": "2027-01-01 16:27:27",
+    "type": "series"
+  },
+  {
+    "tmdb": 230014,
+    "title": "Time Zone",
+    "plot": "Diez jugadores se enfrentarán a una competición llena de retos en un juego contra el tiempo para derrotar a la Master of Time, la conocida presentadora de eSports y streamer Cristinini.",
+    "poster": "https://image.tmdb.org/t/p/w500/bwAb7L4eF0e45DxktTfPawTU8ct.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/nILYkcO40zFLLj9TTg3egYuRc6L.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2023",
+    "rating": "7.6",
+    "updated": "2027-01-01 16:27:27",
+    "type": "series"
+  },
+  {
+    "tmdb": 64372,
+    "title": "Ilustres Ignorantes",
+    "plot": "Ilustres ignorantes es un programa de televisión español presentado por Javier Coronas y con los colaboradores habituales Javier Cansado y Pepe Colubi. Actualmente se emite en Canal+ 1 aproximadamente de forma bimensual y se graba habitualmente en la sala Galileo Galilei de Madrid, aunque la ubicación es distinta en algunas ocasiones. En cada programa, se presenta a dos invitados (cuatro, en caso de los episodios especiales). El presentador introduce un tema con un fragmento de una serie o de una película que sirva de ejemplo sobre lo que se debatirá en el programa y, a continuación, se realiza una serie de preguntas en torno al tema que se debate. Seguidamente, el presentador realiza preguntas con respuestas cortas y, para finalizar, se realiza una sola ronda de preguntas que miden los conocimientos tanto de los colaboradores como de los invitados.",
+    "poster": "https://image.tmdb.org/t/p/w500/Ahbds2odpMWYhPpgSU8j8OYvls8.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/kDV679vDedA72qxKrO4AG0YPrhd.jpg",
+    "category": "Reality",
+    "genres": [
+      "Comedia",
+      "Reality"
+    ],
+    "year": "2008",
+    "rating": "7.4",
+    "updated": "2027-01-01 16:27:27",
+    "type": "series"
+  },
+  {
+    "tmdb": 305526,
+    "title": "Hasta el fin del mundo",
+    "plot": "El programa pone a prueba la resistencia física, mental y la capacidad de convivencia de parejas formadas por personalidades del entretenimiento, la cultura, las redes sociales y el deporte. A lo largo de exigentes etapas que atraviesan diversos países y ecosistemas, los concursantes avanzan hacia un punto de meta final desconocido.",
+    "poster": "https://image.tmdb.org/t/p/w500/qkKwXsYKdMgzveF0TEkVcvnwGR4.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/jOljLaBu3SVlaiYyQR0MTqOpJmr.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2025",
+    "rating": "8",
+    "updated": "2027-01-01 16:27:25",
+    "type": "series"
+  },
+  {
+    "tmdb": 117648,
+    "title": "La granja de Clarkson",
+    "plot": "Un año intenso, arduo y muy divertido en la vida del agricultor más insólito de Gran Bretaña, Jeremy Clarkson. Únete a Jeremy y a su grupo de socios agrícolas mientras se enfrentan a un tiempo de locos, animales desobedientes, cultivos que no crecen y una pandemia inesperada. Verás a Jeremy Clarkson como nunca antes lo habías visto.",
+    "poster": "https://image.tmdb.org/t/p/w500/paROknFgVk8WJZwhKE85n5I2QEO.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/i50h4Gz6e9BMGak5l6gg5qfIjcv.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality",
+      "Comedia"
+    ],
+    "year": "2021",
+    "rating": "8.5",
+    "updated": "2027-01-01 16:27:25",
+    "type": "series"
+  },
+  {
+    "tmdb": 198049,
+    "title": "Buscadores de fantasmas: Visita a domicilio",
+    "plot": "Voces incorpóreas, objetos que se mueven por sí solos, figuras de sombras y apariciones, todos son a menudo signos de actividad paranormal. Cuando ocurren dentro de su propia casa, puede traer una abrumadora sensación de miedo. Zak Bagans, Aaron Goodwin, Billy Tolley y Jay Wasley, el equipo detrás de GHOST ADVENTURES, han pasado décadas investigando la actividad fantasmal para comprender mejor la vida después de la muerte. Ahora, están ayudando a familias asustadas que creen que están bajo un ataque paranormal en la nueva serie de ocho partes.",
+    "poster": "https://image.tmdb.org/t/p/w500/3BrZ2NYx4LQQ3dlfJIXdlvjesAg.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/yQyLw0fYhQnuntWIvwGdZ5zk9cF.jpg",
+    "category": "Reality",
+    "genres": [
+      "Misterio",
+      "Reality"
+    ],
+    "year": "2022",
+    "rating": "8.3",
+    "updated": "2027-01-01 16:27:25",
+    "type": "series"
+  },
+  {
+    "tmdb": 112922,
+    "title": "LOL: Si te ríes, pierdes",
+    "plot": "Un grupo de cómicos compite por ser el último en reírse durante seis horas. El que permanezca serio más tiempo será el ganador y podrá donar 100.000 euros a una organización benéfica de su elección.",
+    "poster": "https://image.tmdb.org/t/p/w500/tXRPYVRM7fzO6ggUXUWVgxIXhmU.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/A7CNCA6bbYfLmSec9UOaMqo5vY3.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality",
+      "Comedia"
+    ],
+    "year": "2021",
+    "rating": "6.4",
+    "updated": "2027-01-01 16:27:25",
+    "type": "series"
+  },
+  {
+    "tmdb": 116928,
+    "title": "Buscadores de Fantasmas: Top 10",
+    "plot": "Zak Bagans cuenta los momentos favoritos de los fanáticos de Ghost Adventures. Vuelve a visitar los clips más aterradores, divertidos y locos de los episodios y presenta algunas de las mejores pruebas paranormales de la tripulación.",
+    "poster": "https://image.tmdb.org/t/p/w500/6luOXgT7lsZNWog4zpP3rGMB61L.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ozcNdEGr2PvNVSbJ4DSE6Uj4GVk.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2021",
+    "rating": "8.1",
+    "updated": "2027-01-01 16:27:25",
     "type": "series"
   },
   {
@@ -488,7 +1147,137 @@
     ],
     "year": "2021",
     "rating": "8.1",
-    "updated": "2026-12-31 00:02:13",
+    "updated": "2027-01-01 16:27:25",
+    "type": "series"
+  },
+  {
+    "tmdb": 65076,
+    "title": "Pesadilla en la cocina",
+    "plot": "Es directo, sincero y el terror de los hosteleros descuidados. Alberto Chicote recorre en Pesadilla en la cocina la geografía española para salvar restaurantes al borde de la quiebra en un proceso que puede ser complicado, tenso y hasta doloroso. En unos pocos días el cocinero debe detectar los problemas que amenazan el negocio y encontrar una solución. Si alguien puede devolverle la chispa a un restaurante ese alguien es Alberto Chicote, que consigue renovar por completo los locales que visita gracias a su experiencia como hostelero y a sus infalibles recetas.",
+    "poster": "https://image.tmdb.org/t/p/w500/ttcbWHkNQPnPPcVDv97v8QKq6c0.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/8AtjAeba6ep64Kn3bciBrctIaVN.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2012",
+    "rating": "0",
+    "updated": "2027-01-01 16:27:25",
+    "type": "series"
+  },
+  {
+    "tmdb": 115465,
+    "title": "La fiebre del oro: salvando las minas",
+    "plot": "Freddy Dodge ayuda a los propietarios de minas con problemas a aumentar su botín de oro. Si no lo consigue, no cobrará ni un céntimo.",
+    "poster": "https://image.tmdb.org/t/p/w500/4YShR1hfjNl1Hltjm9PE5UClZSd.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/iROmECE3YzFDrCFoACTOXWyEcDr.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2021",
+    "rating": "8.3",
+    "updated": "2027-01-01 16:27:25",
+    "type": "series"
+  },
+  {
+    "tmdb": 254514,
+    "title": "Harry Potter: los magos de la repostería",
+    "plot": "James y Oliver Phelps presentan a pasteleros profesionales que crean obras de arte comestibles en los platós donde se rodó Harry Potter.",
+    "poster": "https://image.tmdb.org/t/p/w500/mWiPAbHQnPFsTJIpvzpGga29IkV.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/9mDlwBdCu501924dXnzz2Gtc8XI.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2024",
+    "rating": "7.9",
+    "updated": "2027-01-01 16:27:25",
+    "type": "series",
+    "has_extra_sources": false,
+    "extra_sources_count": 0,
+    "extra_sources": [],
+    "extra_sources_checked": true,
+    "extra_sources_checked_at": "2026-11-20 12:53:41"
+  },
+  {
+    "tmdb": 124045,
+    "title": "Drag Race España",
+    "plot": "‘Drag Race España’ buscará a la mejor superestrella drag a través de una carrera de desafíos. En cada programa, las concursantes tendrán que superar las distintas pruebas propuestas por el equipo para no ser eliminadas y conseguir así coronarse como la ganadora...",
+    "poster": "https://image.tmdb.org/t/p/w500/d9KWJiUpoaQDoafjxfEIv6kGlvF.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/mdoTLQjsXrYeCTOxswMYaImiM4B.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2021",
+    "rating": "7.1",
+    "updated": "2027-01-01 16:27:25",
+    "type": "series",
+    "has_extra_sources": false,
+    "extra_sources_count": 0,
+    "extra_sources": [],
+    "extra_sources_checked": true,
+    "extra_sources_checked_at": "2026-11-20 12:53:41"
+  },
+  {
+    "tmdb": 287474,
+    "title": "Universo Calleja",
+    "plot": "Descubre las últimas aventuras de Jesús Calleja en Universo Calleja. Esta temporada contará con Sandra Barneda, Antonio Orozco y Carlos Latre, entre otros.",
+    "poster": "https://image.tmdb.org/t/p/w500/tuApQkHIGEaLL2Z7Vmc8SuXD74B.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/701bVgEQW9Ygy9SO4PwYaNhVmGr.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2025",
+    "rating": "8",
+    "updated": "2027-01-01 16:27:25",
+    "type": "series"
+  },
+  {
+    "tmdb": 31277,
+    "title": "Electric Dreams",
+    "plot": "A family of six and their home are stripped of all their modern technology to live a life of decades past. In each episode, the family lives through a given decade at a rate of a year per day. They have their own Technical Support Team to source and supply them with the vintage technology that would have been available to British households during the decade.",
+    "poster": "https://image.tmdb.org/t/p/w500/eW18jzBKxHQNcPRvxDv86wUss9I.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/b3d1O0o4Uh3fFX1nzZiiaEyDDCj.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2009",
+    "rating": "8",
+    "updated": "2027-01-01 16:27:25",
+    "type": "series"
+  },
+  {
+    "tmdb": 223669,
+    "title": "La Firma",
+    "plot": "En esta competencia, jóvenes artistas deben impresionar a íconos de la música en español como Rauw Alejandro, Nicki Nicole y Yandel para firmar el contrato de sus vidas.",
+    "poster": "https://image.tmdb.org/t/p/w500/afcfxkHgfTAaWSdGQAHBIrdxtN9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/n3VUxEL7Gxemf3U5YSpAavzHeen.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2023",
+    "rating": "7.6",
+    "updated": "2027-01-01 16:27:25",
+    "type": "series"
+  },
+  {
+    "tmdb": 104201,
+    "title": "Taste the Nation with Padma Lakshmi",
+    "plot": "Padma Lakshmi lleva al público en un viaje por Estados Unidos, explorando la rica y diversa cultura alimentaria de varios grupos de inmigrantes, buscando a las personas que han moldeado tan fuertemente lo que es la comida estadounidense en la actualidad.",
+    "poster": "https://image.tmdb.org/t/p/w500/8IQSs2FZ2YxI9S6xk6k0VKxjfTm.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/jHXCvrLya8G7U4P2pH0tsFjVSZi.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2020",
+    "rating": "8.1",
+    "updated": "2027-01-01 16:27:25",
     "type": "series"
   },
   {
@@ -504,134 +1293,7 @@
     ],
     "year": "2024",
     "rating": "8.1",
-    "updated": "2026-12-31 00:02:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 248484,
-    "title": "El show de las bromas mágicas con Justin Willman",
-    "plot": "El mago, humorista e ilusionista profesional Justin Willman y su equipo gastan bromas pesadas a personas desprevenidas para ayudar a otras a tomarse la revancha.",
-    "poster": "https://image.tmdb.org/t/p/w500/cIFbeIiOs38wlVB61waLP7GWpbk.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/nKlZ8xGjiJEXQWZRvirBcPHZaa2.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality",
-      "Comedia"
-    ],
-    "year": "2024",
-    "rating": "6.9",
-    "updated": "2026-12-31 00:02:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 321267,
-    "title": "El Gran Tour, más o menos",
-    "plot": "Reunidos en la residencia donde viven, Jeremy Clarkson, Richard Hammond y James May presentan tres episodios especiales donde repasan sus momentos favoritos de El gran tour. O al menos los que pueden recordar. Sus borrosos recuerdos van de California a Mongolia, pasando por Italia y por todos los demás sitios, e incluyen momentos clásicos de calamidades con barro, agua y, al menos, dos lesiones.",
-    "poster": "https://image.tmdb.org/t/p/w500/cPvIgIgysI3S067aA670pMYAjI4.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/iOLxzG9TlBUyiDyNWrKtAD9gd5u.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2026",
-    "rating": "6.9",
-    "updated": "2026-12-31 00:02:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 88273,
-    "title": "La fiebre del oro: Minas perdidas",
-    "plot": "Programa en el que Dave Turin intenta recuperar el esplendor de unas minas abandonadas que ahora pueden tener una segunda vida y convertirse en una fuente de riqueza gracias a la intervención de Dave.",
-    "poster": "https://image.tmdb.org/t/p/w500/pwuI6fytScPeDnLpxFPLEZXJYYU.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/aydVMJDWON46Fb1YiaFh8ChQD01.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2019",
-    "rating": "8",
-    "updated": "2026-12-31 00:02:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 245684,
-    "title": "Guerra de cucharas blancas contra negras",
-    "plot": "Ochenta cocineros aficionados con el don del sabor se enfrentan a veinte chefs de talla mundial en una dura competición culinaria de cien contendientes.",
-    "poster": "https://image.tmdb.org/t/p/w500/tsEIrmV6SIbEVqPZimWqXGvbFcw.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/p63GY5JaHX4fine4fgQkhSoqc6r.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2024",
-    "rating": "8.1",
-    "updated": "2026-12-31 00:02:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 117648,
-    "title": "La granja de Clarkson",
-    "plot": "Un año intenso, arduo y muy divertido en la vida del agricultor más insólito de Gran Bretaña, Jeremy Clarkson. Únete a Jeremy y a su grupo de socios agrícolas mientras se enfrentan a un tiempo de locos, animales desobedientes, cultivos que no crecen y una pandemia inesperada. Verás a Jeremy Clarkson como nunca antes lo habías visto.",
-    "poster": "https://image.tmdb.org/t/p/w500/AbSRaS6z7N6Ns2Ut3faOW1FLcfx.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/i50h4Gz6e9BMGak5l6gg5qfIjcv.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality",
-      "Comedia"
-    ],
-    "year": "2021",
-    "rating": "8.5",
-    "updated": "2026-12-31 00:02:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 116928,
-    "title": "Buscadores de Fantasmas: Top 10",
-    "plot": "Zak Bagans cuenta los momentos favoritos de los fanáticos de Ghost Adventures. Vuelve a visitar los clips más aterradores, divertidos y locos de los episodios y presenta algunas de las mejores pruebas paranormales de la tripulación.",
-    "poster": "https://image.tmdb.org/t/p/w500/6luOXgT7lsZNWog4zpP3rGMB61L.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ozcNdEGr2PvNVSbJ4DSE6Uj4GVk.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2021",
-    "rating": "8.1",
-    "updated": "2026-12-31 00:02:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 254514,
-    "title": "Harry Potter: los magos de la repostería",
-    "plot": "James y Oliver Phelps presentan a pasteleros profesionales que crean obras de arte comestibles en los platós donde se rodó Harry Potter.",
-    "poster": "https://image.tmdb.org/t/p/w500/mWiPAbHQnPFsTJIpvzpGga29IkV.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/9mDlwBdCu501924dXnzz2Gtc8XI.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2024",
-    "rating": "7.9",
-    "updated": "2026-12-31 00:02:13",
-    "type": "series",
-    "has_extra_sources": false,
-    "extra_sources_count": 0,
-    "extra_sources": [],
-    "extra_sources_checked": true,
-    "extra_sources_checked_at": "2026-11-20 12:53:41"
-  },
-  {
-    "tmdb": 115465,
-    "title": "La fiebre del oro: salvando las minas",
-    "plot": "Freddy Dodge ayuda a los propietarios de minas con problemas a aumentar su botín de oro. Si no lo consigue, no cobrará ni un céntimo.",
-    "poster": "https://image.tmdb.org/t/p/w500/4YShR1hfjNl1Hltjm9PE5UClZSd.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/iROmECE3YzFDrCFoACTOXWyEcDr.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2021",
-    "rating": "8.3",
-    "updated": "2026-12-31 00:02:13",
+    "updated": "2027-01-01 16:27:25",
     "type": "series"
   },
   {
@@ -647,45 +1309,14 @@
     ],
     "year": "2002",
     "rating": "8.1",
-    "updated": "2026-12-31 00:02:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 65351,
-    "title": "Un Principe para...",
-    "plot": "Programa de en el que se busca a un chico para que sea la pareja ideal entre varios pretendientes, donde la chica o chicas son princesas a las que conquistar.",
-    "poster": "https://image.tmdb.org/t/p/w500/opE9hWvW4yuyVELZsupnoriUFaX.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ioy1MTJLYQSMmmIN7M0Ojdti5d3.jpg",
-    "category": "Reality",
-    "genres": [
-      "Romance",
-      "Reality"
-    ],
-    "year": "2013",
-    "rating": "9",
-    "updated": "2026-12-31 00:02:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 223669,
-    "title": "La Firma",
-    "plot": "En esta competencia, jóvenes artistas deben impresionar a íconos de la música en español como Rauw Alejandro, Nicki Nicole y Yandel para firmar el contrato de sus vidas.",
-    "poster": "https://image.tmdb.org/t/p/w500/afcfxkHgfTAaWSdGQAHBIrdxtN9.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/n3VUxEL7Gxemf3U5YSpAavzHeen.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2023",
-    "rating": "7.6",
-    "updated": "2026-12-31 00:02:13",
+    "updated": "2027-01-01 16:27:25",
     "type": "series"
   },
   {
     "tmdb": 296263,
     "title": "Kiss or Die",
     "plot": "Los comediantes masculinos se enfrentan en un drama de improvisación en el que deben resistir los avances de coprotagonistas irresistiblemente seductores y dar el beso definitivo.",
-    "poster": "https://image.tmdb.org/t/p/w500/jILwmNK7wX2323WYd1lbUhinG2h.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/lvbS5W45ZhG12hSTPAwn1yu55Rr.jpg",
     "backdrop": "https://image.tmdb.org/t/p/original/hNzHTpYZQum9yfs1VeFAAYYROuk.jpg",
     "category": "Reality",
     "genres": [
@@ -694,68 +1325,7 @@
     ],
     "year": "2025",
     "rating": "10",
-    "updated": "2026-12-31 00:02:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 112922,
-    "title": "LOL: Si te ríes, pierdes",
-    "plot": "Un grupo de cómicos compite por ser el último en reírse durante seis horas. El que permanezca serio más tiempo será el ganador y podrá donar 100.000 euros a una organización benéfica de su elección.",
-    "poster": "https://image.tmdb.org/t/p/w500/tXRPYVRM7fzO6ggUXUWVgxIXhmU.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/jaoGUoXicjJdVbkEz5rovvrZcis.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality",
-      "Comedia"
-    ],
-    "year": "2021",
-    "rating": "6.8",
-    "updated": "2026-12-31 00:02:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 154521,
-    "title": "Las Kardashian",
-    "plot": "La familia a la que tanto conoces y adoras vuelve con una nueva serie dando acceso pleno a toda su vida. Kris, Kourtney, Kim, Khloé, Kendall y Kylie se exponen ante las cámaras para revelar los secretos que hay tras los titulares. Desde la enorme presión de dirigir negocios multimillonarios hasta los divertidos momentos llenos de juegos y abandono escolar. Esta serie no dejará a ningún espectador indiferente con esta fascinante y honesta historia de amor y vida ante los focos.",
-    "poster": "https://image.tmdb.org/t/p/w500/bBASCWaCKj5jdzNoXIFCSb4zEDj.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/oUHVXnV7x5Lr3jxEQTedkFvXv2b.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2022",
-    "rating": "8.4",
-    "updated": "2026-12-31 00:02:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 65076,
-    "title": "Pesadilla en la cocina",
-    "plot": "Es directo, sincero y el terror de los hosteleros descuidados. Alberto Chicote recorre en Pesadilla en la cocina la geografía española para salvar restaurantes al borde de la quiebra en un proceso que puede ser complicado, tenso y hasta doloroso. En unos pocos días el cocinero debe detectar los problemas que amenazan el negocio y encontrar una solución. Si alguien puede devolverle la chispa a un restaurante ese alguien es Alberto Chicote, que consigue renovar por completo los locales que visita gracias a su experiencia como hostelero y a sus infalibles recetas.",
-    "poster": "https://image.tmdb.org/t/p/w500/ttcbWHkNQPnPPcVDv97v8QKq6c0.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/1270gqc07xtPkbrtw99gMRPosj5.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2012",
-    "rating": "0",
-    "updated": "2026-12-31 00:02:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 118512,
-    "title": "Cesar Millan: Mejores Humanos, Mejores Perros",
-    "plot": "Los dueños de mascotas necesitan ayuda más que nunca en todo Estados Unidos. Afortunadamente, hay esperanza porque César Millán está listo para enfrentar los casos más desafiantes que haya tenido.",
-    "poster": "https://image.tmdb.org/t/p/w500/rno3lwMif4qAfX7U0OYlbuSMQdq.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/7jY0OJGBlbAXVfiYi4ojvLzxBp3.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2021",
-    "rating": "8.6",
-    "updated": "2026-12-31 00:02:13",
+    "updated": "2027-01-01 16:27:25",
     "type": "series"
   },
   {
@@ -772,38 +1342,196 @@
     ],
     "year": "2023",
     "rating": "7.5",
-    "updated": "2026-12-31 00:02:13",
+    "updated": "2027-01-01 16:27:25",
     "type": "series"
   },
   {
-    "tmdb": 198049,
-    "title": "Buscadores de fantasmas: Visita a domicilio",
-    "plot": "Voces incorpóreas, objetos que se mueven por sí solos, figuras de sombras y apariciones, todos son a menudo signos de actividad paranormal. Cuando ocurren dentro de su propia casa, puede traer una abrumadora sensación de miedo. Zak Bagans, Aaron Goodwin, Billy Tolley y Jay Wasley, el equipo detrás de GHOST ADVENTURES, han pasado décadas investigando la actividad fantasmal para comprender mejor la vida después de la muerte. Ahora, están ayudando a familias asustadas que creen que están bajo un ataque paranormal en la nueva serie de ocho partes.",
-    "poster": "https://image.tmdb.org/t/p/w500/3BrZ2NYx4LQQ3dlfJIXdlvjesAg.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/yQyLw0fYhQnuntWIvwGdZ5zk9cF.jpg",
+    "tmdb": 118512,
+    "title": "Cesar Millan: Mejores Humanos, Mejores Perros",
+    "plot": "Los dueños de mascotas necesitan ayuda más que nunca en todo Estados Unidos. Afortunadamente, hay esperanza porque César Millán está listo para enfrentar los casos más desafiantes que haya tenido.",
+    "poster": "https://image.tmdb.org/t/p/w500/rno3lwMif4qAfX7U0OYlbuSMQdq.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/7jY0OJGBlbAXVfiYi4ojvLzxBp3.jpg",
     "category": "Reality",
     "genres": [
-      "Misterio",
+      "Reality"
+    ],
+    "year": "2021",
+    "rating": "8.6",
+    "updated": "2027-01-01 16:27:25",
+    "type": "series"
+  },
+  {
+    "tmdb": 154521,
+    "title": "Las Kardashian",
+    "plot": "La familia a la que tanto conoces y adoras vuelve con una nueva serie dando acceso pleno a toda su vida. Kris, Kourtney, Kim, Khloé, Kendall y Kylie se exponen ante las cámaras para revelar los secretos que hay tras los titulares. Desde la enorme presión de dirigir negocios multimillonarios hasta los divertidos momentos llenos de juegos y abandono escolar. Esta serie no dejará a ningún espectador indiferente con esta fascinante y honesta historia de amor y vida ante los focos.",
+    "poster": "https://image.tmdb.org/t/p/w500/bBASCWaCKj5jdzNoXIFCSb4zEDj.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/oUHVXnV7x5Lr3jxEQTedkFvXv2b.jpg",
+    "category": "Reality",
+    "genres": [
       "Reality"
     ],
     "year": "2022",
-    "rating": "8.3",
-    "updated": "2026-12-31 00:02:13",
+    "rating": "8.4",
+    "updated": "2027-01-01 16:27:25",
     "type": "series"
   },
   {
-    "tmdb": 104201,
-    "title": "Taste the Nation with Padma Lakshmi",
-    "plot": "Padma Lakshmi lleva al público en un viaje por Estados Unidos, explorando la rica y diversa cultura alimentaria de varios grupos de inmigrantes, buscando a las personas que han moldeado tan fuertemente lo que es la comida estadounidense en la actualidad.",
-    "poster": "https://image.tmdb.org/t/p/w500/8IQSs2FZ2YxI9S6xk6k0VKxjfTm.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/jHXCvrLya8G7U4P2pH0tsFjVSZi.jpg",
+    "tmdb": 248484,
+    "title": "El show de las bromas mágicas con Justin Willman",
+    "plot": "El mago, humorista e ilusionista profesional Justin Willman y su equipo gastan bromas pesadas a personas desprevenidas para ayudar a otras a tomarse la revancha.",
+    "poster": "https://image.tmdb.org/t/p/w500/cIFbeIiOs38wlVB61waLP7GWpbk.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/nKlZ8xGjiJEXQWZRvirBcPHZaa2.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality",
+      "Comedia"
+    ],
+    "year": "2024",
+    "rating": "6.9",
+    "updated": "2027-01-01 16:27:25",
+    "type": "series"
+  },
+  {
+    "tmdb": 88273,
+    "title": "La fiebre del oro: Minas perdidas",
+    "plot": "Programa en el que Dave Turin intenta recuperar el esplendor de unas minas abandonadas que ahora pueden tener una segunda vida y convertirse en una fuente de riqueza gracias a la intervención de Dave.",
+    "poster": "https://image.tmdb.org/t/p/w500/pwuI6fytScPeDnLpxFPLEZXJYYU.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/aydVMJDWON46Fb1YiaFh8ChQD01.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2019",
+    "rating": "8",
+    "updated": "2027-01-01 16:27:25",
+    "type": "series"
+  },
+  {
+    "tmdb": 321267,
+    "title": "El Gran Tour, más o menos",
+    "plot": "Reunidos en la residencia donde viven, Jeremy Clarkson, Richard Hammond y James May presentan tres episodios especiales donde repasan sus momentos favoritos de El gran tour. O al menos los que pueden recordar. Sus borrosos recuerdos van de California a Mongolia, pasando por Italia y por todos los demás sitios, e incluyen momentos clásicos de calamidades con barro, agua y, al menos, dos lesiones.",
+    "poster": "https://image.tmdb.org/t/p/w500/cPvIgIgysI3S067aA670pMYAjI4.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/iOLxzG9TlBUyiDyNWrKtAD9gd5u.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2026",
+    "rating": "7",
+    "updated": "2027-01-01 16:27:25",
+    "type": "series"
+  },
+  {
+    "tmdb": 245684,
+    "title": "Guerra de cucharas blancas contra negras",
+    "plot": "Ochenta cocineros aficionados con el don del sabor se enfrentan a veinte chefs de talla mundial en una dura competición culinaria de cien contendientes.",
+    "poster": "https://image.tmdb.org/t/p/w500/dYMFQfzIJwCYAHwf3ZjiL2iVFIy.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/p63GY5JaHX4fine4fgQkhSoqc6r.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2024",
+    "rating": "8.1",
+    "updated": "2027-01-01 16:27:25",
+    "type": "series"
+  },
+  {
+    "tmdb": 322803,
+    "title": "Supervivencia en equipo: La jungla",
+    "plot": "En una remota isla tropical, 16 participantes deben sobrevivir en la naturaleza, superar a sus rivales y formar equipo para ganar un premio de un millón de dólares.",
+    "poster": "https://image.tmdb.org/t/p/w500/mkhpV2EgA3S4xFyl7KPOpxORa04.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/7Z2NKJBSa2n6URWSlOMnuGvBqxw.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2026",
+    "rating": "7.3",
+    "updated": "2027-01-01 16:27:25",
+    "type": "series"
+  },
+  {
+    "tmdb": 298698,
+    "title": "Escenario del crimen cero",
+    "plot": "En este enfrentamiento misterioso, los jugadores participan en escenarios en capas como sospechosos o detectives, cada uno esforzándose por burlar a los demás y descubrir la verdad.",
+    "poster": "https://image.tmdb.org/t/p/w500/92l9QX3bclETQGXyB8dVf7igveI.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/i0kPV83Py7q0mGWiDBPLdzljeQX.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality",
+      "Crimen"
+    ],
+    "year": "2025",
+    "rating": "8.8",
+    "updated": "2027-01-01 16:27:25",
+    "type": "series"
+  },
+  {
+    "tmdb": 95676,
+    "title": "La isla de las tentaciones",
+    "plot": "Cinco parejas que viven un momento crítico en su relación buscan la respuesta a la gran pregunta ¿Están hechos el uno para el otro? Los participantes vivirán separados pero no estarán solos. Convivirán con diez solteros y diez solteras que quieren encontrar el amor. Cuando esta experiencia termine, tendrán que decidir cómo quieren volver a casa: con su pareja, solos o con su nuevo amor.",
+    "poster": "https://image.tmdb.org/t/p/w500/bPuWMRmy6AGP1XNks0Vd6VVjjy7.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/22cTK9FuzZE5WHv6ytPksen2ei1.jpg",
     "category": "Reality",
     "genres": [
       "Reality"
     ],
     "year": "2020",
-    "rating": "8.1",
-    "updated": "2026-12-31 00:02:13",
+    "rating": "7.1",
+    "updated": "2027-01-01 16:27:25",
+    "type": "series",
+    "has_extra_sources": false,
+    "extra_sources_count": 0,
+    "extra_sources": [],
+    "extra_sources_checked": true,
+    "extra_sources_checked_at": "2026-11-20 12:53:41"
+  },
+  {
+    "tmdb": 93313,
+    "title": "Ghost Nation",
+    "plot": "Paranormal investigators and ghost-hunting pioneers Jason Hawes, Steve Gonsalves and Dave Tango  respond to urgent calls from local paranormal investigators nationwide who have reached a dead end with their high-stakes personal cases.",
+    "poster": "https://image.tmdb.org/t/p/w500/xbyFj3j8SleBYRSlwaXRbynaUsX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/17xSRuGaKh8bp6WpM03JXmQJ9zE.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality"
+    ],
+    "year": "2019",
+    "rating": "8.8",
+    "updated": "2027-01-01 16:27:25",
+    "type": "series"
+  },
+  {
+    "tmdb": 65351,
+    "title": "Un Principe para...",
+    "plot": "Programa de en el que se busca a un chico para que sea la pareja ideal entre varios pretendientes, donde la chica o chicas son princesas a las que conquistar.",
+    "poster": "https://image.tmdb.org/t/p/w500/opE9hWvW4yuyVELZsupnoriUFaX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ioy1MTJLYQSMmmIN7M0Ojdti5d3.jpg",
+    "category": "Reality",
+    "genres": [
+      "Romance",
+      "Reality"
+    ],
+    "year": "2013",
+    "rating": "9",
+    "updated": "2027-01-01 16:27:25",
+    "type": "series"
+  },
+  {
+    "tmdb": 45,
+    "title": "Top Gear",
+    "plot": "Programa de automóviles. Toda clase de pruebas con coches y resto de vehículos, incluyendo viajes a través de desiertos, caminos tortuosos. Experimentos con motores, lanzamientos por encima de caravanas....",
+    "poster": "https://image.tmdb.org/t/p/w500/5buzqJx884Y951M6CPlEtOy2s7T.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/bJROfBstoARn6vOqqPylYLpGYDH.jpg",
+    "category": "Reality",
+    "genres": [
+      "Reality",
+      "Talk"
+    ],
+    "year": "2002",
+    "rating": "7.6",
+    "updated": "2027-01-01 16:27:22",
     "type": "series"
   },
   {
@@ -1442,21 +2170,6 @@
     "extra_sources": [],
     "extra_sources_checked": true,
     "extra_sources_checked_at": "2026-11-20 12:53:41"
-  },
-  {
-    "tmdb": 91766,
-    "title": "Hyperdrive",
-    "plot": "Los pilotos más atrevidos del planeta ponen a prueba sus límites en el circuito más grande y canalla jamás construido. En sus coches tuneados, hombres y mujeres demostrarán su destreza al volante, su ingenio mecánico y su resiliencia emocional.",
-    "poster": "https://image.tmdb.org/t/p/w500/jvhVHPKdsyj1j2m3diD5mazl2bG.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/bZ082u4TlCRijcRlTOlNsDjej0X.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2019",
-    "rating": "7.0",
-    "updated": "2026-11-09 18:30:52",
-    "type": "series"
   },
   {
     "tmdb": 16089,
@@ -2583,300 +3296,6 @@
     "year": "2014",
     "rating": "4.3",
     "updated": "2026-10-25 11:25:49",
-    "type": "series"
-  },
-  {
-    "tmdb": 335571,
-    "title": "Los Rooney",
-    "plot": "Una mirada sincera y cercana a la vida de la familia Rooney. Wayne Rooney, leyenda del fútbol y excapitán de la selección inglesa, compagina sus responsabilidades como padre con su vida cotidiana, mientras su esposa Coleen intenta encontrar el equilibrio entre la maternidad y sus ambiciones empresariales.",
-    "poster": "https://image.tmdb.org/t/p/w500/yIu8AuGmtUKQRdKGGCq6SgLYvl2.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/uUMK43Cj0ZvwwD67TiIn8JIiBmp.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality",
-      "Documental"
-    ],
-    "year": "2026",
-    "rating": "9.0",
-    "updated": "2026-10-23 16:47:37",
-    "type": "series"
-  },
-  {
-    "tmdb": 2382,
-    "title": "Freaks and Geeks",
-    "plot": "Serie juvenil, ambientada en los años 80, que relata las relaciones de amistad, problemas y situaciones a las que se enfrentan dos grupos de adolescentes en el instituto. Los problemas propios de su edad, sumados a las situaciones personales de cada uno, darán lugar a divertidas tramas donde los jóvenes de hoy en día se podrán ver identificados sin problema.",
-    "poster": "https://image.tmdb.org/t/p/w500/tPqV63zcW6ZV0Hd48DMGb5UzQIG.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/cCTDlHv4BBKX92v3sMsMzZ3Rdwm.jpg",
-    "category": "Retro",
-    "genres": [
-      "Drama",
-      "Comedia"
-    ],
-    "year": "1999",
-    "rating": "8.1",
-    "updated": "2026-10-21 17:27:18",
-    "type": "series"
-  },
-  {
-    "tmdb": 291983,
-    "title": "Las Berrocal",
-    "plot": "'Las Berrocal' son mucho más que glamour, éxito y elegancia. Forman un clan de cuatro mujeres con personalidades arrebatadoras y una manera muy particular de mirar la vida.",
-    "poster": "https://image.tmdb.org/t/p/w500/j9F4tfuAlbjqWy6TOjcVExDL8X9.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/2DN3eh6LUJUBDQUN3Qo6jPWW1md.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2025",
-    "rating": "6.8",
-    "updated": "2026-10-21 17:27:16",
-    "type": "series"
-  },
-  {
-    "tmdb": 39677,
-    "title": "Supervivientes",
-    "plot": "La mayor producción de televisión de nuestro país, con el despliegue humano más numeroso y el dispositivo técnico más avanzado para narrar con todo lujo de detalles la intensa aventura de supervivencia que emprenderán un grupo de 18 concursantes famosos, aislados en paradisíacos enclaves del caribe hondureño en los que los recursos para sobrevivir son limitados.",
-    "poster": "https://image.tmdb.org/t/p/w500/s8nkqNiihYt2Nu219vnGWyIWm7U.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/i7CWdSdy2EvpgbugDZC9zliawoa.jpg",
-    "category": "Reality",
-    "genres": [
-      "Reality"
-    ],
-    "year": "2006",
-    "rating": "3.6",
-    "updated": "2026-10-18 10:16:23",
-    "type": "series"
-  },
-  {
-    "tmdb": 67335,
-    "title": "Sin senos sí hay paraíso",
-    "plot": "Catalina Manrique es hija de Doña Hilda y Albeiro y nació el día en que su madre se enteró que su hija mayor había sido asesinada. Hilda, destrozada por la muerte de su hija Catalina, la grande decidió que su segunda hija llevaría el mismo nombre.",
-    "poster": "https://image.tmdb.org/t/p/w500/7lBJ6lOS0uQqsH13U9iMTikawQS.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/oAkpvVvoyZWMo9cpNk3aQoVKsjM.jpg",
-    "category": "Telenovela",
-    "genres": [
-      "Comedia",
-      "Telenovela",
-      "Drama"
-    ],
-    "year": "2016",
-    "rating": "7.6",
-    "updated": "2026-10-18 10:16:22",
-    "type": "series"
-  },
-  {
-    "tmdb": 73933,
-    "title": "Nuestra historia",
-    "plot": "Filiz se vio obligada a cuidar a sus cinco hermanos menores desde que su madre los dejó. Su padre, Fikri, es un hombre alcohólico que causa diferentes problemas a la familia de vez en cuando.",
-    "poster": "https://image.tmdb.org/t/p/w500/fo2q53jyUTH37N7xl7FO7dtAVcb.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/cKYQKh39NHV10rhbiYRWjaY1zqp.jpg",
-    "category": "Telenovela",
-    "genres": [
-      "Comedia",
-      "Telenovela",
-      "Drama"
-    ],
-    "year": "2017",
-    "rating": "7.8",
-    "updated": "2026-10-18 10:16:17",
-    "type": "series"
-  },
-  {
-    "tmdb": 80229,
-    "title": "No sueltes mi mano",
-    "plot": "Sinopsis: Esta historia gira entorno Cenk (Alp Navruz) quien es hijo de una de las familias más famosas y ricas de todo Estambul y poseen una de las empresas gastronómicas más grande de todo Turquía.El vive en los Estados Unidos pero un día decide regresar a Estambul con el fin de vender su empresa y elegir su propio destino pero lo que el no sabe es que en el camino se cruzara con Azra (Alina Boz) una joven y guapa estudiante de cocina que se radica en los Estados Unidos y por un pedido de su padre decide regresar a Estambul.",
-    "poster": "https://image.tmdb.org/t/p/w500/v4mhRAhCh8JYUqN7YdiHwZ61r0Y.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/lDbRMHVAGdkySaabD7KyyEbouoG.jpg",
-    "category": "Telenovela",
-    "genres": [
-      "Comedia",
-      "Telenovela",
-      "Drama"
-    ],
-    "year": "2018",
-    "rating": "9.1",
-    "updated": "2026-10-18 10:16:17",
-    "type": "series"
-  },
-  {
-    "tmdb": 68605,
-    "title": "Matrimonio por sorpresa",
-    "plot": "Tarik es un joven que contrae matrimonio en secreto durante su último año de universidad con su novia Itır. Sin embargo, cuando la pareja protagonista decide darse el si quiero ignora por completo que sus respectivos padres se odian.",
-    "poster": "https://image.tmdb.org/t/p/w500/kESr2ZR3mKiVVMGoc1Yp8AQ2gXD.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/7t3HC2cIwLHMkXgcc6QMoE6dg3o.jpg",
-    "category": "Telenovela",
-    "genres": [
-      "Comedia",
-      "Telenovela",
-      "Drama"
-    ],
-    "year": "2016",
-    "rating": "6.7",
-    "updated": "2026-10-18 10:16:13",
-    "type": "series"
-  },
-  {
-    "tmdb": 4346,
-    "title": "Las pesadillas de Freddy",
-    "plot": "Serie de TV (1988-1990). 2 temporadas.",
-    "poster": "https://image.tmdb.org/t/p/w500/tISTXELQn3ZFC8mgBwEH77xKXkZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/m1Ycku6rUnB2ibyYKoq4UtZYqxA.jpg",
-    "category": "Retro",
-    "genres": [
-      "Ciencia ficción",
-      "Misterio"
-    ],
-    "year": "1988",
-    "rating": "7.2",
-    "updated": "2026-10-18 10:16:11",
-    "type": "series"
-  },
-  {
-    "tmdb": 68388,
-    "title": "Icerde",
-    "plot": "Sarp es un exitoso estudiante de la academia de policía que sueña con ser un detective. Su familia tiene un pasado oscuro; su padre trabajaba para la mafia y fue a prisión cuando Sarp era un niño.",
-    "poster": "https://image.tmdb.org/t/p/w500/63v7p8t5sShiCGRLzePlgCu6TNj.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/6bxkjD9jkRl6oRSOi0y3O9ADV6X.jpg",
-    "category": "Telenovela",
-    "genres": [
-      "Comedia",
-      "Telenovela",
-      "Drama"
-    ],
-    "year": "2016",
-    "rating": "7.9",
-    "updated": "2026-10-18 10:16:09",
-    "type": "series"
-  },
-  {
-    "tmdb": 67570,
-    "title": "Hayat: Amor sin palabras",
-    "plot": "Dos vidas completamente opuestas, una marcada por la amistad y el sacrificio y otra, por el dinero y la ambición, se unirán por el vínculo indestructible del amor. Son las de Hayat, una joven graduada universitaria desesperada por encontrar trabajo en Estambul, y la de Murat, heredero de un gran imperio textil.",
-    "poster": "https://image.tmdb.org/t/p/w500/98SF66k5GOnE12MuLow6EWtbzdk.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/kBEELUyeMFvpujYBqEUuw6TZfiD.jpg",
-    "category": "Telenovela",
-    "genres": [
-      "Comedia",
-      "Telenovela",
-      "Drama"
-    ],
-    "year": "2016",
-    "rating": "8.4",
-    "updated": "2026-10-18 10:16:08",
-    "type": "series"
-  },
-  {
-    "tmdb": 2354,
-    "title": "Home and Away",
-    "plot": "La historia comienza en 1988, en la vida de Tom Fletcher y su esposa Pippa que no se podia quedar embarazada. La pareja decide mudarse a Summer Bay junto a sus cinco hijos adoptivos Frank Morgan, Carly Morris, Steven Matheson,Lynn Davenport y Sally Fletcher. Pronto se les une la problematica Bobby Simpson. La familia rápidamente construyó lazos de amistad con los lugareños Neville y Floss McPhee y Alf Steward y su esposa Ailsa Stewart.\n\nCon el paso del tiempo la historia nos cuenta la vida  y las historias que les ocurren a los residentes de Summer Bay una pequeña ciudad costera en una bahía en Nueva Gales del Sur, Australia.\n\n",
-    "poster": "https://image.tmdb.org/t/p/w500/vn0eKMiG69bhQtxb7qLRo8SSqu5.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/AoKpDxiDcJxcchgSaUvOBpVJHVQ.jpg",
-    "category": "Retro",
-    "genres": [
-      "Drama",
-      "Soap"
-    ],
-    "year": "1988",
-    "rating": "6.4",
-    "updated": "2026-12-08 18:02:12",
-    "type": "series",
-    "has_extra_sources": false,
-    "extra_sources_count": 0,
-    "extra_sources": [],
-    "extra_sources_checked": true,
-    "extra_sources_checked_at": "2026-11-20 12:53:41"
-  },
-  {
-    "tmdb": 6647,
-    "title": "Belleza y poder",
-    "plot": "Sin sinopsis disponible.",
-    "poster": "https://image.tmdb.org/t/p/w500/rbmLSQHmSSCBhSfRhvToAEvSsqI.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/slVKYnKNyfcPv35AG3MXlAq9IqV.jpg",
-    "category": "Retro",
-    "genres": [
-      "Soap",
-      "Drama"
-    ],
-    "year": "1987",
-    "rating": "5.6",
-    "updated": "2026-12-07 19:00:02",
-    "type": "series"
-  },
-  {
-    "tmdb": 549,
-    "title": "Ley y orden",
-    "plot": "Serie sobre la investigación de crímenes en la ciudad de Nueva York. Policías y jueces son los principales protagonistas.",
-    "poster": "https://image.tmdb.org/t/p/w500/mJ2yrGBbL8AO1ruUYCHkmPD1uYR.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg",
-    "category": "Retro",
-    "genres": [
-      "Crimen",
-      "Drama"
-    ],
-    "year": "1990",
-    "rating": "7.3",
-    "updated": "2026-12-04 09:35:14",
-    "type": "series"
-  },
-  {
-    "tmdb": 65278,
-    "title": "SBS 인기가요",
-    "plot": "Sin sinopsis disponible.",
-    "poster": "https://image.tmdb.org/t/p/w500/tiJQs4euOHdIPc7tTnB0eonQvqV.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/eXySrZkDWeOel45DlXTcSWiM6NH.jpg",
-    "category": "Retro",
-    "genres": [
-      "Reality",
-      "Familia"
-    ],
-    "year": "1998",
-    "rating": "7.5",
-    "updated": "2026-11-29 23:55:57",
-    "type": "series"
-  },
-  {
-    "tmdb": 14210,
-    "title": "Polizeiruf 110",
-    "plot": "Polizeiruf 110 es una serie de televisión de detectives en alemán de larga duración. El primer episodio se emitió el 27 de junio de 1971 en la República Democrática Alemana y, tras la disolución de Fernsehen der DDR, la serie fue recogida por ARD. Originalmente se creó como una contraparte de la serie Tatort de Alemania Occidental, y rápidamente se convirtió en un favorito del público.\n\nEn contraste con otras series de crímenes de televisión, en las que los asesinatos son prácticamente el foco principal, mientras Tatort maneja casos de homicidio, los casos manejados en Polizeiruf de la GDR TV fueron con mayor frecuencia los delitos más frecuentes y menos graves, como violencia doméstica, extorsión, fraude, robo y delincuencia juvenil, así como alcoholismo, abuso infantil y violación.",
-    "poster": "https://image.tmdb.org/t/p/w500/6ZZadTzWhvC6msfEm5G4F4IFgBY.jpg",
-    "backdrop": "",
-    "category": "Retro",
-    "genres": [
-      "Crimen"
-    ],
-    "year": "1971",
-    "rating": "6.2",
-    "updated": "2026-11-28 15:22:45",
-    "type": "series"
-  },
-  {
-    "tmdb": 16807,
-    "title": "Jornal Nacional",
-    "plot": "Sin sinopsis disponible.",
-    "poster": "https://image.tmdb.org/t/p/w500/g0x9tcHp8SV8UH4yq40g5zu6phu.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/m9lBl3aEn2nGt8qHQYL2sIJbvcB.jpg",
-    "category": "Retro",
-    "genres": [
-      "News"
-    ],
-    "year": "1969",
-    "rating": "7.0",
-    "updated": "2026-11-24 17:26:49",
-    "type": "series"
-  },
-  {
-    "tmdb": 2051,
-    "title": "The Price Is Right",
-    "plot": "Sin sinopsis disponible.",
-    "poster": "https://image.tmdb.org/t/p/w500/7MSqORrf1RZsmLUTQ2XoEJEtzt5.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/p0umYdTa7csDT9SkZX8DD52Sy4a.jpg",
-    "category": "Retro",
-    "genres": [
-      "Reality"
-    ],
-    "year": "1972",
-    "rating": "6.3",
-    "updated": "2026-11-22 23:29:59",
     "type": "series"
   }
 ]
