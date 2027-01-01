@@ -47,6 +47,56 @@ def es_enlace_1fichier(url: str) -> bool:
     return partes.scheme == "https" and (partes.hostname or "").lower() in _HOSTS_1FICHIER
 
 
+def normalizar_url_1fichier(url: str) -> str:
+    """Normalizamos un enlace de 1fichier a https://1fichier.com/?<id> para deduplicar variantes."""
+    limpia = (url or "").strip()
+    if not limpia:
+        return ""
+    try:
+        partes = urlparse(limpia)
+    except Exception:
+        return limpia
+    host = (partes.hostname or "").lower()
+    if host not in _HOSTS_1FICHIER:
+        return limpia
+    # Conservamos exactamente el ID de archivo (sensible a mayúsculas) y descartamos parámetros extra.
+    query = (partes.query or "").strip()
+    if query:
+        file_id = query.split("&", 1)[0].strip()
+        if file_id:
+            return f"https://1fichier.com/?{file_id}"
+    return f"https://1fichier.com{partes.path.rstrip('/')}"
+
+
+def deduplicar_enlaces(candidatos: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Eliminamos duplicados por URL canónica conservando el candidato con mejor prioridad."""
+    por_clave: dict[str, dict[str, Any]] = {}
+    orden: list[str] = []
+
+    def _prioridad(c: dict[str, Any]) -> tuple:
+        return (
+            0 if c.get("mirror") else 1,
+            _estado_score(c.get("estado")),
+            c.get("rank", 999),
+            _audio_score(c.get("audio", "")),
+            0 if c.get("info") else 1,
+            c.get("index", 999999),
+        )
+
+    for candidato in candidatos:
+        clave = normalizar_url_1fichier(candidato.get("url") or "")
+        if not clave:
+            continue
+        existente = por_clave.get(clave)
+        if existente is None:
+            por_clave[clave] = candidato
+            orden.append(clave)
+        elif _prioridad(candidato) < _prioridad(existente):
+            por_clave[clave] = candidato
+
+    return [por_clave[clave] for clave in orden]
+
+
 def rango_calidad(calidad: str) -> int:
     # Priorizamos 1080p; el 4K se filtra aparte con el selector de calidades.
     c = (calidad or "").lower().strip()
@@ -224,7 +274,8 @@ def _candidatos_bbdd(
             url = decrypt_link(cifrado).strip()
         except Exception:
             continue
-        if not es_enlace_1fichier(url) or url in vistos:
+        clave_url = normalizar_url_1fichier(url)
+        if not es_enlace_1fichier(url) or clave_url in vistos:
             continue
 
         calidad = (link.get("calidad") or "1080p").strip()
@@ -232,7 +283,7 @@ def _candidatos_bbdd(
         if not incluir_4k and rank >= 999:
             continue
 
-        vistos.add(url)
+        vistos.add(clave_url)
         candidatos.append(
             {
                 "url": url,
@@ -257,9 +308,10 @@ def _candidatos_bbdd(
         season=season,
         episode=episode,
     ):
-        if mirror["url"] in vistos:
+        clave_url = normalizar_url_1fichier(mirror["url"])
+        if clave_url in vistos:
             continue
-        vistos.add(mirror["url"])
+        vistos.add(clave_url)
         candidatos.append(mirror)
 
     if _bbdd_disponible():
@@ -271,13 +323,14 @@ def _candidatos_bbdd(
         base_idx = len(candidatos)
         for offset, link in enumerate(nebula_links or []):
             url = (link.get("url") or "").strip()
-            if not es_enlace_1fichier(url) or url in vistos:
+            clave_url = normalizar_url_1fichier(url)
+            if not es_enlace_1fichier(url) or clave_url in vistos:
                 continue
             calidad = (link.get("calidad") or "1080p").strip()
             rank = rango_calidad(calidad)
             if not incluir_4k and rank >= 999:
                 continue
-            vistos.add(url)
+            vistos.add(clave_url)
             info = (link.get("info") or "").strip()
             candidatos.append(
                 {
@@ -293,7 +346,7 @@ def _candidatos_bbdd(
                 }
             )
 
-    return candidatos
+    return deduplicar_enlaces(candidatos)
 
 
 def get_bbdd_links(
@@ -398,19 +451,20 @@ def get_series_availability(tmdb_id: int) -> dict[str, dict[str, dict[str, int]]
         if not es_enlace_1fichier(url):
             continue
         clave = (int(link.get("temporada") or 1), int(link.get("episodio") or 1))
-        episodios.setdefault(clave, set()).add(url)
+        episodios.setdefault(clave, set()).add(normalizar_url_1fichier(url))
 
     for link in get_all_nebula_series_links(int(tmdb_id)) if _bbdd_disponible() else []:
         url = (link.get("url") or "").strip()
         if not es_enlace_1fichier(url):
             continue
         clave = (int(link.get("temporada") or 1), int(link.get("episodio") or 1))
-        episodios.setdefault(clave, set()).add(url)
+        episodios.setdefault(clave, set()).add(normalizar_url_1fichier(url))
 
     mirrors: set[str] = set()
     for season, episode, url in _mirror_episodes(int(tmdb_id)):
-        episodios.setdefault((season, episode), set()).add(url)
-        mirrors.add(url)
+        url_norm = normalizar_url_1fichier(url)
+        episodios.setdefault((season, episode), set()).add(url_norm)
+        mirrors.add(url_norm)
 
     estados = _estados_keepalive(sorted({u for urls in episodios.values() for u in urls}))
 

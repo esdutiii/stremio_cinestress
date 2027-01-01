@@ -303,3 +303,75 @@ def test_descifrado_streaming_ctr_con_range(monkeypatch):
     assert resp.status_code == 206
     assert resp.headers["Content-Range"] == f"bytes 19-49/{len(cifrado)}"
     assert resp.data == plano_original[19:50]
+
+
+def test_obtener_clave_remota_valida_firma(monkeypatch):
+    priv = Ed25519PrivateKey.generate()
+    pub_bytes = priv.public_key().public_bytes(Encoding.Raw, PublicFormat.Raw)
+    fake_id = hashlib.sha256(pub_bytes).hexdigest()[:16]
+    payload = json.dumps({"v": 1, "c": "O7WI-ZKT3-SHJ5-T4B7-P2TV", "ts": 1798733620}).encode("utf-8")
+
+    class FakeResp:
+        def raise_for_status(self):
+            return None
+
+        def json(self):
+            return {
+                "k": base64.b64encode(pub_bytes).decode("ascii"),
+                "p": base64.b64encode(payload).decode("ascii"),
+                "s": base64.b64encode(priv.sign(payload)).decode("ascii"),
+            }
+
+    monkeypatch.setattr(nebula.requests, "get", lambda *a, **kw: FakeResp())
+    assert nebula.obtener_clave_remota(urls=("https://example/key.json",), index_id=fake_id) == "O7WI-ZKT3-SHJ5-T4B7-P2TV"
+    # Un ID distinto debe rechazarse por huella inválida.
+    assert nebula.obtener_clave_remota(urls=("https://example/key.json",), index_id="0000000000000000") is None
+
+
+def test_normalizar_y_deduplicar_enlaces_1fichier():
+    assert bbdd_streams.normalizar_url_1fichier("https://www.1fichier.com/?AbCdEf&af=123") == "https://1fichier.com/?AbCdEf"
+    assert bbdd_streams.normalizar_url_1fichier("https://1fichier.com/?AbCdEf#frag") == "https://1fichier.com/?AbCdEf"
+    assert bbdd_streams.normalizar_url_1fichier("https://1fichier.com/?abcdef") != bbdd_streams.normalizar_url_1fichier("https://1fichier.com/?AbCdEf")
+
+    candidatos = [
+        {"url": "https://www.1fichier.com/?AbCdEf&af=99", "calidad": "1080p", "audio": "esp", "info": "", "rank": 1, "estado": None, "index": 0},
+        {"url": "https://1fichier.com/?AbCdEf", "calidad": "1080p", "audio": "esp", "info": "REMUX", "rank": 1, "estado": "ok", "index": 1},
+        {"url": "https://1fichier.com/?OtroId", "calidad": "720p", "audio": "esp", "info": "", "rank": 3, "estado": None, "index": 2},
+    ]
+    res = bbdd_streams.deduplicar_enlaces(candidatos)
+    assert len(res) == 2
+    assert res[0]["estado"] == "ok"
+    assert res[0]["info"] == "REMUX"
+    assert res[1]["url"] == "https://1fichier.com/?OtroId"
+
+
+def test_sync_nebula_reinicia_estado_si_cambia_index_id(tmp_path, monkeypatch):
+    db_file = tmp_path / "nebula_fork.sqlite"
+    db_file.touch()
+    monkeypatch.setenv("SQLITE_DB_PATH", str(db_file))
+    monkeypatch.delenv("DATABASE_URL", raising=False)
+    monkeypatch.delenv("DATABASE_URL_DIRECT", raising=False)
+
+    conn = sqlite3.connect(db_file)
+    conn.execute("CREATE TABLE nebula_state (key TEXT PRIMARY KEY, value TEXT, updated_at TEXT)")
+    conn.execute("CREATE TABLE nebula_segments (name TEXT PRIMARY KEY, hash TEXT, table_name TEXT, applied_at TEXT)")
+    conn.execute("CREATE TABLE nebula_deltas (q INTEGER PRIMARY KEY, name TEXT, hash TEXT, applied_at TEXT)")
+    conn.execute("INSERT INTO nebula_state (key, value) VALUES ('schema_v2_keys', '1')")
+    conn.execute("INSERT INTO nebula_state (key, value) VALUES ('index_id', 'ccaac3cf9cef6032')")
+    conn.execute("INSERT INTO nebula_segments (name, hash, table_name) VALUES ('old_seg', 'old_hash', 'rb_movie_links')")
+    conn.execute("INSERT INTO nebula_deltas (q, name, hash) VALUES (1, 'old_dl', 'old_h')")
+    conn.commit()
+    conn.close()
+
+    monkeypatch.setattr(sync_nebula, "descargar_indice_nebula", lambda k: (b"k" * 32, {"schema": [], "seg": [], "dl": []}))
+    sync_nebula.sync_nebula(explicit_key="O7WI-ZKT3-SHJ5-T4B7-P2TV")
+
+    conn = sqlite3.connect(db_file)
+    segs = conn.execute("SELECT COUNT(*) FROM nebula_segments").fetchone()[0]
+    deltas = conn.execute("SELECT COUNT(*) FROM nebula_deltas").fetchone()[0]
+    idx_id = conn.execute("SELECT value FROM nebula_state WHERE key='index_id'").fetchone()[0]
+    conn.close()
+
+    assert segs == 0
+    assert deltas == 0
+    assert idx_id == nebula.NEBULA_INDEX_ID

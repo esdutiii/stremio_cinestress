@@ -11,8 +11,10 @@ if parent_dir not in sys.path:
 
 from core.database import get_connection
 from core.nebula import (
+    NEBULA_INDEX_ID,
     descargar_indice_nebula,
     descargar_objeto,
+    obtener_clave_remota,
     obtener_clave_telegram,
     obtener_clave_telethon,
 )
@@ -340,11 +342,16 @@ def _delete_ids(conn: Any, table_name: str, ids: list[Any], is_pg: bool) -> int:
 
 
 def resolve_daily_key(conn: Any, is_pg: bool, explicit_key: str | None = None) -> str:
-    """Resolvemos la clave diaria desde argumento, entorno, Telegram o estado guardado."""
+    """Resolvemos la clave diaria desde argumento, entorno, key.json remoto, Telegram o estado guardado."""
     candidata = (explicit_key or os.environ.get("NEBULA_KEY") or "").strip()
     if candidata:
         _set_state(conn, "last_key", candidata.upper(), is_pg)
         return candidata.upper()
+
+    clave_remota = obtener_clave_remota()
+    if clave_remota:
+        _set_state(conn, "last_key", clave_remota, is_pg)
+        return clave_remota
 
     clave_tg = obtener_clave_telegram()
     if clave_tg:
@@ -361,7 +368,7 @@ def resolve_daily_key(conn: Any, is_pg: bool, explicit_key: str | None = None) -
         return guardada
 
     raise RuntimeError(
-        "No se encontró clave diaria de Nebula (ni NEBULA_KEY, ni en Telegram, ni en nebula_state)."
+        "No se encontró clave diaria de Nebula (ni NEBULA_KEY, ni key.json remoto, ni Telegram, ni nebula_state)."
     )
 
 
@@ -372,12 +379,17 @@ def sync_nebula(explicit_key: str | None = None, database_url: str | None = None
     conn = get_connection(db_url)
     try:
         init_nebula_tables(conn, is_pg)
-        if _get_state(conn, "schema_v2_keys", is_pg) != "1":
+        # Si cambia el esquema o la huella del fork de Nebula, reiniciamos el estado de sincronización.
+        if (
+            _get_state(conn, "schema_v2_keys", is_pg) != "1"
+            or _get_state(conn, "index_id", is_pg) != NEBULA_INDEX_ID
+        ):
             cur_reset = conn.cursor()
             cur_reset.execute("DELETE FROM nebula_segments")
             cur_reset.execute("DELETE FROM nebula_deltas")
             conn.commit()
             _set_state(conn, "schema_v2_keys", "1", is_pg)
+            _set_state(conn, "index_id", NEBULA_INDEX_ID, is_pg)
 
         clave_dia = resolve_daily_key(conn, is_pg, explicit_key=explicit_key)
         clave_datos, indice_b = descargar_indice_nebula(clave_dia)

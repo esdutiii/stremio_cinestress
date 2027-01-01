@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       nebula_key:
-        description: 'Clave diaria de Nebula opcional (si se omite, se lee de Telegram o BBDD)'
+        description: 'Clave diaria de Nebula opcional (si se omite, se lee de key.json, Telegram o BBDD)'
         required: false
         default: ''
 

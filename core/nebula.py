@@ -14,9 +14,12 @@ from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PublicKey
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 
 NEBULA_BASE_URLS = (
-    "https://gitlab.com/NoSoyManiac/mipal2027/-/raw/main/",
+    "https://gitlab.com/NebulaCommunity/nebula2027/-/raw/main/",
 )
-NEBULA_INDEX_ID = "ccaac3cf9cef6032"
+NEBULA_INDEX_ID = "5e3201201b3f6408"
+NEBULA_KEY_URLS = (
+    "https://gitlab.com/NebulaCommunity/nebula-kodi-addon/-/raw/keys/key.json",
+)
 REQUEST_TIMEOUT = 20
 
 # Patrón de la clave diaria publicada en Telegram (ej. HURQ-WGW3-QRRC-AJLP-AME7).
@@ -152,6 +155,46 @@ def _chat_coincide(mensaje: dict[str, Any], chat_id_objetivo: str) -> bool:
     if objetivo.startswith("@"):
         return username == objetivo.lstrip("@").lower()
     return id_actual == objetivo
+
+
+def obtener_clave_remota(
+    urls: tuple[str, ...] | list[str] | None = None,
+    index_id: str | None = None,
+    timeout: int = REQUEST_TIMEOUT,
+) -> str | None:
+    """Obtenemos la clave diaria firmada desde la rama pública keys (key.json)."""
+    env_url = (os.environ.get("NEBULA_KEY_URL") or "").strip()
+    fuentes = list(urls) if urls is not None else ([env_url] if env_url else list(NEBULA_KEY_URLS))
+    esperado = (index_id or NEBULA_INDEX_ID).strip()
+    cabeceras = {"User-Agent": "CineStress-NebulaSync/1.0"}
+
+    for url in fuentes:
+        if not url:
+            continue
+        try:
+            resp = requests.get(url, headers=cabeceras, timeout=timeout)
+            resp.raise_for_status()
+            data = resp.json()
+            payload = verificar_y_decodificar_indice_con_id(data, esperado)
+            clave = extraer_clave_de_texto(str(payload.get("c") or ""))
+            if clave:
+                return clave
+        except Exception as exc:
+            print(f"[Nebula] No se pudo leer clave remota desde {url}: {exc}")
+    return None
+
+
+def verificar_y_decodificar_indice_con_id(idx_json: dict[str, Any], index_id: str) -> dict[str, Any]:
+    """Comprobamos sha256(k) y la firma Ed25519 de p usando un ID de índice explícito."""
+    k_bytes = base64.b64decode(idx_json["k"])
+    if not hashlib.sha256(k_bytes).hexdigest().startswith(index_id):
+        raise ValueError("La clave pública del índice Nebula no coincide con el ID esperado.")
+
+    p_raw = base64.b64decode(idx_json["p"])
+    firma = base64.b64decode(idx_json["s"])
+    pub = Ed25519PublicKey.from_public_bytes(k_bytes)
+    pub.verify(firma, p_raw)
+    return json.loads(p_raw.decode("utf-8"))
 
 
 def obtener_clave_telegram(
