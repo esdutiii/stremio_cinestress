@@ -1,19 +1,365 @@
 [
   {
-    "tmdb": 28090,
-    "title": "Maniac Cop 2",
-    "plot": "Todos creían que el policía asesino había muerto, pero volvió a sembrar el pánico en toda Nueva York. El fantasma regresó y se ha autonombrado juez, jurado y verdugo.",
-    "poster": "https://image.tmdb.org/t/p/w500/cwKdgglX2bYsIMihEDvN1jREkKZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/c6NEPu9EKzk6Ukv0rjzDpcpSg7a.jpg",
+    "tmdb": 1895008,
+    "title": "Concierto de Año Nuevo 2027",
+    "plot": "Desde la Sala Dorada del Musikverein, en Viena, concierto de Año Nuevo a cargo de la Orquesta Filarmónica de Viena bajo la dirección de Tugan",
+    "poster": "https://image.tmdb.org/t/p/w500/d9Y1Cducs8LqzVNISK9fOL2ZgYG.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/sBPVYYvc1zhEk4kReU7XT79nhlD.jpg",
+    "category": "Película",
+    "genres": [],
+    "year": "",
+    "rating": "0",
+    "updated": "2027-01-02 00:01:26",
+    "type": "movie"
+  },
+  {
+    "tmdb": 941,
+    "title": "Arma letal",
+    "plot": "Antiguos soldados de la guerra del Vietnam han creado una poderosa red de tráfico de droga. Dos policias reciben el encargo de esclarecer un asesinato en el que esa peligrosa organización se halla implicada.",
+    "poster": "https://image.tmdb.org/t/p/w500/bOmKVohi6yjxBnoP7XvX6tpXR56.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/xinJKZQiqkdJhoYc2SXuEnhehXz.jpg",
     "category": "Película",
     "genres": [
       "Acción",
+      "Suspense",
+      "Crimen"
+    ],
+    "year": "1987",
+    "rating": "7.3",
+    "updated": "2027-01-01 22:01:13",
+    "type": "movie"
+  },
+  {
+    "tmdb": 652,
+    "title": "Troya",
+    "plot": "A lo largo de los tiempos, los hombres han hecho la guerra. Unos por poder, otros por gloria o por honor, y algunos por amor. En la antigua Grecia, la pasión de dos de los amantes más legendarios de la historia, Paris, príncipe de Troya y Helena, reina de Esparta, desencadena una guerra que asolará una civilización. El rapto de Helena por Paris, separándola de su esposo, el rey Menelao, es un insulto que El orgullo familiar establece que una afrenta a Menelao es una afrenta a su hermano Agamenón, el poderoso rey de Micenas, que no tarda en reunir a todas las grandes tribus de Grecia para recuperar a Helena de manos de los troyanos y defender el honor de su hermano. La verdad es que la lucha por el honor por parte de Agamenón está corrompida por su incontenible codicia ya que necesita conquistar Troya para asumir el control del mar Egeo.",
+    "poster": "https://image.tmdb.org/t/p/w500/rthioP0Xgfl818DJeHcyiHxWHPN.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ZPcC5hJh21QiW0jmhMQhZeSoGu.jpg",
+    "category": "Película",
+    "genres": [
+      "Acción",
+      "Aventura"
+    ],
+    "year": "2004",
+    "rating": "7.1",
+    "updated": "2027-01-01 22:01:13",
+    "type": "movie"
+  },
+  {
+    "tmdb": 11412,
+    "title": "Memoria letal",
+    "plot": "Samantha Caine, una dulce maestra que padece amnesia, contrata a Mitch Henessey, un detective privado para que la ayude a averiguar su pasado. El resultado de la investigación le deparará una enorme sorpresa.",
+    "poster": "https://image.tmdb.org/t/p/w500/qNvG2xQr9WbvGzBOz3A62OwYff5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/s4s38yygyyeVacxQimu0jbuPjYk.jpg",
+    "category": "Película",
+    "genres": [
+      "Crimen",
+      "Acción",
+      "Misterio",
+      "Suspense"
+    ],
+    "year": "1996",
+    "rating": "6.5",
+    "updated": "2027-01-01 22:01:13",
+    "type": "movie"
+  },
+  {
+    "tmdb": 8333,
+    "title": "Pelham 1, 2, 3",
+    "plot": "Unos delincuentes armados secuestran un vagón del metro de Nueva York y retienen como rehenes a 17 pasajeros. A cambio de su liberación exigen que, en el plazo de una hora, se les pague un rescate de un millón de dólares; en caso contrario, amenazan con matar un rehén por cada minuto de retraso. Para entretener al inflexible jefe de la banda (Robert Shaw) hasta la entrega del dinero, el teniente de policía Garber (Matthau) tendrá que usar todo su ingenio.",
+    "poster": "https://image.tmdb.org/t/p/w500/kpShS2fRcGxC2nGgxFPvIum6Wnb.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/wDLUp63wIE6NeWHAcJkCijhI3M8.jpg",
+    "category": "Película",
+    "genres": [
+      "Crimen",
+      "Suspense",
+      "Acción",
+      "Comedia"
+    ],
+    "year": "1974",
+    "rating": "7.5",
+    "updated": "2027-01-01 22:01:13",
+    "type": "movie"
+  },
+  {
+    "tmdb": 100402,
+    "title": "Capitán América: El Soldado de Invierno",
+    "plot": "Capitán América, Viuda Negra y un nuevo aliado, Falcon, se enfrentan a un enemigo inesperado mientras intentan sacar a la luz una conspiración que pone en riesgo al mundo.",
+    "poster": "https://image.tmdb.org/t/p/w500/6QBRnyvJHD7slOlX6aukvMwcEu.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/5YAssBZnyFJ8uAUf6iWNH1o0MjO.jpg",
+    "category": "Película",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+    ],
+    "year": "2014",
+    "rating": "7.6",
+    "updated": "2027-01-01 22:01:13",
+    "type": "movie"
+  },
+  {
+    "tmdb": 24919,
+    "title": "La noche del terror",
+    "plot": "Un viejo profesor dedicado a la investigación de las costumbres etruscas descubre una vieja tumba que al ser abierta da paso a una multitud de muertos revividos, convertidos en siniestros zombies invulnerables a la muerte. Simultáneamente un grupo de amigos llega a una grandiosa mansión donde pasarán el fin de semana. Alertados los zombies de la llegada de los vivos, se dirigen a la casa...",
+    "poster": "https://image.tmdb.org/t/p/w500/8CpKM044RQCXRN6YCsAEkJTFzc1.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/rmsSUHyCPAxVOVrwfbHQ2kEOZY4.jpg",
+    "category": "Película",
+    "genres": [
+      "Terror"
+    ],
+    "year": "1981",
+    "rating": "5.4",
+    "updated": "2027-01-01 22:01:13",
+    "type": "movie"
+  },
+  {
+    "tmdb": 951491,
+    "title": "Saw X",
+    "plot": "Entre los acontecimientos de \"Saw\" y \"Saw II\", un enfermo y desesperado John Kramer viaja a México para someterse a un tratamiento médico arriesgado y experimental con la esperanza de encontrar una cura para su cáncer, pero descubre que todo forma parte de una operación con el fin de estafar a  los más desesperados.",
+    "poster": "https://image.tmdb.org/t/p/w500/nzVkXj1IX0BNoYzpTVogtkcCStf.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/uUJp5I4IbzuhdUiEx4R9OAoFpbz.jpg",
+    "category": "Película",
+    "genres": [
       "Terror",
       "Misterio",
       "Suspense"
     ],
-    "year": "1990",
-    "rating": "6",
+    "year": "2023",
+    "rating": "7.1",
+    "updated": "2027-01-01 22:01:13",
+    "type": "movie"
+  },
+  {
+    "tmdb": 101299,
+    "title": "Los Juegos del Hambre: En llamas",
+    "plot": "Tras vencer en los 74º Juegos del Hambre anuales, la joven Katniss Everdeen y su compañero Peeta Mellark regresan a casa. Atrás dejaron a sus amigos y su familia, teniendo ambos que participar en la 'gira de la victoria' por todos los distritos. Durante ese largo viaje, Katniss se da cuenta de que se está gestando una rebelión, pero en el Capitolio todo sigue igual y bajo estricto control del Presidente Snow, que está organizando los 75º Juegos del Hambre, denominados 'El Vasallaje de los Veinticinco': una competición especial con una inesperada novedad que cambiará Panem para siempre.",
+    "poster": "https://image.tmdb.org/t/p/w500/oxnKI1qiHz7xC0mNthC7dSqTcot.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/eHaazLxM5LRMh0ySkVy7SK6wUWt.jpg",
+    "category": "Película",
+    "genres": [
+      "Aventura",
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "year": "2013",
+    "rating": "7.4",
+    "updated": "2027-01-01 22:01:13",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1450527,
+    "title": "Frutas prohibidas",
+    "plot": "Apple, empleada de Free Eden, dirige en secreto una secta de brujas en el sótano de la tienda del centro comercial después del horario laboral, junto con sus compañeras Cherry y Fig. Cuando Pumpkin, una nueva empleada, desafía su hermandad performativa, las mujeres se ven obligadas a enfrentarse a sus propios venenos o sucumbir a un destino sangriento.",
+    "poster": "https://image.tmdb.org/t/p/w500/pZG0K87VVRVV7JegK4dH9Q8oPOY.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/jAOpZDgy4eMY6o6oGdUiXk4SqvE.jpg",
+    "category": "Película",
+    "genres": [
+      "Terror",
+      "Comedia"
+    ],
+    "year": "2026",
+    "rating": "5.8",
+    "updated": "2027-01-01 22:01:13",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1562642,
+    "title": "Soldado fantasma",
+    "plot": "Henry Fitzgerald, un agente gubernamental que vive apartado de la sociedad en Wyoming, diseña nuevos sistemas para una agencia de investigación armamentística. Cuando una firma de gestión de inversiones multimillonaria empieza a utilizar policías corruptos y mercenarios extranjeros para expulsar a los ganaderos de sus tierras, este veterano de los Boinas Verdes decide emplear sus prototipos de armas para ayudar a sus vecinos.",
+    "poster": "https://image.tmdb.org/t/p/w500/tqiST8qoz4XIYfCDrNskNzlDNq5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+    "category": "Película",
+    "genres": [
+      "Acción",
+      "Suspense"
+    ],
+    "year": "2026",
+    "rating": "7.4",
+    "updated": "2027-01-01 22:01:13",
+    "type": "movie"
+  },
+  {
+    "tmdb": 399035,
+    "title": "El pasajero",
+    "plot": "Durante su trayecto habitual de vuelta a casa en tren, un hombre de negocios felizmente casado comienza a hablar con una misteriosa pasajera. Pronto el hombre se verá envuelto en una conspiración criminal que amenaza con poner en peligro tanto su vida como la de sus seres más cercanos.",
+    "poster": "https://image.tmdb.org/t/p/w500/nd7dKQ1Lpkzlvl4V29gEu2Kg3sX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/srnI5CdeydB9E8WNOqblj0jRfSn.jpg",
+    "category": "Película",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Misterio"
+    ],
+    "year": "2018",
+    "rating": "6.3",
+    "updated": "2027-01-01 22:01:13",
+    "type": "movie"
+  },
+  {
+    "tmdb": 278,
+    "title": "Cadena perpetua",
+    "plot": "Acusado del asesinato de su mujer, Andrew Dufresne, tras ser condenado a cadena perpetua, es enviado a la prisión de Shawshank. Con el paso de los años conseguirá ganarse la confianza del director del centro y el respeto de sus compañeros presidiarios, especialmente de Red, el jefe de la mafia de los sobornos.",
+    "poster": "https://image.tmdb.org/t/p/w500/uRRTV7p6l2ivtODWJVVAMRrwTn2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/kXfqcdQKsToO0OUXHcrrNCHDBzO.jpg",
+    "category": "Película",
+    "genres": [
+      "Drama",
+      "Crimen"
+    ],
+    "year": "1994",
+    "rating": "8.7",
+    "updated": "2027-01-01 22:01:13",
+    "type": "movie"
+  },
+  {
+    "tmdb": 5503,
+    "title": "El fugitivo",
+    "plot": "El doctor Richard Kimble es un prestigioso cirujano de Chicago con una vida prácticamente perfecta: una bella esposa, una casa de lujo en un elegante barrio de Chicago... Su vida se desmorona el día que su mujer es brutalmente asesinada en manos de un misterioso hombre manco. Kimble es acusado del crimen y, aunque él es inocente, es sentenciado con la pena de muerte. Camino de la cárcel, el autobús donde es transportado Kimble sufre un accidente de tráfico. Varios prisioneros consiguen escapar, entre ellos el propio Kimble. El detective Samuel Gerard es el encargado de realizar la investigación. Todos los fugados son atrapados, excepto el esquivo Kimble, que se le escapa de las manos por unos segundos. Ahora que está en libertad, Kimble sabe que solamente tiene una manera de probar su inocencia: encontrar al verdadero asesino. Perseguido por Gerard, inicia la búsqueda del manco.",
+    "poster": "https://image.tmdb.org/t/p/w500/aLcB1uBxkNghyiD797ZRBBRz5lj.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/tN7ZVNWLgh57iZzMyvuhunIuUVd.jpg",
+    "category": "Película",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Drama"
+    ],
+    "year": "1993",
+    "rating": "7.4",
+    "updated": "2027-01-01 22:01:13",
+    "type": "movie"
+  },
+  {
+    "tmdb": 10096,
+    "title": "El sueño de mi vida",
+    "plot": "Lo único que desea Jenna Rink en su décimotercer cumpleaños es ser guapa y popular. Tras una experiencia humillante delante del chico más guay de la escuela, Jenna desea fervientemente tener una nueva vida. Milagrosamente su deseo se hace realidad: de la noche a la mañana pasan 17 años y ella despierta convertida en una mujer de treinta.",
+    "poster": "https://image.tmdb.org/t/p/w500/sgiY4CxDEFDcCfsLWLqLr4ezs6n.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ld7UTOGzZSxIMbuYsb6eQ6QdN4h.jpg",
+    "category": "Película",
+    "genres": [
+      "Comedia",
+      "Fantasía",
+      "Romance"
+    ],
+    "year": "2004",
+    "rating": "6.8",
+    "updated": "2027-01-01 22:01:13",
+    "type": "movie"
+  },
+  {
+    "tmdb": 766507,
+    "title": "Predator: La presa",
+    "plot": "Ambientada hace 300 años en la Nación Comanche. Naru es una joven guerrera, feroz y altamente hábil, que se crió a la sombra de algunos de los cazadores más legendarios que deambulan por las Grandes Llanuras. Cuando el peligro amenaza su campamento, se dispone a proteger a su gente. La presa a la que acecha y, en última instancia, se enfrenta, resulta ser un depredador alienígena evolucionado con un arsenal técnicamente avanzado, lo que deriva en un enfrentamiento cruel y aterrador entre los dos adversarios.",
+    "poster": "https://image.tmdb.org/t/p/w500/sNAMqQ9T7YnXnvUSufeWzaRgK6Y.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/7ZO9yoEU2fAHKhmJWfAc2QIPWJg.jpg",
+    "category": "Película",
+    "genres": [
+      "Suspense",
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "year": "2022",
+    "rating": "7.6",
+    "updated": "2027-01-01 22:01:13",
+    "type": "movie"
+  },
+  {
+    "tmdb": 94329,
+    "title": "Redada asesina (The Raid)",
+    "plot": "Todo el mundo en Jakarta sabe que en los barrios bajos de la ciudad hay un edificio que sirve de refugio para los criminales más peligrosos de Indonesia. Algo así como una fortaleza del mal cuya leyenda crece día a día y a la que incluso la policía teme acercarse. Pese a ello, un grupo de fuerzas especiales de élite intentará derribar sus defensas y penetrar en sus entrañas. Pero la operación no sale según lo previsto, y los policías se encontrarán atrapados en el edificio, sin escapatoria posible y rodeados de asesinos y gángsters.",
+    "poster": "https://image.tmdb.org/t/p/w500/umsbXWQOJLnFyCQ3xDbCnCx4NN2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/3wf5wV222vqTmz10y1vbrPgrGDf.jpg",
+    "category": "Película",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Crimen"
+    ],
+    "year": "2012",
+    "rating": "7.4",
+    "updated": "2027-01-01 22:01:13",
+    "type": "movie"
+  },
+  {
+    "tmdb": 559,
+    "title": "Spider-Man 3",
+    "plot": "Peter Parker parece haber encontrado el equilibrio entre su vida personal y sus responsabilidades como Spider-Man, disfrutando por fin de su relación con Mary Jane. Sin embargo, todo cambia cuando un misterioso simbionte se adhiere a su traje, otorgándole nuevos poderes y despertando su lado más oscuro, lleno de ira y arrogancia. Mientras lucha por controlar su nueva personalidad y proteger a quienes quiere, deberá enfrentarse a dos peligrosos enemigos: el Hombre de Arena y Venom, unidos por su deseo de venganza. Peter tendrá que superar sus propios demonios y decidir entre dejarse llevar por el poder o recuperar los valores que siempre lo han convertido en un héroe.",
+    "poster": "https://image.tmdb.org/t/p/w500/589rUff9Ai272uMudb9Dn7k88Oa.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/FfAU0PUs8AJkMU2VbkVNFtRXR4.jpg",
+    "category": "Película",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+    ],
+    "year": "2007",
+    "rating": "6.4",
+    "updated": "2027-01-01 22:01:13",
+    "type": "movie"
+  },
+  {
+    "tmdb": 87706,
+    "title": "Oscuridad",
+    "plot": "Proyecto que comenzó a rodar Tobe Hooper (pero no acabó) en el que un alienígena mutante se dedica a cazar y matar víctimas humanas durante la noche. Fue finalizada por John 'Bud' Cardos y acreditada a su nombre.",
+    "poster": "https://image.tmdb.org/t/p/w500/ipgAsXfbwGQq1jZVEtzdSMQ1DDf.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/bjT7eI9xqSvYgqRrjkDaxNmrErq.jpg",
+    "category": "Película",
+    "genres": [
+      "Terror",
+      "Ciencia ficción"
+    ],
+    "year": "1979",
+    "rating": "4.5",
+    "updated": "2027-01-01 22:01:13",
+    "type": "movie"
+  },
+  {
+    "tmdb": 693134,
+    "title": "Dune: Parte dos",
+    "plot": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por evitar un futuro terrible que solo él puede prever.",
+    "poster": "https://image.tmdb.org/t/p/w500/d5rQu142ojSvZ2T14xrFZyhxjP8.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
+    "category": "Película",
+    "genres": [
+      "Ciencia ficción",
+      "Aventura"
+    ],
+    "year": "2024",
+    "rating": "8.1",
+    "updated": "2027-01-01 22:01:13",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1232546,
+    "title": "Until Dawn",
+    "plot": "Un año después de la misteriosa desaparición de su hermana Melanie, Clover y sus amigas se dirigen al remoto valle donde desapareció en busca de respuestas. Mientras exploran un centro de visitantes abandonado, son acechadas por un asesino enmascarado que las mata una a una de forma horrible… para después despertar y encontrarse de nuevo al principio de la misma noche.",
+    "poster": "https://image.tmdb.org/t/p/w500/exgfubqSbF4veI4uXFOdbV66gEf.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/3xKJ0nyUTlySmMBCpOcsuSnFPI1.jpg",
+    "category": "Película",
+    "genres": [
+      "Terror",
+      "Misterio"
+    ],
+    "year": "2025",
+    "rating": "6.1",
+    "updated": "2027-01-01 22:01:13",
+    "type": "movie"
+  },
+  {
+    "tmdb": 10134,
+    "title": "Cyborg",
+    "plot": "Siglo XXI, en un futuro apocalíptico... América está sometida a una anarquía social donde el caos reina a sus anchas, y sobre la que se cierne el peligro de una devastadora plaga que puede acabar con la raza humana. Únicamente, la hermosa Pearl (Dayle Haddon), mitad humana mitad robot, posee el conocimiento necesario para desarrollar una vacuna que pueda salvar el mundo. Pero Pearl es capturada por un grupo de piratas del futuro que pretenden apoderarse del antídoto y así dominar el mundo. Ahora, sólo el héroe Gibson Rtickenbarker (Jean-Claude Van Damme) con su increíble habilidad para la lucha y su auténtico dominio del sable, podrá rescatarla y salvar lo que queda de civilización.",
+    "poster": "https://image.tmdb.org/t/p/w500/vgOFZHSsixKjWPWNH3iot6cbEMY.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/lUHhwf9VRcdnP5gQjnqa337L33M.jpg",
+    "category": "Película",
+    "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Suspense",
+      "Aventura"
+    ],
+    "year": "1989",
+    "rating": "5.6",
     "updated": "2027-01-01 22:01:13",
     "type": "movie"
   },
@@ -35,6 +381,150 @@
     "type": "movie"
   },
   {
+    "tmdb": 433,
+    "title": "Mary Poppins",
+    "plot": "Reinado de Eduardo VII (1901-1910). Una familia inglesa formada por un padre banquero, una madre sufragista y dos niños rebeldes -que pretenden llamar la atención de su padre haciendo la vida imposible a todas las niñeras-, se verá alterada con la llegada de Mary Poppins, una institutriz muy especial, que desciende de las nubes empleando su paraguas como paracaídas. Debut y Oscar para Julie Andrews en este clásico del cine familiar que en su día batió récords de taquilla. Una niñera mágica y canciones pegadizas que harán las delicias de los más pequeños de la casa.",
+    "poster": "https://image.tmdb.org/t/p/w500/8hU9v0EYEiAWYOkROcy4iWnSNpl.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/nMXLizoHhVTeh3GjFyUOfNx3b7i.jpg",
+    "category": "Película",
+    "genres": [
+      "Comedia",
+      "Familia",
+      "Fantasía"
+    ],
+    "year": "1964",
+    "rating": "7.5",
+    "updated": "2027-01-01 22:01:13",
+    "type": "movie"
+  },
+  {
+    "tmdb": 969681,
+    "title": "Spider-Man: Brand New Day",
+    "plot": "Peter Parker vive completamente solo, apartado de las personas que más quiere y borrado de sus recuerdos. Dedicado por completo a su labor como Spider-Man, patrulla las calles de Nueva York intentando proteger una ciudad que ya no conoce su verdadera identidad. Sin embargo, el peso de la soledad y la responsabilidad comienza a pasarle factura, provocando una misteriosa transformación física que amenaza su propia vida. Mientras tanto, una inquietante oleada de crímenes anuncia la llegada de un nuevo y peligroso enemigo. Peter deberá enfrentarse a sus propios límites y descubrir hasta dónde está dispuesto a llegar para seguir siendo el héroe que la ciudad necesita.",
+    "poster": "https://image.tmdb.org/t/p/w500/fBFjaDWfNslvrs6bJjknmG27wOS.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+    "category": "Película",
+    "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+    ],
+    "year": "2026",
+    "rating": "8.3",
+    "updated": "2027-01-01 22:01:13",
+    "type": "movie"
+  },
+  {
+    "tmdb": 3558,
+    "title": "Inocencia interrumpida",
+    "plot": "Año 1967. Susanna Kaysen, de 17 años, es como la mayoría de las chicas americanas de su edad: está confusa, se siente insegura y lucha por entender el mundo que la rodea. Su psiquiatra decide ingresarla en el Hospital Claymoore, diagnosticándole un trastorno de la personalidad, que se manifiesta a través de una gran inseguridad respecto a la propia imagen, a los objetivos a largo plazo y a los amigos. En el centro Susanna conoce a Lisa, Georgina, Polly y Janet, un grupo de chicas inadaptadas con las que entabla una estrecha amistad y que, además, le muestran el camino para encontrarse a sí misma.",
+    "poster": "https://image.tmdb.org/t/p/w500/kKBHjBY9RLPyIJaycEdduPj0cjB.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/jDePFWhpfkY4GJm41qiRffJ0NGq.jpg",
+    "category": "Película",
+    "genres": [
+      "Drama"
+    ],
+    "year": "1999",
+    "rating": "7.5",
+    "updated": "2027-01-01 22:01:13",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1457866,
+    "title": "Las nuevas desventuras de Cliff Booth",
+    "plot": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
+    "poster": "https://image.tmdb.org/t/p/w500/bu9aPZIKEvMbdGnFvC3XCMsC7JJ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+    "category": "Película",
+    "genres": [
+      "Comedia",
+      "Crimen"
+    ],
+    "year": "2026",
+    "rating": "7.2",
+    "updated": "2027-01-01 22:01:13",
+    "type": "movie"
+  },
+  {
+    "tmdb": 671,
+    "title": "Harry Potter y la piedra filosofal",
+    "plot": "Harry Potter es un huérfano que vive con sus desagradables tíos, los Dursley, y su repelente primo Dudley. Se acerca su undécimo cumpleaños y tiene pocas esperanzas de recibir algún regalo, ya que nunca nadie se acuerda de él. Sin embargo, pocos días antes de su cumpleaños, una serie de misteriosas cartas dirigidas a él y escritas con una estridente tinta verde rompen la monotonía de su vida: Harry es un mago y sus padres también lo eran.",
+    "poster": "https://image.tmdb.org/t/p/w500/7xXJ15VEf7G9GdAuV1dO769yC73.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/hziiv14OpD73u9gAak4XDDfBKa2.jpg",
+    "category": "Película",
+    "genres": [
+      "Aventura",
+      "Fantasía"
+    ],
+    "year": "2001",
+    "rating": "7.9",
+    "updated": "2027-01-01 22:01:13",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1422096,
+    "title": "Good Boy",
+    "plot": "Un perro leal se muda a una casa rural con su dueño Todd. Allí descubre fuerzas sobrenaturales que acechan en las sombras. Mientras oscuras entidades amenazan a su compañero humano, el valiente cachorro debe luchar para proteger a quien más quiere.",
+    "poster": "https://image.tmdb.org/t/p/w500/bLTUFUfLQxdOHRzvCSCEfe4eJrz.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/mPtPJzBkwksUoMEKpkZqxBrlKpZ.jpg",
+    "category": "Película",
+    "genres": [
+      "Terror"
+    ],
+    "year": "2025",
+    "rating": "6.5",
+    "updated": "2027-01-01 22:01:13",
+    "type": "movie"
+  },
+  {
+    "tmdb": 31652,
+    "title": "Llamada a un reportero",
+    "plot": "El reportero Malcolm Anderson, cansado de cubrir la crónica de sucesos en un periódico de Miami, ha decidido trasladarse. Pero, antes de hacerlo, un asesino le telefonea y le comunica que volverá a matar. Desde entonces las llamadas y los crímenes se van sucediendo, de modo que Malcolm se ve completamente atrapado por el caso.",
+    "poster": "https://image.tmdb.org/t/p/w500/8LmG6rspR3otVVi8jjW1DPYizkR.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/sR8OooMcYWktkeYHJbbLNOzXnBB.jpg",
+    "category": "Película",
+    "genres": [
+      "Misterio",
+      "Suspense"
+    ],
+    "year": "1985",
+    "rating": "6.1",
+    "updated": "2027-01-01 22:01:13",
+    "type": "movie"
+  },
+  {
+    "tmdb": 106254,
+    "title": "El fin de San Petersburgo",
+    "plot": "Realizada para conmemorar el décimo aniversario de la Revolución de Octubre de 1917, narra los acontecimientos ocurridos en San Petersburgo, desde entonces Leningrado, a través de las vicisitudes de un campesino que llega a la ciudad intentando escapar de la miseria y del hambre.",
+    "poster": "https://image.tmdb.org/t/p/w500/wKLkiMq76do71f1TcHqXbvkiXOp.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/1M70yrB2iYd14FjjNX3fV0gSyBm.jpg",
+    "category": "Película",
+    "genres": [
+      "Drama"
+    ],
+    "year": "1927",
+    "rating": "6.5",
+    "updated": "2027-01-01 22:01:13",
+    "type": "movie"
+  },
+  {
+    "tmdb": 604079,
+    "title": "La larga marcha",
+    "plot": "En un futuro distópico, cien adolescentes participan en una brutal competición conocida como \"La larga marcha\", donde deben caminar sin descanso: si se detienen o reducen la velocidad de la marcha, mueren. Solo uno sobrevivirá. Adaptación cinematográfica de la novela de Stephen King.",
+    "poster": "https://image.tmdb.org/t/p/w500/vH7WPEgHxy1JLKsjBgSfY7NIf9W.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/jyghveaMeSnTMFKT2ZebfVymhET.jpg",
+    "category": "Película",
+    "genres": [
+      "Ciencia ficción",
+      "Suspense",
+      "Terror"
+    ],
+    "year": "2025",
+    "rating": "6.8",
+    "updated": "2027-01-01 22:01:13",
+    "type": "movie"
+  },
+  {
     "tmdb": 1325734,
     "title": "El drama",
     "plot": "Una pareja, en los días previos a su boda, se enfrenta a una crisis cuando unas inesperadas revelaciones desbaratan lo que uno de ellos creía saber sobre el otro.",
@@ -48,23 +538,6 @@
     ],
     "year": "2026",
     "rating": "6.9",
-    "updated": "2027-01-01 22:01:13",
-    "type": "movie"
-  },
-  {
-    "tmdb": 54118,
-    "title": "Escuela nocturna",
-    "plot": "Un policía de Boston investiga una serie de terribles decapitaciones cometidas en una universidad.",
-    "poster": "https://image.tmdb.org/t/p/w500/o6epZOowyvnr2AXrgugQz3FAkIR.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/xJfoUoXOoDeJSDFWlSAoJU6E3W1.jpg",
-    "category": "Película",
-    "genres": [
-      "Terror",
-      "Misterio",
-      "Suspense"
-    ],
-    "year": "1981",
-    "rating": "5.6",
     "updated": "2027-01-01 22:01:13",
     "type": "movie"
   },
@@ -88,82 +561,17 @@
     "type": "movie"
   },
   {
-    "tmdb": 278,
-    "title": "Cadena perpetua",
-    "plot": "Acusado del asesinato de su mujer, Andrew Dufresne, tras ser condenado a cadena perpetua, es enviado a la prisión de Shawshank. Con el paso de los años conseguirá ganarse la confianza del director del centro y el respeto de sus compañeros presidiarios, especialmente de Red, el jefe de la mafia de los sobornos.",
-    "poster": "https://image.tmdb.org/t/p/w500/uRRTV7p6l2ivtODWJVVAMRrwTn2.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/kXfqcdQKsToO0OUXHcrrNCHDBzO.jpg",
+    "tmdb": 4561,
+    "title": "Historia de O",
+    "plot": "La bella fotógrafa \"O\" es llevada por su amante René al castillo de Roissy para prepararla como esclava sexual. Tras estar varias semanas y abandonar luego el castillo, O conoce por mediación de René a su hermanastro Sir Stephen, con quien comenzará una relación de dominación - sumisión ante el requerimiento de René. Con Sir Stephen continuará su proceso de aprendizaje en la sumisión, se iniciará en las relaciones lésbicas para obtener el sometimiento de otra mujer con quien compensará a René.",
+    "poster": "https://image.tmdb.org/t/p/w500/vBMKZav1k1zbFVi6LZLHsXZJTJr.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/oehzS54FyGstwTdZCh3ALlJar5u.jpg",
     "category": "Película",
     "genres": [
-      "Drama",
-      "Crimen"
+      "Drama"
     ],
-    "year": "1994",
-    "rating": "8.7",
-    "updated": "2027-01-01 22:01:13",
-    "type": "movie"
-  },
-  {
-    "tmdb": 24919,
-    "title": "La noche del terror",
-    "plot": "Un viejo profesor dedicado a la investigación de las costumbres etruscas descubre una vieja tumba que al ser abierta da paso a una multitud de muertos revividos, convertidos en siniestros zombies invulnerables a la muerte. Simultáneamente un grupo de amigos llega a una grandiosa mansión donde pasarán el fin de semana. Alertados los zombies de la llegada de los vivos, se dirigen a la casa...",
-    "poster": "https://image.tmdb.org/t/p/w500/8CpKM044RQCXRN6YCsAEkJTFzc1.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/rmsSUHyCPAxVOVrwfbHQ2kEOZY4.jpg",
-    "category": "Película",
-    "genres": [
-      "Terror"
-    ],
-    "year": "1981",
-    "rating": "5.4",
-    "updated": "2027-01-01 22:01:13",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1457866,
-    "title": "Las nuevas desventuras de Cliff Booth",
-    "plot": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
-    "poster": "https://image.tmdb.org/t/p/w500/bu9aPZIKEvMbdGnFvC3XCMsC7JJ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
-    "category": "Película",
-    "genres": [
-      "Comedia",
-      "Crimen"
-    ],
-    "year": "2026",
-    "rating": "7.2",
-    "updated": "2027-01-01 22:01:13",
-    "type": "movie"
-  },
-  {
-    "tmdb": 941,
-    "title": "Arma letal",
-    "plot": "Antiguos soldados de la guerra del Vietnam han creado una poderosa red de tráfico de droga. Dos policias reciben el encargo de esclarecer un asesinato en el que esa peligrosa organización se halla implicada.",
-    "poster": "https://image.tmdb.org/t/p/w500/bOmKVohi6yjxBnoP7XvX6tpXR56.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/xinJKZQiqkdJhoYc2SXuEnhehXz.jpg",
-    "category": "Película",
-    "genres": [
-      "Acción",
-      "Suspense",
-      "Crimen"
-    ],
-    "year": "1987",
-    "rating": "7.3",
-    "updated": "2027-01-01 22:01:13",
-    "type": "movie"
-  },
-  {
-    "tmdb": 87706,
-    "title": "Oscuridad",
-    "plot": "Proyecto que comenzó a rodar Tobe Hooper (pero no acabó) en el que un alienígena mutante se dedica a cazar y matar víctimas humanas durante la noche. Fue finalizada por John 'Bud' Cardos y acreditada a su nombre.",
-    "poster": "https://image.tmdb.org/t/p/w500/ipgAsXfbwGQq1jZVEtzdSMQ1DDf.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/bjT7eI9xqSvYgqRrjkDaxNmrErq.jpg",
-    "category": "Película",
-    "genres": [
-      "Terror",
-      "Ciencia ficción"
-    ],
-    "year": "1979",
-    "rating": "4.5",
+    "year": "1975",
+    "rating": "5.5",
     "updated": "2027-01-01 22:01:13",
     "type": "movie"
   },
@@ -185,383 +593,19 @@
     "type": "movie"
   },
   {
-    "tmdb": 969681,
-    "title": "Spider-Man: Brand New Day",
-    "plot": "Peter Parker vive completamente solo, apartado de las personas que más quiere y borrado de sus recuerdos. Dedicado por completo a su labor como Spider-Man, patrulla las calles de Nueva York intentando proteger una ciudad que ya no conoce su verdadera identidad. Sin embargo, el peso de la soledad y la responsabilidad comienza a pasarle factura, provocando una misteriosa transformación física que amenaza su propia vida. Mientras tanto, una inquietante oleada de crímenes anuncia la llegada de un nuevo y peligroso enemigo. Peter deberá enfrentarse a sus propios límites y descubrir hasta dónde está dispuesto a llegar para seguir siendo el héroe que la ciudad necesita.",
-    "poster": "https://image.tmdb.org/t/p/w500/fBFjaDWfNslvrs6bJjknmG27wOS.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+    "tmdb": 54118,
+    "title": "Escuela nocturna",
+    "plot": "Un policía de Boston investiga una serie de terribles decapitaciones cometidas en una universidad.",
+    "poster": "https://image.tmdb.org/t/p/w500/o6epZOowyvnr2AXrgugQz3FAkIR.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/xJfoUoXOoDeJSDFWlSAoJU6E3W1.jpg",
     "category": "Película",
     "genres": [
-      "Ciencia ficción",
-      "Acción",
-      "Aventura"
-    ],
-    "year": "2026",
-    "rating": "8.3",
-    "updated": "2027-01-01 22:01:13",
-    "type": "movie"
-  },
-  {
-    "tmdb": 433,
-    "title": "Mary Poppins",
-    "plot": "Reinado de Eduardo VII (1901-1910). Una familia inglesa formada por un padre banquero, una madre sufragista y dos niños rebeldes -que pretenden llamar la atención de su padre haciendo la vida imposible a todas las niñeras-, se verá alterada con la llegada de Mary Poppins, una institutriz muy especial, que desciende de las nubes empleando su paraguas como paracaídas. Debut y Oscar para Julie Andrews en este clásico del cine familiar que en su día batió récords de taquilla. Una niñera mágica y canciones pegadizas que harán las delicias de los más pequeños de la casa.",
-    "poster": "https://image.tmdb.org/t/p/w500/8hU9v0EYEiAWYOkROcy4iWnSNpl.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/nMXLizoHhVTeh3GjFyUOfNx3b7i.jpg",
-    "category": "Película",
-    "genres": [
-      "Comedia",
-      "Familia",
-      "Fantasía"
-    ],
-    "year": "1964",
-    "rating": "7.5",
-    "updated": "2027-01-01 22:01:13",
-    "type": "movie"
-  },
-  {
-    "tmdb": 693134,
-    "title": "Dune: Parte dos",
-    "plot": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por evitar un futuro terrible que solo él puede prever.",
-    "poster": "https://image.tmdb.org/t/p/w500/d5rQu142ojSvZ2T14xrFZyhxjP8.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
-    "category": "Película",
-    "genres": [
-      "Ciencia ficción",
-      "Aventura"
-    ],
-    "year": "2024",
-    "rating": "8.1",
-    "updated": "2027-01-01 22:01:13",
-    "type": "movie"
-  },
-  {
-    "tmdb": 3558,
-    "title": "Inocencia interrumpida",
-    "plot": "Año 1967. Susanna Kaysen, de 17 años, es como la mayoría de las chicas americanas de su edad: está confusa, se siente insegura y lucha por entender el mundo que la rodea. Su psiquiatra decide ingresarla en el Hospital Claymoore, diagnosticándole un trastorno de la personalidad, que se manifiesta a través de una gran inseguridad respecto a la propia imagen, a los objetivos a largo plazo y a los amigos. En el centro Susanna conoce a Lisa, Georgina, Polly y Janet, un grupo de chicas inadaptadas con las que entabla una estrecha amistad y que, además, le muestran el camino para encontrarse a sí misma.",
-    "poster": "https://image.tmdb.org/t/p/w500/kKBHjBY9RLPyIJaycEdduPj0cjB.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/jDePFWhpfkY4GJm41qiRffJ0NGq.jpg",
-    "category": "Película",
-    "genres": [
-      "Drama"
-    ],
-    "year": "1999",
-    "rating": "7.5",
-    "updated": "2027-01-01 22:01:13",
-    "type": "movie"
-  },
-  {
-    "tmdb": 100402,
-    "title": "Capitán América: El Soldado de Invierno",
-    "plot": "Capitán América, Viuda Negra y un nuevo aliado, Falcon, se enfrentan a un enemigo inesperado mientras intentan sacar a la luz una conspiración que pone en riesgo al mundo.",
-    "poster": "https://image.tmdb.org/t/p/w500/6QBRnyvJHD7slOlX6aukvMwcEu.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/5YAssBZnyFJ8uAUf6iWNH1o0MjO.jpg",
-    "category": "Película",
-    "genres": [
-      "Acción",
-      "Aventura",
-      "Ciencia ficción"
-    ],
-    "year": "2014",
-    "rating": "7.6",
-    "updated": "2027-01-01 22:01:13",
-    "type": "movie"
-  },
-  {
-    "tmdb": 5503,
-    "title": "El fugitivo",
-    "plot": "El doctor Richard Kimble es un prestigioso cirujano de Chicago con una vida prácticamente perfecta: una bella esposa, una casa de lujo en un elegante barrio de Chicago... Su vida se desmorona el día que su mujer es brutalmente asesinada en manos de un misterioso hombre manco. Kimble es acusado del crimen y, aunque él es inocente, es sentenciado con la pena de muerte. Camino de la cárcel, el autobús donde es transportado Kimble sufre un accidente de tráfico. Varios prisioneros consiguen escapar, entre ellos el propio Kimble. El detective Samuel Gerard es el encargado de realizar la investigación. Todos los fugados son atrapados, excepto el esquivo Kimble, que se le escapa de las manos por unos segundos. Ahora que está en libertad, Kimble sabe que solamente tiene una manera de probar su inocencia: encontrar al verdadero asesino. Perseguido por Gerard, inicia la búsqueda del manco.",
-    "poster": "https://image.tmdb.org/t/p/w500/aLcB1uBxkNghyiD797ZRBBRz5lj.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/tN7ZVNWLgh57iZzMyvuhunIuUVd.jpg",
-    "category": "Película",
-    "genres": [
-      "Acción",
-      "Suspense",
-      "Drama"
-    ],
-    "year": "1993",
-    "rating": "7.4",
-    "updated": "2027-01-01 22:01:13",
-    "type": "movie"
-  },
-  {
-    "tmdb": 31652,
-    "title": "Llamada a un reportero",
-    "plot": "El reportero Malcolm Anderson, cansado de cubrir la crónica de sucesos en un periódico de Miami, ha decidido trasladarse. Pero, antes de hacerlo, un asesino le telefonea y le comunica que volverá a matar. Desde entonces las llamadas y los crímenes se van sucediendo, de modo que Malcolm se ve completamente atrapado por el caso.",
-    "poster": "https://image.tmdb.org/t/p/w500/8LmG6rspR3otVVi8jjW1DPYizkR.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/sR8OooMcYWktkeYHJbbLNOzXnBB.jpg",
-    "category": "Película",
-    "genres": [
+      "Terror",
       "Misterio",
       "Suspense"
     ],
-    "year": "1985",
-    "rating": "6.1",
-    "updated": "2027-01-01 22:01:13",
-    "type": "movie"
-  },
-  {
-    "tmdb": 11412,
-    "title": "Memoria letal",
-    "plot": "Samantha Caine, una dulce maestra que padece amnesia, contrata a Mitch Henessey, un detective privado para que la ayude a averiguar su pasado. El resultado de la investigación le deparará una enorme sorpresa.",
-    "poster": "https://image.tmdb.org/t/p/w500/qNvG2xQr9WbvGzBOz3A62OwYff5.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/s4s38yygyyeVacxQimu0jbuPjYk.jpg",
-    "category": "Película",
-    "genres": [
-      "Crimen",
-      "Acción",
-      "Misterio",
-      "Suspense"
-    ],
-    "year": "1996",
-    "rating": "6.5",
-    "updated": "2027-01-01 22:01:13",
-    "type": "movie"
-  },
-  {
-    "tmdb": 652,
-    "title": "Troya",
-    "plot": "A lo largo de los tiempos, los hombres han hecho la guerra. Unos por poder, otros por gloria o por honor, y algunos por amor. En la antigua Grecia, la pasión de dos de los amantes más legendarios de la historia, Paris, príncipe de Troya y Helena, reina de Esparta, desencadena una guerra que asolará una civilización. El rapto de Helena por Paris, separándola de su esposo, el rey Menelao, es un insulto que El orgullo familiar establece que una afrenta a Menelao es una afrenta a su hermano Agamenón, el poderoso rey de Micenas, que no tarda en reunir a todas las grandes tribus de Grecia para recuperar a Helena de manos de los troyanos y defender el honor de su hermano. La verdad es que la lucha por el honor por parte de Agamenón está corrompida por su incontenible codicia ya que necesita conquistar Troya para asumir el control del mar Egeo.",
-    "poster": "https://image.tmdb.org/t/p/w500/rthioP0Xgfl818DJeHcyiHxWHPN.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ZPcC5hJh21QiW0jmhMQhZeSoGu.jpg",
-    "category": "Película",
-    "genres": [
-      "Acción",
-      "Aventura"
-    ],
-    "year": "2004",
-    "rating": "7.1",
-    "updated": "2027-01-01 22:01:13",
-    "type": "movie"
-  },
-  {
-    "tmdb": 101299,
-    "title": "Los Juegos del Hambre: En llamas",
-    "plot": "Tras vencer en los 74º Juegos del Hambre anuales, la joven Katniss Everdeen y su compañero Peeta Mellark regresan a casa. Atrás dejaron a sus amigos y su familia, teniendo ambos que participar en la 'gira de la victoria' por todos los distritos. Durante ese largo viaje, Katniss se da cuenta de que se está gestando una rebelión, pero en el Capitolio todo sigue igual y bajo estricto control del Presidente Snow, que está organizando los 75º Juegos del Hambre, denominados 'El Vasallaje de los Veinticinco': una competición especial con una inesperada novedad que cambiará Panem para siempre.",
-    "poster": "https://image.tmdb.org/t/p/w500/oxnKI1qiHz7xC0mNthC7dSqTcot.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/eHaazLxM5LRMh0ySkVy7SK6wUWt.jpg",
-    "category": "Película",
-    "genres": [
-      "Aventura",
-      "Acción",
-      "Ciencia ficción"
-    ],
-    "year": "2013",
-    "rating": "7.4",
-    "updated": "2027-01-01 22:01:13",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1422096,
-    "title": "Good Boy",
-    "plot": "Un perro leal se muda a una casa rural con su dueño Todd. Allí descubre fuerzas sobrenaturales que acechan en las sombras. Mientras oscuras entidades amenazan a su compañero humano, el valiente cachorro debe luchar para proteger a quien más quiere.",
-    "poster": "https://image.tmdb.org/t/p/w500/bLTUFUfLQxdOHRzvCSCEfe4eJrz.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/mPtPJzBkwksUoMEKpkZqxBrlKpZ.jpg",
-    "category": "Película",
-    "genres": [
-      "Terror"
-    ],
-    "year": "2025",
-    "rating": "6.5",
-    "updated": "2027-01-01 22:01:13",
-    "type": "movie"
-  },
-  {
-    "tmdb": 10134,
-    "title": "Cyborg",
-    "plot": "Siglo XXI, en un futuro apocalíptico... América está sometida a una anarquía social donde el caos reina a sus anchas, y sobre la que se cierne el peligro de una devastadora plaga que puede acabar con la raza humana. Únicamente, la hermosa Pearl (Dayle Haddon), mitad humana mitad robot, posee el conocimiento necesario para desarrollar una vacuna que pueda salvar el mundo. Pero Pearl es capturada por un grupo de piratas del futuro que pretenden apoderarse del antídoto y así dominar el mundo. Ahora, sólo el héroe Gibson Rtickenbarker (Jean-Claude Van Damme) con su increíble habilidad para la lucha y su auténtico dominio del sable, podrá rescatarla y salvar lo que queda de civilización.",
-    "poster": "https://image.tmdb.org/t/p/w500/vgOFZHSsixKjWPWNH3iot6cbEMY.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/lUHhwf9VRcdnP5gQjnqa337L33M.jpg",
-    "category": "Película",
-    "genres": [
-      "Ciencia ficción",
-      "Acción",
-      "Suspense",
-      "Aventura"
-    ],
-    "year": "1989",
+    "year": "1981",
     "rating": "5.6",
-    "updated": "2027-01-01 22:01:13",
-    "type": "movie"
-  },
-  {
-    "tmdb": 8333,
-    "title": "Pelham 1, 2, 3",
-    "plot": "Unos delincuentes armados secuestran un vagón del metro de Nueva York y retienen como rehenes a 17 pasajeros. A cambio de su liberación exigen que, en el plazo de una hora, se les pague un rescate de un millón de dólares; en caso contrario, amenazan con matar un rehén por cada minuto de retraso. Para entretener al inflexible jefe de la banda (Robert Shaw) hasta la entrega del dinero, el teniente de policía Garber (Matthau) tendrá que usar todo su ingenio.",
-    "poster": "https://image.tmdb.org/t/p/w500/kpShS2fRcGxC2nGgxFPvIum6Wnb.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/wDLUp63wIE6NeWHAcJkCijhI3M8.jpg",
-    "category": "Película",
-    "genres": [
-      "Crimen",
-      "Suspense",
-      "Acción",
-      "Comedia"
-    ],
-    "year": "1974",
-    "rating": "7.5",
-    "updated": "2027-01-01 22:01:13",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1232546,
-    "title": "Until Dawn",
-    "plot": "Un año después de la misteriosa desaparición de su hermana Melanie, Clover y sus amigas se dirigen al remoto valle donde desapareció en busca de respuestas. Mientras exploran un centro de visitantes abandonado, son acechadas por un asesino enmascarado que las mata una a una de forma horrible… para después despertar y encontrarse de nuevo al principio de la misma noche.",
-    "poster": "https://image.tmdb.org/t/p/w500/exgfubqSbF4veI4uXFOdbV66gEf.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/3xKJ0nyUTlySmMBCpOcsuSnFPI1.jpg",
-    "category": "Película",
-    "genres": [
-      "Terror",
-      "Misterio"
-    ],
-    "year": "2025",
-    "rating": "6.1",
-    "updated": "2027-01-01 22:01:13",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1562642,
-    "title": "Soldado fantasma",
-    "plot": "Henry Fitzgerald, un agente gubernamental que vive apartado de la sociedad en Wyoming, diseña nuevos sistemas para una agencia de investigación armamentística. Cuando una firma de gestión de inversiones multimillonaria empieza a utilizar policías corruptos y mercenarios extranjeros para expulsar a los ganaderos de sus tierras, este veterano de los Boinas Verdes decide emplear sus prototipos de armas para ayudar a sus vecinos.",
-    "poster": "https://image.tmdb.org/t/p/w500/tqiST8qoz4XIYfCDrNskNzlDNq5.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
-    "category": "Película",
-    "genres": [
-      "Acción",
-      "Suspense"
-    ],
-    "year": "2026",
-    "rating": "7.4",
-    "updated": "2027-01-01 22:01:13",
-    "type": "movie"
-  },
-  {
-    "tmdb": 94329,
-    "title": "Redada asesina (The Raid)",
-    "plot": "Todo el mundo en Jakarta sabe que en los barrios bajos de la ciudad hay un edificio que sirve de refugio para los criminales más peligrosos de Indonesia. Algo así como una fortaleza del mal cuya leyenda crece día a día y a la que incluso la policía teme acercarse. Pese a ello, un grupo de fuerzas especiales de élite intentará derribar sus defensas y penetrar en sus entrañas. Pero la operación no sale según lo previsto, y los policías se encontrarán atrapados en el edificio, sin escapatoria posible y rodeados de asesinos y gángsters.",
-    "poster": "https://image.tmdb.org/t/p/w500/umsbXWQOJLnFyCQ3xDbCnCx4NN2.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/3wf5wV222vqTmz10y1vbrPgrGDf.jpg",
-    "category": "Película",
-    "genres": [
-      "Acción",
-      "Suspense",
-      "Crimen"
-    ],
-    "year": "2012",
-    "rating": "7.4",
-    "updated": "2027-01-01 22:01:13",
-    "type": "movie"
-  },
-  {
-    "tmdb": 766507,
-    "title": "Predator: La presa",
-    "plot": "Ambientada hace 300 años en la Nación Comanche. Naru es una joven guerrera, feroz y altamente hábil, que se crió a la sombra de algunos de los cazadores más legendarios que deambulan por las Grandes Llanuras. Cuando el peligro amenaza su campamento, se dispone a proteger a su gente. La presa a la que acecha y, en última instancia, se enfrenta, resulta ser un depredador alienígena evolucionado con un arsenal técnicamente avanzado, lo que deriva en un enfrentamiento cruel y aterrador entre los dos adversarios.",
-    "poster": "https://image.tmdb.org/t/p/w500/sNAMqQ9T7YnXnvUSufeWzaRgK6Y.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/7ZO9yoEU2fAHKhmJWfAc2QIPWJg.jpg",
-    "category": "Película",
-    "genres": [
-      "Suspense",
-      "Acción",
-      "Ciencia ficción"
-    ],
-    "year": "2022",
-    "rating": "7.6",
-    "updated": "2027-01-01 22:01:13",
-    "type": "movie"
-  },
-  {
-    "tmdb": 951491,
-    "title": "Saw X",
-    "plot": "Entre los acontecimientos de \"Saw\" y \"Saw II\", un enfermo y desesperado John Kramer viaja a México para someterse a un tratamiento médico arriesgado y experimental con la esperanza de encontrar una cura para su cáncer, pero descubre que todo forma parte de una operación con el fin de estafar a  los más desesperados.",
-    "poster": "https://image.tmdb.org/t/p/w500/nzVkXj1IX0BNoYzpTVogtkcCStf.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/uUJp5I4IbzuhdUiEx4R9OAoFpbz.jpg",
-    "category": "Película",
-    "genres": [
-      "Terror",
-      "Misterio",
-      "Suspense"
-    ],
-    "year": "2023",
-    "rating": "7.1",
-    "updated": "2027-01-01 22:01:13",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1450527,
-    "title": "Frutas prohibidas",
-    "plot": "Apple, empleada de Free Eden, dirige en secreto una secta de brujas en el sótano de la tienda del centro comercial después del horario laboral, junto con sus compañeras Cherry y Fig. Cuando Pumpkin, una nueva empleada, desafía su hermandad performativa, las mujeres se ven obligadas a enfrentarse a sus propios venenos o sucumbir a un destino sangriento.",
-    "poster": "https://image.tmdb.org/t/p/w500/pZG0K87VVRVV7JegK4dH9Q8oPOY.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/jAOpZDgy4eMY6o6oGdUiXk4SqvE.jpg",
-    "category": "Película",
-    "genres": [
-      "Terror",
-      "Comedia"
-    ],
-    "year": "2026",
-    "rating": "5.8",
-    "updated": "2027-01-01 22:01:13",
-    "type": "movie"
-  },
-  {
-    "tmdb": 559,
-    "title": "Spider-Man 3",
-    "plot": "Peter Parker parece haber encontrado el equilibrio entre su vida personal y sus responsabilidades como Spider-Man, disfrutando por fin de su relación con Mary Jane. Sin embargo, todo cambia cuando un misterioso simbionte se adhiere a su traje, otorgándole nuevos poderes y despertando su lado más oscuro, lleno de ira y arrogancia. Mientras lucha por controlar su nueva personalidad y proteger a quienes quiere, deberá enfrentarse a dos peligrosos enemigos: el Hombre de Arena y Venom, unidos por su deseo de venganza. Peter tendrá que superar sus propios demonios y decidir entre dejarse llevar por el poder o recuperar los valores que siempre lo han convertido en un héroe.",
-    "poster": "https://image.tmdb.org/t/p/w500/589rUff9Ai272uMudb9Dn7k88Oa.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/FfAU0PUs8AJkMU2VbkVNFtRXR4.jpg",
-    "category": "Película",
-    "genres": [
-      "Acción",
-      "Aventura",
-      "Ciencia ficción"
-    ],
-    "year": "2007",
-    "rating": "6.4",
-    "updated": "2027-01-01 22:01:13",
-    "type": "movie"
-  },
-  {
-    "tmdb": 10096,
-    "title": "El sueño de mi vida",
-    "plot": "Lo único que desea Jenna Rink en su décimotercer cumpleaños es ser guapa y popular. Tras una experiencia humillante delante del chico más guay de la escuela, Jenna desea fervientemente tener una nueva vida. Milagrosamente su deseo se hace realidad: de la noche a la mañana pasan 17 años y ella despierta convertida en una mujer de treinta.",
-    "poster": "https://image.tmdb.org/t/p/w500/sgiY4CxDEFDcCfsLWLqLr4ezs6n.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ld7UTOGzZSxIMbuYsb6eQ6QdN4h.jpg",
-    "category": "Película",
-    "genres": [
-      "Comedia",
-      "Fantasía",
-      "Romance"
-    ],
-    "year": "2004",
-    "rating": "6.8",
-    "updated": "2027-01-01 22:01:13",
-    "type": "movie"
-  },
-  {
-    "tmdb": 671,
-    "title": "Harry Potter y la piedra filosofal",
-    "plot": "Harry Potter es un huérfano que vive con sus desagradables tíos, los Dursley, y su repelente primo Dudley. Se acerca su undécimo cumpleaños y tiene pocas esperanzas de recibir algún regalo, ya que nunca nadie se acuerda de él. Sin embargo, pocos días antes de su cumpleaños, una serie de misteriosas cartas dirigidas a él y escritas con una estridente tinta verde rompen la monotonía de su vida: Harry es un mago y sus padres también lo eran.",
-    "poster": "https://image.tmdb.org/t/p/w500/7xXJ15VEf7G9GdAuV1dO769yC73.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/hziiv14OpD73u9gAak4XDDfBKa2.jpg",
-    "category": "Película",
-    "genres": [
-      "Aventura",
-      "Fantasía"
-    ],
-    "year": "2001",
-    "rating": "7.9",
-    "updated": "2027-01-01 22:01:13",
-    "type": "movie"
-  },
-  {
-    "tmdb": 106254,
-    "title": "El fin de San Petersburgo",
-    "plot": "Realizada para conmemorar el décimo aniversario de la Revolución de Octubre de 1917, narra los acontecimientos ocurridos en San Petersburgo, desde entonces Leningrado, a través de las vicisitudes de un campesino que llega a la ciudad intentando escapar de la miseria y del hambre.",
-    "poster": "https://image.tmdb.org/t/p/w500/wKLkiMq76do71f1TcHqXbvkiXOp.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/1M70yrB2iYd14FjjNX3fV0gSyBm.jpg",
-    "category": "Película",
-    "genres": [
-      "Drama"
-    ],
-    "year": "1927",
-    "rating": "6.5",
     "updated": "2027-01-01 22:01:13",
     "type": "movie"
   },
@@ -583,36 +627,20 @@
     "type": "movie"
   },
   {
-    "tmdb": 604079,
-    "title": "La larga marcha",
-    "plot": "En un futuro distópico, cien adolescentes participan en una brutal competición conocida como \"La larga marcha\", donde deben caminar sin descanso: si se detienen o reducen la velocidad de la marcha, mueren. Solo uno sobrevivirá. Adaptación cinematográfica de la novela de Stephen King.",
-    "poster": "https://image.tmdb.org/t/p/w500/vH7WPEgHxy1JLKsjBgSfY7NIf9W.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/jyghveaMeSnTMFKT2ZebfVymhET.jpg",
-    "category": "Película",
-    "genres": [
-      "Ciencia ficción",
-      "Suspense",
-      "Terror"
-    ],
-    "year": "2025",
-    "rating": "6.8",
-    "updated": "2027-01-01 22:01:13",
-    "type": "movie"
-  },
-  {
-    "tmdb": 399035,
-    "title": "El pasajero",
-    "plot": "Durante su trayecto habitual de vuelta a casa en tren, un hombre de negocios felizmente casado comienza a hablar con una misteriosa pasajera. Pronto el hombre se verá envuelto en una conspiración criminal que amenaza con poner en peligro tanto su vida como la de sus seres más cercanos.",
-    "poster": "https://image.tmdb.org/t/p/w500/nd7dKQ1Lpkzlvl4V29gEu2Kg3sX.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/srnI5CdeydB9E8WNOqblj0jRfSn.jpg",
+    "tmdb": 28090,
+    "title": "Maniac Cop 2",
+    "plot": "Todos creían que el policía asesino había muerto, pero volvió a sembrar el pánico en toda Nueva York. El fantasma regresó y se ha autonombrado juez, jurado y verdugo.",
+    "poster": "https://image.tmdb.org/t/p/w500/cwKdgglX2bYsIMihEDvN1jREkKZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/c6NEPu9EKzk6Ukv0rjzDpcpSg7a.jpg",
     "category": "Película",
     "genres": [
       "Acción",
-      "Suspense",
-      "Misterio"
+      "Terror",
+      "Misterio",
+      "Suspense"
     ],
-    "year": "2018",
-    "rating": "6.3",
+    "year": "1990",
+    "rating": "6",
     "updated": "2027-01-01 22:01:13",
     "type": "movie"
   },
@@ -634,18 +662,68 @@
     "type": "movie"
   },
   {
-    "tmdb": 4561,
-    "title": "Historia de O",
-    "plot": "La bella fotógrafa \"O\" es llevada por su amante René al castillo de Roissy para prepararla como esclava sexual. Tras estar varias semanas y abandonar luego el castillo, O conoce por mediación de René a su hermanastro Sir Stephen, con quien comenzará una relación de dominación - sumisión ante el requerimiento de René. Con Sir Stephen continuará su proceso de aprendizaje en la sumisión, se iniciará en las relaciones lésbicas para obtener el sometimiento de otra mujer con quien compensará a René.",
-    "poster": "https://image.tmdb.org/t/p/w500/vBMKZav1k1zbFVi6LZLHsXZJTJr.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/oehzS54FyGstwTdZCh3ALlJar5u.jpg",
+    "tmdb": 10719,
+    "title": "Elf",
+    "plot": "Una Nochebuena, en un orfanato, un bebé gatea dentro del saco de regalos de Santa Claus y acaba en el taller de éste en el Polo Norte. Aunque allí es adoptado y educado como un elfo, al crecer, se hace tres veces más grande que los habitantes de la región. Parece claro que nunca encajará en el mundo de los elfos; lo que necesita es encontrar a su verdadera familia. Con esta intención viaja a Nueva York, donde descubrirá que la vida no consiste sólo en patinar y comer dulces; así que vuelve a sentirse otra vez fuera lugar. Consigue, no obstante, encontrar a su padre, Walter, un editor de libros infantiles adicto al trabajo y al dinero que figura en la lista negra de Santa Claus. Buddy también encuentra a una nueva madre y descubre que su hermanastro de diez años no cree en los elfos ni en Santa Claus ni en las Navidades. En realidad todo el mundo parece haber olvidado el verdadero significado de la Navidad.",
+    "poster": "https://image.tmdb.org/t/p/w500/iJrvkckDP7MKfimogB6lNUfQRx.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
     "category": "Película",
     "genres": [
+      "Comedia",
+      "Familia",
+      "Fantasía"
+    ],
+    "year": "2003",
+    "rating": "6.6",
+    "updated": "2027-01-01 21:01:22",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1100099,
+    "title": "Vivir el momento",
+    "plot": "Almut y Tobias se conocen en un encuentro inesperado que cambia sus vidas. A través de pasajes de su vida en común −se enamoran, construyen un hogar, forman una familia− se nos revela una difícil verdad que amenaza con sacudir sus cimientos. A medida que emprenden un camino que los límites del tiempo desafían, los protagonistas aprenderán a apreciar cada momento del inusual camino que ha tomado su historia de amor, que abarca una década.",
+    "poster": "https://image.tmdb.org/t/p/w500/qBVqPyNLdjMmQNzZFBZaBY1BDgL.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/4t8IXJF4umwCfbdpeKLvlN3zkKp.jpg",
+    "category": "Película",
+    "genres": [
+      "Romance",
       "Drama"
     ],
-    "year": "1975",
-    "rating": "5.5",
-    "updated": "2027-01-01 22:01:13",
+    "year": "2024",
+    "rating": "7.2",
+    "updated": "2027-01-01 21:01:22",
+    "type": "movie"
+  },
+  {
+    "tmdb": 13511,
+    "title": "Rawhead Rex",
+    "plot": "Howard Hallenbeck es un antropólogo especializado en culturas precristianas que se encuentra de gira por Irlanda con su mujer y dos hijos realizando un importante estudio centrado en la presencia de indicios paganos en las antiguas iglesias rurales. No es fácil compaginar la exigente vida familiar con su pasión, pero en su momento optó con llevarlos consigo a modo de sugerentes vacaciones para ellos mientras él se dedicaba a su estudio. Lo que no sabía es que en uno de los muchos pueblos que iba a visitar, un semidios primigenio se iba a alzar en un sembrado para comenzar una antigua batalla contra la Cristiandad, y él y su familia, sin pretenderlo, iban a quedar atrapados en medio…",
+    "poster": "https://image.tmdb.org/t/p/w500/iaUdeKLtKBuZJavToGiRHySXAPA.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/gZrZnrHTA8NsLnvM673hLRAknt6.jpg",
+    "category": "Película",
+    "genres": [
+      "Terror"
+    ],
+    "year": "1986",
+    "rating": "5.1",
+    "updated": "2027-01-01 21:01:22",
+    "type": "movie"
+  },
+  {
+    "tmdb": 78,
+    "title": "Blade Runner",
+    "plot": "A principios del siglo XXI, la Tyrell Corporation desarrolló un nuevo tipo de robot llamado Nexus, un ser virtualmente idéntico al hombre y conocido como Replicante.  Los Replicantes Nexus-6 eran superiores en fuerza y agilidad, y al menos iguales en inteligencia, a los ingenieros de genética que los crearon.  En el espacio exterior, los Replicantes fueron usados como trabajadores esclavos en la arriesgada exploración y colonización de otros planetas.  Después de la sangrienta rebelión de un equipo de combate de Nexus-6 en una colonia sideral, los Replicantes fueron declarados proscritos en la Tierra bajo pena de muerte.  Brigadas de policías especiales, con el nombre de Unidades de Blade Runners, tenían órdenes de tirar a matar al ver a cualquier Replicante invasor.  A esto no se le llamó ejecución, se le llamó retiro.",
+    "poster": "https://image.tmdb.org/t/p/w500/pBA2J6iQMiP5Zd4ewMKdOWfq1HV.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2spEHYDcyE9r9mS7AFEscfKVDzO.jpg",
+    "category": "Película",
+    "genres": [
+      "Ciencia ficción",
+      "Drama",
+      "Suspense"
+    ],
+    "year": "1982",
+    "rating": "7.9",
+    "updated": "2027-01-01 21:01:22",
     "type": "movie"
   },
   {
@@ -699,56 +777,6 @@
     "type": "movie"
   },
   {
-    "tmdb": 78,
-    "title": "Blade Runner",
-    "plot": "A principios del siglo XXI, la Tyrell Corporation desarrolló un nuevo tipo de robot llamado Nexus, un ser virtualmente idéntico al hombre y conocido como Replicante.  Los Replicantes Nexus-6 eran superiores en fuerza y agilidad, y al menos iguales en inteligencia, a los ingenieros de genética que los crearon.  En el espacio exterior, los Replicantes fueron usados como trabajadores esclavos en la arriesgada exploración y colonización de otros planetas.  Después de la sangrienta rebelión de un equipo de combate de Nexus-6 en una colonia sideral, los Replicantes fueron declarados proscritos en la Tierra bajo pena de muerte.  Brigadas de policías especiales, con el nombre de Unidades de Blade Runners, tenían órdenes de tirar a matar al ver a cualquier Replicante invasor.  A esto no se le llamó ejecución, se le llamó retiro.",
-    "poster": "https://image.tmdb.org/t/p/w500/pBA2J6iQMiP5Zd4ewMKdOWfq1HV.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/2spEHYDcyE9r9mS7AFEscfKVDzO.jpg",
-    "category": "Película",
-    "genres": [
-      "Ciencia ficción",
-      "Drama",
-      "Suspense"
-    ],
-    "year": "1982",
-    "rating": "7.9",
-    "updated": "2027-01-01 21:01:22",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1100099,
-    "title": "Vivir el momento",
-    "plot": "Almut y Tobias se conocen en un encuentro inesperado que cambia sus vidas. A través de pasajes de su vida en común −se enamoran, construyen un hogar, forman una familia− se nos revela una difícil verdad que amenaza con sacudir sus cimientos. A medida que emprenden un camino que los límites del tiempo desafían, los protagonistas aprenderán a apreciar cada momento del inusual camino que ha tomado su historia de amor, que abarca una década.",
-    "poster": "https://image.tmdb.org/t/p/w500/qBVqPyNLdjMmQNzZFBZaBY1BDgL.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/4t8IXJF4umwCfbdpeKLvlN3zkKp.jpg",
-    "category": "Película",
-    "genres": [
-      "Romance",
-      "Drama"
-    ],
-    "year": "2024",
-    "rating": "7.2",
-    "updated": "2027-01-01 21:01:22",
-    "type": "movie"
-  },
-  {
-    "tmdb": 10719,
-    "title": "Elf",
-    "plot": "Una Nochebuena, en un orfanato, un bebé gatea dentro del saco de regalos de Santa Claus y acaba en el taller de éste en el Polo Norte. Aunque allí es adoptado y educado como un elfo, al crecer, se hace tres veces más grande que los habitantes de la región. Parece claro que nunca encajará en el mundo de los elfos; lo que necesita es encontrar a su verdadera familia. Con esta intención viaja a Nueva York, donde descubrirá que la vida no consiste sólo en patinar y comer dulces; así que vuelve a sentirse otra vez fuera lugar. Consigue, no obstante, encontrar a su padre, Walter, un editor de libros infantiles adicto al trabajo y al dinero que figura en la lista negra de Santa Claus. Buddy también encuentra a una nueva madre y descubre que su hermanastro de diez años no cree en los elfos ni en Santa Claus ni en las Navidades. En realidad todo el mundo parece haber olvidado el verdadero significado de la Navidad.",
-    "poster": "https://image.tmdb.org/t/p/w500/iJrvkckDP7MKfimogB6lNUfQRx.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
-    "category": "Película",
-    "genres": [
-      "Comedia",
-      "Familia",
-      "Fantasía"
-    ],
-    "year": "2003",
-    "rating": "6.6",
-    "updated": "2027-01-01 21:01:22",
-    "type": "movie"
-  },
-  {
     "tmdb": 1437696,
     "title": "Fatherland",
     "plot": "En 1949, Thomas Mann, premio Nobel de Literatura, regresa por primera vez a Alemania tras el final de la guerra, acompañado por su hija Erika (actriz, escritora y piloto de rallies). A bordo de un Buick negro, emprenden un viaje duro por el país que abandonaron dieciséis años antes, cuando los nazis llegaron al poder. Desde Fráncfort (bajo control estadounidense) hasta Weimar (bajo control soviético), padre e hija atraviesan una Alemania en ruinas, ya partida en dos por la Guerra Fría.",
@@ -797,18 +825,268 @@
     "type": "movie"
   },
   {
-    "tmdb": 13511,
-    "title": "Rawhead Rex",
-    "plot": "Howard Hallenbeck es un antropólogo especializado en culturas precristianas que se encuentra de gira por Irlanda con su mujer y dos hijos realizando un importante estudio centrado en la presencia de indicios paganos en las antiguas iglesias rurales. No es fácil compaginar la exigente vida familiar con su pasión, pero en su momento optó con llevarlos consigo a modo de sugerentes vacaciones para ellos mientras él se dedicaba a su estudio. Lo que no sabía es que en uno de los muchos pueblos que iba a visitar, un semidios primigenio se iba a alzar en un sembrado para comenzar una antigua batalla contra la Cristiandad, y él y su familia, sin pretenderlo, iban a quedar atrapados en medio…",
-    "poster": "https://image.tmdb.org/t/p/w500/iaUdeKLtKBuZJavToGiRHySXAPA.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/gZrZnrHTA8NsLnvM673hLRAknt6.jpg",
+    "tmdb": 4512,
+    "title": "El asesinato de Jesse James por el cobarde Robert Ford",
+    "plot": "Narra la historia del más famoso forajido del oeste americano, el carismático e impredecible pistolero Jesse James, un bandolero sudista hijo de un predicador. Mientras Jesse planea su próximo gran robo, declara la guerra a sus enemigos, quienes intentan hacerse con la recompensa -y la gloria- que implicaría su captura. Pero la amenaza más importante a su vida puede que venga de aquellos en quienes más confia.",
+    "poster": "https://image.tmdb.org/t/p/w500/azrNQgdyBczVjLwqYqefPf3Vg6X.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/3HvQ5PaxwQJEiRSZD5AyVuqEiNn.jpg",
+    "category": "Película",
+    "genres": [
+      "Drama",
+      "Western"
+    ],
+    "year": "2007",
+    "rating": "7.0",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 81796,
+    "title": "MS1: Máxima seguridad",
+    "plot": "La MS1 es una prisión experimental en el espacio, que orbita a 50 millas de la Tierra, donde los 500 criminales más peligrosos del planeta se encuentran retenidos en un estado de “letargo” inducido. A la cabeza de una misión humanitaria, la hija del presidente de los Estados Unidos, Emilie Warnock (Maggie Grace) llega a bordo de la prisión justo antes del estallido de un motín. Emilie y los trabajadores de la MS1 son tomados como rehenes por los violentos internos. El presidente Warnock decide enviar al agente Snow (Guy Pierce) a la MS1 con la única misión de salvar a Emilie a toda costa. Snow es un convicto encerrado por conspiración y espionaje contra los Estados Unidos.",
+    "poster": "https://image.tmdb.org/t/p/w500/q5TsJWh87UHYyb5AIxAwQOsSwxF.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/iN68wpJYwZ6NwQwYMlrPNtJUBxM.jpg",
+    "category": "Película",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Ciencia ficción"
+    ],
+    "year": "2012",
+    "rating": "5.9",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1329016,
+    "title": "Tony",
+    "plot": "Biopic del célebre chef Anthony Bourdain durante un verano en sus primeros años en la cocina mucho antes de la fama.",
+    "poster": "https://image.tmdb.org/t/p/w500/6k9I5gJioRFXLTs3KEDGOmyLM89.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/uQvz6NdyhoWE6dMurFn0BriLIv9.jpg",
+    "category": "Película",
+    "genres": [
+      "Drama",
+      "Comedia"
+    ],
+    "year": "2026",
+    "rating": "7.1",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1195518,
+    "title": "Maldita trinidad",
+    "plot": "Los secretos enterrados de un pueblo de Montana en la década de 1870 provocan una oleada de violencia cuando un joven regresa para reclamar su legado y queda atrapado entre un sheriff decidido a mantener el orden y un misterioso extraño empeñado en destruirlo.",
+    "poster": "https://image.tmdb.org/t/p/w500/jyE4XUQLlApI0sqfbrY9i5zgFs8.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/hyc9gq0Oq5THKak7tB7oqC2Rd6z.jpg",
+    "category": "Película",
+    "genres": [
+      "Western",
+      "Aventura",
+      "Crimen"
+    ],
+    "year": "2025",
+    "rating": "6.2",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 47957,
+    "title": "Madman",
+    "plot": "Durante un campamento de verano, los monitores cuentan la leyenda de un asesino en serie llamado Marz el loco. Tras pronunciar su nombre, Marz reaparece con la intención de acabar con todo aquel que se le ponga por delante.",
+    "poster": "https://image.tmdb.org/t/p/w500/hHNNulvZU6buxDXkUCLhLbDEeab.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/nYLlApF2ucvJJ2p2yxVYg1bOqql.jpg",
+    "category": "Película",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "year": "1981",
+    "rating": "5.0",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 29425,
+    "title": "Los Crazies",
+    "plot": "Una plaga biológica ataca un pueblo de Pennsylvania. El ejército es llamado a contenerla, pero la gente, afectada por la enfermedad, se rebela y atenta contra los soldados.",
+    "poster": "https://image.tmdb.org/t/p/w500/slf10U2dDFQrdvVTAX6HHNIEbIv.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/7jj05YOKmFP7WUwxX3j56cl4I79.jpg",
+    "category": "Película",
+    "genres": [
+      "Ciencia ficción",
+      "Terror",
+      "Acción"
+    ],
+    "year": "1973",
+    "rating": "6.0",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 11,
+    "title": "La guerra de las galaxias",
+    "plot": "La princesa Leia, líder del movimiento rebelde que desea reinstaurar la República en la galaxia en los tiempos ominosos del Imperio, es capturada por las malévolas Fuerzas Imperiales, capitaneadas por el implacable Darth Vader, el sirviente más fiel del emperador. El intrépido Luke Skywalker, ayudado por Han Solo, capitán de la nave espacial \"El Halcón Milenario\", y los androides, R2D2 y C3PO, serán los encargados de luchar contra el enemigo y rescatar a la princesa para volver a instaurar la justicia en el seno de la Galaxia.",
+    "poster": "https://image.tmdb.org/t/p/w500/ahT4ObS7XKedQkOSpGr1wQ97aKA.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
+    "category": "Película",
+    "genres": [
+      "Aventura",
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "year": "1977",
+    "rating": "8.2",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 30931,
+    "title": "La oscura noche del espantapajaros",
+    "plot": "Un joven con retraso mental es objeto de burla de todos en el pueblo donde vive, donde sólo una amiga le hace caso y juega con él. Cuando la niña aparece muerta, es acusado de su muerte, por lo que el joven huye disfrazándose de espantapájaros. Pero un grupo de hombres del pueblo lo encuentra...",
+    "poster": "https://image.tmdb.org/t/p/w500/1fwL3E1RQH5bPPCtAQoMaDcilfh.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/r87fqhLLQnXmpBdLVEv4EIHnMbb.jpg",
+    "category": "Película",
+    "genres": [
+      "Terror",
+      "Película de TV"
+    ],
+    "year": "1981",
+    "rating": "6.5",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 24124,
+    "title": "La quema",
+    "plot": "La historia comienza en Camp Blackfoot donde unos niños tratan de hacer una broma al conserje, pero la situación se sale de control y da como resultado una antorcha humana con el cuerpo de Cropsy quien queda gravemente herido y desfigurado aunque se salva pasando 5 años en el hospital recuperandose e incluso recibiendo injertos de piel sin éxito.",
+    "poster": "https://image.tmdb.org/t/p/w500/vOdHjJ6Z2fKqIFECRJk1he1x2As.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/hkt9cbyS3gRkiBqc9a8oukd3oXt.jpg",
     "category": "Película",
     "genres": [
       "Terror"
     ],
-    "year": "1986",
-    "rating": "5.1",
-    "updated": "2027-01-01 21:01:22",
+    "year": "1981",
+    "rating": "6.1",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 274870,
+    "title": "Passengers",
+    "plot": "Una nave espacial, que viaja a un planeta lejano transportando a miles de personas, tiene una avería en una de las cápsulas de hibernación tras el impacto con un gran meteorito. Como resultado, un pasajero se despierta noventa años antes del final del viaje.",
+    "poster": "https://image.tmdb.org/t/p/w500/iLMtX4MGl8WjKCPfMgCdDuceOth.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/gHz4ZQytRs8YGrqFMwB3Vrr8pig.jpg",
+    "category": "Película",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Ciencia ficción"
+    ],
+    "year": "2016",
+    "rating": "6.9",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 13153,
+    "title": "Rapid fire",
+    "plot": "Jake Lo, un joven estudiante, es testigo de un asesinato, por lo que se convierte en el objetivo de un gran traficante de drogas al que su testimonio podría llevar a la cárcel. Traicionado por los agentes federales que debían protegerlo, su único aliado será Ryan, un honesto policía de Chicago, que fue amigo de su padre. Ambos unirán sus fuerzas para limpiar el nombre de Jake y detener al traficante.",
+    "poster": "https://image.tmdb.org/t/p/w500/7i2XsDbKtAdBD2TANVvAXG7MOrh.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ECILueM2qNRK0eSNMr6OtldZcA.jpg",
+    "category": "Película",
+    "genres": [
+      "Acción",
+      "Suspense",
+      "Crimen",
+      "Drama"
+    ],
+    "year": "1992",
+    "rating": "6.4",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 11974,
+    "title": "No matarás... al vecino",
+    "plot": "En un típico vecindario norteamericano de los suburbios llegan unos vecinos nuevos a instalarse al lado de la casa de Ray Peterson. Pero estos nuevos vecinos son realmente extraños: nadie los ha visto y por la noche se pueden escuchar extraños sonidos provenientes del sótano. Lo único que conocen es su apellido: los Klopeks. Un día Walter, un anciano del vecindario, desaparece y todos comienzan a sospechar de ellos.",
+    "poster": "https://image.tmdb.org/t/p/w500/zbQPkq3vTd25Iyg1kYK67r80Jht.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/pyeknyOKRLBd4ROOeYL6kV103ov.jpg",
+    "category": "Película",
+    "genres": [
+      "Comedia",
+      "Terror",
+      "Suspense"
+    ],
+    "year": "1989",
+    "rating": "6.7",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 644,
+    "title": "A.I. Inteligencia Artificial",
+    "plot": "En un futuro donde los avances científicos hacen posible la existencia, los humanos confían todos los aspectos de sus vidas a sofisticados robots denominados Mecas. La emoción es la última frontera en la evolución de las máquinas. Pero cuando un avanzado niño robótico llamado David es programado para amar, los humanos no están preparados para las consecuencias.",
+    "poster": "https://image.tmdb.org/t/p/w500/jgaXSoBDx3LTUlazeYvKwG0WuPB.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2tQ0Uhav10ay7jOX6QoqvbtGljB.jpg",
+    "category": "Película",
+    "genres": [
+      "Drama",
+      "Ciencia ficción",
+      "Aventura"
+    ],
+    "year": "2001",
+    "rating": "7.0",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1242011,
+    "title": "Together",
+    "plot": "Una pareja con problemas en su relación se muda al campo, donde descubren una cueva con una fuerza sobrenatural. Al beber agua de la cueva, comienzan a experimentar transformaciones físicas y emocionales que reflejan su codependencia.",
+    "poster": "https://image.tmdb.org/t/p/w500/pp2ho64ah9W9jCCIHavXUCuqISr.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/39Niij05MXfibXBsHiUU0Ml0POX.jpg",
+    "category": "Película",
+    "genres": [
+      "Terror",
+      "Romance"
+    ],
+    "year": "2025",
+    "rating": "6.8",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 39982,
+    "title": "Pánico antes del amanecer",
+    "plot": "Cinco campistas llegan a una montaña de excursión con la intención de pasar unos días en la naturaleza. El guarda forestal les avisa de que es mejor que no vayan porque no es un lugar muy propicio para acampar.\r Los jóvenes deciden ignorar al guarda y al llegar a la zona de acampada empiezan a ocurrir extraños sucesos mientras tienen la sensación de que alguien los observa.",
+    "poster": "https://image.tmdb.org/t/p/w500/975V4LmgC47r29u3n00Gjgpj1cE.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/dqHOhehf6Nr4aCcGF4Sae5196EC.jpg",
+    "category": "Película",
+    "genres": [
+      "Terror",
+      "Suspense"
+    ],
+    "year": "1981",
+    "rating": "5.9",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 40451,
+    "title": "El mutilador",
+    "plot": "Durante la limpieza del rifle de su padre, Ed dispara accidentalmente a su madre y muere. Su padre no se lo perdonará. Pasan los años y Ed vive separado de su padre hasta que recibe un mensaje diciendo que debe visitarlo en una casa de playa remota. Ed y sus amigos aprovechan para ir a la casa de playa a pasar sus vacaciones. El padre de Ed se ha vuelto totalmente desquiciado en el tiempo que ha pasado solo y buscará su venganza...",
+    "poster": "https://image.tmdb.org/t/p/w500/lXa00Fn65CGxYP8q5kir0EJl2R8.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ap6Mni6kKx0hMxkoPdGLObOEqjR.jpg",
+    "category": "Película",
+    "genres": [
+      "Terror",
+      "Misterio",
+      "Suspense"
+    ],
+    "year": "1985",
+    "rating": "5.0",
+    "updated": "2027-01-01 20:01:17",
     "type": "movie"
   },
   {
@@ -824,6 +1102,559 @@
       "Suspense"
     ],
     "year": "1965",
+    "rating": "6.6",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 670266,
+    "title": "Temblores 7: Shrieker Island",
+    "plot": "Los graboides son llevados ilegalmente a un nuevo resort en una isla por un playboy rico como una forma peligrosa de caza de trofeos, y Burt Gummer interviene para salvar el día.",
+    "poster": "https://image.tmdb.org/t/p/w500/9IjdhmIVs99V3iiF0Gz6yElsU9p.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/5gCBJuXCjP1PCuHT3XzTq1bL81d.jpg",
+    "category": "Película",
+    "genres": [
+      "Comedia",
+      "Terror",
+      "Ciencia ficción"
+    ],
+    "year": "2020",
+    "rating": "6.0",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 10547,
+    "title": "Han llegado",
+    "plot": "Un astrofísico que trabaja para la NASA, capta unas extrañas señales procedentes del espacio, que aparentemente encierran un mensaje inteligente. Pero cuando informa del hecho a sus superiores, es despedido. Después de localizar unas señales similares que se emiten desde México, el científico decide viajar a ese país con el fin de investigar el origen de las mismas. Allí descubre que los extraterrestres han llegado a la Tierra.",
+    "poster": "https://image.tmdb.org/t/p/w500/dK0iopuhTjLaEaZQreyVVyg5vQs.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/dbFQUKS3jBOR61dQ3VDOk7FJff8.jpg",
+    "category": "Película",
+    "genres": [
+      "Ciencia ficción",
+      "Suspense",
+      "Misterio"
+    ],
+    "year": "1996",
+    "rating": "6.0",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1400940,
+    "title": "Clayface",
+    "plot": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente desfigurado. Abandonado por su equipo y sin nada que perder, Matt busca un tratamiento celular vanguardista que, milagrosamente, le devuelve su aspecto anterior… pero que también afecta inesperadamente a su percepción de la realidad, sumiéndolo en una espiral destructiva de venganza que lo consume por completo.",
+    "poster": "https://image.tmdb.org/t/p/w500/avCm6vJzdIz9SCIZJ2CuBupGWDQ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
+    "category": "Película",
+    "genres": [
+      "Terror",
+      "Suspense",
+      "Ciencia ficción"
+    ],
+    "year": "2026",
+    "rating": "7.7",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 716309,
+    "title": "Kill",
+    "plot": "La historia se centra en tres hermanos y su violento padre que viven en un bosque remoto. Los hermanos intentan matar a su padre durante una expedición de caza, pero esto comienza un juego mortal del gato y el ratón.",
+    "poster": "https://image.tmdb.org/t/p/w500/mvQVUZ4CNJO2FSb0miNpHM9HhDo.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/fQe4qvRarfjknY4Cs3upeW3I5DU.jpg",
+    "category": "Película",
+    "genres": [
+      "Suspense",
+      "Terror",
+      "Drama"
+    ],
+    "year": "2024",
+    "rating": "5.6",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 9336,
+    "title": "Loca academia de policía",
+    "plot": "En la academia de policía están a punto de finalizar sus pruebas preparatorias para el cuerpo un numeroso grupo de veteranos. Durante un tiempo, coinciden con los novatos de nuevo ingreso, que serán el centro de un montón de bromas que muchas veces se lo harán pasar muy mal.",
+    "poster": "https://image.tmdb.org/t/p/w500/wmphZLnqARmCvjFvYkBAMhlsmNl.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/AvfJxuWi0vMN5Nm9t5S3lfYLbch.jpg",
+    "category": "Película",
+    "genres": [
+      "Comedia",
+      "Crimen"
+    ],
+    "year": "1984",
+    "rating": "6.7",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 9461,
+    "title": "Operación Dragón",
+    "plot": "Un joven, experto en artes marciales, es reclutado por el servicio de inteligencia inglés. Su misión es viajar a Hong Kong y desenmascarar las fraudulentas actividades de un hombre de negocios.",
+    "poster": "https://image.tmdb.org/t/p/w500/ssZnHf4cPRJGpQGv9unW8B76nrb.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/xSWgB3VlKagr3mJzRb38H4fGwoo.jpg",
+    "category": "Película",
+    "genres": [
+      "Acción"
+    ],
+    "year": "1973",
+    "rating": "7.4",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 12663,
+    "title": "Red Scorpion",
+    "plot": "Nikolai es un agente soviético que se desplaza a un pais africano con objeto de eliminar al jefe de un grupo guerrillero opuesto al gobierno de la nación. Una vez allí contactará con los rebeldes, para los que se convertirá en un héroe.",
+    "poster": "https://image.tmdb.org/t/p/w500/lDXZPzd0JyYZUjOvUg2azxUDnsZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/gOvT2J5upwmFqiYYZ5z7u6QZokr.jpg",
+    "category": "Película",
+    "genres": [
+      "Aventura",
+      "Acción",
+      "Bélica"
+    ],
+    "year": "1988",
+    "rating": "6",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 17360,
+    "title": "Evasión o victoria",
+    "plot": "Segunda Guerra Mundial, año 1943. El comandante del campo de concentración de Gensdorff (Max von Sydow), que antes de la guerra había formado parte de la selección alemana de fútbol, se interesa por un un grupo de prisioneros que practican este deporte. Se le ocurre entonces la idea de organizar un partido en el que se enfrenten una selección alemana y una selección formada por prisioneros de guerra. Aunque al principio los aliados rechazan la propuesta, al final aceptan el desafío.",
+    "poster": "https://image.tmdb.org/t/p/w500/hO86vqFBAVEoMdO8OsoKn3RwwBQ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/cWOpRLx5Fzz92D3zdesIcsQQxX9.jpg",
+    "category": "Película",
+    "genres": [
+      "Drama",
+      "Bélica"
+    ],
+    "year": "1981",
+    "rating": "6.8",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 788,
+    "title": "Señora Doubtfire: Papá de por vida",
+    "plot": "Willams es padre y esposo. Sus hijos lo consideran un padre maravilloso, pero su mujer está cansada de que se comporte como si también él fuera un niño. Tras un accidentado divorcio, aunque lucha con todas sus fuerzas para conseguir la custodia de los niños, el juez no se la concede. Decide entonces hacerse pasar por una señora mayor para poder ser, al menos, la canguro de sus hijos.",
+    "poster": "https://image.tmdb.org/t/p/w500/8GcpLdN9aiIBH5rnu8VRI4iPxbM.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/xAWx1UGc6LEMpao5FaNxgTNljay.jpg",
+    "category": "Película",
+    "genres": [
+      "Comedia",
+      "Drama",
+      "Familia"
+    ],
+    "year": "1993",
+    "rating": "7.1",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 11905,
+    "title": "En compañía de lobos",
+    "plot": "Tras presenciar la muerte de su hermana bajo las garras de un lobo, la joven Rosaleen regresa a casa de su abuela, lugar donde ella acostumbra a contar historias acerca del hombre lobo y del peligro que entrañan los hombres cejijuntos.",
+    "poster": "https://image.tmdb.org/t/p/w500/11rOxiXdqdm5KyGiGkSxP3VwOh2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/8LMKwSUdHxU8AGPVY7BV4wS5TeQ.jpg",
+    "category": "Película",
+    "genres": [
+      "Terror",
+      "Fantasía"
+    ],
+    "year": "1984",
+    "rating": "6.3",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 871,
+    "title": "El planeta de los simios",
+    "plot": "George Taylor forma parte de una tripulación de astronautas a bordo de una nave espacial -en una misión de larga duración- que se estrella en un planeta desconocido y aparentemente carente de vida inteligente. Sin embargo, pronto se da cuenta de que el lugar está gobernado por una raza de simios inteligentes que esclavizan a los seres humanos, que carecen de la facultad del habla. Cuando su líder, el doctor Zaius, descubre con horror la facultad de hablar de Taylor, decide que lo mejor es exterminarlo.",
+    "poster": "https://image.tmdb.org/t/p/w500/pMLpuzyeXFsttiW0dHzJLH5FXyK.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/5t6ImiTApy90YJ2QgYOCkjeav58.jpg",
+    "category": "Película",
+    "genres": [
+      "Ciencia ficción",
+      "Aventura",
+      "Drama",
+      "Acción"
+    ],
+    "year": "1968",
+    "rating": "7.6",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 32275,
+    "title": "Duelo al sol",
+    "plot": "Pearl Chavez es una hermosa mestiza que se convierte en ahijada del primer amor de su fallecido padre, y se ve disputada por sus dos hijos.",
+    "poster": "https://image.tmdb.org/t/p/w500/nBVoOG3GMGmDXrqhSE1Ct9Z4VK5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ba8DZrIURluSsTPuabrBkux4Mcs.jpg",
+    "category": "Película",
+    "genres": [
+      "Western",
+      "Drama",
+      "Romance"
+    ],
+    "year": "1946",
+    "rating": "6.4",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 14673,
+    "title": "Calles salvajes",
+    "plot": "Una noche, un desagradable altercado entre un grupo de chicas y una banda local de punkis deja a éstos jurando venganza. Ésta no tarda en llegar cuando violan a Heather, una chica joven y muda que no había tenido nada que ver en la disputa. La hermana mayor de ésta, Brenda, empieza una sangrienta caza en la que irá cobrando las presas una a una. Sus armas, una trampa para osos y una ballesta. Las calles pronto se convertirán en un territorio salvaje.",
+    "poster": "https://image.tmdb.org/t/p/w500/4ICYs37cND4Eo2cmLuJVvJsPV7f.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/mYGxfMf1Nc4xmkRPawvdI3mg8l9.jpg",
+    "category": "Película",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Drama"
+    ],
+    "year": "1984",
+    "rating": "6.3",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 10847,
+    "title": "El señor de las moscas",
+    "plot": "Con motivo de una guerra, los niños de una región inglesa son evacuados en avión. Uno de los aparatos sufre una avería y cae al mar, cerca de una isla desierta. Los niños supervivientes llegan a la isla, llevando consigo al piloto que está malherido. En tal circunstancia, no tendrán más remedio que organizarse si quieren sobrevivir... Adaptación de la novela homónima del premio Nobel de literatura William Golding.",
+    "poster": "https://image.tmdb.org/t/p/w500/mB9dtnDqJPZlmBa9E7iVVg7lXQY.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/wQJnGGTqEDXzXbgic2T3kHt0I7a.jpg",
+    "category": "Película",
+    "genres": [
+      "Aventura",
+      "Drama",
+      "Suspense"
+    ],
+    "year": "1990",
+    "rating": "6.4",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1255833,
+    "title": "Whalefall",
+    "plot": "Un buzo decidido a finalmente econtrar a su padre se aventura a las profundidades del Cañón de Monterrey. Pero un inesperado encuentro con un cachalote lo deja atrapado, sin fórma de regresar a la superficie y con solo una hora de oxígeno restante. Allí reflexiona sobre la complicada relación que tenía con su padre ý se da cuenta de que todo lo que le enseñó podría ser la clave para sobrevivir.",
+    "poster": "https://image.tmdb.org/t/p/w500/sNxXmID2GZT4dvQNDbKdTkZPyl6.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
+    "category": "Película",
+    "genres": [
+      "Suspense",
+      "Drama",
+      "Terror"
+    ],
+    "year": "2026",
+    "rating": "7.1",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 984,
+    "title": "Harry el sucio",
+    "plot": "Harry Callahan es un duro policía que se ha criado en la calle. Sus compañeros le llaman Harry el Sucio por sus particulares métodos de lucha contra el crimen y porque siempre se encarga de los trabajos más desagradables. En San Francisco, un francotirador ha matado ya a dos personas. Harry será el encargado de resolver el caso.",
+    "poster": "https://image.tmdb.org/t/p/w500/gJ3VDY75PGksnba8aTOueb5Gtm4.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/mJjOZSaTTqG3an5MkkOX3x18lYX.jpg",
+    "category": "Película",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Suspense"
+    ],
+    "year": "1971",
+    "rating": "7.4",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 10728,
+    "title": "Fausto",
+    "plot": "Relata la historia de un célebre pensador que después de buscar sin descanso la esencia del conocimiento y la verdad oculta de las cosas, es tentado por el diablo y vende su alma.",
+    "poster": "https://image.tmdb.org/t/p/w500/cF5zH7UoRVQDnsvO3mJvWx1ocNw.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/dQbnFqsbtyHS7OD108vuFJiUyzy.jpg",
+    "category": "Película",
+    "genres": [
+      "Fantasía",
+      "Drama",
+      "Terror"
+    ],
+    "year": "1926",
+    "rating": "7.9",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 13183,
+    "title": "Watchmen",
+    "plot": "Estados Unidos, años 80. La Guerra Fría está en su apogeo, y los superhéroes, que antes habían sido admirados, ahora son perseguidos por la ley. Un día aparece muerto uno de ellos, \"El Comediante\", que trabajaba para la CIA. Su amigo Rorschach, el único héroe enmascarado en activo, emprenderá la investigación de su muerte, tras la que se oculta algo muy importante. Esperadísima adaptación del cómic de Alan Moore y Dave Gibbons (1986).",
+    "poster": "https://image.tmdb.org/t/p/w500/bQ1fT5xjhFesHqKe1NgY088yOT8.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/dH7ia3vtkYCa3CBvDnvVjqm9uiQ.jpg",
+    "category": "Película",
+    "genres": [
+      "Misterio",
+      "Acción",
+      "Ciencia ficción"
+    ],
+    "year": "2009",
+    "rating": "7.3",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 597,
+    "title": "Titanic",
+    "plot": "Jack, un joven artista de origen humilde, y Rose, una muchacha de clase alta atrapada en un compromiso que no desea, se conocen durante la travesía inaugural del Titanic, el transatlántico más lujoso de su época. A pesar de las diferencias sociales que los separan, entre ambos surge una intensa historia de amor que cambiará sus vidas para siempre. Sin embargo, su felicidad se verá truncada cuando el barco choque contra un iceberg y comience a hundirse en las gélidas aguas del Atlántico. En medio del caos y la desesperación, Jack y Rose deberán luchar por sobrevivir mientras descubren el verdadero significado del amor, el sacrificio y la esperanza.",
+    "poster": "https://image.tmdb.org/t/p/w500/rBTJZrf5UWaxzg5YJd2eqpeaSvm.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/sCzcYW9h55WcesOqA12cgEr9Exw.jpg",
+    "category": "Película",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "year": "1997",
+    "rating": "7.9",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1131943,
+    "title": "Madden",
+    "plot": "Narra la increíble trayectoria de John Madden junto a su mejor amigo y figura verdaderamente singular, Al Davis: desde su colaboración con los Raiders —con quienes ganaron un Super Bowl— hasta convertirse en la voz más reconocible del fútbol americano y crear la serie de videojuegos Madden NFL, conocida a nivel mundial.",
+    "poster": "https://image.tmdb.org/t/p/w500/z28D4Grs9KBxr6QzDUuRzS6Unpa.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/lRsapglJZIyMfGl8oQyNASlZqDC.jpg",
+    "category": "Película",
+    "genres": [
+      "Drama",
+      "Comedia"
+    ],
+    "year": "2026",
+    "rating": "6.3",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 28794,
+    "title": "Aquella casa al lado del cementerio",
+    "plot": "Norman Boyle, un académico y padre de familia que reside en Nueva York, es asignado para investigar el extraño suicidio de un científico, compañero suyo, llamado Dr. Peterson. Lo único que Norman sabe es que Peterson se trasladó a un viejo caserón de Nueva Inglaterra junto a su amante, para investigar a su antiguo dueño, un tal Dr. Freudstein, y que al final, Peterson mató a su amante y acabó ahorcándose.",
+    "poster": "https://image.tmdb.org/t/p/w500/k9Kc3Qzsp7kQYbQiKE2x6nuivce.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/vdokrAQX8D2SfNY12GB8f3YdCaT.jpg",
+    "category": "Película",
+    "genres": [
+      "Terror"
+    ],
+    "year": "1981",
+    "rating": "6.3",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1694,
+    "title": "Re-Animator",
+    "plot": "Herbert West estudia en Europa métodos regenerativos junto a un conocido científico, que muere en extrañas circunstancias. Herbert viaja a EEUU, donde se matricula en la Miskatonic University. Allí continúa con sus experimentos, que tienen la intención de alcanzar la fórmula que permita reanimar los muertos. Su compañero de piso Dan y la novia de éste, Megan, se verán envueltos en el macabro proyecto.",
+    "poster": "https://image.tmdb.org/t/p/w500/zUwzx9mKVugyjYyTNzKhBscscT3.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/xxBV7ZyywpBBEdQbuen7Rp3RIIp.jpg",
+    "category": "Película",
+    "genres": [
+      "Ciencia ficción",
+      "Comedia",
+      "Terror"
+    ],
+    "year": "1985",
+    "rating": "7.0",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 2153,
+    "title": "Driver",
+    "plot": "Narra la arriesgada lucha de un detective por cazar a su eterno y malvado enemigo, un conductor que se ha escapado de las manos de la justicia y que es enormemente peligroso.",
+    "poster": "https://image.tmdb.org/t/p/w500/iO27iCI707KQJI5Z9fAuEoyQN1U.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/a230MwP4tpOI08vRAQj49gQ4kEX.jpg",
+    "category": "Película",
+    "genres": [
+      "Crimen",
+      "Suspense",
+      "Acción"
+    ],
+    "year": "1978",
+    "rating": "7.1",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 8290,
+    "title": "La gran juerga",
+    "plot": "Segunda Guerra Mundial (1939-1945). Parodia de la ocupación de Francia por los alemanes. Terry-Thomas es un piloto inglés que se encuentra perdido en la Francia ocupada, mientras que Bourvil y Louis de Funès son dos parisinos que, casi involuntariamente, ayudan a la resistencia contra los nazis. Un film que en Francia obtuvo un enorme éxito de taquilla.",
+    "poster": "https://image.tmdb.org/t/p/w500/xQt5dL7uttlVzgyekdY7aFky1HX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/7db8Z5jgPbTErb0bdezzxhI8qg7.jpg",
+    "category": "Película",
+    "genres": [
+      "Comedia",
+      "Bélica"
+    ],
+    "year": "1966",
+    "rating": "7.9",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1961,
+    "title": "Posesión demencial",
+    "plot": "Un pequeño pueblo es asediado por un grupo de demonios después de que unos adolescenetes desaten una antigua maldición. Los habitantes recurrirán al actor Bruce Campbell y se verá inmerso en una película de Serie-B. Pese a sus protestas y su intento de convencer a los habitantes de que tan sólo es un actor, se verá obligado a convertirse en el heroico personaje que suele interpretar y salvar al pueblo.",
+    "poster": "https://image.tmdb.org/t/p/w500/et2f1JBW533ZzYiCEA2T7nwzcs1.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/4U2sPKtmaqe6P9YWBDzmQCs3n3U.jpg",
+    "category": "Película",
+    "genres": [
+      "Comedia",
+      "Terror",
+      "Fantasía"
+    ],
+    "year": "2007",
+    "rating": "5.8",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 916,
+    "title": "Bullitt",
+    "plot": "Frank Bullit es un detective de la policía de San Francisco. Un ambicioso político le encarga que proteja a un fugitivo al que persigue el Sindicato del Crimen de Chicago. Sin embargo, Bullit no puede evitar que sea asesinado. A partir de ese momento, deberá investigar el caso minuciosamente para hallar la clave del misterio.",
+    "poster": "https://image.tmdb.org/t/p/w500/6hwFxbwhAmRoW62FyzcbDfKGKgG.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/glvwKs7zwGh6G3hoCYJexwEfPfT.jpg",
+    "category": "Película",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Suspense"
+    ],
+    "year": "1968",
+    "rating": "7.1",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1228834,
+    "title": "Operación Teherán",
+    "plot": "Tras el final de la guerra en Afganistán, un grupo de exoperadores de la CIA se han quedado marcados por la violencia, el abandono y la culpa. Sin patria ni propósitos a corto plazo, aceptan una última misión y viajan a Teherán para llevar a cabo un golpe arriesgado e ilegal que podría ser su opción para perdonarse a sí mismos o para acabar del todo. Mientras el pasado los persigue y la desconfianza entre ellos va en aumento, la operación se transforma en una prueba moral en la que tendrán que decidir si ser soldados obedientes o son hombres dispuestos a recuperar el control de sus vidas.",
+    "poster": "https://image.tmdb.org/t/p/w500/rgEpt1fpkcydDJ5k6YDX5ogBJV3.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/dJTWIecL2vxsCRl5G0lRhPsfrhc.jpg",
+    "category": "Película",
+    "genres": [
+      "Acción",
+      "Suspense"
+    ],
+    "year": "2026",
+    "rating": "5.8",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1271,
+    "title": "300",
+    "plot": "Adaptación del cómic de Frank Miller (autor del cómic 'Sin City') sobre la famosa batalla de las Termópilas (480 a.C.). El objetivo de Jerjes, emperador de Persia, era la conquista de Grecia, lo que desencadenó las Guerras Médicas. Dada la gravedad de la situación, el rey Leónidas de Esparta (Gerard Butler) y 300 espartanos se enfrentaron a un ejército persa que era inmensamente superior.",
+    "poster": "https://image.tmdb.org/t/p/w500/pNn0t0bvEv3eoneyLu7JaL8rKer.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/lgBZlJ1LHQel5nneNQMoesmvc7l.jpg",
+    "category": "Película",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Bélica"
+    ],
+    "year": "2007",
+    "rating": "7.2",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 9696,
+    "title": "Ichi the Killer",
+    "plot": "Un conocido jefe de la Yakuza (la mafia japonesa) desaparece junto con un botín de 100 millones de yenes. Su mano derecha, el sanguinario y masoquista Kakihara, y el resto del clan, emprenden su búsqueda, ya que no creen que se haya fugado. Para encontrarlo utilizarán todos los métodos que consideren oportunos, ya sea torturando o matando. Así, Kakihara consigue averiguar que lo que pensaban que era una desaparición, es en realidad un asesinato, cometido por un hombre llamado Ichi, un esquizofrénico que cuando pierde el control puede hacer picadillo, literalmente, a cualquiera. Con esto, quiere resarcirse de los traumas de la infancia, aunque lo que consigue es lo contrario. Pero Ichi no esta sólo en esta lucha, le acompañan unos repudiados del clan, destacando a Jijii, que es la cabeza del grupo y quien incita al caos que se organiza.",
+    "poster": "https://image.tmdb.org/t/p/w500/gwF9BGDVZfxvw0I1771avFu1XR8.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/j3P5wkyiigZW8aeogoZoiNIZySL.jpg",
+    "category": "Película",
+    "genres": [
+      "Acción",
+      "Crimen",
+      "Terror"
+    ],
+    "year": "2001",
+    "rating": "6.9",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 10540,
+    "title": "Atmósfera cero",
+    "plot": "En el futuro, un agente de policía es enviado a una remota colonia en Júpiter para investigar la sospechosa muerte de tres obreros en una mina. Su situación se vuelve peligrosa cuando descubre que han muerto a causa de una droga diseñada para aumentar la productividad, pero se niega a abandonar la investigación.",
+    "poster": "https://image.tmdb.org/t/p/w500/253tPnAuC8RZKQvWhBoEPt4iSBR.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/6QbOnOiJTL4phn9Dq2dbKVuqyAH.jpg",
+    "category": "Película",
+    "genres": [
+      "Ciencia ficción",
+      "Acción",
+      "Suspense",
+      "Crimen"
+    ],
+    "year": "1981",
+    "rating": "6.4",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 581392,
+    "title": "Península",
+    "plot": "Cuatro años después de la epidemia zombie, Corea sigue infestada de monstruos y el soldado Jung-seok, que escapó del país, se ve obligado a regresar a Seúl para recuperar un objeto valioso. Allí descubre que hay, todavía, personas sanas en la ciudad. Continuación de la aclamada película de zombis \"Train to Busan\".",
+    "poster": "https://image.tmdb.org/t/p/w500/nrGIZEhaTt5GrIYRvFW4cMWY8du.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/d2UxKyaJ5GgzuHaSsWinFfv3g6L.jpg",
+    "category": "Película",
+    "genres": [
+      "Terror",
+      "Acción",
+      "Suspense",
+      "Aventura"
+    ],
+    "year": "2020",
+    "rating": "6.6",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1368337,
+    "title": "La Odisea",
+    "plot": "Tras la caída de Troya, el legendario rey de Ítaca, Odiseo, emprende un largo y peligroso viaje para regresar junto a su esposa Penélope y su hijo Telémaco. En el camino deberá enfrentarse a criaturas mitológicas, dioses caprichosos y pruebas que pondrán a prueba su ingenio, su resistencia y su humanidad. Mientras tanto, en Ítaca, el futuro de su reino pende de un hilo ante la creciente amenaza de quienes creen que jamás volverá.",
+    "poster": "https://image.tmdb.org/t/p/w500/wLSZhzbKI2lwYkS1uRjHyfi8CPQ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
+    "category": "Película",
+    "genres": [
+      "Aventura",
+      "Acción",
+      "Fantasía"
+    ],
+    "year": "2026",
+    "rating": "8.0",
+    "updated": "2027-01-01 20:01:17",
+    "type": "movie"
+  },
+  {
+    "tmdb": 1375441,
+    "title": "Primetime",
+    "plot": "En 2006, Chris Hansen, presentador de *To Catch a Predator*, se propone hacer historia en la televisión.",
+    "poster": "https://image.tmdb.org/t/p/w500/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
+    "category": "Película",
+    "genres": [
+      "Suspense",
+      "Drama",
+      "Crimen"
+    ],
+    "year": "2026",
     "rating": "6.6",
     "updated": "2027-01-01 20:01:17",
     "type": "movie"
@@ -859,39 +1690,6 @@
     "type": "movie"
   },
   {
-    "tmdb": 39982,
-    "title": "Pánico antes del amanecer",
-    "plot": "Cinco campistas llegan a una montaña de excursión con la intención de pasar unos días en la naturaleza. El guarda forestal les avisa de que es mejor que no vayan porque no es un lugar muy propicio para acampar.\r Los jóvenes deciden ignorar al guarda y al llegar a la zona de acampada empiezan a ocurrir extraños sucesos mientras tienen la sensación de que alguien los observa.",
-    "poster": "https://image.tmdb.org/t/p/w500/975V4LmgC47r29u3n00Gjgpj1cE.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/dqHOhehf6Nr4aCcGF4Sae5196EC.jpg",
-    "category": "Película",
-    "genres": [
-      "Terror",
-      "Suspense"
-    ],
-    "year": "1981",
-    "rating": "5.9",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 11974,
-    "title": "No matarás... al vecino",
-    "plot": "En un típico vecindario norteamericano de los suburbios llegan unos vecinos nuevos a instalarse al lado de la casa de Ray Peterson. Pero estos nuevos vecinos son realmente extraños: nadie los ha visto y por la noche se pueden escuchar extraños sonidos provenientes del sótano. Lo único que conocen es su apellido: los Klopeks. Un día Walter, un anciano del vecindario, desaparece y todos comienzan a sospechar de ellos.",
-    "poster": "https://image.tmdb.org/t/p/w500/zbQPkq3vTd25Iyg1kYK67r80Jht.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/pyeknyOKRLBd4ROOeYL6kV103ov.jpg",
-    "category": "Película",
-    "genres": [
-      "Comedia",
-      "Terror",
-      "Suspense"
-    ],
-    "year": "1989",
-    "rating": "6.7",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
     "tmdb": 1620334,
     "title": "La venganza",
     "plot": "Una esposa une fuerzas con la examante de su marido, y la venganza de ambas se convierte en un viaje caótico pero entrañable hacia la amistad y la aceptación de una misma.",
@@ -905,88 +1703,6 @@
     ],
     "year": "2026",
     "rating": "5.7",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1694,
-    "title": "Re-Animator",
-    "plot": "Herbert West estudia en Europa métodos regenerativos junto a un conocido científico, que muere en extrañas circunstancias. Herbert viaja a EEUU, donde se matricula en la Miskatonic University. Allí continúa con sus experimentos, que tienen la intención de alcanzar la fórmula que permita reanimar los muertos. Su compañero de piso Dan y la novia de éste, Megan, se verán envueltos en el macabro proyecto.",
-    "poster": "https://image.tmdb.org/t/p/w500/zUwzx9mKVugyjYyTNzKhBscscT3.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/xxBV7ZyywpBBEdQbuen7Rp3RIIp.jpg",
-    "category": "Película",
-    "genres": [
-      "Ciencia ficción",
-      "Comedia",
-      "Terror"
-    ],
-    "year": "1985",
-    "rating": "7.0",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1131943,
-    "title": "Madden",
-    "plot": "Narra la increíble trayectoria de John Madden junto a su mejor amigo y figura verdaderamente singular, Al Davis: desde su colaboración con los Raiders —con quienes ganaron un Super Bowl— hasta convertirse en la voz más reconocible del fútbol americano y crear la serie de videojuegos Madden NFL, conocida a nivel mundial.",
-    "poster": "https://image.tmdb.org/t/p/w500/z28D4Grs9KBxr6QzDUuRzS6Unpa.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/lRsapglJZIyMfGl8oQyNASlZqDC.jpg",
-    "category": "Película",
-    "genres": [
-      "Drama",
-      "Comedia"
-    ],
-    "year": "2026",
-    "rating": "6.3",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 13153,
-    "title": "Rapid fire",
-    "plot": "Jake Lo, un joven estudiante, es testigo de un asesinato, por lo que se convierte en el objetivo de un gran traficante de drogas al que su testimonio podría llevar a la cárcel. Traicionado por los agentes federales que debían protegerlo, su único aliado será Ryan, un honesto policía de Chicago, que fue amigo de su padre. Ambos unirán sus fuerzas para limpiar el nombre de Jake y detener al traficante.",
-    "poster": "https://image.tmdb.org/t/p/w500/7i2XsDbKtAdBD2TANVvAXG7MOrh.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ECILueM2qNRK0eSNMr6OtldZcA.jpg",
-    "category": "Película",
-    "genres": [
-      "Acción",
-      "Suspense",
-      "Crimen",
-      "Drama"
-    ],
-    "year": "1992",
-    "rating": "6.4",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 24124,
-    "title": "La quema",
-    "plot": "La historia comienza en Camp Blackfoot donde unos niños tratan de hacer una broma al conserje, pero la situación se sale de control y da como resultado una antorcha humana con el cuerpo de Cropsy quien queda gravemente herido y desfigurado aunque se salva pasando 5 años en el hospital recuperandose e incluso recibiendo injertos de piel sin éxito.",
-    "poster": "https://image.tmdb.org/t/p/w500/vOdHjJ6Z2fKqIFECRJk1he1x2As.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/hkt9cbyS3gRkiBqc9a8oukd3oXt.jpg",
-    "category": "Película",
-    "genres": [
-      "Terror"
-    ],
-    "year": "1981",
-    "rating": "6.1",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 4512,
-    "title": "El asesinato de Jesse James por el cobarde Robert Ford",
-    "plot": "Narra la historia del más famoso forajido del oeste americano, el carismático e impredecible pistolero Jesse James, un bandolero sudista hijo de un predicador. Mientras Jesse planea su próximo gran robo, declara la guerra a sus enemigos, quienes intentan hacerse con la recompensa -y la gloria- que implicaría su captura. Pero la amenaza más importante a su vida puede que venga de aquellos en quienes más confia.",
-    "poster": "https://image.tmdb.org/t/p/w500/azrNQgdyBczVjLwqYqefPf3Vg6X.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/3HvQ5PaxwQJEiRSZD5AyVuqEiNn.jpg",
-    "category": "Película",
-    "genres": [
-      "Drama",
-      "Western"
-    ],
-    "year": "2007",
-    "rating": "7.0",
     "updated": "2027-01-01 20:01:17",
     "type": "movie"
   },
@@ -1007,23 +1723,6 @@
     "type": "movie"
   },
   {
-    "tmdb": 12663,
-    "title": "Red Scorpion",
-    "plot": "Nikolai es un agente soviético que se desplaza a un pais africano con objeto de eliminar al jefe de un grupo guerrillero opuesto al gobierno de la nación. Una vez allí contactará con los rebeldes, para los que se convertirá en un héroe.",
-    "poster": "https://image.tmdb.org/t/p/w500/lDXZPzd0JyYZUjOvUg2azxUDnsZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/gOvT2J5upwmFqiYYZ5z7u6QZokr.jpg",
-    "category": "Película",
-    "genres": [
-      "Aventura",
-      "Acción",
-      "Bélica"
-    ],
-    "year": "1988",
-    "rating": "6",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
     "tmdb": 340102,
     "title": "Los nuevos mutantes",
     "plot": "Cinco jóvenes mutantes que acaban de descubrir sus habilidades, son encerrados en unas instalaciones secretas contra su voluntad y luchan por escapar de su pasado y salvarse a sí mismos.",
@@ -1040,54 +1739,6 @@
     "type": "movie"
   },
   {
-    "tmdb": 2153,
-    "title": "Driver",
-    "plot": "Narra la arriesgada lucha de un detective por cazar a su eterno y malvado enemigo, un conductor que se ha escapado de las manos de la justicia y que es enormemente peligroso.",
-    "poster": "https://image.tmdb.org/t/p/w500/iO27iCI707KQJI5Z9fAuEoyQN1U.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/a230MwP4tpOI08vRAQj49gQ4kEX.jpg",
-    "category": "Película",
-    "genres": [
-      "Crimen",
-      "Suspense",
-      "Acción"
-    ],
-    "year": "1978",
-    "rating": "7.1",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 30931,
-    "title": "La oscura noche del espantapajaros",
-    "plot": "Un joven con retraso mental es objeto de burla de todos en el pueblo donde vive, donde sólo una amiga le hace caso y juega con él. Cuando la niña aparece muerta, es acusado de su muerte, por lo que el joven huye disfrazándose de espantapájaros. Pero un grupo de hombres del pueblo lo encuentra...",
-    "poster": "https://image.tmdb.org/t/p/w500/1fwL3E1RQH5bPPCtAQoMaDcilfh.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/r87fqhLLQnXmpBdLVEv4EIHnMbb.jpg",
-    "category": "Película",
-    "genres": [
-      "Terror",
-      "Película de TV"
-    ],
-    "year": "1981",
-    "rating": "6.5",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 28794,
-    "title": "Aquella casa al lado del cementerio",
-    "plot": "Norman Boyle, un académico y padre de familia que reside en Nueva York, es asignado para investigar el extraño suicidio de un científico, compañero suyo, llamado Dr. Peterson. Lo único que Norman sabe es que Peterson se trasladó a un viejo caserón de Nueva Inglaterra junto a su amante, para investigar a su antiguo dueño, un tal Dr. Freudstein, y que al final, Peterson mató a su amante y acabó ahorcándose.",
-    "poster": "https://image.tmdb.org/t/p/w500/k9Kc3Qzsp7kQYbQiKE2x6nuivce.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/vdokrAQX8D2SfNY12GB8f3YdCaT.jpg",
-    "category": "Película",
-    "genres": [
-      "Terror"
-    ],
-    "year": "1981",
-    "rating": "6.3",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
     "tmdb": 16372,
     "title": "Suspense",
     "plot": "Una puritana institutriz es contratada para hacerse cargo de la educación de dos niños huérfanos que viven en una apartada mansión rural. Pronto empieza a sospechar que los antiguos criados, muertos hace tiempo, ejercen todavía una perniciosa influencia en la vida de los niños.",
@@ -1100,37 +1751,6 @@
     ],
     "year": "1961",
     "rating": "7.5",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 9461,
-    "title": "Operación Dragón",
-    "plot": "Un joven, experto en artes marciales, es reclutado por el servicio de inteligencia inglés. Su misión es viajar a Hong Kong y desenmascarar las fraudulentas actividades de un hombre de negocios.",
-    "poster": "https://image.tmdb.org/t/p/w500/ssZnHf4cPRJGpQGv9unW8B76nrb.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/xSWgB3VlKagr3mJzRb38H4fGwoo.jpg",
-    "category": "Película",
-    "genres": [
-      "Acción"
-    ],
-    "year": "1973",
-    "rating": "7.4",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 597,
-    "title": "Titanic",
-    "plot": "Jack, un joven artista de origen humilde, y Rose, una muchacha de clase alta atrapada en un compromiso que no desea, se conocen durante la travesía inaugural del Titanic, el transatlántico más lujoso de su época. A pesar de las diferencias sociales que los separan, entre ambos surge una intensa historia de amor que cambiará sus vidas para siempre. Sin embargo, su felicidad se verá truncada cuando el barco choque contra un iceberg y comience a hundirse en las gélidas aguas del Atlántico. En medio del caos y la desesperación, Jack y Rose deberán luchar por sobrevivir mientras descubren el verdadero significado del amor, el sacrificio y la esperanza.",
-    "poster": "https://image.tmdb.org/t/p/w500/rBTJZrf5UWaxzg5YJd2eqpeaSvm.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/sCzcYW9h55WcesOqA12cgEr9Exw.jpg",
-    "category": "Película",
-    "genres": [
-      "Drama",
-      "Romance"
-    ],
-    "year": "1997",
-    "rating": "7.9",
     "updated": "2027-01-01 20:01:17",
     "type": "movie"
   },
@@ -1219,40 +1839,6 @@
     "type": "movie"
   },
   {
-    "tmdb": 13183,
-    "title": "Watchmen",
-    "plot": "Estados Unidos, años 80. La Guerra Fría está en su apogeo, y los superhéroes, que antes habían sido admirados, ahora son perseguidos por la ley. Un día aparece muerto uno de ellos, \"El Comediante\", que trabajaba para la CIA. Su amigo Rorschach, el único héroe enmascarado en activo, emprenderá la investigación de su muerte, tras la que se oculta algo muy importante. Esperadísima adaptación del cómic de Alan Moore y Dave Gibbons (1986).",
-    "poster": "https://image.tmdb.org/t/p/w500/bQ1fT5xjhFesHqKe1NgY088yOT8.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/dH7ia3vtkYCa3CBvDnvVjqm9uiQ.jpg",
-    "category": "Película",
-    "genres": [
-      "Misterio",
-      "Acción",
-      "Ciencia ficción"
-    ],
-    "year": "2009",
-    "rating": "7.3",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1400940,
-    "title": "Clayface",
-    "plot": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente desfigurado. Abandonado por su equipo y sin nada que perder, Matt busca un tratamiento celular vanguardista que, milagrosamente, le devuelve su aspecto anterior… pero que también afecta inesperadamente a su percepción de la realidad, sumiéndolo en una espiral destructiva de venganza que lo consume por completo.",
-    "poster": "https://image.tmdb.org/t/p/w500/avCm6vJzdIz9SCIZJ2CuBupGWDQ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
-    "category": "Película",
-    "genres": [
-      "Terror",
-      "Suspense",
-      "Ciencia ficción"
-    ],
-    "year": "2026",
-    "rating": "7.7",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
     "tmdb": 923,
     "title": "Zombi",
     "plot": "La epidemia que hace resucitar a los muertos convertidos en seres ávidos de carne humana se ha extendido, llegando al punto en el que varias ciudades han quedado prácticamente desiertas. Los supervivientes deben refugiarse en zonas militares ya que los zombies no dudan en acabar con sus propios familiares…",
@@ -1285,23 +1871,6 @@
     "type": "movie"
   },
   {
-    "tmdb": 32275,
-    "title": "Duelo al sol",
-    "plot": "Pearl Chavez es una hermosa mestiza que se convierte en ahijada del primer amor de su fallecido padre, y se ve disputada por sus dos hijos.",
-    "poster": "https://image.tmdb.org/t/p/w500/nBVoOG3GMGmDXrqhSE1Ct9Z4VK5.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ba8DZrIURluSsTPuabrBkux4Mcs.jpg",
-    "category": "Película",
-    "genres": [
-      "Western",
-      "Drama",
-      "Romance"
-    ],
-    "year": "1946",
-    "rating": "6.4",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
     "tmdb": 507086,
     "title": "Jurassic World: Dominion",
     "plot": "Cuatro años después de la destrucción de Isla Nublar, los dinosaurios conviven – y cazan – con los seres humanos en todo el mundo. Este frágil equilibrio cambiará el futuro y decidirá, de una vez por todas, si los seres humanos seguirán en la cúspide de los depredadores en un planeta que comparten con los animales más temibles de la creación.",
@@ -1315,142 +1884,6 @@
     ],
     "year": "2022",
     "rating": "6.5",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 10847,
-    "title": "El señor de las moscas",
-    "plot": "Con motivo de una guerra, los niños de una región inglesa son evacuados en avión. Uno de los aparatos sufre una avería y cae al mar, cerca de una isla desierta. Los niños supervivientes llegan a la isla, llevando consigo al piloto que está malherido. En tal circunstancia, no tendrán más remedio que organizarse si quieren sobrevivir... Adaptación de la novela homónima del premio Nobel de literatura William Golding.",
-    "poster": "https://image.tmdb.org/t/p/w500/mB9dtnDqJPZlmBa9E7iVVg7lXQY.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/wQJnGGTqEDXzXbgic2T3kHt0I7a.jpg",
-    "category": "Película",
-    "genres": [
-      "Aventura",
-      "Drama",
-      "Suspense"
-    ],
-    "year": "1990",
-    "rating": "6.4",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 40451,
-    "title": "El mutilador",
-    "plot": "Durante la limpieza del rifle de su padre, Ed dispara accidentalmente a su madre y muere. Su padre no se lo perdonará. Pasan los años y Ed vive separado de su padre hasta que recibe un mensaje diciendo que debe visitarlo en una casa de playa remota. Ed y sus amigos aprovechan para ir a la casa de playa a pasar sus vacaciones. El padre de Ed se ha vuelto totalmente desquiciado en el tiempo que ha pasado solo y buscará su venganza...",
-    "poster": "https://image.tmdb.org/t/p/w500/lXa00Fn65CGxYP8q5kir0EJl2R8.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/ap6Mni6kKx0hMxkoPdGLObOEqjR.jpg",
-    "category": "Película",
-    "genres": [
-      "Terror",
-      "Misterio",
-      "Suspense"
-    ],
-    "year": "1985",
-    "rating": "5.0",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1255833,
-    "title": "Whalefall",
-    "plot": "Un buzo decidido a finalmente econtrar a su padre se aventura a las profundidades del Cañón de Monterrey. Pero un inesperado encuentro con un cachalote lo deja atrapado, sin fórma de regresar a la superficie y con solo una hora de oxígeno restante. Allí reflexiona sobre la complicada relación que tenía con su padre ý se da cuenta de que todo lo que le enseñó podría ser la clave para sobrevivir.",
-    "poster": "https://image.tmdb.org/t/p/w500/sNxXmID2GZT4dvQNDbKdTkZPyl6.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
-    "category": "Película",
-    "genres": [
-      "Suspense",
-      "Drama",
-      "Terror"
-    ],
-    "year": "2026",
-    "rating": "7.1",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 871,
-    "title": "El planeta de los simios",
-    "plot": "George Taylor forma parte de una tripulación de astronautas a bordo de una nave espacial -en una misión de larga duración- que se estrella en un planeta desconocido y aparentemente carente de vida inteligente. Sin embargo, pronto se da cuenta de que el lugar está gobernado por una raza de simios inteligentes que esclavizan a los seres humanos, que carecen de la facultad del habla. Cuando su líder, el doctor Zaius, descubre con horror la facultad de hablar de Taylor, decide que lo mejor es exterminarlo.",
-    "poster": "https://image.tmdb.org/t/p/w500/pMLpuzyeXFsttiW0dHzJLH5FXyK.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/5t6ImiTApy90YJ2QgYOCkjeav58.jpg",
-    "category": "Película",
-    "genres": [
-      "Ciencia ficción",
-      "Aventura",
-      "Drama",
-      "Acción"
-    ],
-    "year": "1968",
-    "rating": "7.6",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 11905,
-    "title": "En compañía de lobos",
-    "plot": "Tras presenciar la muerte de su hermana bajo las garras de un lobo, la joven Rosaleen regresa a casa de su abuela, lugar donde ella acostumbra a contar historias acerca del hombre lobo y del peligro que entrañan los hombres cejijuntos.",
-    "poster": "https://image.tmdb.org/t/p/w500/11rOxiXdqdm5KyGiGkSxP3VwOh2.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/8LMKwSUdHxU8AGPVY7BV4wS5TeQ.jpg",
-    "category": "Película",
-    "genres": [
-      "Terror",
-      "Fantasía"
-    ],
-    "year": "1984",
-    "rating": "6.3",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 984,
-    "title": "Harry el sucio",
-    "plot": "Harry Callahan es un duro policía que se ha criado en la calle. Sus compañeros le llaman Harry el Sucio por sus particulares métodos de lucha contra el crimen y porque siempre se encarga de los trabajos más desagradables. En San Francisco, un francotirador ha matado ya a dos personas. Harry será el encargado de resolver el caso.",
-    "poster": "https://image.tmdb.org/t/p/w500/gJ3VDY75PGksnba8aTOueb5Gtm4.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/mJjOZSaTTqG3an5MkkOX3x18lYX.jpg",
-    "category": "Película",
-    "genres": [
-      "Acción",
-      "Crimen",
-      "Suspense"
-    ],
-    "year": "1971",
-    "rating": "7.4",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 716309,
-    "title": "Kill",
-    "plot": "La historia se centra en tres hermanos y su violento padre que viven en un bosque remoto. Los hermanos intentan matar a su padre durante una expedición de caza, pero esto comienza un juego mortal del gato y el ratón.",
-    "poster": "https://image.tmdb.org/t/p/w500/mvQVUZ4CNJO2FSb0miNpHM9HhDo.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/fQe4qvRarfjknY4Cs3upeW3I5DU.jpg",
-    "category": "Película",
-    "genres": [
-      "Suspense",
-      "Terror",
-      "Drama"
-    ],
-    "year": "2024",
-    "rating": "5.6",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 10547,
-    "title": "Han llegado",
-    "plot": "Un astrofísico que trabaja para la NASA, capta unas extrañas señales procedentes del espacio, que aparentemente encierran un mensaje inteligente. Pero cuando informa del hecho a sus superiores, es despedido. Después de localizar unas señales similares que se emiten desde México, el científico decide viajar a ese país con el fin de investigar el origen de las mismas. Allí descubre que los extraterrestres han llegado a la Tierra.",
-    "poster": "https://image.tmdb.org/t/p/w500/dK0iopuhTjLaEaZQreyVVyg5vQs.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/dbFQUKS3jBOR61dQ3VDOk7FJff8.jpg",
-    "category": "Película",
-    "genres": [
-      "Ciencia ficción",
-      "Suspense",
-      "Misterio"
-    ],
-    "year": "1996",
-    "rating": "6.0",
     "updated": "2027-01-01 20:01:17",
     "type": "movie"
   },
@@ -1472,39 +1905,6 @@
     "type": "movie"
   },
   {
-    "tmdb": 1242011,
-    "title": "Together",
-    "plot": "Una pareja con problemas en su relación se muda al campo, donde descubren una cueva con una fuerza sobrenatural. Al beber agua de la cueva, comienzan a experimentar transformaciones físicas y emocionales que reflejan su codependencia.",
-    "poster": "https://image.tmdb.org/t/p/w500/pp2ho64ah9W9jCCIHavXUCuqISr.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/39Niij05MXfibXBsHiUU0Ml0POX.jpg",
-    "category": "Película",
-    "genres": [
-      "Terror",
-      "Romance"
-    ],
-    "year": "2025",
-    "rating": "6.8",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 11,
-    "title": "La guerra de las galaxias",
-    "plot": "La princesa Leia, líder del movimiento rebelde que desea reinstaurar la República en la galaxia en los tiempos ominosos del Imperio, es capturada por las malévolas Fuerzas Imperiales, capitaneadas por el implacable Darth Vader, el sirviente más fiel del emperador. El intrépido Luke Skywalker, ayudado por Han Solo, capitán de la nave espacial \"El Halcón Milenario\", y los androides, R2D2 y C3PO, serán los encargados de luchar contra el enemigo y rescatar a la princesa para volver a instaurar la justicia en el seno de la Galaxia.",
-    "poster": "https://image.tmdb.org/t/p/w500/ahT4ObS7XKedQkOSpGr1wQ97aKA.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
-    "category": "Película",
-    "genres": [
-      "Aventura",
-      "Acción",
-      "Ciencia ficción"
-    ],
-    "year": "1977",
-    "rating": "8.2",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
     "tmdb": 1607127,
     "title": "Un último disparo",
     "plot": "El Navy Seal Jake Harris debe evitar que un equipo de mercenarios, dirigido por su excamarada desilusionado, inhabilite la red de defensa antimisiles de Estados Unidos.",
@@ -1517,57 +1917,6 @@
     ],
     "year": "2026",
     "rating": "7.2",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 644,
-    "title": "A.I. Inteligencia Artificial",
-    "plot": "En un futuro donde los avances científicos hacen posible la existencia, los humanos confían todos los aspectos de sus vidas a sofisticados robots denominados Mecas. La emoción es la última frontera en la evolución de las máquinas. Pero cuando un avanzado niño robótico llamado David es programado para amar, los humanos no están preparados para las consecuencias.",
-    "poster": "https://image.tmdb.org/t/p/w500/jgaXSoBDx3LTUlazeYvKwG0WuPB.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/2tQ0Uhav10ay7jOX6QoqvbtGljB.jpg",
-    "category": "Película",
-    "genres": [
-      "Drama",
-      "Ciencia ficción",
-      "Aventura"
-    ],
-    "year": "2001",
-    "rating": "7.0",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1375441,
-    "title": "Primetime",
-    "plot": "En 2006, Chris Hansen, presentador de *To Catch a Predator*, se propone hacer historia en la televisión.",
-    "poster": "https://image.tmdb.org/t/p/w500/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
-    "category": "Película",
-    "genres": [
-      "Suspense",
-      "Drama",
-      "Crimen"
-    ],
-    "year": "2026",
-    "rating": "6.6",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1961,
-    "title": "Posesión demencial",
-    "plot": "Un pequeño pueblo es asediado por un grupo de demonios después de que unos adolescenetes desaten una antigua maldición. Los habitantes recurrirán al actor Bruce Campbell y se verá inmerso en una película de Serie-B. Pese a sus protestas y su intento de convencer a los habitantes de que tan sólo es un actor, se verá obligado a convertirse en el heroico personaje que suele interpretar y salvar al pueblo.",
-    "poster": "https://image.tmdb.org/t/p/w500/et2f1JBW533ZzYiCEA2T7nwzcs1.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/4U2sPKtmaqe6P9YWBDzmQCs3n3U.jpg",
-    "category": "Película",
-    "genres": [
-      "Comedia",
-      "Terror",
-      "Fantasía"
-    ],
-    "year": "2007",
-    "rating": "5.8",
     "updated": "2027-01-01 20:01:17",
     "type": "movie"
   },
@@ -1603,222 +1952,6 @@
     ],
     "year": "1960",
     "rating": "7.5",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 8290,
-    "title": "La gran juerga",
-    "plot": "Segunda Guerra Mundial (1939-1945). Parodia de la ocupación de Francia por los alemanes. Terry-Thomas es un piloto inglés que se encuentra perdido en la Francia ocupada, mientras que Bourvil y Louis de Funès son dos parisinos que, casi involuntariamente, ayudan a la resistencia contra los nazis. Un film que en Francia obtuvo un enorme éxito de taquilla.",
-    "poster": "https://image.tmdb.org/t/p/w500/xQt5dL7uttlVzgyekdY7aFky1HX.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/7db8Z5jgPbTErb0bdezzxhI8qg7.jpg",
-    "category": "Película",
-    "genres": [
-      "Comedia",
-      "Bélica"
-    ],
-    "year": "1966",
-    "rating": "7.9",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 14673,
-    "title": "Calles salvajes",
-    "plot": "Una noche, un desagradable altercado entre un grupo de chicas y una banda local de punkis deja a éstos jurando venganza. Ésta no tarda en llegar cuando violan a Heather, una chica joven y muda que no había tenido nada que ver en la disputa. La hermana mayor de ésta, Brenda, empieza una sangrienta caza en la que irá cobrando las presas una a una. Sus armas, una trampa para osos y una ballesta. Las calles pronto se convertirán en un territorio salvaje.",
-    "poster": "https://image.tmdb.org/t/p/w500/4ICYs37cND4Eo2cmLuJVvJsPV7f.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/mYGxfMf1Nc4xmkRPawvdI3mg8l9.jpg",
-    "category": "Película",
-    "genres": [
-      "Acción",
-      "Crimen",
-      "Drama"
-    ],
-    "year": "1984",
-    "rating": "6.3",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 9336,
-    "title": "Loca academia de policía",
-    "plot": "En la academia de policía están a punto de finalizar sus pruebas preparatorias para el cuerpo un numeroso grupo de veteranos. Durante un tiempo, coinciden con los novatos de nuevo ingreso, que serán el centro de un montón de bromas que muchas veces se lo harán pasar muy mal.",
-    "poster": "https://image.tmdb.org/t/p/w500/wmphZLnqARmCvjFvYkBAMhlsmNl.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/AvfJxuWi0vMN5Nm9t5S3lfYLbch.jpg",
-    "category": "Película",
-    "genres": [
-      "Comedia",
-      "Crimen"
-    ],
-    "year": "1984",
-    "rating": "6.7",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 81796,
-    "title": "MS1: Máxima seguridad",
-    "plot": "La MS1 es una prisión experimental en el espacio, que orbita a 50 millas de la Tierra, donde los 500 criminales más peligrosos del planeta se encuentran retenidos en un estado de “letargo” inducido. A la cabeza de una misión humanitaria, la hija del presidente de los Estados Unidos, Emilie Warnock (Maggie Grace) llega a bordo de la prisión justo antes del estallido de un motín. Emilie y los trabajadores de la MS1 son tomados como rehenes por los violentos internos. El presidente Warnock decide enviar al agente Snow (Guy Pierce) a la MS1 con la única misión de salvar a Emilie a toda costa. Snow es un convicto encerrado por conspiración y espionaje contra los Estados Unidos.",
-    "poster": "https://image.tmdb.org/t/p/w500/q5TsJWh87UHYyb5AIxAwQOsSwxF.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/iN68wpJYwZ6NwQwYMlrPNtJUBxM.jpg",
-    "category": "Película",
-    "genres": [
-      "Acción",
-      "Suspense",
-      "Ciencia ficción"
-    ],
-    "year": "2012",
-    "rating": "5.9",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1329016,
-    "title": "Tony",
-    "plot": "Biopic del célebre chef Anthony Bourdain durante un verano en sus primeros años en la cocina mucho antes de la fama.",
-    "poster": "https://image.tmdb.org/t/p/w500/6k9I5gJioRFXLTs3KEDGOmyLM89.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/uQvz6NdyhoWE6dMurFn0BriLIv9.jpg",
-    "category": "Película",
-    "genres": [
-      "Drama",
-      "Comedia"
-    ],
-    "year": "2026",
-    "rating": "7.1",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 916,
-    "title": "Bullitt",
-    "plot": "Frank Bullit es un detective de la policía de San Francisco. Un ambicioso político le encarga que proteja a un fugitivo al que persigue el Sindicato del Crimen de Chicago. Sin embargo, Bullit no puede evitar que sea asesinado. A partir de ese momento, deberá investigar el caso minuciosamente para hallar la clave del misterio.",
-    "poster": "https://image.tmdb.org/t/p/w500/6hwFxbwhAmRoW62FyzcbDfKGKgG.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/glvwKs7zwGh6G3hoCYJexwEfPfT.jpg",
-    "category": "Película",
-    "genres": [
-      "Acción",
-      "Crimen",
-      "Suspense"
-    ],
-    "year": "1968",
-    "rating": "7.1",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 47957,
-    "title": "Madman",
-    "plot": "Durante un campamento de verano, los monitores cuentan la leyenda de un asesino en serie llamado Marz el loco. Tras pronunciar su nombre, Marz reaparece con la intención de acabar con todo aquel que se le ponga por delante.",
-    "poster": "https://image.tmdb.org/t/p/w500/hHNNulvZU6buxDXkUCLhLbDEeab.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/nYLlApF2ucvJJ2p2yxVYg1bOqql.jpg",
-    "category": "Película",
-    "genres": [
-      "Terror",
-      "Suspense"
-    ],
-    "year": "1981",
-    "rating": "5.0",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 274870,
-    "title": "Passengers",
-    "plot": "Una nave espacial, que viaja a un planeta lejano transportando a miles de personas, tiene una avería en una de las cápsulas de hibernación tras el impacto con un gran meteorito. Como resultado, un pasajero se despierta noventa años antes del final del viaje.",
-    "poster": "https://image.tmdb.org/t/p/w500/iLMtX4MGl8WjKCPfMgCdDuceOth.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/gHz4ZQytRs8YGrqFMwB3Vrr8pig.jpg",
-    "category": "Película",
-    "genres": [
-      "Drama",
-      "Romance",
-      "Ciencia ficción"
-    ],
-    "year": "2016",
-    "rating": "6.9",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1195518,
-    "title": "Maldita trinidad",
-    "plot": "Los secretos enterrados de un pueblo de Montana en la década de 1870 provocan una oleada de violencia cuando un joven regresa para reclamar su legado y queda atrapado entre un sheriff decidido a mantener el orden y un misterioso extraño empeñado en destruirlo.",
-    "poster": "https://image.tmdb.org/t/p/w500/jyE4XUQLlApI0sqfbrY9i5zgFs8.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/hyc9gq0Oq5THKak7tB7oqC2Rd6z.jpg",
-    "category": "Película",
-    "genres": [
-      "Western",
-      "Aventura",
-      "Crimen"
-    ],
-    "year": "2025",
-    "rating": "6.2",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 29425,
-    "title": "Los Crazies",
-    "plot": "Una plaga biológica ataca un pueblo de Pennsylvania. El ejército es llamado a contenerla, pero la gente, afectada por la enfermedad, se rebela y atenta contra los soldados.",
-    "poster": "https://image.tmdb.org/t/p/w500/slf10U2dDFQrdvVTAX6HHNIEbIv.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/7jj05YOKmFP7WUwxX3j56cl4I79.jpg",
-    "category": "Película",
-    "genres": [
-      "Ciencia ficción",
-      "Terror",
-      "Acción"
-    ],
-    "year": "1973",
-    "rating": "6.0",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 17360,
-    "title": "Evasión o victoria",
-    "plot": "Segunda Guerra Mundial, año 1943. El comandante del campo de concentración de Gensdorff (Max von Sydow), que antes de la guerra había formado parte de la selección alemana de fútbol, se interesa por un un grupo de prisioneros que practican este deporte. Se le ocurre entonces la idea de organizar un partido en el que se enfrenten una selección alemana y una selección formada por prisioneros de guerra. Aunque al principio los aliados rechazan la propuesta, al final aceptan el desafío.",
-    "poster": "https://image.tmdb.org/t/p/w500/hO86vqFBAVEoMdO8OsoKn3RwwBQ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/cWOpRLx5Fzz92D3zdesIcsQQxX9.jpg",
-    "category": "Película",
-    "genres": [
-      "Drama",
-      "Bélica"
-    ],
-    "year": "1981",
-    "rating": "6.8",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 10728,
-    "title": "Fausto",
-    "plot": "Relata la historia de un célebre pensador que después de buscar sin descanso la esencia del conocimiento y la verdad oculta de las cosas, es tentado por el diablo y vende su alma.",
-    "poster": "https://image.tmdb.org/t/p/w500/cF5zH7UoRVQDnsvO3mJvWx1ocNw.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/dQbnFqsbtyHS7OD108vuFJiUyzy.jpg",
-    "category": "Película",
-    "genres": [
-      "Fantasía",
-      "Drama",
-      "Terror"
-    ],
-    "year": "1926",
-    "rating": "7.9",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 670266,
-    "title": "Temblores 7: Shrieker Island",
-    "plot": "Los graboides son llevados ilegalmente a un nuevo resort en una isla por un playboy rico como una forma peligrosa de caza de trofeos, y Burt Gummer interviene para salvar el día.",
-    "poster": "https://image.tmdb.org/t/p/w500/9IjdhmIVs99V3iiF0Gz6yElsU9p.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/5gCBJuXCjP1PCuHT3XzTq1bL81d.jpg",
-    "category": "Película",
-    "genres": [
-      "Comedia",
-      "Terror",
-      "Ciencia ficción"
-    ],
-    "year": "2020",
-    "rating": "6.0",
     "updated": "2027-01-01 20:01:17",
     "type": "movie"
   },
@@ -1872,109 +2005,6 @@
     "type": "movie"
   },
   {
-    "tmdb": 1228834,
-    "title": "Operación Teherán",
-    "plot": "Tras el final de la guerra en Afganistán, un grupo de exoperadores de la CIA se han quedado marcados por la violencia, el abandono y la culpa. Sin patria ni propósitos a corto plazo, aceptan una última misión y viajan a Teherán para llevar a cabo un golpe arriesgado e ilegal que podría ser su opción para perdonarse a sí mismos o para acabar del todo. Mientras el pasado los persigue y la desconfianza entre ellos va en aumento, la operación se transforma en una prueba moral en la que tendrán que decidir si ser soldados obedientes o son hombres dispuestos a recuperar el control de sus vidas.",
-    "poster": "https://image.tmdb.org/t/p/w500/rgEpt1fpkcydDJ5k6YDX5ogBJV3.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/dJTWIecL2vxsCRl5G0lRhPsfrhc.jpg",
-    "category": "Película",
-    "genres": [
-      "Acción",
-      "Suspense"
-    ],
-    "year": "2026",
-    "rating": "5.8",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1368337,
-    "title": "La Odisea",
-    "plot": "Tras la caída de Troya, el legendario rey de Ítaca, Odiseo, emprende un largo y peligroso viaje para regresar junto a su esposa Penélope y su hijo Telémaco. En el camino deberá enfrentarse a criaturas mitológicas, dioses caprichosos y pruebas que pondrán a prueba su ingenio, su resistencia y su humanidad. Mientras tanto, en Ítaca, el futuro de su reino pende de un hilo ante la creciente amenaza de quienes creen que jamás volverá.",
-    "poster": "https://image.tmdb.org/t/p/w500/wLSZhzbKI2lwYkS1uRjHyfi8CPQ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
-    "category": "Película",
-    "genres": [
-      "Aventura",
-      "Acción",
-      "Fantasía"
-    ],
-    "year": "2026",
-    "rating": "8.0",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 1271,
-    "title": "300",
-    "plot": "Adaptación del cómic de Frank Miller (autor del cómic 'Sin City') sobre la famosa batalla de las Termópilas (480 a.C.). El objetivo de Jerjes, emperador de Persia, era la conquista de Grecia, lo que desencadenó las Guerras Médicas. Dada la gravedad de la situación, el rey Leónidas de Esparta (Gerard Butler) y 300 espartanos se enfrentaron a un ejército persa que era inmensamente superior.",
-    "poster": "https://image.tmdb.org/t/p/w500/pNn0t0bvEv3eoneyLu7JaL8rKer.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/lgBZlJ1LHQel5nneNQMoesmvc7l.jpg",
-    "category": "Película",
-    "genres": [
-      "Acción",
-      "Aventura",
-      "Bélica"
-    ],
-    "year": "2007",
-    "rating": "7.2",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 9696,
-    "title": "Ichi the Killer",
-    "plot": "Un conocido jefe de la Yakuza (la mafia japonesa) desaparece junto con un botín de 100 millones de yenes. Su mano derecha, el sanguinario y masoquista Kakihara, y el resto del clan, emprenden su búsqueda, ya que no creen que se haya fugado. Para encontrarlo utilizarán todos los métodos que consideren oportunos, ya sea torturando o matando. Así, Kakihara consigue averiguar que lo que pensaban que era una desaparición, es en realidad un asesinato, cometido por un hombre llamado Ichi, un esquizofrénico que cuando pierde el control puede hacer picadillo, literalmente, a cualquiera. Con esto, quiere resarcirse de los traumas de la infancia, aunque lo que consigue es lo contrario. Pero Ichi no esta sólo en esta lucha, le acompañan unos repudiados del clan, destacando a Jijii, que es la cabeza del grupo y quien incita al caos que se organiza.",
-    "poster": "https://image.tmdb.org/t/p/w500/gwF9BGDVZfxvw0I1771avFu1XR8.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/j3P5wkyiigZW8aeogoZoiNIZySL.jpg",
-    "category": "Película",
-    "genres": [
-      "Acción",
-      "Crimen",
-      "Terror"
-    ],
-    "year": "2001",
-    "rating": "6.9",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 10540,
-    "title": "Atmósfera cero",
-    "plot": "En el futuro, un agente de policía es enviado a una remota colonia en Júpiter para investigar la sospechosa muerte de tres obreros en una mina. Su situación se vuelve peligrosa cuando descubre que han muerto a causa de una droga diseñada para aumentar la productividad, pero se niega a abandonar la investigación.",
-    "poster": "https://image.tmdb.org/t/p/w500/253tPnAuC8RZKQvWhBoEPt4iSBR.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/6QbOnOiJTL4phn9Dq2dbKVuqyAH.jpg",
-    "category": "Película",
-    "genres": [
-      "Ciencia ficción",
-      "Acción",
-      "Suspense",
-      "Crimen"
-    ],
-    "year": "1981",
-    "rating": "6.4",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 581392,
-    "title": "Península",
-    "plot": "Cuatro años después de la epidemia zombie, Corea sigue infestada de monstruos y el soldado Jung-seok, que escapó del país, se ve obligado a regresar a Seúl para recuperar un objeto valioso. Allí descubre que hay, todavía, personas sanas en la ciudad. Continuación de la aclamada película de zombis \"Train to Busan\".",
-    "poster": "https://image.tmdb.org/t/p/w500/nrGIZEhaTt5GrIYRvFW4cMWY8du.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/d2UxKyaJ5GgzuHaSsWinFfv3g6L.jpg",
-    "category": "Película",
-    "genres": [
-      "Terror",
-      "Acción",
-      "Suspense",
-      "Aventura"
-    ],
-    "year": "2020",
-    "rating": "6.6",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
     "tmdb": 7500,
     "title": "Sonatine",
     "plot": "Murakawa (Kitano) es un yakuza de Tokyo que es enviado por su jefe a terminar una guerra de gángsters en Okinawa. (FILMAFFINITY)",
@@ -2004,23 +2034,6 @@
     ],
     "year": "2025",
     "rating": "8.2",
-    "updated": "2027-01-01 20:01:17",
-    "type": "movie"
-  },
-  {
-    "tmdb": 788,
-    "title": "Señora Doubtfire: Papá de por vida",
-    "plot": "Willams es padre y esposo. Sus hijos lo consideran un padre maravilloso, pero su mujer está cansada de que se comporte como si también él fuera un niño. Tras un accidentado divorcio, aunque lucha con todas sus fuerzas para conseguir la custodia de los niños, el juez no se la concede. Decide entonces hacerse pasar por una señora mayor para poder ser, al menos, la canguro de sus hijos.",
-    "poster": "https://image.tmdb.org/t/p/w500/8GcpLdN9aiIBH5rnu8VRI4iPxbM.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/xAWx1UGc6LEMpao5FaNxgTNljay.jpg",
-    "category": "Película",
-    "genres": [
-      "Comedia",
-      "Drama",
-      "Familia"
-    ],
-    "year": "1993",
-    "rating": "7.1",
     "updated": "2027-01-01 20:01:17",
     "type": "movie"
   },
@@ -3276,22 +3289,6 @@
     ],
     "year": "2005",
     "rating": "6.1",
-    "updated": "2027-01-01 16:27:30",
-    "type": "movie"
-  },
-  {
-    "tmdb": 43307,
-    "title": "El señor Skeffington",
-    "plot": "Nueva York, 1914. Para salvar a su hermano, que ha cometido un desfalco, Fanny Trellis (Bette Davis), una mujer egoísta que sólo se preocupa por su belleza, se ve obligada a casarse con Job Skeffington Claude Rains), el director del banco, un hombre poco atractivo y mucho mayor que ella, pero paciente y bondadoso. El matrimonio, concertado y sin amor, pasará por varias etapas en las que ambos verán pasar dos guerra mundiales, varios amantes, una cruel enfermedad, persecuciones nazis, la ceguera y el pánico al envejecimiento.",
-    "poster": "https://image.tmdb.org/t/p/w500/fmKClg4eezivHT3hyvHFugs7hpt.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/original/9xErLl2PBtljrZ23Zm9tTxV3y08.jpg",
-    "category": "Película",
-    "genres": [
-      "Drama",
-      "Romance"
-    ],
-    "year": "1944",
-    "rating": "6.8",
     "updated": "2027-01-01 16:27:30",
     "type": "movie"
   }
